@@ -7,7 +7,7 @@ based on it, under these licences:
 |---|---|---|
 | **The design**: CAD parameters and part data, drawings, wiring data, parts list, design and result data (`cad/`, `calc/`, `drawings/`, `electrical/`, `docs/PR-02_engineering_data.xlsx`, `blender/tex/`, except scripts) | [CERN-OHL-P-2.0](LICENSE) | keep the notices |
 | **Software**: `controls/` and every script and program (`*.py`, `*.h`, `*.cpp`, `*.ino`, `*.html`) | [MIT](LICENSES/MIT.txt) | keep the notice |
-| **Documents and pictures**: the other files in `docs/`, `renders/` if present, and the README files | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) | give credit |
+| **Documents and pictures**: the other files in `docs/`, `renders/`, and the README files | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) | give credit |
 
 None of these requires you to publish your own changes.
 

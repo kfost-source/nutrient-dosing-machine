@@ -1,6 +1,6 @@
 # Nutrient Dosing Machine (PR-02)
 
-![Front view](drawings/ga/ga_front.png)
+![The Nutrient Dosing Machine](renders/panel34.jpg)
 
 A cart that fits through a door and acts as the central brain of a hydroponic garden. It mixes three nutrient concentrates (A, B and C),
 adjusts pH and strength, and feeds up to eight crop zones, each with its own recipe. It is sized for about 40 m² of vegetables, herbs and
@@ -23,7 +23,18 @@ fruit for a family of four.
 | Safety | hard-wired emergency stop, watchdog relay and high-level switch |
 | Fault handling | 22 of 22 simulated cases pass |
 
-![Touchscreen](docs/img/screen_overview.png)
+## Pictures
+
+![In a greenhouse, with lettuce and tomatoes](renders/greenhouse.jpg)
+
+| | |
+|---|---|
+| ![Fill points on top for the concentrates, pH and EC bottles](renders/tanks_top.jpg) | ![Valves for the eight crop zones and the drain](renders/valve_bank.jpg) |
+| ![Touchscreen showing an example alarm](renders/screen.jpg) | ![Inside the control panel](renders/open_panel.jpg) |
+| ![Exploded view](renders/exploded.jpg) | ![Rolling through a doorway](renders/doorway.jpg) |
+
+These are computer renders made in Blender, not photographs. Many small fittings are simplified, and the values on the touchscreen are
+examples.
 
 ## What is in this repository
 
@@ -34,6 +45,7 @@ fruit for a family of four.
 | [`controls/`](controls/) | controller logic, simulator, touchscreen and Arduino Opta program |
 | [`cad/`](cad/) | parameters, build scripts, part data and check results. The 3D model files are [not included yet](cad/MODEL_FILES.md) |
 | [`electrical/`](electrical/), [`calc/`](calc/) | wiring data, sizing calculations and their results |
+| [`renders/`](renders/) | pictures of the current model |
 | [`blender/`](blender/) | scene scripts and label textures |
 
 ## Try it
@@ -53,6 +65,8 @@ python3 server.py --sim
 ```
 
 Then open http://localhost:8080.
+
+![The touchscreen program running with the simulator](docs/img/screen_overview.png)
 
 The CAD, drawing and Blender scripts use fixed paths under `/root/pr02`.
 
