@@ -45,26 +45,26 @@ These steps come from the design. Nobody has followed them on a real machine yet
 
 ## Mix the concentrates
 
-Amounts are for 9 L of finished concentrate, which fits each 9.5 L tank. Half-fill with warm water, dissolve each salt completely, then top up. These are calculated starting recipes. Have a grower or laboratory check them against your water first.
+Amounts are for 7.6 L (2.0 gal) of finished concentrate, which is the fill line of each tank. Half-fill with warm water, dissolve each salt completely, then top up. These are calculated starting recipes. Have a grower or laboratory check them against your water first.
 
-| Tank | Salt | Grams for 9 L |
+| Tank | Salt | Grams for 7.6 L |
 |---|---|---|
-| A (green) | Calcium nitrate, fertilizer grade | 1,590 |
-| A | Potassium nitrate | 180 |
-| A | Iron chelate, 6 % DTPA | 60, typical value |
-| B (blue) | Potassium nitrate | 305 |
-| B | Monopotassium phosphate | 395 |
-| B | Magnesium sulfate, Epsom salt | 720 |
+| A (green) | Calcium nitrate, fertilizer grade | 1,345 |
+| A | Potassium nitrate | 150 |
+| A | Iron chelate, 6 % DTPA | 50, typical value |
+| B (blue) | Potassium nitrate | 260 |
+| B | Monopotassium phosphate | 335 |
+| B | Magnesium sulfate, Epsom salt | 610 |
 | B | Micronutrient mix without iron | follow its label for a 200x stock |
-| C (orange) | Potassium sulfate | 430 |
-| C | Magnesium sulfate, Epsom salt | 395 |
+| C (orange) | Potassium sulfate | 365 |
+| C | Magnesium sulfate, Epsom salt | 335 |
 
 C is used only for fruiting crops. Fill the adjustment bottles with ready-made hydroponic pH down, pH up and EC trim products, diluted as their labels say. Do not use strong industrial acids.
 
 ## Daily use
 
 1. Look at the screen. A green bar means the system is running normally.
-2. Check the stock levels. At full strength a set of concentrates lasts about six average days, or two very hot days.
+2. Check the stock levels. At full strength a set of concentrates lasts about five average days, or one and a half very hot days.
 3. Look at the plants. The sensors cannot see pests or disease.
 
 **The buttons.** *Acknowledge* clears an alarm after you fix the cause. A held batch then goes to the drain, never to the plants. *Reset* restarts the machine after a critical alarm. After an emergency stop, also press the blue button on the door.

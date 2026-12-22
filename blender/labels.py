@@ -38,7 +38,7 @@ i,d=L('np',190,70); w,h=i.size; d.rounded_rectangle((8,8,w-8,h-8),30,outline=INK
 for q in range(3): d.ellipse((w-440+q*120,70,w-340+q*120,170),fill=(GR,BL,OR)[q]); T(d,(w-390+q*120,120),'ABC'[q],72,W,1,'mm')
 sv(i,'nameplate'); 
 i2,d=L('rp',150,90); w,h=i2.size; d.rounded_rectangle((8,8,w-8,h-8),30,outline=INK,width=8)
-for q,(t,s,b) in enumerate([('PR-02 Nutrient Dosing Machine',100,1),('Water in 3/4 in GHT, 20 to 80 psi',74,0),('Dry mass 106 kg    Full 156 kg',74,0),('Lift with two people at the eyes only',74,0),('Drain tanks before moving over steps',74,0),('Tag list and manuals: open repository',74,0)]): T(d,(60,60+q*165),t,s,INK,b)
+for q,(t,s,b) in enumerate([('PR-02 Nutrient Dosing Machine',100,1),('Water in 3/4 in GHT, 20 to 80 psi',74,0),('Dry mass 105 kg    Full 154 kg',74,0),('Lift with two people at the eyes only',74,0),('Drain tanks before moving over steps',74,0),('Tag list and manuals: open repository',74,0)]): T(d,(60,60+q*165),t,s,INK,b)
 sv(i2,'rear_plate')
 i,d=L('hz',90,70); w,h=i.size; d.rectangle((0,0,w,h),fill=YL); d.polygon([(w*.18,90),(40,390),(w*.32,390)],outline=INK,width=22); T(d,(w*.18,290),'!',200,INK,1,'mm'); T(d,(w*.37,90),'CAUTION',135,INK,1); T(d,(w*.37,250),'Corrosive liquids',80); T(d,(w*.37,340),'Moving rotors',80); T(d,(50,470),'Press E-STOP before',95,INK,1); T(d,(50,580),'opening the wet bay.',95,INK,1); T(d,(50,710),'Disconnect 24 V to service.',74); sv(i,'hazard')
 for n,wd,ht,t,bg,fg,s in [('reset',44,14,'RESET',INK,W,100),('estop',90,12,'EMERGENCY STOP',RD,W,96),('lamp_PWR',44,14,'POWER',INK,W,96),('lamp_WARN',44,14,'WARNING',INK,W,92),('lamp_ALARM',44,14,'ALARM',INK,W,96),('inlet',70,20,'WATER IN',BL,W,130)]:

@@ -16,7 +16,7 @@ Labels used here: **measured** means read from the CAD model, **calculated** mea
 | Vegetables for four people | 3 servings a day each | 2.9 at good yields, 1.4 at half yield | Measure one full season |
 | Panel temperature | Below 50 °C | 49 °C in a 40 °C room (calculated) | No margin. Keep the room below 35 °C and out of direct sun, or add cooling |
 | Humidity | 95 % | Dosing pump motors are rated to 80 % | They sit in dry boxes. The climate test decides |
-| Stock tank life | As long as possible | 6.2 average days, 1.9 peak days at full recipe strength (calculated) | Refill about once a week |
+| Stock tank life | As long as possible | 5.0 average days, 1.6 peak days at full recipe strength, filled to the 7.6 L line (calculated) | Refill about every five days, and daily in peak heat |
 | Crop tanks alone for 24 h | Yes | Covers an average day, not a peak day | Add plain-water make-up at each crop tank |
 | Part numbers | All resolved | 23 of 63 parts-list lines are unresolved | Buy samples and close them before a prototype order |
 | Jammed-open water inlet | No overflow | The switch removes valve power, but cannot close a jammed valve | Fit a second shutoff at the supply |
