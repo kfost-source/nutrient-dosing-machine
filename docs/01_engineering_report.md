@@ -129,17 +129,31 @@ Hinge and latch holes and the fixing holes of the small pump box are not cut in 
 
 ## Pictures: what looked artificial and how it was fixed
 
+![Front, with the wet side behind a clear door](img/front34.jpg)
+
+![In a greenhouse](img/greenhouse.jpg)
+
+![Control panel, open](img/open_panel.jpg)
+
+![Valve bank with the outlet panel removed](img/valve_bank.jpg)
+
+![Exploded view](img/exploded.jpg)
+
+![Touchscreen with an active alarm. The values are illustrative](img/screen.jpg)
+
+All values on the pictured screen are illustrative.
 
 | What looked artificial | Fix |
 |---|---|
 | Labels shone like glass | Rougher label finish and less shine |
 | Clear panel reflected like a mirror | Corrected the panel material |
 | Backdrop too bright, edges lost | Darker backdrop and softer key light |
-| Exploded parts overlapped | New spacing and a darker floor |
+| Exploded parts overlapped, and some screws floated in the air | New spacing, a darker floor, and screws that move with their parts |
 | Door trim overlapped at the corners, camera on the wrong side | Trim rebuilt, camera moved |
-| Greenhouse had a flat horizon | Twin-wall panels with trees behind them |
+| Greenhouse had a flat horizon | Hazy twin-wall panels close the view |
 | Floor too clean | Stains and joints added |
 | Plants too thin | Denser tomato leaves |
+| A wheel was cut off at the picture edge | Camera moved back |
 
 Still artificial: simplified fittings, very clean metal, and little wear. The person in the doorway picture is a plain mannequin for scale.
 

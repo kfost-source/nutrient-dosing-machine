@@ -1,11 +1,11 @@
 import sys; sys.path.insert(0,'/root/pr02/blender'); from studio import *
 # name: (camera, target, lens, hidden prefixes/groups, extra)
 V=dict(
- front34=((2.55,-2.75,1.62),(.50,.25,.505),60,()),
- rear34=((-1.75,3.0,1.55),(.46,.30,.505),60,()),
+ front34=((2.55,-2.75,1.62),(.50,.25,.485),56,()),
+ rear34=((-1.75,3.0,1.55),(.46,.30,.475),55,()),
  panel34=((-2.25,-2.35,1.45),(.42,.27,.51),60,()),
  side_front=((.49,-4.4,.95),(.49,.28,.50),75,()),
- side_valves=((4.6,.28,.95),(.49,.28,.50),75,()),
+ side_valves=((4.6,.28,.95),(.49,.28,.475),64,()),
  open_panel=((-1.35,.02,.95),(.08,.285,.615),52,('Enclosure door','Door lock','HMI','ES-01','Lamp','Lens','Reset','Nameplate','Hazard','E-stop label','BZ-01','Handles')),
  valve_bank=((1.75,-.42,.72),(.84,.27,.42),62,('Outlet panel','Service','ZV-01 label','Zone','Handles','L_out')),
  wet_bay=((.33,-1.05,.63),(.40,.12,.475),42,('Front door',)),

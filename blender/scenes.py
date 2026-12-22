@@ -50,9 +50,7 @@ def off(p):
     if g=='Instruments' and n.startswith(('LT-M','LSHH')): return EX['Mixing tank']
     if g=='Fasteners':
         if n.startswith('Rear'): return (0,1.05,0)
-        if p['bb'][2]>925: return (0,0,.78)
-        if p['bb'][3]>930: return (.72,0,0)
-        return (0,-1.05,0) if c[1]<20 else (0,0,0)
+        return (0,0,.78) if n.startswith('Deck') else (.72,0,0) if n.startswith('Outlet') else (0,0,0)
     if g=='Skins': return (0,0,.78) if p['bb'][2]>920 else (-.3,0,0) if p['bb'][3]<200 else (.72,0,0) if p['bb'][0]>900 else (0,1.05,0) if p['bb'][1]>540 else (0,-1.05,0)
     return EX.get(g,(0,0,0))
 def exploded():
@@ -62,7 +60,7 @@ def exploded():
         if p['grp']=='Handles': o.location=(0,0,1.12)
     cyc((.12,.13,.14)); c=(.4,.2,.8)
     area((-2.6,-4.6,3.8),c,2.6,330,(1,.97,.93)); area((4.4,-2.4,2.6),c,1.6,150,(.92,.96,1),2.4); area((.5,.4,5.0),c,3.4,230); area((-3.6,2.6,2.4),c,1.2,120)
-    world(); return (3.7,-6.3,4.2),(.33,-.22,.93),58,22
+    world(); return (3.7,-6.3,4.2),(.50,-.13,.98),58,22
 # ---------- scale figure ----------
 def figure(at,face=1,hands=((0,0,0),(0,0,0))):
     """generic 1.75 m scale figure. at=(x,y) feet centre, faces +X when face=1. hands in world coordinates"""

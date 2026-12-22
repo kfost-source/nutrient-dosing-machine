@@ -29,6 +29,7 @@ fruit for a family of four.
 
 | | |
 |---|---|
+| ![Front, with the valve side on the right](renders/front34.jpg) | ![Rear, with the water inlet and control panel](renders/rear34.jpg) |
 | ![Fill points on top for the concentrates, pH and EC bottles](renders/tanks_top.jpg) | ![Valves for the eight crop zones and the drain](renders/valve_bank.jpg) |
 | ![Touchscreen showing an example alarm](renders/screen.jpg) | ![Inside the control panel](renders/open_panel.jpg) |
 | ![Exploded view](renders/exploded.jpg) | ![Rolling through a doorway](renders/doorway.jpg) |
