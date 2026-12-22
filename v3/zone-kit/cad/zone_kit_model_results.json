@@ -1,0 +1,13 @@
+{
+ "parts": 39,
+ "clashes": [],
+ "kit_kg": 20.5,
+ "height_mm": 1027,
+ "width_mm": [
+  620,
+  586
+ ],
+ "air_gap_spout_above_overflow_mm": 67,
+ "float_shut_level_mm": 846,
+ "overflow_edge_mm": 850
+}

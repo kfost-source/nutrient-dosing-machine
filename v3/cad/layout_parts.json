@@ -1,0 +1,6666 @@
+[
+{
+"name": "Base rail front",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.722,
+"box": [
+20.0,
+0.0,
+159.0,
+910.0,
+25.0,
+199.0
+]
+},
+{
+"name": "Inner base rail front",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.722,
+"box": [
+20.0,
+60.0,
+159.0,
+910.0,
+85.0,
+199.0
+]
+},
+{
+"name": "Shelf rail front",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.231,
+"box": [
+195.0,
+0.0,
+298.0,
+885.0,
+25.0,
+323.0
+]
+},
+{
+"name": "Cradle rail front",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.231,
+"box": [
+195.0,
+0.0,
+738.0,
+885.0,
+25.0,
+763.0
+]
+},
+{
+"name": "Top rail front",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.634,
+"box": [
+170.0,
+0.0,
+965.0,
+910.0,
+25.0,
+990.0
+]
+},
+{
+"name": "Post front 170",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.367,
+"box": [
+170.0,
+0.0,
+199.0,
+195.0,
+25.0,
+965.0
+]
+},
+{
+"name": "Post front 885",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.367,
+"box": [
+885.0,
+0.0,
+199.0,
+910.0,
+25.0,
+965.0
+]
+},
+{
+"name": "Base rail rear",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.722,
+"box": [
+20.0,
+535.0,
+159.0,
+910.0,
+560.0,
+199.0
+]
+},
+{
+"name": "Inner base rail rear",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.722,
+"box": [
+20.0,
+475.0,
+159.0,
+910.0,
+500.0,
+199.0
+]
+},
+{
+"name": "Shelf rail rear",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.231,
+"box": [
+195.0,
+535.0,
+298.0,
+885.0,
+560.0,
+323.0
+]
+},
+{
+"name": "Cradle rail rear",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.231,
+"box": [
+195.0,
+535.0,
+738.0,
+885.0,
+560.0,
+763.0
+]
+},
+{
+"name": "Top rail rear",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.634,
+"box": [
+170.0,
+535.0,
+965.0,
+910.0,
+560.0,
+990.0
+]
+},
+{
+"name": "Post rear 170",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.367,
+"box": [
+170.0,
+535.0,
+199.0,
+195.0,
+560.0,
+965.0
+]
+},
+{
+"name": "Post rear 885",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.367,
+"box": [
+885.0,
+535.0,
+199.0,
+910.0,
+560.0,
+965.0
+]
+},
+{
+"name": "Base cross 20",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.103,
+"box": [
+20.0,
+25.0,
+159.0,
+45.0,
+60.0,
+199.0
+]
+},
+{
+"name": "Base cross 20",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.095,
+"box": [
+20.0,
+85.0,
+159.0,
+45.0,
+475.0,
+199.0
+]
+},
+{
+"name": "Base cross 20",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.103,
+"box": [
+20.0,
+500.0,
+159.0,
+45.0,
+535.0,
+199.0
+]
+},
+{
+"name": "Base cross 170",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.103,
+"box": [
+170.0,
+25.0,
+159.0,
+195.0,
+60.0,
+199.0
+]
+},
+{
+"name": "Base cross 170",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.095,
+"box": [
+170.0,
+85.0,
+159.0,
+195.0,
+475.0,
+199.0
+]
+},
+{
+"name": "Base cross 170",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.103,
+"box": [
+170.0,
+500.0,
+159.0,
+195.0,
+535.0,
+199.0
+]
+},
+{
+"name": "Base cross 380",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.103,
+"box": [
+380.0,
+25.0,
+159.0,
+405.0,
+60.0,
+199.0
+]
+},
+{
+"name": "Base cross 380",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.095,
+"box": [
+380.0,
+85.0,
+159.0,
+405.0,
+475.0,
+199.0
+]
+},
+{
+"name": "Base cross 380",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.103,
+"box": [
+380.0,
+500.0,
+159.0,
+405.0,
+535.0,
+199.0
+]
+},
+{
+"name": "Base cross 620",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.103,
+"box": [
+620.0,
+25.0,
+159.0,
+645.0,
+60.0,
+199.0
+]
+},
+{
+"name": "Base cross 620",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.095,
+"box": [
+620.0,
+85.0,
+159.0,
+645.0,
+475.0,
+199.0
+]
+},
+{
+"name": "Base cross 620",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.103,
+"box": [
+620.0,
+500.0,
+159.0,
+645.0,
+535.0,
+199.0
+]
+},
+{
+"name": "Base cross 885",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.103,
+"box": [
+885.0,
+25.0,
+159.0,
+910.0,
+60.0,
+199.0
+]
+},
+{
+"name": "Base cross 885",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.095,
+"box": [
+885.0,
+85.0,
+159.0,
+910.0,
+475.0,
+199.0
+]
+},
+{
+"name": "Base cross 885",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.103,
+"box": [
+885.0,
+500.0,
+159.0,
+910.0,
+535.0,
+199.0
+]
+},
+{
+"name": "Top cross 170",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.437,
+"box": [
+170.0,
+25.0,
+965.0,
+195.0,
+535.0,
+990.0
+]
+},
+{
+"name": "Top cross 885",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.437,
+"box": [
+885.0,
+25.0,
+965.0,
+910.0,
+535.0,
+990.0
+]
+},
+{
+"name": "End plug",
+"system": "frame",
+"group": "Frame",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.003,
+"box": [
+17.0,
+0.0,
+159.0,
+20.0,
+25.0,
+199.0
+]
+},
+{
+"name": "End plug",
+"system": "frame",
+"group": "Frame",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.003,
+"box": [
+17.0,
+60.0,
+159.0,
+20.0,
+85.0,
+199.0
+]
+},
+{
+"name": "End plug",
+"system": "frame",
+"group": "Frame",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.003,
+"box": [
+17.0,
+475.0,
+159.0,
+20.0,
+500.0,
+199.0
+]
+},
+{
+"name": "End plug",
+"system": "frame",
+"group": "Frame",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.003,
+"box": [
+17.0,
+535.0,
+159.0,
+20.0,
+560.0,
+199.0
+]
+},
+{
+"name": "End plug",
+"system": "frame",
+"group": "Frame",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.003,
+"box": [
+910.0,
+0.0,
+159.0,
+913.0,
+25.0,
+199.0
+]
+},
+{
+"name": "End plug",
+"system": "frame",
+"group": "Frame",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.003,
+"box": [
+910.0,
+60.0,
+159.0,
+913.0,
+85.0,
+199.0
+]
+},
+{
+"name": "End plug",
+"system": "frame",
+"group": "Frame",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.003,
+"box": [
+910.0,
+475.0,
+159.0,
+913.0,
+500.0,
+199.0
+]
+},
+{
+"name": "End plug",
+"system": "frame",
+"group": "Frame",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.003,
+"box": [
+910.0,
+535.0,
+159.0,
+913.0,
+560.0,
+199.0
+]
+},
+{
+"name": "Caster pad",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.283,
+"box": [
+20.0,
+0.0,
+155.0,
+125.0,
+85.0,
+159.0
+]
+},
+{
+"name": "Caster pad",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.283,
+"box": [
+20.0,
+475.0,
+155.0,
+125.0,
+560.0,
+159.0
+]
+},
+{
+"name": "Caster pad",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.283,
+"box": [
+805.0,
+0.0,
+155.0,
+910.0,
+85.0,
+159.0
+]
+},
+{
+"name": "Caster pad",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.283,
+"box": [
+805.0,
+475.0,
+155.0,
+910.0,
+560.0,
+159.0
+]
+},
+{
+"name": "Tank shelf",
+"system": "frame",
+"group": "Frame",
+"finish": "al",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 3.13,
+"box": [
+195.0,
+0.0,
+323.0,
+885.0,
+560.0,
+326.0
+]
+},
+{
+"name": "Caster 1",
+"system": "caster1",
+"group": "Casters",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.3,
+"box": [
+15.6,
+-5.9,
+151.5,
+129.4,
+90.9,
+155.0
+]
+},
+{
+"name": "Caster 1",
+"system": "caster1",
+"group": "Casters",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.2,
+"box": [
+39.5,
+9.5,
+131.0,
+105.5,
+75.5,
+151.5
+]
+},
+{
+"name": "Caster 1",
+"system": "caster1",
+"group": "Casters",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.1,
+"box": [
+49.5,
+16.6,
+48.0,
+129.1,
+30.7,
+136.0
+]
+},
+{
+"name": "Caster 1",
+"system": "caster1",
+"group": "Casters",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.1,
+"box": [
+43.6,
+58.2,
+48.0,
+123.3,
+72.3,
+136.0
+]
+},
+{
+"name": "Caster 1",
+"system": "caster1",
+"group": "Casters",
+"finish": "rubber",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.12,
+"box": [
+41.6,
+23.3,
+-5.1,
+178.7,
+72.3,
+130.1
+]
+},
+{
+"name": "Caster 1",
+"system": "caster1",
+"group": "Casters",
+"finish": "grey",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.13,
+"box": [
+58.6,
+26.5,
+12.5,
+161.7,
+69.1,
+112.5
+]
+},
+{
+"name": "Caster 1",
+"system": "caster1",
+"group": "Casters",
+"finish": "red",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+130.4,
+32.4,
+99.2,
+172.5,
+74.8,
+115.7
+]
+},
+{
+"name": "Caster 2",
+"system": "caster2",
+"group": "Casters",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.3,
+"box": [
+16.6,
+470.5,
+151.5,
+128.4,
+564.5,
+155.0
+]
+},
+{
+"name": "Caster 2",
+"system": "caster2",
+"group": "Casters",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.2,
+"box": [
+39.5,
+484.5,
+131.0,
+105.5,
+550.5,
+151.5
+]
+},
+{
+"name": "Caster 2",
+"system": "caster2",
+"group": "Casters",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.1,
+"box": [
+44.3,
+489.5,
+48.0,
+124.2,
+500.8,
+136.0
+]
+},
+{
+"name": "Caster 2",
+"system": "caster2",
+"group": "Casters",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.1,
+"box": [
+48.7,
+531.2,
+48.0,
+128.6,
+542.6,
+136.0
+]
+},
+{
+"name": "Caster 2",
+"system": "caster2",
+"group": "Casters",
+"finish": "rubber",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.12,
+"box": [
+41.9,
+491.1,
+-5.1,
+178.7,
+535.9,
+130.1
+]
+},
+{
+"name": "Caster 2",
+"system": "caster2",
+"group": "Casters",
+"finish": "grey",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.13,
+"box": [
+59.1,
+493.9,
+12.5,
+161.5,
+533.2,
+112.5
+]
+},
+{
+"name": "Caster 2",
+"system": "caster2",
+"group": "Casters",
+"finish": "red",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+131.3,
+488.5,
+99.2,
+172.3,
+529.8,
+115.7
+]
+},
+{
+"name": "Caster 3",
+"system": "caster3",
+"group": "Casters",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.3,
+"box": [
+802.2,
+-3.7,
+151.5,
+912.8,
+88.7,
+155.0
+]
+},
+{
+"name": "Caster 3",
+"system": "caster3",
+"group": "Casters",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.2,
+"box": [
+824.5,
+9.5,
+131.0,
+890.5,
+75.5,
+151.5
+]
+},
+{
+"name": "Caster 3",
+"system": "caster3",
+"group": "Casters",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.1,
+"box": [
+833.3,
+17.8,
+48.0,
+913.3,
+27.8,
+136.0
+]
+},
+{
+"name": "Caster 3",
+"system": "caster3",
+"group": "Casters",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.1,
+"box": [
+829.6,
+59.7,
+48.0,
+909.6,
+69.6,
+136.0
+]
+},
+{
+"name": "Caster 3",
+"system": "caster3",
+"group": "Casters",
+"finish": "rubber",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.12,
+"box": [
+827.0,
+24.4,
+-5.1,
+963.7,
+67.2,
+130.1
+]
+},
+{
+"name": "Caster 3",
+"system": "caster3",
+"group": "Casters",
+"finish": "grey",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.13,
+"box": [
+844.3,
+26.7,
+12.5,
+946.4,
+65.0,
+112.5
+]
+},
+{
+"name": "Caster 3",
+"system": "caster3",
+"group": "Casters",
+"finish": "red",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+916.7,
+29.0,
+99.2,
+957.2,
+69.9,
+115.7
+]
+},
+{
+"name": "Caster 4",
+"system": "caster4",
+"group": "Casters",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.3,
+"box": [
+800.2,
+468.5,
+151.5,
+914.8,
+566.5,
+155.0
+]
+},
+{
+"name": "Caster 4",
+"system": "caster4",
+"group": "Casters",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.2,
+"box": [
+824.5,
+484.5,
+131.0,
+890.5,
+550.5,
+151.5
+]
+},
+{
+"name": "Caster 4",
+"system": "caster4",
+"group": "Casters",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.1,
+"box": [
+828.3,
+486.8,
+48.0,
+907.8,
+502.3,
+136.0
+]
+},
+{
+"name": "Caster 4",
+"system": "caster4",
+"group": "Casters",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.1,
+"box": [
+834.9,
+528.3,
+48.0,
+914.4,
+543.8,
+136.0
+]
+},
+{
+"name": "Caster 4",
+"system": "caster4",
+"group": "Casters",
+"finish": "rubber",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.12,
+"box": [
+826.5,
+486.0,
+-5.1,
+963.6,
+537.1,
+130.1
+]
+},
+{
+"name": "Caster 4",
+"system": "caster4",
+"group": "Casters",
+"finish": "grey",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.13,
+"box": [
+843.4,
+489.4,
+12.5,
+946.7,
+533.7,
+112.5
+]
+},
+{
+"name": "Caster 4",
+"system": "caster4",
+"group": "Casters",
+"finish": "red",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+914.9,
+483.6,
+99.2,
+957.5,
+526.5,
+115.7
+]
+},
+{
+"name": "Drip tray pan",
+"system": "tray",
+"group": "Drip tray",
+"finish": "al",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 2.216,
+"box": [
+200.0,
+30.0,
+202.0,
+880.0,
+530.0,
+292.0
+]
+},
+{
+"name": "Drip tray front",
+"system": "tray",
+"group": "Drip tray",
+"finish": "al",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.506,
+"box": [
+198.0,
+2.0,
+202.0,
+880.0,
+5.0,
+294.0
+]
+},
+{
+"name": "Tray handle",
+"system": "tray",
+"group": "Drip tray",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.104,
+"box": [
+473.9,
+-21.1,
+242.0,
+626.1,
+2.0,
+252.0
+]
+},
+{
+"name": "Tray glide",
+"system": "tray",
+"group": "Drip tray",
+"finish": "nylon",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.036,
+"box": [
+382.0,
+30.0,
+199.0,
+403.0,
+530.0,
+202.0
+]
+},
+{
+"name": "Tray glide",
+"system": "tray",
+"group": "Drip tray",
+"finish": "nylon",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.036,
+"box": [
+622.0,
+30.0,
+199.0,
+643.0,
+530.0,
+202.0
+]
+},
+{
+"name": "Enclosure mounting plate",
+"system": "plate",
+"group": "Skins",
+"finish": "al",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 3.585,
+"box": [
+167.0,
+0.0,
+199.0,
+170.0,
+560.0,
+990.0
+]
+},
+{
+"name": "Rear skin",
+"system": "rear skin",
+"group": "Skins",
+"finish": "al",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 3.156,
+"box": [
+170.0,
+560.0,
+199.0,
+910.0,
+562.0,
+990.0
+]
+},
+{
+"name": "Top deck",
+"system": "deck",
+"group": "Skins",
+"finish": "al",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 2.33,
+"box": [
+170.0,
+0.0,
+990.0,
+910.0,
+560.0,
+993.0
+]
+},
+{
+"name": "Front door frame",
+"system": "front door",
+"group": "Doors",
+"finish": "dark",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.566,
+"box": [
+172.0,
+-10.0,
+298.0,
+908.0,
+-1.0,
+988.0
+]
+},
+{
+"name": "Front door window",
+"system": "front door",
+"group": "Doors",
+"finish": "pc",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 2.171,
+"box": [
+192.0,
+-6.0,
+318.0,
+888.0,
+-2.0,
+968.0
+]
+},
+{
+"name": "Service door frame",
+"system": "service door",
+"group": "Doors",
+"finish": "dark",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.01,
+"box": [
+911.0,
+2.0,
+608.0,
+920.0,
+558.0,
+988.0
+]
+},
+{
+"name": "Service door window",
+"system": "service door",
+"group": "Doors",
+"finish": "pc",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.842,
+"box": [
+912.0,
+22.0,
+628.0,
+916.0,
+538.0,
+968.0
+]
+},
+{
+"name": "Front door latch",
+"system": "front door",
+"group": "Doors",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.003,
+"box": [
+878.0,
+-15.0,
+431.0,
+906.0,
+-10.0,
+459.0
+]
+},
+{
+"name": "Front door latch",
+"system": "front door",
+"group": "Doors",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.003,
+"box": [
+878.0,
+-15.0,
+841.0,
+906.0,
+-10.0,
+869.0
+]
+},
+{
+"name": "Service latch",
+"system": "service door",
+"group": "Doors",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.003,
+"box": [
+920.0,
+267.0,
+608.0,
+926.0,
+293.0,
+634.0
+]
+},
+{
+"name": "Outlet panel",
+"system": "outlet panel",
+"group": "Skins",
+"finish": "al",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.813,
+"box": [
+910.0,
+0.0,
+199.0,
+913.0,
+560.0,
+605.0
+]
+},
+{
+"name": "Bay divider",
+"system": "divider",
+"group": "Skins",
+"finish": "al",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.647,
+"box": [
+737.0,
+25.0,
+326.0,
+740.0,
+535.0,
+738.0
+]
+},
+{
+"name": "Push handle outlet end",
+"system": "handle outlet end",
+"group": "Handles",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.575,
+"box": [
+882.4,
+24.2,
+993.0,
+971.8,
+535.8,
+1060.6
+]
+},
+{
+"name": "Handle grip outlet end",
+"system": "handle outlet end",
+"group": "Handles",
+"finish": "rubber",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.09,
+"box": [
+940.5,
+130.0,
+1029.5,
+971.5,
+430.0,
+1060.5
+]
+},
+{
+"name": "Push handle screen end",
+"system": "handle screen end",
+"group": "Handles",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.678,
+"box": [
+43.2,
+23.2,
+993.0,
+197.6,
+536.8,
+1060.6
+]
+},
+{
+"name": "Handle grip screen end",
+"system": "handle screen end",
+"group": "Handles",
+"finish": "rubber",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.09,
+"box": [
+44.5,
+130.0,
+1029.5,
+75.5,
+430.0,
+1060.5
+]
+},
+{
+"name": "Lift eye",
+"system": "lift eye",
+"group": "Handles",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.055,
+"box": [
+170.0,
+74.4,
+993.0,
+194.0,
+115.6,
+1035.6
+]
+},
+{
+"name": "Lift eye",
+"system": "lift eye",
+"group": "Handles",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.055,
+"box": [
+170.0,
+444.4,
+993.0,
+194.0,
+485.6,
+1035.6
+]
+},
+{
+"name": "Lift eye",
+"system": "lift eye",
+"group": "Handles",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.055,
+"box": [
+886.0,
+74.4,
+993.0,
+910.0,
+115.6,
+1035.6
+]
+},
+{
+"name": "Lift eye",
+"system": "lift eye",
+"group": "Handles",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.055,
+"box": [
+886.0,
+444.4,
+993.0,
+910.0,
+485.6,
+1035.6
+]
+},
+{
+"name": "Tank cradle plate",
+"system": "frame",
+"group": "Frame",
+"finish": "al",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.156,
+"box": [
+188.5,
+0.0,
+658.5,
+735.0,
+560.0,
+782.0
+]
+},
+{
+"name": "TK-A stock tank",
+"system": "TK-A",
+"group": "Stock tanks",
+"finish": "pe_black",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.6,
+"box": [
+190.0,
+93.0,
+660.0,
+368.0,
+467.0,
+990.0
+]
+},
+{
+"name": "TK-A cap",
+"system": "TK-A",
+"group": "Stock tanks",
+"finish": "pe_black",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.2,
+"box": [
+197.0,
+198.0,
+991.0,
+361.0,
+362.0,
+1016.0
+]
+},
+{
+"name": "Stock A",
+"system": "TK-A",
+"group": "Fluids",
+"finish": "liqs",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 10.41,
+"box": [
+194.3,
+97.3,
+664.3,
+363.7,
+462.7,
+890.0
+]
+},
+{
+"name": "Fill collar A",
+"system": "deck",
+"group": "Stock tanks",
+"finish": "green",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.009,
+"box": [
+188.5,
+189.5,
+993.0,
+369.5,
+370.5,
+996.0
+]
+},
+{
+"name": "Outlet elbow A",
+"system": "TK-A",
+"group": "Stock tanks",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.032,
+"box": [
+266.0,
+242.0,
+600.0,
+292.0,
+293.0,
+660.0
+]
+},
+{
+"name": "HV-A shutoff",
+"system": "TK-A",
+"group": "Stock tanks",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.004,
+"box": [
+271.4,
+212.0,
+609.4,
+286.6,
+234.0,
+624.6
+]
+},
+{
+"name": "LS-A level strip",
+"system": "TK-A",
+"group": "Stock tanks",
+"finish": "new",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.02,
+"box": [
+264.0,
+91.5,
+790.0,
+294.0,
+92.8,
+930.0
+]
+},
+{
+"name": "TK-B stock tank",
+"system": "TK-B",
+"group": "Stock tanks",
+"finish": "pe_black",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.6,
+"box": [
+372.0,
+93.0,
+660.0,
+550.0,
+467.0,
+990.0
+]
+},
+{
+"name": "TK-B cap",
+"system": "TK-B",
+"group": "Stock tanks",
+"finish": "pe_black",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.2,
+"box": [
+379.0,
+198.0,
+991.0,
+543.0,
+362.0,
+1016.0
+]
+},
+{
+"name": "Stock B",
+"system": "TK-B",
+"group": "Fluids",
+"finish": "liqs",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 10.41,
+"box": [
+376.3,
+97.3,
+664.3,
+545.7,
+462.7,
+890.0
+]
+},
+{
+"name": "Fill collar B",
+"system": "deck",
+"group": "Stock tanks",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.009,
+"box": [
+370.5,
+189.5,
+993.0,
+551.5,
+370.5,
+996.0
+]
+},
+{
+"name": "Outlet elbow B",
+"system": "TK-B",
+"group": "Stock tanks",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.032,
+"box": [
+448.0,
+242.0,
+600.0,
+474.0,
+293.0,
+660.0
+]
+},
+{
+"name": "HV-B shutoff",
+"system": "TK-B",
+"group": "Stock tanks",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.004,
+"box": [
+453.4,
+212.0,
+609.4,
+468.6,
+234.0,
+624.6
+]
+},
+{
+"name": "LS-B level strip",
+"system": "TK-B",
+"group": "Stock tanks",
+"finish": "new",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.02,
+"box": [
+446.0,
+91.5,
+790.0,
+476.0,
+92.8,
+930.0
+]
+},
+{
+"name": "TK-C stock tank",
+"system": "TK-C",
+"group": "Stock tanks",
+"finish": "pe_black",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.6,
+"box": [
+554.0,
+93.0,
+660.0,
+732.0,
+467.0,
+990.0
+]
+},
+{
+"name": "TK-C cap",
+"system": "TK-C",
+"group": "Stock tanks",
+"finish": "pe_black",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.2,
+"box": [
+561.0,
+198.0,
+991.0,
+725.0,
+362.0,
+1016.0
+]
+},
+{
+"name": "Stock C",
+"system": "TK-C",
+"group": "Fluids",
+"finish": "liqs",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 10.41,
+"box": [
+558.3,
+97.3,
+664.3,
+727.7,
+462.7,
+890.0
+]
+},
+{
+"name": "Fill collar C",
+"system": "deck",
+"group": "Stock tanks",
+"finish": "orange",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.009,
+"box": [
+552.5,
+189.5,
+993.0,
+733.5,
+370.5,
+996.0
+]
+},
+{
+"name": "Outlet elbow C",
+"system": "TK-C",
+"group": "Stock tanks",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.032,
+"box": [
+630.0,
+242.0,
+600.0,
+656.0,
+293.0,
+660.0
+]
+},
+{
+"name": "HV-C shutoff",
+"system": "TK-C",
+"group": "Stock tanks",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.004,
+"box": [
+635.4,
+212.0,
+609.4,
+650.6,
+234.0,
+624.6
+]
+},
+{
+"name": "LS-C level strip",
+"system": "TK-C",
+"group": "Stock tanks",
+"finish": "new",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.02,
+"box": [
+628.0,
+91.5,
+790.0,
+658.0,
+92.8,
+930.0
+]
+},
+{
+"name": "DB-01 dry box",
+"system": "DB-01",
+"group": "Dosing pumps",
+"finish": "al",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.074,
+"box": [
+205.0,
+72.0,
+625.0,
+715.0,
+142.0,
+745.0
+]
+},
+{
+"name": "DB-02 dry box",
+"system": "DB-02",
+"group": "Dosing pumps",
+"finish": "al",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.054,
+"box": [
+765.0,
+30.0,
+625.0,
+835.0,
+530.0,
+745.0
+]
+},
+{
+"name": "DP-A",
+"system": "DP-A",
+"group": "Dosing pumps",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.18,
+"box": [
+242.0,
+48.0,
+653.0,
+316.0,
+72.0,
+717.0
+]
+},
+{
+"name": "DP-A",
+"system": "DP-A",
+"group": "Dosing pumps",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.08,
+"box": [
+248.0,
+30.9,
+654.0,
+310.0,
+48.0,
+716.0
+]
+},
+{
+"name": "DP-A",
+"system": "DP-A",
+"group": "Dosing pumps",
+"finish": "motor",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.36,
+"box": [
+258.0,
+72.0,
+664.0,
+300.0,
+115.0,
+706.0
+]
+},
+{
+"name": "DP-A",
+"system": "DP-A",
+"group": "Dosing pumps",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+289.5,
+50.5,
+638.0,
+304.5,
+65.5,
+656.0
+]
+},
+{
+"name": "DP-A",
+"system": "DP-A",
+"group": "Dosing pumps",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+253.5,
+50.5,
+638.0,
+268.5,
+65.5,
+656.0
+]
+},
+{
+"name": "L-SA",
+"system": "L-SA",
+"group": "Tubing",
+"finish": "bpt",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.004,
+"box": [
+256.4,
+53.7,
+612.3,
+283.6,
+213.0,
+639.0
+]
+},
+{
+"name": "L-DA",
+"system": "L-DA",
+"group": "Tubing",
+"finish": "bpt",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.003,
+"box": [
+293.8,
+53.7,
+609.9,
+300.2,
+165.7,
+639.0
+]
+},
+{
+"name": "DP-B",
+"system": "DP-B",
+"group": "Dosing pumps",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.18,
+"box": [
+424.0,
+48.0,
+653.0,
+498.0,
+72.0,
+717.0
+]
+},
+{
+"name": "DP-B",
+"system": "DP-B",
+"group": "Dosing pumps",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.08,
+"box": [
+430.0,
+30.9,
+654.0,
+492.0,
+48.0,
+716.0
+]
+},
+{
+"name": "DP-B",
+"system": "DP-B",
+"group": "Dosing pumps",
+"finish": "motor",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.36,
+"box": [
+440.0,
+72.0,
+664.0,
+482.0,
+115.0,
+706.0
+]
+},
+{
+"name": "DP-B",
+"system": "DP-B",
+"group": "Dosing pumps",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+471.5,
+50.5,
+638.0,
+486.5,
+65.5,
+656.0
+]
+},
+{
+"name": "DP-B",
+"system": "DP-B",
+"group": "Dosing pumps",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+435.5,
+50.5,
+638.0,
+450.5,
+65.5,
+656.0
+]
+},
+{
+"name": "L-SB",
+"system": "L-SB",
+"group": "Tubing",
+"finish": "bpt",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.004,
+"box": [
+438.4,
+53.7,
+612.3,
+465.6,
+213.0,
+639.0
+]
+},
+{
+"name": "L-DB",
+"system": "L-DB",
+"group": "Tubing",
+"finish": "bpt",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.003,
+"box": [
+475.8,
+53.7,
+609.9,
+482.2,
+165.7,
+639.0
+]
+},
+{
+"name": "DP-C",
+"system": "DP-C",
+"group": "Dosing pumps",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.18,
+"box": [
+606.0,
+48.0,
+653.0,
+680.0,
+72.0,
+717.0
+]
+},
+{
+"name": "DP-C",
+"system": "DP-C",
+"group": "Dosing pumps",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.08,
+"box": [
+612.0,
+30.9,
+654.0,
+674.0,
+48.0,
+716.0
+]
+},
+{
+"name": "DP-C",
+"system": "DP-C",
+"group": "Dosing pumps",
+"finish": "motor",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.36,
+"box": [
+622.0,
+72.0,
+664.0,
+664.0,
+115.0,
+706.0
+]
+},
+{
+"name": "DP-C",
+"system": "DP-C",
+"group": "Dosing pumps",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+653.5,
+50.5,
+638.0,
+668.5,
+65.5,
+656.0
+]
+},
+{
+"name": "DP-C",
+"system": "DP-C",
+"group": "Dosing pumps",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+617.5,
+50.5,
+638.0,
+632.5,
+65.5,
+656.0
+]
+},
+{
+"name": "L-SC",
+"system": "L-SC",
+"group": "Tubing",
+"finish": "bpt",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.004,
+"box": [
+620.4,
+53.7,
+612.3,
+647.6,
+213.0,
+639.0
+]
+},
+{
+"name": "L-DC",
+"system": "L-DC",
+"group": "Tubing",
+"finish": "bpt",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.003,
+"box": [
+657.8,
+53.7,
+609.9,
+664.2,
+165.7,
+639.0
+]
+},
+{
+"name": "DP-D",
+"system": "DP-D",
+"group": "Dosing pumps",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.18,
+"box": [
+835.0,
+85.0,
+653.0,
+859.0,
+159.0,
+717.0
+]
+},
+{
+"name": "DP-D",
+"system": "DP-D",
+"group": "Dosing pumps",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.08,
+"box": [
+859.0,
+91.0,
+654.0,
+876.1,
+153.0,
+716.0
+]
+},
+{
+"name": "DP-D",
+"system": "DP-D",
+"group": "Dosing pumps",
+"finish": "motor",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.36,
+"box": [
+792.0,
+101.0,
+664.0,
+835.0,
+143.0,
+706.0
+]
+},
+{
+"name": "DP-D",
+"system": "DP-D",
+"group": "Dosing pumps",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+841.5,
+96.5,
+714.0,
+856.5,
+111.5,
+732.0
+]
+},
+{
+"name": "DP-D",
+"system": "DP-D",
+"group": "Dosing pumps",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+841.5,
+132.5,
+714.0,
+856.5,
+147.5,
+732.0
+]
+},
+{
+"name": "DP-E",
+"system": "DP-E",
+"group": "Dosing pumps",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.18,
+"box": [
+835.0,
+238.0,
+653.0,
+859.0,
+312.0,
+717.0
+]
+},
+{
+"name": "DP-E",
+"system": "DP-E",
+"group": "Dosing pumps",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.08,
+"box": [
+859.0,
+244.0,
+654.0,
+876.1,
+306.0,
+716.0
+]
+},
+{
+"name": "DP-E",
+"system": "DP-E",
+"group": "Dosing pumps",
+"finish": "motor",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.36,
+"box": [
+792.0,
+254.0,
+664.0,
+835.0,
+296.0,
+706.0
+]
+},
+{
+"name": "DP-E",
+"system": "DP-E",
+"group": "Dosing pumps",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+841.5,
+249.5,
+714.0,
+856.5,
+264.5,
+732.0
+]
+},
+{
+"name": "DP-E",
+"system": "DP-E",
+"group": "Dosing pumps",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+841.5,
+285.5,
+714.0,
+856.5,
+300.5,
+732.0
+]
+},
+{
+"name": "DP-U",
+"system": "DP-U",
+"group": "Dosing pumps",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.18,
+"box": [
+835.0,
+343.0,
+653.0,
+859.0,
+417.0,
+717.0
+]
+},
+{
+"name": "DP-U",
+"system": "DP-U",
+"group": "Dosing pumps",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.08,
+"box": [
+859.0,
+349.0,
+654.0,
+876.1,
+411.0,
+716.0
+]
+},
+{
+"name": "DP-U",
+"system": "DP-U",
+"group": "Dosing pumps",
+"finish": "motor",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.36,
+"box": [
+792.0,
+359.0,
+664.0,
+835.0,
+401.0,
+706.0
+]
+},
+{
+"name": "DP-U",
+"system": "DP-U",
+"group": "Dosing pumps",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+841.5,
+354.5,
+714.0,
+856.5,
+369.5,
+732.0
+]
+},
+{
+"name": "DP-U",
+"system": "DP-U",
+"group": "Dosing pumps",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+841.5,
+390.5,
+714.0,
+856.5,
+405.5,
+732.0
+]
+},
+{
+"name": "Cartridge shelf",
+"system": "frame",
+"group": "Frame",
+"finish": "al",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.658,
+"box": [
+740.0,
+0.0,
+763.0,
+885.0,
+560.0,
+766.0
+]
+},
+{
+"name": "Acid scale plate",
+"system": "WT-02",
+"group": "Adjustment bottles",
+"finish": "al",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.242,
+"box": [
+749.0,
+34.0,
+780.0,
+878.0,
+211.0,
+784.0
+]
+},
+{
+"name": "WT-02 load cell",
+"system": "WT-02",
+"group": "Adjustment bottles",
+"finish": "new",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.12,
+"box": [
+773.5,
+85.5,
+766.0,
+853.5,
+115.5,
+780.0
+]
+},
+{
+"name": "BT-D pH down jug, 4.4 L",
+"system": "BT-D",
+"group": "Adjustment bottles",
+"finish": "hdpe",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.3,
+"box": [
+745.0,
+30.0,
+784.0,
+882.0,
+215.0,
+992.0
+]
+},
+{
+"name": "BT-D cap",
+"system": "BT-D",
+"group": "Adjustment bottles",
+"finish": "red",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.05,
+"box": [
+784.5,
+61.0,
+992.0,
+842.5,
+119.0,
+1016.0
+]
+},
+{
+"name": "Acid 1 N",
+"system": "BT-D",
+"group": "Fluids",
+"finish": "liq",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 4.389,
+"box": [
+747.0,
+32.0,
+786.0,
+880.0,
+213.0,
+970.0
+]
+},
+{
+"name": "Acid label",
+"system": "BT-D",
+"group": "Adjustment bottles",
+"finish": "red",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+882.0,
+52.0,
+824.0,
+882.4,
+193.0,
+914.0
+]
+},
+{
+"name": "BT-D dry break",
+"system": "BT-D",
+"group": "Adjustment bottles",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.02,
+"box": [
+841.0,
+132.0,
+745.0,
+857.0,
+148.0,
+784.0
+]
+},
+{
+"name": "BT-E bottle",
+"system": "BT-E",
+"group": "Adjustment bottles",
+"finish": "hdpe",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.09,
+"box": [
+779.0,
+231.0,
+772.0,
+867.0,
+319.0,
+992.0
+]
+},
+{
+"name": "BT-E cap",
+"system": "BT-E",
+"group": "Adjustment bottles",
+"finish": "yel",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.04,
+"box": [
+793.5,
+245.5,
+968.0,
+852.5,
+304.5,
+1003.0
+]
+},
+{
+"name": "BT-E cup",
+"system": "BT-E",
+"group": "Adjustment bottles",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.075,
+"box": [
+773.0,
+225.0,
+766.0,
+873.0,
+325.0,
+826.0
+]
+},
+{
+"name": "BT-E label",
+"system": "BT-E",
+"group": "Adjustment bottles",
+"finish": "yel",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+778.6,
+230.6,
+833.0,
+867.4,
+319.4,
+918.0
+]
+},
+{
+"name": "BT-E dry break",
+"system": "BT-E",
+"group": "Adjustment bottles",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.02,
+"box": [
+815.0,
+267.0,
+747.0,
+831.0,
+283.0,
+769.0
+]
+},
+{
+"name": "Reagent E",
+"system": "BT-E",
+"group": "Fluids",
+"finish": "liq",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.938,
+"box": [
+781.7,
+233.7,
+775.2,
+864.3,
+316.3,
+950.2
+]
+},
+{
+"name": "BT-U bottle",
+"system": "BT-U",
+"group": "Adjustment bottles",
+"finish": "hdpe",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.09,
+"box": [
+779.0,
+336.0,
+772.0,
+867.0,
+424.0,
+992.0
+]
+},
+{
+"name": "BT-U cap",
+"system": "BT-U",
+"group": "Adjustment bottles",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.04,
+"box": [
+793.5,
+350.5,
+968.0,
+852.5,
+409.5,
+1003.0
+]
+},
+{
+"name": "BT-U cup",
+"system": "BT-U",
+"group": "Adjustment bottles",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.075,
+"box": [
+773.0,
+330.0,
+766.0,
+873.0,
+430.0,
+826.0
+]
+},
+{
+"name": "BT-U label",
+"system": "BT-U",
+"group": "Adjustment bottles",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+778.6,
+335.6,
+833.0,
+867.4,
+424.4,
+918.0
+]
+},
+{
+"name": "BT-U dry break",
+"system": "BT-U",
+"group": "Adjustment bottles",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.02,
+"box": [
+815.0,
+372.0,
+747.0,
+831.0,
+388.0,
+769.0
+]
+},
+{
+"name": "Reagent U",
+"system": "BT-U",
+"group": "Fluids",
+"finish": "liq",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.938,
+"box": [
+781.7,
+338.7,
+775.2,
+864.3,
+421.3,
+950.2
+]
+},
+{
+"name": "BT-S bottle",
+"system": "BT-S",
+"group": "Adjustment bottles",
+"finish": "hdpe",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.09,
+"box": [
+779.0,
+441.0,
+772.0,
+867.0,
+529.0,
+992.0
+]
+},
+{
+"name": "BT-S cap",
+"system": "BT-S",
+"group": "Adjustment bottles",
+"finish": "grey",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.04,
+"box": [
+793.5,
+455.5,
+968.0,
+852.5,
+514.5,
+1003.0
+]
+},
+{
+"name": "BT-S cup",
+"system": "BT-S",
+"group": "Adjustment bottles",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.075,
+"box": [
+773.0,
+435.0,
+766.0,
+873.0,
+535.0,
+826.0
+]
+},
+{
+"name": "BT-S label",
+"system": "BT-S",
+"group": "Adjustment bottles",
+"finish": "grey",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+778.6,
+440.6,
+833.0,
+867.4,
+529.4,
+918.0
+]
+},
+{
+"name": "BT-S dry break",
+"system": "BT-S",
+"group": "Adjustment bottles",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.02,
+"box": [
+815.0,
+477.0,
+747.0,
+831.0,
+493.0,
+769.0
+]
+},
+{
+"name": "L-SD",
+"system": "L-SD",
+"group": "Tubing",
+"finish": "bpt",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.0,
+"box": [
+846.6,
+137.6,
+731.0,
+851.4,
+142.4,
+746.0
+]
+},
+{
+"name": "L-SE",
+"system": "L-SE",
+"group": "Tubing",
+"finish": "bpt",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.001,
+"box": [
+831.0,
+272.3,
+731.0,
+851.6,
+295.8,
+754.4
+]
+},
+{
+"name": "L-SU",
+"system": "L-SU",
+"group": "Tubing",
+"finish": "bpt",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.001,
+"box": [
+831.0,
+377.3,
+731.0,
+851.6,
+400.8,
+754.4
+]
+},
+{
+"name": "L-DD",
+"system": "L-DD",
+"group": "Tubing",
+"finish": "bpt",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.013,
+"box": [
+231.7,
+100.7,
+614.0,
+852.3,
+167.2,
+757.3
+]
+},
+{
+"name": "L-DE",
+"system": "L-DE",
+"group": "Tubing",
+"finish": "bpt",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.009,
+"box": [
+536.7,
+156.7,
+614.7,
+852.3,
+260.3,
+757.3
+]
+},
+{
+"name": "L-DU pH up to dilution water",
+"system": "L-DU pH up to dilution water",
+"group": "Tubing",
+"finish": "bpt",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.02,
+"box": [
+326.7,
+4.7,
+344.2,
+852.3,
+365.3,
+757.3
+]
+},
+{
+"name": "WT-01 weighing plate",
+"system": "WT-01",
+"group": "Scale",
+"finish": "al",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 1.569,
+"box": [
+409.9,
+90.0,
+356.0,
+714.9,
+471.0,
+361.0
+]
+},
+{
+"name": "WT-01 load cell",
+"system": "WT-01",
+"group": "Scale",
+"finish": "new",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.25,
+"box": [
+432.9,
+113.0,
+326.0,
+476.9,
+157.0,
+356.0
+]
+},
+{
+"name": "WT-01 load cell",
+"system": "WT-01",
+"group": "Scale",
+"finish": "new",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.25,
+"box": [
+432.9,
+404.0,
+326.0,
+476.9,
+448.0,
+356.0
+]
+},
+{
+"name": "WT-01 load cell",
+"system": "WT-01",
+"group": "Scale",
+"finish": "new",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.25,
+"box": [
+647.9,
+113.0,
+326.0,
+691.9,
+157.0,
+356.0
+]
+},
+{
+"name": "WT-01 load cell",
+"system": "WT-01",
+"group": "Scale",
+"finish": "new",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.25,
+"box": [
+647.9,
+404.0,
+326.0,
+691.9,
+448.0,
+356.0
+]
+},
+{
+"name": "TK-M mixing tank",
+"system": "TK-M",
+"group": "Mixing tank",
+"finish": "pe_nat",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 2.1,
+"box": [
+409.9,
+90.0,
+361.0,
+714.9,
+471.0,
+566.0
+]
+},
+{
+"name": "TK-M cap",
+"system": "TK-M",
+"group": "Mixing tank",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.2,
+"box": [
+504.4,
+222.5,
+566.0,
+620.4,
+338.5,
+599.0
+]
+},
+{
+"name": "Mixed batch, 19 L",
+"system": "TK-M",
+"group": "Fluids",
+"finish": "liq",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 18.981,
+"box": [
+413.4,
+93.5,
+364.5,
+711.4,
+467.5,
+535.5
+]
+},
+{
+"name": "BH-01 outlet",
+"system": "TK-M",
+"group": "Mixing tank",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.018,
+"box": [
+385.0,
+131.0,
+381.0,
+430.0,
+165.0,
+415.0
+]
+},
+{
+"name": "LSHH-M level switch",
+"system": "TK-M",
+"group": "Mixing tank",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.05,
+"box": [
+608.0,
+408.0,
+531.0,
+632.0,
+432.0,
+596.0
+]
+},
+{
+"name": "MX-02 eductor and return",
+"system": "TK-M",
+"group": "Mixing tank",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.1,
+"box": [
+676.0,
+151.0,
+391.0,
+704.0,
+179.0,
+606.0
+]
+},
+{
+"name": "Air sparger",
+"system": "TK-M",
+"group": "Aeration",
+"finish": "new",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.05,
+"box": [
+480.0,
+412.0,
+365.0,
+630.0,
+428.0,
+381.0
+]
+},
+{
+"name": "BH-02 hose connector",
+"system": "BH-02",
+"group": "Water inlet",
+"finish": "brass",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.2,
+"box": [
+213.5,
+512.0,
+558.5,
+246.5,
+584.0,
+591.5
+]
+},
+{
+"name": "ST-01 strainer",
+"system": "ST-01",
+"group": "Water inlet",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.1,
+"box": [
+230.0,
+498.0,
+523.0,
+272.0,
+526.0,
+588.0
+]
+},
+{
+"name": "IV-01",
+"system": "IV-01",
+"group": "Valves",
+"finish": "nylon",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.17,
+"box": [
+275.6,
+488.6,
+558.0,
+344.4,
+535.4,
+596.0
+]
+},
+{
+"name": "IV-01",
+"system": "IV-01",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.22,
+"box": [
+294.0,
+497.0,
+596.0,
+330.0,
+527.0,
+641.0
+]
+},
+{
+"name": "IV-01",
+"system": "IV-01",
+"group": "Valves",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+302.0,
+504.0,
+641.0,
+318.0,
+520.0,
+661.0
+]
+},
+{
+"name": "IV-01",
+"system": "IV-01",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+266.0,
+503.0,
+607.0,
+294.0,
+521.0,
+635.0
+]
+},
+{
+"name": "FT-01 water meter",
+"system": "FT-01",
+"group": "Water inlet",
+"finish": "nylon",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.1,
+"box": [
+345.0,
+500.0,
+563.0,
+400.0,
+524.0,
+587.0
+]
+},
+{
+"name": "Fill spout",
+"system": "FT-01",
+"group": "Water inlet",
+"finish": "tubeb",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.004,
+"box": [
+400.0,
+505.6,
+547.0,
+458.0,
+518.4,
+583.0
+]
+},
+{
+"name": "TK-W break tank",
+"system": "TK-W",
+"group": "Break tank",
+"finish": "new",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.75,
+"box": [
+415.0,
+477.0,
+326.0,
+733.0,
+552.0,
+515.0
+]
+},
+{
+"name": "Dilution water",
+"system": "TK-W",
+"group": "Fluids",
+"finish": "water",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 3.676,
+"box": [
+418.0,
+480.0,
+329.0,
+730.0,
+549.0,
+500.0
+]
+},
+{
+"name": "TK-W level switch",
+"system": "TK-W",
+"group": "Break tank",
+"finish": "ppw",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.06,
+"box": [
+545.0,
+478.0,
+455.0,
+575.0,
+551.0,
+530.0
+]
+},
+{
+"name": "TK-W outlet",
+"system": "TK-W",
+"group": "Break tank",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+392.0,
+504.5,
+340.5,
+418.0,
+523.5,
+359.5
+]
+},
+{
+"name": "P-01",
+"system": "P-01",
+"group": "Pumps",
+"finish": "motor",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.5,
+"box": [
+234.0,
+190.0,
+343.0,
+318.0,
+334.0,
+427.0
+]
+},
+{
+"name": "P-01",
+"system": "P-01",
+"group": "Pumps",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.55,
+"box": [
+224.0,
+124.0,
+335.0,
+328.0,
+190.0,
+435.0
+]
+},
+{
+"name": "P-01",
+"system": "P-01",
+"group": "Pumps",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.05,
+"box": [
+258.0,
+118.0,
+407.0,
+294.0,
+136.0,
+437.0
+]
+},
+{
+"name": "P-01",
+"system": "P-01",
+"group": "Pumps",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.12,
+"box": [
+222.0,
+163.0,
+332.0,
+330.0,
+273.0,
+344.0
+]
+},
+{
+"name": "P-01",
+"system": "P-01",
+"group": "Pumps",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.02,
+"box": [
+204.0,
+137.6,
+352.6,
+348.0,
+158.4,
+373.4
+]
+},
+{
+"name": "P-01 discharge elbow",
+"system": "P-01",
+"group": "Pumps",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.02,
+"box": [
+180.0,
+137.0,
+352.0,
+205.0,
+159.0,
+374.0
+]
+},
+{
+"name": "P-02",
+"system": "P-02",
+"group": "Pumps",
+"finish": "motor",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 1.5,
+"box": [
+234.0,
+190.0,
+459.0,
+318.0,
+334.0,
+543.0
+]
+},
+{
+"name": "P-02",
+"system": "P-02",
+"group": "Pumps",
+"finish": "pp",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.55,
+"box": [
+224.0,
+124.0,
+451.0,
+328.0,
+190.0,
+551.0
+]
+},
+{
+"name": "P-02",
+"system": "P-02",
+"group": "Pumps",
+"finish": "pp",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.05,
+"box": [
+258.0,
+118.0,
+523.0,
+294.0,
+136.0,
+553.0
+]
+},
+{
+"name": "P-02",
+"system": "P-02",
+"group": "Pumps",
+"finish": "ss",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.12,
+"box": [
+222.0,
+163.0,
+448.0,
+330.0,
+273.0,
+460.0
+]
+},
+{
+"name": "P-02",
+"system": "P-02",
+"group": "Pumps",
+"finish": "pp",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.02,
+"box": [
+204.0,
+137.6,
+468.6,
+348.0,
+158.4,
+489.4
+]
+},
+{
+"name": "P-02 discharge elbow",
+"system": "P-02",
+"group": "Pumps",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.02,
+"box": [
+180.0,
+137.0,
+468.0,
+205.0,
+159.0,
+490.0
+]
+},
+{
+"name": "P-02 rack",
+"system": "rack",
+"group": "Pumps",
+"finish": "al",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.355,
+"box": [
+215.0,
+163.0,
+326.0,
+337.0,
+273.0,
+448.0
+]
+},
+{
+"name": "P-01 mount",
+"system": "P-01",
+"group": "Pumps",
+"finish": "rubber",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.05,
+"box": [
+222.0,
+163.0,
+326.0,
+330.0,
+273.0,
+332.0
+]
+},
+{
+"name": "L-01 batch to P-01",
+"system": "L-01 batch to P-01",
+"group": "Tubing",
+"finish": "sil",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.009,
+"box": [
+342.0,
+138.5,
+354.9,
+388.8,
+157.5,
+406.2
+]
+},
+{
+"name": "L-09 water to P-02",
+"system": "L-09 water to P-02",
+"group": "Tubing",
+"finish": "sil",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.08,
+"box": [
+350.5,
+148.0,
+337.7,
+392.0,
+525.5,
+491.3
+]
+},
+{
+"name": "P-02 suction elbow",
+"system": "P-02",
+"group": "Pumps",
+"finish": "ppw",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.02,
+"box": [
+345.0,
+137.0,
+468.0,
+373.0,
+159.0,
+490.0
+]
+},
+{
+"name": "L-02 P-01 riser",
+"system": "L-02 P-01 riser",
+"group": "Tubing",
+"finish": "tube",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.033,
+"box": [
+184.5,
+158.0,
+354.3,
+206.4,
+448.7,
+603.7
+]
+},
+{
+"name": "RV-01",
+"system": "RV-01",
+"group": "Valves",
+"finish": "nylon",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.17,
+"box": [
+176.6,
+215.6,
+578.0,
+223.4,
+284.4,
+616.0
+]
+},
+{
+"name": "RV-01",
+"system": "RV-01",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.22,
+"box": [
+185.0,
+234.0,
+616.0,
+215.0,
+270.0,
+661.0
+]
+},
+{
+"name": "RV-01",
+"system": "RV-01",
+"group": "Valves",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+192.0,
+242.0,
+661.0,
+208.0,
+258.0,
+681.0
+]
+},
+{
+"name": "RV-01",
+"system": "RV-01",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+191.0,
+206.0,
+627.0,
+209.0,
+234.0,
+655.0
+]
+},
+{
+"name": "L-04 recirculation",
+"system": "L-04 recirculation",
+"group": "Tubing",
+"finish": "tube",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.003,
+"box": [
+192.6,
+157.6,
+588.6,
+214.0,
+216.0,
+601.4
+]
+},
+{
+"name": "MX-01 injection manifold",
+"system": "MX-01",
+"group": "Fittings",
+"finish": "pvc",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.236,
+"box": [
+212.0,
+152.5,
+582.5,
+678.0,
+177.5,
+607.5
+]
+},
+{
+"name": "CV-A",
+"system": "MX-01",
+"group": "Fittings",
+"finish": "green",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+290.5,
+158.5,
+606.0,
+303.5,
+171.5,
+615.0
+]
+},
+{
+"name": "CV-B",
+"system": "MX-01",
+"group": "Fittings",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+472.5,
+158.5,
+606.0,
+485.5,
+171.5,
+615.0
+]
+},
+{
+"name": "CV-C",
+"system": "MX-01",
+"group": "Fittings",
+"finish": "orange",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+654.5,
+158.5,
+606.0,
+667.5,
+171.5,
+615.0
+]
+},
+{
+"name": "CV-D",
+"system": "MX-01",
+"group": "Fittings",
+"finish": "red",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+228.5,
+158.5,
+606.0,
+241.5,
+171.5,
+615.0
+]
+},
+{
+"name": "CV-E",
+"system": "MX-01",
+"group": "Fittings",
+"finish": "yel",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.01,
+"box": [
+533.5,
+158.5,
+606.0,
+546.5,
+171.5,
+615.0
+]
+},
+{
+"name": "CT concentrate tee",
+"system": "CT",
+"group": "Fittings",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+180.5,
+429.5,
+393.0,
+213.0,
+450.5,
+437.0
+]
+},
+{
+"name": "FT-02 concentrate meter",
+"system": "FT-02",
+"group": "Water inlet",
+"finish": "nylon",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.1,
+"box": [
+213.0,
+428.0,
+403.0,
+263.0,
+452.0,
+427.0
+]
+},
+{
+"name": "CV-01",
+"system": "CV-01",
+"group": "Valves",
+"finish": "nylon",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.17,
+"box": [
+263.6,
+416.6,
+398.0,
+332.4,
+463.4,
+436.0
+]
+},
+{
+"name": "CV-01",
+"system": "CV-01",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.22,
+"box": [
+282.0,
+425.0,
+436.0,
+318.0,
+455.0,
+481.0
+]
+},
+{
+"name": "CV-01",
+"system": "CV-01",
+"group": "Valves",
+"finish": "ss",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+290.0,
+432.0,
+481.0,
+306.0,
+448.0,
+501.0
+]
+},
+{
+"name": "CV-01",
+"system": "CV-01",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+254.0,
+431.0,
+447.0,
+282.0,
+449.0,
+475.0
+]
+},
+{
+"name": "L-03 concentrate",
+"system": "L-03 concentrate",
+"group": "Tubing",
+"finish": "tube",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.035,
+"box": [
+333.0,
+32.0,
+367.0,
+411.5,
+448.4,
+523.4
+]
+},
+{
+"name": "L-11 water to mixing tank a",
+"system": "L-11 water to mixing tank a",
+"group": "Tubing",
+"finish": "tubeb",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.014,
+"box": [
+182.5,
+158.0,
+472.6,
+255.0,
+380.5,
+485.4
+]
+},
+{
+"name": "FV-01",
+"system": "FV-01",
+"group": "Valves",
+"finish": "nylon",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.17,
+"box": [
+255.6,
+348.6,
+462.0,
+324.4,
+395.4,
+500.0
+]
+},
+{
+"name": "FV-01",
+"system": "FV-01",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.22,
+"box": [
+274.0,
+357.0,
+500.0,
+310.0,
+387.0,
+545.0
+]
+},
+{
+"name": "FV-01",
+"system": "FV-01",
+"group": "Valves",
+"finish": "ss",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+282.0,
+364.0,
+545.0,
+298.0,
+380.0,
+565.0
+]
+},
+{
+"name": "FV-01",
+"system": "FV-01",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+246.0,
+363.0,
+511.0,
+274.0,
+381.0,
+539.0
+]
+},
+{
+"name": "L-11 water to mixing tank b",
+"system": "L-11 water to mixing tank b",
+"group": "Tubing",
+"finish": "tubeb",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.013,
+"box": [
+325.0,
+365.6,
+471.5,
+448.1,
+378.4,
+613.1
+]
+},
+{
+"name": "L-10 dilution water",
+"system": "L-10 dilution water",
+"group": "Tubing",
+"finish": "tubeb",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.022,
+"box": [
+182.9,
+26.9,
+328.9,
+376.0,
+138.0,
+486.7
+]
+},
+{
+"name": "FT-03 water meter",
+"system": "FT-03",
+"group": "Water inlet",
+"finish": "nylon",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.08,
+"box": [
+179.0,
+106.0,
+387.0,
+203.0,
+130.0,
+411.0
+]
+},
+{
+"name": "MX-03 static mixer",
+"system": "static mixer",
+"group": "Outlet check",
+"finish": "new",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.25,
+"box": [
+374.0,
+25.5,
+340.5,
+590.0,
+54.5,
+377.0
+]
+},
+{
+"name": "OC-01 outlet check cell",
+"system": "OC-01",
+"group": "Outlet check",
+"finish": "acr",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.418,
+"box": [
+604.0,
+13.0,
+333.0,
+716.0,
+67.0,
+395.0
+]
+},
+{
+"name": "OC-01 fittings",
+"system": "OC-01",
+"group": "Outlet check",
+"finish": "ppw",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.05,
+"box": [
+590.0,
+20.0,
+326.0,
+730.0,
+60.0,
+364.0
+]
+},
+{
+"name": "AT-03 outlet pH",
+"system": "OC-01",
+"group": "Sensors",
+"finish": "blue",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.3,
+"box": [
+616.0,
+24.0,
+361.0,
+648.0,
+56.0,
+521.0
+]
+},
+{
+"name": "AT-04 outlet EC",
+"system": "OC-01",
+"group": "Sensors",
+"finish": "dark",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.3,
+"box": [
+672.0,
+24.0,
+361.0,
+704.0,
+56.0,
+521.0
+]
+},
+{
+"name": "L-12 outlet to series valve",
+"system": "L-12 outlet to series valve",
+"group": "Tubing",
+"finish": "tube",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.049,
+"box": [
+729.0,
+32.0,
+347.3,
+878.0,
+498.0,
+623.0
+]
+},
+{
+"name": "SV-01",
+"system": "SV-01",
+"group": "Valves",
+"finish": "nylon",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.17,
+"box": [
+787.6,
+466.6,
+456.0,
+856.4,
+513.4,
+494.0
+]
+},
+{
+"name": "SV-01",
+"system": "SV-01",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.22,
+"box": [
+806.0,
+475.0,
+494.0,
+842.0,
+505.0,
+539.0
+]
+},
+{
+"name": "SV-01",
+"system": "SV-01",
+"group": "Valves",
+"finish": "ss",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+814.0,
+482.0,
+539.0,
+830.0,
+498.0,
+559.0
+]
+},
+{
+"name": "SV-01",
+"system": "SV-01",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+778.0,
+481.0,
+505.0,
+806.0,
+499.0,
+533.0
+]
+},
+{
+"name": "SV-01 inlet elbow",
+"system": "SV-01",
+"group": "Fittings",
+"finish": "ppw",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+856.0,
+479.0,
+462.0,
+881.0,
+501.0,
+493.0
+]
+},
+{
+"name": "FC-01 batch flow cell",
+"system": "FC-01",
+"group": "Sensors",
+"finish": "acr",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.767,
+"box": [
+208.0,
+52.0,
+333.0,
+398.0,
+110.0,
+395.0
+]
+},
+{
+"name": "FC-01 feet",
+"system": "FC-01",
+"group": "Sensors",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.011,
+"box": [
+212.0,
+56.0,
+326.0,
+394.0,
+106.0,
+333.0
+]
+},
+{
+"name": "AT-01A pH",
+"system": "FC-01",
+"group": "Sensors",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.3,
+"box": [
+222.0,
+65.0,
+361.0,
+254.0,
+97.0,
+521.0
+]
+},
+{
+"name": "AT-01B pH",
+"system": "FC-01",
+"group": "Sensors",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.3,
+"box": [
+287.0,
+65.0,
+361.0,
+319.0,
+97.0,
+521.0
+]
+},
+{
+"name": "AT-02 EC",
+"system": "FC-01",
+"group": "Sensors",
+"finish": "dark",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.3,
+"box": [
+352.0,
+65.0,
+361.0,
+384.0,
+97.0,
+521.0
+]
+},
+{
+"name": "FC-01 elbows",
+"system": "FC-01",
+"group": "Fittings",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.04,
+"box": [
+180.5,
+71.5,
+346.5,
+406.0,
+90.5,
+377.0
+]
+},
+{
+"name": "L-06 cell feed",
+"system": "L-06 cell feed",
+"group": "Tubing",
+"finish": "tube",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.008,
+"box": [
+171.5,
+76.3,
+376.6,
+200.4,
+170.8,
+582.8
+]
+},
+{
+"name": "L-06 cell return",
+"system": "L-06 cell return",
+"group": "Tubing",
+"finish": "tube",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.013,
+"box": [
+406.0,
+75.2,
+349.3,
+471.1,
+145.6,
+611.1
+]
+},
+{
+"name": "AP-01 air pump",
+"system": "AP-01",
+"group": "Aeration",
+"finish": "new",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.6,
+"box": [
+500.0,
+482.0,
+605.0,
+620.0,
+532.0,
+667.0
+]
+},
+{
+"name": "L-13 air",
+"system": "L-13 air",
+"group": "Tubing",
+"finish": "sil",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.004,
+"box": [
+475.9,
+426.1,
+566.2,
+500.0,
+511.9,
+629.0
+]
+},
+{
+"name": "AP-01 bracket",
+"system": "AP-01",
+"group": "Aeration",
+"finish": "ss",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.1,
+"box": [
+500.0,
+532.0,
+605.0,
+620.0,
+535.0,
+738.0
+]
+},
+{
+"name": "MF-01 lower manifold",
+"system": "MF-01",
+"group": "Outlets",
+"finish": "pvc",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.35,
+"box": [
+757.0,
+60.0,
+340.0,
+788.0,
+525.0,
+366.0
+]
+},
+{
+"name": "MF-01 upper manifold",
+"system": "MF-01",
+"group": "Outlets",
+"finish": "pvc",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.35,
+"box": [
+757.0,
+60.0,
+460.0,
+788.0,
+525.0,
+486.0
+]
+},
+{
+"name": "MF-01 jumper",
+"system": "MF-01",
+"group": "Outlets",
+"finish": "pvc",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.05,
+"box": [
+761.0,
+218.0,
+365.0,
+779.0,
+236.0,
+461.0
+]
+},
+{
+"name": "PT-01 pressure",
+"system": "MF-01",
+"group": "Sensors",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.15,
+"box": [
+758.0,
+429.0,
+486.0,
+780.0,
+451.0,
+534.0
+]
+},
+{
+"name": "ZV-1",
+"system": "ZV-1",
+"group": "Valves",
+"finish": "nylon",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.17,
+"box": [
+787.6,
+46.6,
+336.0,
+856.4,
+93.4,
+374.0
+]
+},
+{
+"name": "ZV-1",
+"system": "ZV-1",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.22,
+"box": [
+802.0,
+55.0,
+374.0,
+838.0,
+85.0,
+419.0
+]
+},
+{
+"name": "ZV-1",
+"system": "ZV-1",
+"group": "Valves",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+814.0,
+62.0,
+419.0,
+830.0,
+78.0,
+439.0
+]
+},
+{
+"name": "ZV-1",
+"system": "ZV-1",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+838.0,
+61.0,
+385.0,
+866.0,
+79.0,
+413.0
+]
+},
+{
+"name": "ZV-1 outlet",
+"system": "ZV-1",
+"group": "Outlets",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+856.0,
+57.0,
+340.0,
+936.0,
+83.0,
+366.0
+]
+},
+{
+"name": "ZV-1 collet",
+"system": "ZV-1",
+"group": "Outlets",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.005,
+"box": [
+936.0,
+60.5,
+343.5,
+939.5,
+79.5,
+362.5
+]
+},
+{
+"name": "ZV-2",
+"system": "ZV-2",
+"group": "Valves",
+"finish": "nylon",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.17,
+"box": [
+787.6,
+151.6,
+336.0,
+856.4,
+198.4,
+374.0
+]
+},
+{
+"name": "ZV-2",
+"system": "ZV-2",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.22,
+"box": [
+802.0,
+160.0,
+374.0,
+838.0,
+190.0,
+419.0
+]
+},
+{
+"name": "ZV-2",
+"system": "ZV-2",
+"group": "Valves",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+814.0,
+167.0,
+419.0,
+830.0,
+183.0,
+439.0
+]
+},
+{
+"name": "ZV-2",
+"system": "ZV-2",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+838.0,
+166.0,
+385.0,
+866.0,
+184.0,
+413.0
+]
+},
+{
+"name": "ZV-2 outlet",
+"system": "ZV-2",
+"group": "Outlets",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+856.0,
+162.0,
+340.0,
+936.0,
+188.0,
+366.0
+]
+},
+{
+"name": "ZV-2 collet",
+"system": "ZV-2",
+"group": "Outlets",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.005,
+"box": [
+936.0,
+165.5,
+343.5,
+939.5,
+184.5,
+362.5
+]
+},
+{
+"name": "ZV-3",
+"system": "ZV-3",
+"group": "Valves",
+"finish": "nylon",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.17,
+"box": [
+787.6,
+256.6,
+336.0,
+856.4,
+303.4,
+374.0
+]
+},
+{
+"name": "ZV-3",
+"system": "ZV-3",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.22,
+"box": [
+802.0,
+265.0,
+374.0,
+838.0,
+295.0,
+419.0
+]
+},
+{
+"name": "ZV-3",
+"system": "ZV-3",
+"group": "Valves",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+814.0,
+272.0,
+419.0,
+830.0,
+288.0,
+439.0
+]
+},
+{
+"name": "ZV-3",
+"system": "ZV-3",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+838.0,
+271.0,
+385.0,
+866.0,
+289.0,
+413.0
+]
+},
+{
+"name": "ZV-3 outlet",
+"system": "ZV-3",
+"group": "Outlets",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+856.0,
+267.0,
+340.0,
+936.0,
+293.0,
+366.0
+]
+},
+{
+"name": "ZV-3 collet",
+"system": "ZV-3",
+"group": "Outlets",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.005,
+"box": [
+936.0,
+270.5,
+343.5,
+939.5,
+289.5,
+362.5
+]
+},
+{
+"name": "ZV-4",
+"system": "ZV-4",
+"group": "Valves",
+"finish": "nylon",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.17,
+"box": [
+787.6,
+361.6,
+336.0,
+856.4,
+408.4,
+374.0
+]
+},
+{
+"name": "ZV-4",
+"system": "ZV-4",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.22,
+"box": [
+802.0,
+370.0,
+374.0,
+838.0,
+400.0,
+419.0
+]
+},
+{
+"name": "ZV-4",
+"system": "ZV-4",
+"group": "Valves",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+814.0,
+377.0,
+419.0,
+830.0,
+393.0,
+439.0
+]
+},
+{
+"name": "ZV-4",
+"system": "ZV-4",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+838.0,
+376.0,
+385.0,
+866.0,
+394.0,
+413.0
+]
+},
+{
+"name": "ZV-4 outlet",
+"system": "ZV-4",
+"group": "Outlets",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+856.0,
+372.0,
+340.0,
+936.0,
+398.0,
+366.0
+]
+},
+{
+"name": "ZV-4 collet",
+"system": "ZV-4",
+"group": "Outlets",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.005,
+"box": [
+936.0,
+375.5,
+343.5,
+939.5,
+394.5,
+362.5
+]
+},
+{
+"name": "ZV-5",
+"system": "ZV-5",
+"group": "Valves",
+"finish": "nylon",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.17,
+"box": [
+787.6,
+466.6,
+336.0,
+856.4,
+513.4,
+374.0
+]
+},
+{
+"name": "ZV-5",
+"system": "ZV-5",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.22,
+"box": [
+802.0,
+475.0,
+374.0,
+838.0,
+505.0,
+419.0
+]
+},
+{
+"name": "ZV-5",
+"system": "ZV-5",
+"group": "Valves",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+814.0,
+482.0,
+419.0,
+830.0,
+498.0,
+439.0
+]
+},
+{
+"name": "ZV-5",
+"system": "ZV-5",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+838.0,
+481.0,
+385.0,
+866.0,
+499.0,
+413.0
+]
+},
+{
+"name": "ZV-5 outlet",
+"system": "ZV-5",
+"group": "Outlets",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+856.0,
+477.0,
+340.0,
+936.0,
+503.0,
+366.0
+]
+},
+{
+"name": "ZV-5 collet",
+"system": "ZV-5",
+"group": "Outlets",
+"finish": "red",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.005,
+"box": [
+936.0,
+480.5,
+343.5,
+939.5,
+499.5,
+362.5
+]
+},
+{
+"name": "ZV-6",
+"system": "ZV-6",
+"group": "Valves",
+"finish": "nylon",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.17,
+"box": [
+787.6,
+46.6,
+456.0,
+856.4,
+93.4,
+494.0
+]
+},
+{
+"name": "ZV-6",
+"system": "ZV-6",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.22,
+"box": [
+802.0,
+55.0,
+494.0,
+838.0,
+85.0,
+539.0
+]
+},
+{
+"name": "ZV-6",
+"system": "ZV-6",
+"group": "Valves",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+814.0,
+62.0,
+539.0,
+830.0,
+78.0,
+559.0
+]
+},
+{
+"name": "ZV-6",
+"system": "ZV-6",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+838.0,
+61.0,
+505.0,
+866.0,
+79.0,
+533.0
+]
+},
+{
+"name": "ZV-6 outlet",
+"system": "ZV-6",
+"group": "Outlets",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+856.0,
+57.0,
+460.0,
+936.0,
+83.0,
+486.0
+]
+},
+{
+"name": "ZV-6 collet",
+"system": "ZV-6",
+"group": "Outlets",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.005,
+"box": [
+936.0,
+60.5,
+463.5,
+939.5,
+79.5,
+482.5
+]
+},
+{
+"name": "ZV-7",
+"system": "ZV-7",
+"group": "Valves",
+"finish": "nylon",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.17,
+"box": [
+787.6,
+151.6,
+456.0,
+856.4,
+198.4,
+494.0
+]
+},
+{
+"name": "ZV-7",
+"system": "ZV-7",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.22,
+"box": [
+802.0,
+160.0,
+494.0,
+838.0,
+190.0,
+539.0
+]
+},
+{
+"name": "ZV-7",
+"system": "ZV-7",
+"group": "Valves",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+814.0,
+167.0,
+539.0,
+830.0,
+183.0,
+559.0
+]
+},
+{
+"name": "ZV-7",
+"system": "ZV-7",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+838.0,
+166.0,
+505.0,
+866.0,
+184.0,
+533.0
+]
+},
+{
+"name": "ZV-7 outlet",
+"system": "ZV-7",
+"group": "Outlets",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+856.0,
+162.0,
+460.0,
+936.0,
+188.0,
+486.0
+]
+},
+{
+"name": "ZV-7 collet",
+"system": "ZV-7",
+"group": "Outlets",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.005,
+"box": [
+936.0,
+165.5,
+463.5,
+939.5,
+184.5,
+482.5
+]
+},
+{
+"name": "ZV-8",
+"system": "ZV-8",
+"group": "Valves",
+"finish": "nylon",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.17,
+"box": [
+787.6,
+256.6,
+456.0,
+856.4,
+303.4,
+494.0
+]
+},
+{
+"name": "ZV-8",
+"system": "ZV-8",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.22,
+"box": [
+802.0,
+265.0,
+494.0,
+838.0,
+295.0,
+539.0
+]
+},
+{
+"name": "ZV-8",
+"system": "ZV-8",
+"group": "Valves",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+814.0,
+272.0,
+539.0,
+830.0,
+288.0,
+559.0
+]
+},
+{
+"name": "ZV-8",
+"system": "ZV-8",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+838.0,
+271.0,
+505.0,
+866.0,
+289.0,
+533.0
+]
+},
+{
+"name": "ZV-8 outlet",
+"system": "ZV-8",
+"group": "Outlets",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+856.0,
+267.0,
+460.0,
+936.0,
+293.0,
+486.0
+]
+},
+{
+"name": "ZV-8 collet",
+"system": "ZV-8",
+"group": "Outlets",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.005,
+"box": [
+936.0,
+270.5,
+463.5,
+939.5,
+289.5,
+482.5
+]
+},
+{
+"name": "ZV-9",
+"system": "ZV-9",
+"group": "Valves",
+"finish": "nylon",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.17,
+"box": [
+787.6,
+361.6,
+456.0,
+856.4,
+408.4,
+494.0
+]
+},
+{
+"name": "ZV-9",
+"system": "ZV-9",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.22,
+"box": [
+802.0,
+370.0,
+494.0,
+838.0,
+400.0,
+539.0
+]
+},
+{
+"name": "ZV-9",
+"system": "ZV-9",
+"group": "Valves",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+814.0,
+377.0,
+539.0,
+830.0,
+393.0,
+559.0
+]
+},
+{
+"name": "ZV-9",
+"system": "ZV-9",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+838.0,
+376.0,
+505.0,
+866.0,
+394.0,
+533.0
+]
+},
+{
+"name": "ZV-9 outlet",
+"system": "ZV-9",
+"group": "Outlets",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+856.0,
+372.0,
+460.0,
+936.0,
+398.0,
+486.0
+]
+},
+{
+"name": "ZV-9 collet",
+"system": "ZV-9",
+"group": "Outlets",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.005,
+"box": [
+936.0,
+375.5,
+463.5,
+939.5,
+394.5,
+482.5
+]
+},
+{
+"name": "PS-01 adapter, 300 W",
+"system": "PS-01",
+"group": "Power",
+"finish": "pp",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 1.7,
+"box": [
+32.0,
+165.0,
+205.0,
+152.0,
+395.0,
+255.0
+]
+},
+{
+"name": "PS-01 tray",
+"system": "PS-01",
+"group": "Power",
+"finish": "al",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.568,
+"box": [
+20.0,
+160.0,
+199.0,
+166.0,
+400.0,
+205.0
+]
+},
+{
+"name": "Enclosure",
+"system": "EN-01",
+"group": "Control box",
+"finish": "grey",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 6.8,
+"box": [
+10.0,
+80.0,
+385.0,
+150.0,
+480.0,
+985.0
+]
+},
+{
+"name": "Enclosure door",
+"system": "EN-01",
+"group": "Control box",
+"finish": "grey",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 4.2,
+"box": [
+0.0,
+82.0,
+387.0,
+10.0,
+478.0,
+983.0
+]
+},
+{
+"name": "HMI bezel",
+"system": "EN-01",
+"group": "Control box",
+"finish": "dark",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.5,
+"box": [
+-6.5,
+150.0,
+744.5,
+0.0,
+410.0,
+935.5
+]
+},
+{
+"name": "HMI screen",
+"system": "EN-01",
+"group": "Control box",
+"finish": "screen",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0,
+"box": [
+-5.9,
+171.2,
+772.2,
+-5.6,
+388.8,
+907.8
+]
+},
+{
+"name": "HMI housing",
+"system": "EN-01",
+"group": "Control box",
+"finish": "dark",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 1.3,
+"box": [
+0.0,
+158.0,
+752.0,
+36.0,
+402.0,
+928.0
+]
+},
+{
+"name": "E-stop guard",
+"system": "EN-01",
+"group": "Control box",
+"finish": "yel",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.05,
+"box": [
+-6.0,
+324.0,
+617.0,
+0.0,
+420.0,
+713.0
+]
+},
+{
+"name": "E-stop",
+"system": "EN-01",
+"group": "Control box",
+"finish": "red",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.1,
+"box": [
+-8.0,
+352.0,
+645.0,
+6.0,
+392.0,
+685.0
+]
+},
+{
+"name": "Lamp",
+"system": "EN-01",
+"group": "Control box",
+"finish": "green",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+-6.0,
+139.0,
+654.0,
+2.0,
+161.0,
+676.0
+]
+},
+{
+"name": "Lamp",
+"system": "EN-01",
+"group": "Control box",
+"finish": "amber",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+-6.0,
+194.0,
+654.0,
+2.0,
+216.0,
+676.0
+]
+},
+{
+"name": "Lamp",
+"system": "EN-01",
+"group": "Control box",
+"finish": "red",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+-6.0,
+249.0,
+654.0,
+2.0,
+271.0,
+676.0
+]
+},
+{
+"name": "Reset",
+"system": "EN-01",
+"group": "Control box",
+"finish": "blue",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+-7.0,
+179.5,
+584.5,
+2.0,
+200.5,
+605.5
+]
+},
+{
+"name": "Back panel and devices",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 3.9,
+"box": [
+133.0,
+106.0,
+405.0,
+136.0,
+454.0,
+965.0
+]
+},
+{
+"name": "Control devices",
+"system": "EN-01",
+"group": "Control box",
+"finish": "absl",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 3.0,
+"box": [
+56.0,
+112.0,
+475.0,
+126.0,
+450.0,
+915.0
+]
+},
+{
+"name": "Sun hood, slides out over the screen",
+"system": "EN-01",
+"group": "Control box",
+"finish": "dark",
+"new_in_v3": true,
+"layout2": false,
+"mass_kg": 0.4,
+"box": [
+12.0,
+110.0,
+985.0,
+150.0,
+450.0,
+988.0
+]
+},
+{
+"name": "Standoff",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+150.0,
+101.0,
+416.0,
+167.0,
+119.0,
+434.0
+]
+},
+{
+"name": "Standoff",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+150.0,
+101.0,
+936.0,
+167.0,
+119.0,
+954.0
+]
+},
+{
+"name": "Standoff",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+150.0,
+441.0,
+416.0,
+167.0,
+459.0,
+434.0
+]
+},
+{
+"name": "Standoff",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.03,
+"box": [
+150.0,
+441.0,
+936.0,
+167.0,
+459.0,
+954.0
+]
+},
+{
+"name": "Cable transit",
+"system": "EN-01",
+"group": "Control box",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.2,
+"box": [
+145.0,
+385.0,
+900.0,
+174.0,
+465.0,
+940.0
+]
+},
+{
+"name": "Beacon",
+"system": "deck",
+"group": "Handles",
+"finish": "amber",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.1,
+"box": [
+191.0,
+476.0,
+993.0,
+239.0,
+524.0,
+1039.0
+]
+},
+{
+"name": "W01 loom",
+"system": "W01 loom",
+"group": "Cables",
+"finish": "cable",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.175,
+"box": [
+167.7,
+445.6,
+583.5,
+840.0,
+523.5,
+928.3
+]
+},
+{
+"name": "W03 loom",
+"system": "W03 loom",
+"group": "Cables",
+"finish": "cable",
+"new_in_v3": false,
+"layout2": false,
+"mass_kg": 0.046,
+"box": [
+176.2,
+78.7,
+605.0,
+186.7,
+516.3,
+709.6
+]
+},
+{
+"name": "WT tee",
+"system": "wand line",
+"group": "Water wand",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.03,
+"box": [
+262.0,
+24.5,
+326.6,
+288.0,
+45.5,
+359.0
+]
+},
+{
+"name": "WV-01",
+"system": "WV-01",
+"group": "Valves",
+"finish": "nylon",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.17,
+"box": [
+190.6,
+26.6,
+543.0,
+259.4,
+73.4,
+581.0
+]
+},
+{
+"name": "WV-01",
+"system": "WV-01",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.22,
+"box": [
+209.0,
+35.0,
+581.0,
+245.0,
+65.0,
+626.0
+]
+},
+{
+"name": "WV-01",
+"system": "WV-01",
+"group": "Valves",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.03,
+"box": [
+217.0,
+42.0,
+626.0,
+233.0,
+58.0,
+646.0
+]
+},
+{
+"name": "WV-01",
+"system": "WV-01",
+"group": "Valves",
+"finish": "pp",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.03,
+"box": [
+181.0,
+41.0,
+592.0,
+209.0,
+59.0,
+620.0
+]
+},
+{
+"name": "L-14 wand feed",
+"system": "L-14 wand feed",
+"group": "Tubing",
+"finish": "tubeb",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.011,
+"box": [
+259.0,
+26.8,
+357.0,
+282.5,
+56.7,
+567.0
+]
+},
+{
+"name": "CV-W check valve and coupler",
+"system": "CV-W",
+"group": "Water wand",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.08,
+"box": [
+136.0,
+37.0,
+547.0,
+192.0,
+63.0,
+573.0
+]
+},
+{
+"name": "Wand hose, 1.5 m",
+"system": "hose",
+"group": "Water wand",
+"finish": "tubeb",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.25,
+"box": [
+62.0,
+7.0,
+269.5,
+138.0,
+73.0,
+606.0
+]
+},
+{
+"name": "Wand",
+"system": "wand",
+"group": "Water wand",
+"finish": "dark",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.25,
+"box": [
+62.0,
+26.0,
+605.0,
+88.0,
+54.0,
+975.0
+]
+},
+{
+"name": "Wand clip",
+"system": "wand",
+"group": "Water wand",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.05,
+"box": [
+62.0,
+27.0,
+715.0,
+167.0,
+53.0,
+727.0
+]
+},
+{
+"name": "Rinse ball",
+"system": "TK-M",
+"group": "Cleaning",
+"finish": "ss",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.05,
+"box": [
+427.0,
+359.0,
+536.0,
+453.0,
+385.0,
+567.0
+]
+},
+{
+"name": "Tray drain valve",
+"system": "tray",
+"group": "Cleaning",
+"finish": "red",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.12,
+"box": [
+232.0,
+-19.0,
+201.0,
+248.0,
+36.0,
+229.0
+]
+},
+{
+"name": "Work top mat",
+"system": "work top",
+"group": "Calibration",
+"finish": "dark",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.448,
+"box": [
+212.0,
+8.0,
+993.0,
+735.0,
+182.0,
+995.0
+]
+},
+{
+"name": "Work top rim",
+"system": "work top",
+"group": "Calibration",
+"finish": "dark",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.089,
+"box": [
+212.0,
+8.0,
+995.0,
+735.0,
+182.0,
+1001.0
+]
+},
+{
+"name": "Calibration cup",
+"system": "work top",
+"group": "Calibration",
+"finish": "red",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.03,
+"box": [
+224.0,
+34.0,
+954.0,
+276.0,
+86.0,
+997.0
+]
+},
+{
+"name": "Calibration cup",
+"system": "work top",
+"group": "Calibration",
+"finish": "green",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.03,
+"box": [
+304.0,
+34.0,
+954.0,
+356.0,
+86.0,
+997.0
+]
+},
+{
+"name": "Calibration cup",
+"system": "work top",
+"group": "Calibration",
+"finish": "yel",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.03,
+"box": [
+384.0,
+34.0,
+954.0,
+436.0,
+86.0,
+997.0
+]
+},
+{
+"name": "Calibration cup",
+"system": "work top",
+"group": "Calibration",
+"finish": "ppw",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.03,
+"box": [
+464.0,
+34.0,
+954.0,
+516.0,
+86.0,
+997.0
+]
+},
+{
+"name": "Calibration cup",
+"system": "work top",
+"group": "Calibration",
+"finish": "grey",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.03,
+"box": [
+544.0,
+34.0,
+954.0,
+596.0,
+86.0,
+997.0
+]
+},
+{
+"name": "Inside light",
+"system": "lights",
+"group": "Lights",
+"finish": "screen",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.1,
+"box": [
+205.0,
+27.0,
+730.0,
+715.0,
+35.0,
+737.0
+]
+},
+{
+"name": "Refill light",
+"system": "lights",
+"group": "Lights",
+"finish": "screen",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.01,
+"box": [
+257.0,
+183.0,
+993.0,
+301.0,
+187.0,
+996.0
+]
+},
+{
+"name": "Refill light",
+"system": "lights",
+"group": "Lights",
+"finish": "screen",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.01,
+"box": [
+439.0,
+183.0,
+993.0,
+483.0,
+187.0,
+996.0
+]
+},
+{
+"name": "Refill light",
+"system": "lights",
+"group": "Lights",
+"finish": "screen",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.01,
+"box": [
+621.0,
+183.0,
+993.0,
+665.0,
+187.0,
+996.0
+]
+},
+{
+"name": "Refill light",
+"system": "lights",
+"group": "Lights",
+"finish": "screen",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.01,
+"box": [
+767.0,
+260.0,
+993.0,
+771.0,
+290.0,
+996.0
+]
+},
+{
+"name": "Refill light",
+"system": "lights",
+"group": "Lights",
+"finish": "screen",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.01,
+"box": [
+767.0,
+365.0,
+993.0,
+771.0,
+395.0,
+996.0
+]
+},
+{
+"name": "Refill light",
+"system": "lights",
+"group": "Lights",
+"finish": "screen",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.01,
+"box": [
+767.0,
+470.0,
+993.0,
+771.0,
+500.0,
+996.0
+]
+},
+{
+"name": "Refill light",
+"system": "lights",
+"group": "Lights",
+"finish": "screen",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.01,
+"box": [
+736.0,
+70.0,
+993.0,
+740.0,
+110.0,
+996.0
+]
+},
+{
+"name": "Care cabinet",
+"system": "care cabinet",
+"group": "Care cabinet",
+"finish": "al",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.581,
+"box": [
+18.0,
+486.0,
+355.0,
+163.0,
+556.0,
+815.0
+]
+},
+{
+"name": "Care cabinet door",
+"system": "care cabinet",
+"group": "Care cabinet",
+"finish": "grey",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.35,
+"box": [
+15.0,
+486.0,
+355.0,
+18.0,
+556.0,
+815.0
+]
+},
+{
+"name": "Care cabinet shelf",
+"system": "care cabinet",
+"group": "Care cabinet",
+"finish": "al",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.038,
+"box": [
+20.0,
+488.0,
+495.0,
+161.0,
+554.0,
+496.5
+]
+},
+{
+"name": "Care cabinet shelf",
+"system": "care cabinet",
+"group": "Care cabinet",
+"finish": "al",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 0.038,
+"box": [
+20.0,
+488.0,
+655.0,
+161.0,
+554.0,
+656.5
+]
+},
+{
+"name": "Gloves, goggles, buffers, spares",
+"system": "care cabinet",
+"group": "Care cabinet",
+"finish": "orange",
+"new_in_v3": false,
+"layout2": true,
+"mass_kg": 1.2,
+"box": [
+30.0,
+492.0,
+359.0,
+150.0,
+550.0,
+735.0
+]
+}
+]

@@ -1,0 +1,12 @@
+branch,bus,fuse_A,wire_AWG,one_way_length_m,peak_W,voltage_drop_V,loads
+F1,always on,4,18,2,24,0.08,"Controller, pump and light board, probes, screen, beacon, horn, lights"
+F2,always on,1,20,2,3,0.02,Outlet check processor OS-1 with AT-03 and AT-04
+F3,always on,4,18,20,64,2.24,"Crop-zone kits: socket X20, cable to six kits"
+F4,always on,1,20,2,4,0.02,Safety relay SR-1 and watchdog WD-1
+F5,after K1 and K2,5,16,2,65,0.14,Batch pump P-01 through its speed driver
+F6,after K1 and K2,5,16,2,65,0.14,Water pump P-02 through its speed driver
+F7,after K1 and K2,3,18,2,29,0.1,"Stock pumps DP-A, DP-B, DP-C, DP-E: one at a time"
+F8,after K1 and K2,3,18,3,35,0.18,"Valves SV-S, IV-01, FV-01, CV-01, RV-01, WV-01, ZV-1 to ZV-9"
+F9,after K1 and K2,2,18,2,12,0.04,"Air pumps AP-01, AP-02, AP-03"
+F10,"after K1, K2 and K4",2,18,3,20,0.1,"SV-01, and through K3 the pH up pump DP-U or fine acid pump DP-F"
+F11,after K1 and K2,2,18,2,15,0.05,"Acid pump DP-D, through the other pole of K3"

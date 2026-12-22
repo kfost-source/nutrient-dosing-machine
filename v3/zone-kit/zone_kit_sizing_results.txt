@@ -1,0 +1,18 @@
+zone | area | peak day L | delivery L | need L | tank | usable L | level rise per delivery mm | 3% of it mm | air h after a delivery | average W
+Lettuce, spinach | 4.5 | 72.0 | 57 | 129 | 1 x 55 gal drum | 190 | 245 | 7.3 | 4.2 | 4.7
+Basil, sage | 1.0 | 16.0 | 13 | 29 | 1 x 30 gal drum | 97 | 85 | 2.5 | 0.9 | 4.7
+Tomato | 10.0 | 160.0 | 57 | 217 | 2 x 55 gal drum | 381 | 122 | 3.7 | 7.0 | 5.1
+Pepper | 7.0 | 112.0 | 57 | 169 | 1 x 55 gal drum | 190 | 245 | 7.3 | 4.9 | 3.1
+Cucumber | 2.5 | 40.0 | 33 | 73 | 1 x 30 gal drum | 97 | 212 | 6.4 | 2.4 | 1.7
+Strawberry | 15.0 | 240.0 | 57 | 297 | 2 x 55 gal drum | 381 | 122 | 3.7 | 9.6 | 6.2
+six kits average 25.6 W on a peak day, target 60; if the pumps and air ran all the time as assumed before: 74 W
+most at one time with one irrigation pump allowed: 64 W; without the rule 154 W; while the machine delivers and kits go quiet (pumps, air and probes off): 2 W
+power supply: machine worst 237 W + quiet kits 239 W; with converter loss and x1.3 = 338 W; link lost, one pump: 301 W; PS-01 is 360 W
+cable 10 m, 18 AWG: 0.51 V drop at 21 V
+cable 20 m, 18 AWG: 1.02 V drop at 21 V
+cable 30 m, 18 AWG: 1.54 V drop at 21 V
+overflow bore 25 mm, 25 mm of water over the centre: 12 L/min against 11.3 most
+overflow bore 32 mm, 25 mm of water over the centre: 20 L/min against 11.3 most
+overflow bore 38 mm, 25 mm of water over the centre: 29 L/min against 11.3 most
+kit with one drum: about $909 once, $378 at volume
+six kits (6 large drums, 2 small): about $5694 once, $2378 at volume

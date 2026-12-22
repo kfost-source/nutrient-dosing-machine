@@ -1,0 +1,90 @@
+{
+ "zones": [
+  {
+   "zone": "Lettuce, spinach",
+   "area": 4.5,
+   "peak_L": 72.0,
+   "delivery_L": 57,
+   "need_L": 129,
+   "tank": "1 x 55 gal drum",
+   "usable_L": 190,
+   "rise_mm": 245,
+   "air_h": 4.2,
+   "pump_h_day": 3.0,
+   "avg_W": 4.7,
+   "full_kg": 234
+  },
+  {
+   "zone": "Basil, sage",
+   "area": 1.0,
+   "peak_L": 16.0,
+   "delivery_L": 13,
+   "need_L": 29,
+   "tank": "1 x 30 gal drum",
+   "usable_L": 97,
+   "rise_mm": 85,
+   "air_h": 0.9,
+   "pump_h_day": 3.0,
+   "avg_W": 4.7,
+   "full_kg": 126
+  },
+  {
+   "zone": "Tomato",
+   "area": 10.0,
+   "peak_L": 160.0,
+   "delivery_L": 57,
+   "need_L": 217,
+   "tank": "2 x 55 gal drum",
+   "usable_L": 381,
+   "rise_mm": 122,
+   "air_h": 7.0,
+   "pump_h_day": 0.7,
+   "avg_W": 5.1,
+   "full_kg": 461
+  },
+  {
+   "zone": "Pepper",
+   "area": 7.0,
+   "peak_L": 112.0,
+   "delivery_L": 57,
+   "need_L": 169,
+   "tank": "1 x 55 gal drum",
+   "usable_L": 190,
+   "rise_mm": 245,
+   "air_h": 4.9,
+   "pump_h_day": 0.5,
+   "avg_W": 3.1,
+   "full_kg": 234
+  },
+  {
+   "zone": "Cucumber",
+   "area": 2.5,
+   "peak_L": 40.0,
+   "delivery_L": 33,
+   "need_L": 73,
+   "tank": "1 x 30 gal drum",
+   "usable_L": 97,
+   "rise_mm": 212,
+   "air_h": 2.4,
+   "pump_h_day": 0.2,
+   "avg_W": 1.7,
+   "full_kg": 126
+  },
+  {
+   "zone": "Strawberry",
+   "area": 15.0,
+   "peak_L": 240.0,
+   "delivery_L": 57,
+   "need_L": 297,
+   "tank": "2 x 55 gal drum",
+   "usable_L": 381,
+   "rise_mm": 122,
+   "air_h": 9.6,
+   "pump_h_day": 1.0,
+   "avg_W": 6.2,
+   "full_kg": 461
+  }
+ ],
+ "average_W": 25.6,
+ "peak_W": 64
+}

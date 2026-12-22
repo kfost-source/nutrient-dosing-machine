@@ -1,0 +1,34 @@
+PASS  Tap to machine passes two shutoffs and an air gap
+PASS  TK-M to any outlet passes the outlet check, SV-01 and a zone valve: 9 paths
+PASS  TK-A to any outlet passes the outlet check, SV-01 and a zone valve: 9 paths
+PASS  TK-B to any outlet passes the outlet check, SV-01 and a zone valve: 9 paths
+PASS  TK-C to any outlet passes the outlet check, SV-01 and a zone valve: 9 paths
+PASS  BT-D to any outlet passes the outlet check, SV-01 and a zone valve: 18 paths
+PASS  BT-E to any outlet passes the outlet check, SV-01 and a zone valve: 9 paths
+PASS  BT-U to any outlet passes the outlet check, SV-01 and a zone valve: 9 paths
+PASS  TK-W to any outlet passes the outlet check, SV-01 and a zone valve: 18 paths
+PASS  Concentrate can leave only through CV-01
+PASS  Nothing but plain water can reach the wand
+PASS  Wand line has a vacuum breaker and a check valve
+PASS  pH up can never reach the mixing tank
+PASS  Fine acid enters after the water meter, before the mixer
+PASS  Every valve is on a line: 16 valves
+PASS  Every controller output has a terminal: 36 outputs
+PASS  Every controller input has a terminal: 23 inputs
+PASS  No terminal without code: set()
+PASS  No terminal used twice
+PASS  Switched outputs with 20% spare fit: 25 used of 36 on the prototype
+PASS  F1: load 1.0 A, fuse 4 A, wire 18 AWG: drop 0.08 V (0.4%)
+PASS  F2: load 0.1 A, fuse 1 A, wire 20 AWG: drop 0.02 V (0.1%)
+PASS  F3: load 2.7 A, fuse 4 A, wire 18 AWG: drop 2.24 V (9.3%)
+PASS  F4: load 0.2 A, fuse 1 A, wire 20 AWG: drop 0.02 V (0.1%)
+PASS  F5: load 2.7 A, fuse 5 A, wire 16 AWG: drop 0.14 V (0.6%)
+PASS  F6: load 2.7 A, fuse 5 A, wire 16 AWG: drop 0.14 V (0.6%)
+PASS  F7: load 1.2 A, fuse 3 A, wire 18 AWG: drop 0.10 V (0.4%)
+PASS  F8: load 1.5 A, fuse 3 A, wire 18 AWG: drop 0.18 V (0.8%)
+PASS  F9: load 0.5 A, fuse 2 A, wire 18 AWG: drop 0.04 V (0.2%)
+PASS  F10: load 0.8 A, fuse 2 A, wire 18 AWG: drop 0.11 V (0.4%)
+PASS  F11: load 0.6 A, fuse 2 A, wire 18 AWG: drop 0.05 V (0.2%)
+PASS  Kits, safety relay and outlet processor stay powered after an emergency stop
+PASS  Every pump and valve loses power after an emergency stop
+0 failed

@@ -1,0 +1,21 @@
+USD                               one at 1,000
+Water path                       2755     1802
+Dosing and sensors               2404     1384
+Tanks and bottles                 568      270
+Electrical                       3146     1256
+Frame and body                   2226     1147
+Locks and guards (new)             15       11
+Assembly, test, packing          2700      663
+Overhead (Version 1 rule)        2281        -
+TOTAL                           16096     6535
+Earlier top-down figures: 14,100 and 5,160
+Share of the 1,000-unit parts cost that has a public price behind it: 53%
+At 1,000 units, split by how well it is known:
+   parts with a public price        3108  (4496 at today's single-piece prices; the 28% discount is assumed)
+   parts that are estimates         2763, of which frame and panels 619, own controller board 210, wire 173
+   assembly, test, packing          663  (estimate)
+   with no discount on the public prices the total would be 7922
+Before this round: 6,967. Saved: 432
+Not taken: half price on valves by contract, and own electronics behind the probes. Neither has a price behind it; bare probes cost 160 to 177, more than the complete ones
+Choice that takes something away: ship without the wall adapter, saves 98; the machine then runs from battery or solar only
+On Version 1's own basis this list comes to 7018, against 7,455 for Version 1

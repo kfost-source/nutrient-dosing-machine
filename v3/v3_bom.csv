@@ -1,0 +1,72 @@
+area,tag,part,candidate,quantity,price for one USD,price at 1000 USD,"basis (S = public price, e = estimate)",used on,note
+Water path,SV-S,"Shutoff at the house tap, 1/2 in, closes fast, needs 4 psi",AutomationDirect NS211YH16CPDG4,1,139,100.08,S,both,Drinking-water certified. Pilot type: right only on house pressure
+Water path,IV-01,"Shutoff at the machine, 3/8 in, closes fast, needs 4 psi",AutomationDirect NS211YH16CPCG4,1,139,100.08,S,both,Was the 172 USD kind. House pressure is always enough to open this one. Drinking-water certified
+Water path,"FV-01, CV-01, SV-01","Fast valves inside the machine, 3/8 in, open at zero pressure",AutomationDirect NS201YH16CPCG4,3,172,123.84,S,both,"These three stop a danger, so they stay the fast kind. Drinking-water rating stops at 23 C"
+Water path,"ZV-1 to ZV-9, RV-01, WV-01","Crop, drain, mixing-loop and wand valves, 1/2 in motor ball valve, stainless, closes itself on power loss","U.S. Solid 1/2 in full port, 9 to 24 V, 2 wire auto return",11,35.82,25.79,S,both,"Regular price; seen on sale at 34.42. Drinking-water certified by the listing; 3 to 5 s to move; needs 1 min of power before it can close itself. Page says 499 in stock but both thread types sold out. Sister model with a hand lever 42.99. Second source that needs no other change: AutomationDirect NS201YH16CPDG4, 172, certified. A look-alike at 89.05 lists no drinking-water approval"
+Water path,"P-01, P-02","Batch pump and water pump, 24 V",SHURflo 2088-474-144,2,80.29,57.81,S,both,"Duty points in v3_sizing: 7.5 L/min needs about 1.1 to 1.3 bar, pump can do about 9"
+Water path,,"Speed driver for both pumps, 5 to 30 V, 10 A each",Cytron dual 10 A motor driver,1,21.69,15.62,S,both,30 V at most: must sit after the 24 V converter
+Water path,"FT-01, FT-02, FT-03","Flow meter, 1 to 15 L/min, 2,200 pulses per L",Gems FT-110 173934-C,3,108,77.76,S,both,Smallest water flow used is 1.5 L/min
+Water path,MX-03,"Blending mixer, 3/8 in, 6 elements","Koflo 3/8-40C-4-6-2, 6 elements",1,94.05,67.72,S,both,"Was 12 elements. The flow is turbulent (Reynolds about 12,700), so six should do; dye test. Drinking-water certified"
+Water path,MX-02,"Mixing jet in the tank, 1/4 in",Spraying Systems 46550-1/4-PP,1,25,18.0,e,both,"The 3/8 in size would run at 0.06 bar, too weak to mix; this one at about 0.44 bar"
+Water path,,Check valves on the seven doses,unresolved,7,8,5.76,e,both,
+Water path,"CK-C, CV-W and nine outlets","Check valves, 3/8 in, open at 0.3 psi",John Guest 3/8SCV,11,9.59,8.59,S,both,"8.59 each in a box of 1,000 is a real price seen. Certified for food and drinking water"
+Water path,,Bulkhead fittings for the nine outlets,unresolved,9,5,3.6,e,both,
+Water path,"TK-W, LT-W",Small water tank with air gap and level sensor,unresolved,1,85,61.2,e,both,
+Water path,"BH-02, ST-01",Inlet connector and strainer,unresolved,1,38,27.36,e,both,
+Water path,"VB-W, wand","Vacuum breaker, hose, wand with its own trigger valve",unresolved,1,35,25.2,e,both,
+Water path,,Tubing and push-in fittings,mixed,1,140,100.8,e,both,
+Water path,MX-01,"Dosing manifold, seven ports",custom drawing,1,120,60,e,both,
+Water path,MF-01,Outlet manifold,custom drawing,1,110,55,e,both,
+Dosing and sensors,"DP-A, DP-B, DP-C","Stock pumps, 300 mL/min, stepper",Kamoer KCM-B163,3,65,46.8,S,both,Price of a sister model
+Dosing and sensors,"DP-D, DP-E","Acid and EC pumps, 60 mL/min, stepper",Kamoer KCM-B146,2,65,46.8,S,both,Price of a sister model
+Dosing and sensors,"DP-F, DP-U","Fine acid and pH up pumps, 0.1 to 3 mL/min, stepper","Boxer 9QX, stepper, 0.5 mm tube, 3 rollers",2,95,68.4,e,both,188 turns a minute at most; tube must stand 1 N acid
+Dosing and sensors,,Stepper drivers,unresolved,7,8,5.76,e,both,
+Dosing and sensors,WT-01,"Mixing tank scale, 50 kg single point, 0.02%",Zemic L6D-C3-50kg,1,75.61,54.44,S,both,"Same accuracy class and IP65. Price includes 23.82 shipping; one seller with two left. Second source: Laumas AZLUE at 142, Tedea 1242"
+Dosing and sensors,WT-02,"Acid bottle scale, 10 kg single point",Laumas ALLUE 10 kg,1,122,87.84,S,both,"Two prices on the same page, 122 and 446"
+Dosing and sensors,,"Scale amplifier, two channels",Laumas TLE on the prototype; on the own board later,1,225,15,S,both,One reading per unit is not ruled out: may need two
+Dosing and sensors,"AT-01A, AT-01B, AT-03","pH probes, RS-485",Seeed S-pH-01A,3,139,100.08,S,both,"115 each from 10 units is a real price. Isolation not confirmed. Second source: DFRobot SEN0708 at 129, 119 from 10"
+Dosing and sensors,"AT-02, AT-04","EC and temperature probes, RS-485",Seeed 314990634,2,139,100.08,S,both,"129 each from 10 units is a real price. DFRobot has one at 149 but it stops at 2 mS/cm, too low"
+Dosing and sensors,"LT-A, LT-B, LT-C","Level strip on each stock tank, outside the wall",unresolved,3,40,28.8,e,both,
+Dosing and sensors,PT-01,"Pressure switch, set to 38 psi (2.6 bar), stainless",Dwyer A6-653221,1,39.69,28.58,S,both,The program only asks whether a line is shut. Sensors with a reading cost 217 to 293. Second source: Dwyer CXA at 24
+Dosing and sensors,LSHH-M,"High switch, polypropylene",Madison M8700,1,30,21.6,S,both,NSF component
+Dosing and sensors,LS-T,Tray leak sensor,unresolved,1,35,25.2,e,both,
+Dosing and sensors,"AP-01, AP-02, AP-03",Air pumps with stones and tubes,unresolved,3,18,12.96,e,both,
+Dosing and sensors,FC-01,Flow cell with pockets that stay wet,custom drawing,1,140,70,e,both,
+Dosing and sensors,OC-01,Outlet cell,custom drawing,1,90,45,e,both,
+Tanks and bottles,"TK-A, TK-B, TK-C","Cone tank 2.5 gal, black",A-SP002.5-RT,3,60,43.2,e,both,White version seen at 48.34; black is what was asked for and has no price yet
+Tanks and bottles,TK-M,Mixing tank 6 gal,A-SP0006-2P,1,72.34,52.08,S,both,Price of the plain 6 gal version
+Tanks and bottles,,Rinse ball,unresolved,1,12,8.64,e,both,
+Tanks and bottles,"BT-E, BT-U, spare",1 L bottles with keyed vented caps,custom drawing,3,28,14,e,both,
+Tanks and bottles,BT-D,4.5 L keyed acid bottle and coupler,custom drawing,1,40,20,e,both,
+Tanks and bottles,,Cups under the bottles,custom drawing,4,9,4.5,e,both,
+Electrical,PLC,Controller with four output modules and one analog module,"Arduino Opta AFX00001, AFX00006 x4, AFX00007",1,1023.9,737.21,S,prototype,Prototype only
+Electrical,,"Own controller board, 70 C parts, with outlet check processor and watchdog",custom drawing,1,0,210,e,production,Volume only
+Electrical,"OS-1, WD-1",Outlet check processor and watchdog,unresolved,1,100,72.0,e,prototype,Prototype only
+Electrical,HMI,10.1 in touchscreen computer,Seeed reTerminal DM 114070262,1,489.5,352.44,S,prototype,Prototype only
+Electrical,HMI,"7 in touch panel, 800 cd/m2 typical, works with gloves",Riverdi RVT70HSLFWCA0,1,80.16,57.72,S,production,"Typical, not guaranteed: ask for the minimum. Volume only"
+Electrical,,Screen computer,unresolved,1,60,43.2,e,production,Volume only
+Electrical,EN-01,Enclosure 600 x 400 x 150,Schneider NSYCRN64150,1,140.88,101.43,S,both,
+Electrical,EN-02,"Back panel, hood",custom drawing,1,65,35,e,both,
+Electrical,PS-02,"Converter that holds 24 V, 480 W",Mean Well DDR-480B-24,1,216.6,155.95,S,both,
+Electrical,PS-01,"Listed adapter, 24 V 360 W",Mean Well GST360A24-C6P,1,136.33,98.16,S,both,320 W needed
+Electrical,SR-1,Safety relay,Dold LG5924-02-61-24,1,112,80.64,S,both,
+Electrical,"K3, K4","Changeover relay and outlet stop relay, with sockets","AutomationDirect 781 series, two poles for K3",2,15,10.8,e,both,A stuck K4 is found by the self-test after each delivery
+Electrical,"ES-01, S1",Stop button and reset button,Siemens 3SU1 series,1,85,61.2,e,both,
+Electrical,H1 to H4,Lamps and horn,unresolved,1,64,46.08,e,both,
+Electrical,SP-1,Input protection,unresolved,1,85,61.2,e,both,
+Electrical,"QS-1, fuses","Lockable switch, fuses and holders",unresolved,1,87,62.64,e,both,
+Electrical,,Terminals,"mixed, about 38",1,112,12,e,both,"Production: wires plug into the own board, so only a few remain. The earlier list counted both"
+Electrical,,Isolated data line,unresolved,1,60,8,e,both,
+Electrical,,"Wire, looms, duct",mixed,1,240,172.8,e,both,
+Electrical,,"Cable glands M12 to M25, four packs of five",AutomationDirect BM-ENX series,4,4.5,3.24,S,both,IP68
+Electrical,LD-1,"Guide lights, inside light, box temperature sensor",unresolved,1,22,15.84,e,both,
+Frame and body,"FR, SK","316 frame, stronger tubes, skins and doors",custom drawing,1,1400,619,e,both,Volume: Version 2 estimate 515 plus 104 for the stronger tubes
+Frame and body,TR-01,"Drip tray 100 mm deep, drain valve",custom drawing,1,140,75,e,both,
+Frame and body,,"Tray slides, 55 kg a pair, end stops",unresolved,1,40,28.8,e,both,
+Frame and body,CA,"Casters 125 mm soft, 250 kg, total lock",price of a like part; Blickle LX-POEV 125 first choice,4,70.15,50.51,S,both,
+Frame and body,,Rubber caster pads,like part,4,6.34,4.56,S,both,
+Frame and body,"HD-01, LE-01",Handles and lifting eyes,custom drawing,1,120,60,e,both,
+Frame and body,,"Fasteners, hinges, latches, gaskets, labels",mixed,1,150,108.0,e,both,
+Frame and body,,"Work top, calibration cups, care cabinet",custom drawing,1,70,36,e,both,
+Locks and guards (new),,"Keyed cam lock on the acid cabinet, stainless","CompX Fort 7/8 in, stainless",1,7.37,5.31,S,both,"Not sealed: it sits inside the cabinet door, away from spray"
+Locks and guards (new),,"Vent plugs for the acid cabinet, low and high",unresolved,2,4,2.88,e,both,

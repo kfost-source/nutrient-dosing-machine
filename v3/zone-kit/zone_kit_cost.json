@@ -1,0 +1,86 @@
+[
+ {
+  "item": "tank(s) 55 gal drum, food grade",
+  "prototype_usd": 205,
+  "volume_usd": 95,
+  "basis": "list 204.99"
+ },
+ {
+  "item": "pH probe, RS-485",
+  "prototype_usd": 160,
+  "volume_usd": 48,
+  "basis": "list about 127 GBP; own electronics at volume e"
+ },
+ {
+  "item": "EC and temperature probe, RS-485",
+  "prototype_usd": 175,
+  "volume_usd": 45,
+  "basis": "list about 139 GBP; e at volume"
+ },
+ {
+  "item": "level: dip tube and dry pressure sensor",
+  "prototype_usd": 18,
+  "volume_usd": 7,
+  "basis": "e"
+ },
+ {
+  "item": "flow meter in fill head",
+  "prototype_usd": 15,
+  "volume_usd": 8,
+  "basis": "e"
+ },
+ {
+  "item": "float shutoff valve",
+  "prototype_usd": 18,
+  "volume_usd": 9,
+  "basis": "e"
+ },
+ {
+  "item": "irrigation pump, 24 V submersible, 18 W",
+  "prototype_usd": 25,
+  "volume_usd": 16,
+  "basis": "one seller lists 7 EUR; better pump e"
+ },
+ {
+  "item": "air pump, stones, tubing, check valve",
+  "prototype_usd": 35,
+  "volume_usd": 17,
+  "basis": "e"
+ },
+ {
+  "item": "node board, IP67 box, driver, fuse",
+  "prototype_usd": 70,
+  "volume_usd": 30,
+  "basis": "e"
+ },
+ {
+  "item": "fill head, overflow, trap, screen (moulded or printed)",
+  "prototype_usd": 45,
+  "volume_usd": 16,
+  "basis": "e"
+ },
+ {
+  "item": "floor leak sensor",
+  "prototype_usd": 12,
+  "volume_usd": 5,
+  "basis": "e"
+ },
+ {
+  "item": "cable 15 m, plugs",
+  "prototype_usd": 55,
+  "volume_usd": 26,
+  "basis": "e"
+ },
+ {
+  "item": "hose 15 m and couplers",
+  "prototype_usd": 40,
+  "volume_usd": 20,
+  "basis": "e"
+ },
+ {
+  "item": "assembly and test, 0.8 h",
+  "prototype_usd": 36,
+  "volume_usd": 36,
+  "basis": "e"
+ }
+]

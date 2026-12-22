@@ -1,0 +1,238 @@
+{
+ "strike": {
+  "now: 125 mm wheel, firm rubber": {
+   "peak_N": 3001,
+   "times_100kg": 3.06,
+   "times_250kg": 1.22,
+   "frame_full": 2.9,
+   "frame_empty": 3.7
+  },
+  "125 mm, soft tread": {
+   "peak_N": 1955,
+   "times_100kg": 1.99,
+   "times_250kg": 0.8,
+   "frame_full": 4.5,
+   "frame_empty": 5.6
+  },
+  "125 mm, firm rubber on a rubber mounting pad": {
+   "peak_N": 1521,
+   "times_100kg": 1.55,
+   "times_250kg": 0.62,
+   "frame_full": 5.0,
+   "frame_empty": 6.7
+  },
+  "125 mm, soft tread on a rubber mounting pad": {
+   "peak_N": 1310,
+   "times_100kg": 1.34,
+   "times_250kg": 0.53,
+   "frame_full": 5.1,
+   "frame_empty": 7.1
+  },
+  "CHOSEN: 125 mm elastic rubber on a rubber mounting pad": {
+   "peak_N": 1434,
+   "times_100kg": 1.46,
+   "times_250kg": 0.58,
+   "frame_full": 5.0,
+   "frame_empty": 7.0
+  },
+  "125 mm elastic rubber, no pad": {
+   "peak_N": 2463,
+   "times_100kg": 2.51,
+   "times_250kg": 1.0,
+   "frame_full": 3.5,
+   "frame_empty": 4.5
+  },
+  "160 mm wheel, firm rubber": {
+   "peak_N": 2561,
+   "times_100kg": 2.61,
+   "times_250kg": 1.04,
+   "frame_full": 3.1,
+   "frame_empty": 3.9
+  },
+  "160 mm, soft tread": {
+   "peak_N": 1721,
+   "times_100kg": 1.75,
+   "times_250kg": 0.7,
+   "frame_full": 4.8,
+   "frame_empty": 5.9
+  },
+  "160 mm, soft tread on a rubber mounting pad": {
+   "peak_N": 1179,
+   "times_100kg": 1.2,
+   "times_250kg": 0.48,
+   "frame_full": 5.8,
+   "frame_empty": 8.1
+  }
+ },
+ "speed_for_2x_rating_m_s": 0.33,
+ "caster_mount": {
+  "now: 125 mm wheel, firm rubber": {
+   "moment_Nm": 285,
+   "bolt_N": 1543,
+   "bolt_factor": 10.7,
+   "wall_only_2mm": 0.6,
+   "wall_plus_welded_4mm_pad": 2.8,
+   "sleeve_through_tube": 12.9
+  },
+  "125 mm, soft tread": {
+   "moment_Nm": 186,
+   "bolt_N": 1005,
+   "bolt_factor": 16.4,
+   "wall_only_2mm": 0.8,
+   "wall_plus_welded_4mm_pad": 4.2,
+   "sleeve_through_tube": 19.8
+  },
+  "125 mm, firm rubber on a rubber mounting pad": {
+   "moment_Nm": 145,
+   "bolt_N": 782,
+   "bolt_factor": 21.1,
+   "wall_only_2mm": 1.1,
+   "wall_plus_welded_4mm_pad": 5.5,
+   "sleeve_through_tube": 25.5
+  },
+  "125 mm, soft tread on a rubber mounting pad": {
+   "moment_Nm": 125,
+   "bolt_N": 674,
+   "bolt_factor": 24.5,
+   "wall_only_2mm": 1.3,
+   "wall_plus_welded_4mm_pad": 6.3,
+   "sleeve_through_tube": 29.6
+  },
+  "CHOSEN: 125 mm elastic rubber on a rubber mounting pad": {
+   "moment_Nm": 136,
+   "bolt_N": 737,
+   "bolt_factor": 22.3,
+   "wall_only_2mm": 1.2,
+   "wall_plus_welded_4mm_pad": 5.8,
+   "sleeve_through_tube": 27.0
+  },
+  "125 mm elastic rubber, no pad": {
+   "moment_Nm": 234,
+   "bolt_N": 1266,
+   "bolt_factor": 13.0,
+   "wall_only_2mm": 0.7,
+   "wall_plus_welded_4mm_pad": 3.4,
+   "sleeve_through_tube": 15.7
+  },
+  "160 mm wheel, firm rubber": {
+   "moment_Nm": 283,
+   "bolt_N": 1531,
+   "bolt_factor": 10.8,
+   "wall_only_2mm": 0.6,
+   "wall_plus_welded_4mm_pad": 2.8,
+   "sleeve_through_tube": 13.0
+  },
+  "160 mm, soft tread": {
+   "moment_Nm": 190,
+   "bolt_N": 1029,
+   "bolt_factor": 16.0,
+   "wall_only_2mm": 0.8,
+   "wall_plus_welded_4mm_pad": 4.2,
+   "sleeve_through_tube": 19.4
+  },
+  "160 mm, soft tread on a rubber mounting pad": {
+   "moment_Nm": 130,
+   "bolt_N": 705,
+   "bolt_factor": 23.4,
+   "wall_only_2mm": 1.2,
+   "wall_plus_welded_4mm_pad": 6.1,
+   "sleeve_through_tube": 28.3
+  }
+ },
+ "joints_with_chosen_casters": {
+  "base cross": {
+   "axial_N": 558,
+   "shear_N": 562,
+   "torsion_Nm": 12.0,
+   "bending_Nm": 29.2,
+   "weld_factor": 7.5,
+   "two_M6_factor": 6.5
+  },
+  "base rail": {
+   "axial_N": 703,
+   "shear_N": 804,
+   "torsion_Nm": 6.5,
+   "bending_Nm": 77.5,
+   "weld_factor": 3.2,
+   "two_M6_factor": 3.7
+  },
+  "cradle rail": {
+   "axial_N": 145,
+   "shear_N": 223,
+   "torsion_Nm": 1.6,
+   "bending_Nm": 49.6,
+   "weld_factor": 4.6,
+   "two_M6_factor": 6.8
+  },
+  "inner base rail": {
+   "axial_N": 481,
+   "shear_N": 649,
+   "torsion_Nm": 6.8,
+   "bending_Nm": 78.2,
+   "weld_factor": 3.3,
+   "two_M6_factor": 3.9
+  },
+  "post": {
+   "axial_N": 1196,
+   "shear_N": 781,
+   "torsion_Nm": 2.0,
+   "bending_Nm": 56.0,
+   "weld_factor": 3.5,
+   "two_M6_factor": 4.2
+  },
+  "shelf rail": {
+   "axial_N": 532,
+   "shear_N": 269,
+   "torsion_Nm": 2.2,
+   "bending_Nm": 48.8,
+   "weld_factor": 4.4,
+   "two_M6_factor": 6.0
+  },
+  "top cross": {
+   "axial_N": 15,
+   "shear_N": 16,
+   "torsion_Nm": 0.0,
+   "bending_Nm": 4.4,
+   "weld_factor": 51.4,
+   "two_M6_factor": 76.2
+  },
+  "top rail": {
+   "axial_N": 34,
+   "shear_N": 45,
+   "torsion_Nm": 0.0,
+   "bending_Nm": 11.7,
+   "weld_factor": 19.5,
+   "two_M6_factor": 29.0
+  }
+ },
+ "handle": {
+  "push 300 N": {
+   "MPa": 13,
+   "factor": 15.3,
+   "two_M6_per_leg_factor": 43.9,
+   "deck_wall_1_5mm_factor": 2.3,
+   "with_4mm_backing_plate": 18.9
+  },
+  "250 N hung on it": {
+   "MPa": 25,
+   "factor": 8.3,
+   "two_M6_per_leg_factor": 23.7,
+   "deck_wall_1_5mm_factor": 1.3,
+   "with_4mm_backing_plate": 10.2
+  },
+  "one end lifted by it, 900 N": {
+   "MPa": 89,
+   "factor": 2.3,
+   "two_M6_per_leg_factor": 6.6,
+   "deck_wall_1_5mm_factor": 0.4,
+   "with_4mm_backing_plate": 2.8
+  },
+  "same, 2.5 mm wall": {
+   "MPa": 61,
+   "factor": 3.4,
+   "two_M6_per_leg_factor": 6.6,
+   "deck_wall_1_5mm_factor": 0.4,
+   "with_4mm_backing_plate": 2.8
+  }
+ }
+}

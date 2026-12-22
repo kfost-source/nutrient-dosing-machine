@@ -1,0 +1,6 @@
+Tank A: 130 g/L of salts, density 1.073, 0.946 L of water per litre of stock. 1.9 L of water on a 2 L pack gives 2.01 L; 2.0 L would give 2.12 L, 5.4% too weak
+Tank B: 91 g/L of salts, density 1.050, 0.961 L of water per litre of stock. 1.9 L of water on a 2 L pack gives 1.98 L; 2.0 L would give 2.08 L, 3.9% too weak
+Tank C: 101 g/L of salts, density 1.060, 0.960 L of water per litre of stock. 1.9 L of water on a 2 L pack gives 1.98 L; 2.0 L would give 2.08 L, 4.0% too weak
+Final solution at 5 mL/L of each: Ca 3.00, Mg 1.21, K 6.14, P 1.14, nitrate N 11.60, ammonium N 0.60 mmol/L, iron 1.1 mg/L
+Average use 5.3 mL of each stock per litre of finished feed: 1.06 L a day at 200 L, 3.40 L at 640 L
+Tank filled to the 8.9 L limit, refilled at 0.8 L: 7.6 average days, 2.4 peak days. Version 1 fills the same tank to 7.6 L: 6.4 and 2.0

@@ -1,0 +1,145 @@
+id,requirement,v3_status,v3_position
+P1-01,First brief: realistic Blender and FreeCAD model of the custom product,Still to be designed,"FreeCAD layout 2 done, 392 parts, many simplified; first Blender pictures done"
+P1-02,"First brief: keep the control panel and its components, replace the EZLogix PLC",Met on paper,"Schneider enclosure, breaker, fuse, relay, terminals, E-stop location kept; EZLogix gone"
+P1-03,First brief: parts as exact replicas,Not met,Version 1 model has many simplified fittings; 23 of 63 parts-list lines have no part number
+P1-04,"First brief: fits through a door, handles, wheels",Met on paper,"604 mm wide, two handles, four 125 mm casters; proof is the new CAD"
+P1-05,"First brief: sends a slightly concentrated formula to a downstream tank, many crops at once",Met on paper,Mixes at 3x; sends 1.0x to between 1.1x and 1.5x by crop; 6 zones plus 2 spare
+P1-06,First brief: feeds a family of four off-grid (scope later set by the owner to fresh produce only),Not met,"Vegetables 99%, fruit 25% of the guideline from 40 m2; none of the fruit at half yield"
+P1-07,First brief: adjusts the recipe to what each tank asks for,Met on paper,"Zone level, pH, EC, temperature drive each batch, delivery strength and pH up"
+P1-08,"First brief: three black tanks A, B, C plus pH up, pH down and EC adjustment",Met on paper,All fitted. Version 2 had left pH up and the EC bottle out
+P1-09,"First brief: feedback, fault resistance, screen alerts",Needs a physical test,Reworked code passes 85 of 85 simulated cases; never run on a real board
+P1-10,"First brief: quality for 1,000 paying customers",Still to be designed,Production package starts after detailed design
+P1-11,First brief: open source,Met on paper,Licenses already chosen; supplier shapes must be replaced before CAD is published
+P1-12,First brief: Growing Pod sales with decentralized payment,Met on paper,Concept and threat model done in Version 1; no software
+MEC-01,Width 610 mm or less,Met on paper,604 mm in the layout; 605.6 worst case
+MEC-02,"Length 1,000 mm or less (target)",Met on paper,"979.5 mm in the layout with the extra tank, scale and second pump; no parts collide"
+MEC-03,"Height 1,100 mm or less (target)",Met on paper,"1,060.5 mm in layout 2"
+MEC-04,Dry mass 60 kg or less (target),Waived by the owner,"About 128 kg empty in layout 2. Owner's decision, 21 December 2026: the weight does not need to be reduced"
+MEC-05,"No tipping at 15 degrees, liquid moving",Met on paper,"17.2 degrees at worst (stock tanks full, lower tanks empty), 18.1 full, liquid moving"
+MEC-06,Two push handles and lift points,Met on paper,Handles hold 250 N with factor 8; use 2.5 mm wall and wider backing plates at the deck to reach 3 for lifting one end
+MEC-07,"Four casters 125 mm, two or more total-lock, each a third of full mass",Met on paper,Need 63 kg each. Change from the Tente 100 kg caster to a 250 kg elastic-rubber one with total lock
+MEC-08,Corrosion-resistant metal frame,Met on paper,"316 stainless: closed tube base, posts and rails, folded top rails"
+MEC-09,"Safety factor 3, 20 mm threshold at 0.5 m/s",Still to be designed,"Corrected strike: 3.0 kN on one 125 mm firm wheel, factor 2.9, just short of 3. With an elastic-rubber wheel rated 250 kg on a rubber pad: 1.4 kN, factor 5.0; joints 3.2 or more if welded to full wall thickness. Assumed rubber stiffness; needs a test"
+MEC-10,Tray 110% of largest tank,Met on paper,29.8 L against 25.0 L at 90 mm deep and 680 mm long
+MEC-11,"Same on a 2 degree slope, drains without lifting over 5 kg",Met on paper,"25.8 L with 10 mm of rim left, once the pan is 10 mm deeper; drain valve on the tray front, so the full tray is not lifted"
+MEC-12,Lift points factor 5 on ultimate,Needs a physical test,Version 1 eyes; pull test needed
+MEC-13,No reachable pinch points or sharp edges,Still to be designed,
+MEC-14,"Ten-year life, 25,600 batches (target)",Needs a physical test,
+MEC-15,Full mass 120 kg or less (target),Waived by the owner,About 188 kg full in layout 2
+MEC-16,No tip at 100 N sideways or 250 N on a handle,Met on paper,Empty machine tips at about 240 N sideways at 1.0 m; 250 N hung on a handle does not tip it
+SRV-01,"Fill below 1.2 m, no container over 5 kg",Met on paper,"Fill height about 1.01 m. Water for stock comes through the wand, so only dry packs are lifted (RO, rain or soft supply)"
+SRV-02,"Ports labeled, colored, shaped",Met on paper,"Version 1 keyed collars, now for four bottles"
+SRV-03,"Any pump, valve or probe in 15 minutes",Needs a physical test,5.5 to 14.5 min by step estimate
+SRV-04,Wet parts below or apart from electrical,Still to be designed,
+SRV-05,Isolate and drain with 5 mL or less spilled,Still to be designed,
+SRV-06,Parts cannot be connected wrongly,Still to be designed,
+SRV-07,"Guided calibration, 20 min machine, 4 min a zone",Still to be designed,Work top with five calibration cups is in layout 2; the screens are not written
+SRV-08,Two sources for wear and critical parts (target),Not met,8 single-source parts in Version 2
+SRV-09,"Acid bottle 4 to 4.5 L, 5 kg or less",Met on paper,Version 2 bottle; Version 1's 1 L would last 2.6 average days
+SRV-10,"Refill 10 min at a time, 30 min a week",Needs a physical test,"24 min estimated, cold weeks included"
+SRV-11,Spares for ten years,Still to be designed,
+SRV-12,Shipping test,Needs a physical test,
+SRV-13,Upkeep 75 min a month or less,Still to be designed,
+SRV-14,"Stock and wear counts, 14 days warning",Still to be designed,"Days left shown for A, B, C, acid, EC and pH up, simulated. Tanks hold about 7 days, so 14 days of warning is not possible for them"
+ENV-01,"5 to 40 C, 95% humidity",Needs a physical test,Motors in a sealed dry bay; no sealed 24 V dosing pump found
+ENV-02,IP65 exposed electrical parts,Still to be designed,
+ENV-03,Ten years of sun and splash,Needs a physical test,
+ENV-04,Storage -20 to 60 C drained (target),Needs a physical test,
+ENV-05,Wetted parts take pH 2.0 to 8.5,Needs a physical test,90-day soak test
+ENV-06,55 dBA or less (target),Needs a physical test,
+ENV-07,Stops below 3 C or when too hot,Needs a physical test,No new batch below 3 C water or above 50 C in the control box; simulated
+ELE-01,"24 VDC bus, battery or solar, optional listed adapter",Met on paper,
+ELE-02,"Works from 21 to 30 V, survives 33 V and reversal",Met on paper,"One 16.8 to 33.6 V converter feeds a steady 24 V rail; reversed-battery protection drawn, part to be chosen"
+ELE-03,Average 50 W or less (target),Met on paper,"36 W on a peak day, 43 with growth"
+ELE-04,30% spare supply capacity,Met on paper,"Needs 338 W including converter loss, once the refill valves are counted; adapter 360 W, converter 480 W"
+ELE-05,"Outputs good for 205,000 cycles",Met on paper,"Solid-state outputs throughout. Crop valves claim 80,000 moves; the busiest, the drain, makes about 26,000 in ten years"
+ELE-06,Every branch protected on the positive side,Met on paper,Version 1 layout
+ELE-07,Peak 240 W or less (target),Met on paper,"237 W, worst simultaneous load with the water tank refilling"
+ELE-08,"Survives 50 V, charge controller for solar",Still to be designed,
+ELE-09,Safe behavior below 21 V,Still to be designed,
+DOS-01,Doses within 2%,Needs a physical test,"1.63% calculated, 1.95 with growth"
+DOS-02,"Same for 99% of doses, all conditions",Needs a physical test,Pump and scale rig
+DOS-03,Acid and base to 0.1 mL,Needs a physical test,
+DOS-04,Cycle 45 min or less,Met on paper,34.7 min
+DOS-05,Cycle 36 min or less (target),Met on paper,"34.7 min at 6 L/min supply, 36.3 at 5"
+DOS-06,2x to 3x with no precipitation,Needs a physical test,Calculated clear with acid first; jar test needed
+DOS-07,A and B never meet,Met on paper,Separate pumps and ports; interlock
+DOS-08,"8 outlets, 6 used, 1 drain",Met on paper,
+DOS-09,No back-siphon,Needs a physical test,
+DOS-10,Air gap or high-hazard assembly,Met on paper,Break tank gives the air gap
+DOS-11,Food-rated wetted parts,Needs a physical test,Valves and mixer are listed as certified for drinking water; the pump by a seller only. Certificates still to be seen
+DOS-12,"Low copper, zinc, lead",Needs a physical test,
+DOS-13,"Dilution water within 3%, two principles",Needs a physical test,
+DOS-14,"Sanitized in place, drains fully (target)",Needs a physical test,"Guided cleaning cycle of about 35 min with four rinses, simulated. Cleaner and amount to be proven; crop hoses not included"
+DOS-15,Source alkalinity 20 to 125 mg/L,Met on paper,"0 to 125 mg/L. pH up is added only when the crop goal needs it: for tomato in any water, for the other crops below about 40 to 75 mg/L"
+DOS-16,"Order water, acid, A, B, C, checked at each step",Met on paper,"Version 3 code runs this order; every step checked by weight, EC and pH in simulation"
+DOS-17,"Zone EC within 10%, pH 5.3 to 6.9 after 24 h",Needs a physical test,
+DOS-18,Leaves at the commanded strength within 5% and pH 5.0 or higher,Needs a physical test,"CHANGED: 1.0x up to the crop limit, tomato 1.27x. Simulated: strength within 0.5%, lowest pH 5.2 for waters from 0 to 125 mg/L"
+DOS-19,Smallest batch 4 L,Still to be designed,Probes must stay covered at 4 L
+DOS-20,640 L in 9 h,Met on paper,8.5 h with two stock refills; 8.8 h with the air and rest after them
+DOS-21,"8.5 L usable per stock tank, 7 days (target)",Met on paper,"7.6 average days by the crop plan, from 8.9 L down to 0.8 L. That is 8.1 L usable, not 8.5. Check the 8.9 L limit on a real tank"
+DOS-22,"EC 0 to 15, pH 2 to 10 in the tank",Met on paper,
+DOS-23,Source-water limits other than alkalinity,Met on paper,Needs the owner's water test
+DOS-24,"Acid at 91% of need, within 3%",Needs a physical test,"91% in the batch, the rest by the fine acid pump"
+DOS-25,Rejected batch diluted to pH 5.0 before drain,Needs a physical test,In the code: a rejected batch is blended with water on the way out; lowest pH 5.85 in simulation
+DOS-26,Zone pH inside the crop range over 7 days (target),Not met,"Much closer. By calculation every crop settles within 0.4 of its goal for waters from 0 to 125 mg/L, 0.12 on average. Cucumber ends at 5.8 at most against a range of 5.0 to 5.5. Plant uptake over 7 days is not included"
+CTL-01,Runs with no screen or network,Met on paper,"Version 3 code, simulated"
+CTL-02,"Screen can request, never bypass",Met on paper,
+CTL-03,Free archived tools and a second controller,Still to be designed,Same code on the Opta and on the production board
+CTL-04,"Dose limits by rate, batch and day",Met on paper,
+CTL-05,Crops survive 24 h alone,Met on paper,Simulated: every crop gets a full peak day of water with the machine off
+CTL-06,Harm limits per crop and stage,Met on paper,Limits table carried over
+CTL-07,Two years of logs,Still to be designed,
+CTL-08,"No default password, signed updates",Still to be designed,"No factory code, salted hash, tested on the simulated machine. Signed updates not designed"
+CTL-09,Hardware watchdog within 1 s,Needs a physical test,Simulated with a 0.9 s hardware watchdog; Version 1's 2 s relay must be replaced
+CTL-10,Checksums on recipes,Met on paper,Check number on recipes and limits; a change by itself holds the batch; simulated
+CTL-11,Daily totals survive power loss,Needs a physical test,Simulated: daily totals and the pump corrections survive a power loss
+HMI-01,"7 in, 800 cd/m2, gloves, by the E-stop",Still to be designed,"Panel found at 800 cd/m2 typical that works with thick gloves; its guaranteed minimum is still to be asked"
+HMI-02,"Zone status, levels, step, alarm cause and fix",Met on paper,Version 3 screens run on the simulated machine
+HMI-03,9 of 10 new users succeed (target),Needs a physical test,
+HMI-04,Never color alone,Met on paper,
+SAF-01,"No single failure overdoses, floods over 2 L or mixes acid and base",Needs a physical test,"Split hose 1.7 L by Version 2's newest calculation, being checked"
+SAF-02,Hard-wired E-stop,Met on paper,Version 1 two-channel chain
+SAF-03,No automatic restart,Met on paper,Simulated: waits for a person after a power loss
+SAF-04,Hard-wired high-level switch,Met on paper,
+SAF-05,"Acid and base apart, vented, contained",Met on paper,Version 1 cups and vented caps
+SAF-06,Lockable disconnect and input protection,Met on paper,Lockable switch QS-1 and input protection SP-1 drawn; parts to be chosen
+SAF-07,All off within 1 s on power or controller loss,Needs a physical test,Simulated: controller freeze and power loss switch everything off within 1 s; the red lamp hangs on the watchdog
+SAF-08,Child cannot reach acid or start dosing,Needs a physical test,"Screen code tested; key lock chosen for the acid cabinet, on the 3D list; crop drums open only with a special key"
+SAF-09,"Two shutoffs in series, one at the source",Met on paper,"Two shutoffs in series, one at the source; simulated for a stuck and a welded inlet"
+SAF-10,Tray water stops all in 5 s,Met on paper,
+SAF-11,1 N acid or other reagent classed not corrosive,Needs a physical test,"pH up is potassium bicarbonate, not lye; acid class needs a specialist"
+SAF-12,Bonding 0.1 ohm,Needs a physical test,
+SAF-13,Broken sensor wire is safe,Needs a physical test,"Leak loop, high switch and stop are closed circuits; probes out of range stop delivery"
+SAF-14,Nothing over 35 VDC inside,Met on paper,
+SAF-15,Water volume limited in hardware,Still to be designed,
+SAF-16,Cleaning mode locked out,Met on paper,Cleaning water can only go to the drain; a power cut still ends in rinsing; simulated
+SAF-17,"Outputs compared with commands, 2 s",Needs a physical test,"Valves, relay K4 and the house shutoff are tested after every delivery; blend and tank level are compared with the commands. Simulated"
+SAF-18,Hardware limit on dose time,Still to be designed,
+SAF-19,"Acid and base pumps never powered together, in hardware",Needs a physical test,"Changeover relay K3 gives power to the acid pumps or the pH up pump, never both; drawn and simulated"
+SAF-20,"Flow faults stop in 5 s, 2 L or less",Needs a physical test,"Simulated: hose off stops after 1.0 L plus 3%, a stuck zone valve sends 2.3 L to the wrong crop, a burst supply hose is shut after 8 s"
+SAF-21,Safety parts proof-tested every 30 days,Needs a physical test,"Monthly guided test of the high switch, tray sensor and stop button; no new batch a week after it is overdue. Simulated"
+SAF-22,Fuse within 300 mm of the battery,Met on paper,
+SAF-23,"Listed adapter, protected outlet",Met on paper,
+SAF-24,Performance level shown per safety function,Still to be designed,
+SAF-25,Nobody can drink from it without a tool,Still to be designed,The wand gives plain water only; it joins the line before any nutrient
+SAF-26,"Separate outlet pH and EC check, stops in 3 s",Needs a physical test,"Separate outlet stop in the code; simulated for no pH up, a wrong meter and a dead probe"
+SAF-27,Pressure relief before opening,Still to be designed,
+SAF-28,Hose-off or stuck zone valve detected at every zone,Needs a physical test,"Simulated: hose off stops after 1.2 L, stuck valve found after 1.2 L"
+SAF-29,Mode relay and two valves in series for delivery,Needs a physical test,K4 from the outlet check and SV-01 in series with each zone valve; drawn and simulated
+ZON-01,"Zone level, pH, EC, temperature every 5 min",Needs a physical test,Kit designed: measures for 60 s in every 5 min; simulated faults are reported within about a minute of the next reading
+ZON-02,Zone tank a peak day plus one delivery,Met on paper,Six 55 gal drums and two 30 gal drums: 97 to 381 L usable against 29 to 297 needed
+ZON-03,Overflow to drain,Met on paper,"32 mm overflow carries 20 L/min against 11.3 at most, through a trap to a drain; a float valve closes first"
+ZON-04,Aeration settles pH in 12 h,Needs a physical test,Calculated: within 0.02 pH after 12 h; slowest tank needs 4.1 h. Bubble efficiency assumed
+ZON-05,"35 VDC or less, IP67 in the tank",Met on paper,"24 V; submersible pump and probes IP68, kit box IP67"
+ZON-06,Six kits 60 W or less (target),Met on paper,"About 26 W average for six kits on a peak day, by running pumps, air and probes only when needed"
+GRO-01,"95% of vegetables, 20% of fruit guideline (target)",Met on paper,"99% and 25%, at planning yields"
+CST-01,"3,225 USD at 1,000 units (target)",Not met,"About 6,540 part by part: 3,110 from public prices less an assumed 28% discount, 2,760 estimated parts, 660 assembly. The earlier 5,160 was too low. Crop-zone kits are extra: about 2,400 for six at volume"
+CST-02,"1,500 USD a year (target)",Met on paper,"1,495; 1,640 with 13 cold weeks, which misses"
+MFG-01,5.5 h assembly and test (target),Not met,8.9 h
+MFG-02,Control plan for critical features,Still to be designed,
+REG-01,Clause-by-clause safety file,Still to be designed,
+REG-02,"Approved radio module, emissions plan",Still to be designed,
+DOC-01,First-time installer succeeds,Needs a physical test,Version 1 guides need rewriting for the new process
+DOC-02,"Hazard labels, place for goggles and gloves",Still to be designed,Care cabinet holds gloves and goggles; labels and guide to be written
+DOC-03,Harvest waiting time and disposal steps,Still to be designed,

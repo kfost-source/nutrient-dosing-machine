@@ -1,0 +1,44 @@
+"""Builds hazard_study.csv: the simulated single faults plus the dangers a simulation of the water side cannot show. Severity and likelihood are engineering judgment, 1 to 5, after the guards named."""
+import csv,os
+H=os.path.dirname(os.path.abspath(__file__))
+# area | danger | what guards it now | how it was checked | severity | likelihood | what is left to do
+R=[l.split('|') for l in '''People|Acid splash while changing the bottle or a tube|1 N acid only, keyed closed bottle, goggles and gloves in the care cabinet, weight watch on the bottle|Design|3|2|Shutoff at the bottle connector; label; have the acid classed by a specialist
+People|Child opens the acid bottle or starts a dose|Bottle inside the cabinet; the screen needs a code of 4 to 8 digits, with no factory code; it can only ask for safe steps|Tested on the simulated machine|4|1|Key lock on the cabinet, chosen and on the 3D list; a way to reset a forgotten code
+People|Child or animal falls into a crop drum|Lid ring and top plate open only with a special key; no other opening over 60 mm|Drawn in the kit's 3D model|5|1|Try it on a real drum; keep the key in the care cabinet
+People|Someone drinks from the wand or a crop hose|Wand gives plain water only, with air gap, vacuum breaker and check valve|Path check on the plumbing list|2|2|Label: not drinking water
+People|Machine tips when pushed at the top while empty|Casters 15 mm further out: 252 N needed, goal 250|Hand calculation|4|1|Show it in the 3D model, then a real push test
+People|Machine stops hard at a doorway threshold|Soft 250 kg casters on rubber pads, factor 5.0|Hand calculation|3|2|Real threshold test
+People|Tray pulled out full tips the machine|Drain valve empties it first; factor 2.3 with a full tray|Hand calculation|3|1|Slides rated 55 kg a pair, with end stops
+People|Fingers caught by the sliding hood or tray|Slow hand movement only|Design|2|2|Finger gap of 25 mm or more at both
+People|Stored fertilizer burns with fuel or is mixed dry|Packs per tank, instructions|Design|4|1|Say on every pack: keep from fuel, heat and children; never mix A with B dry
+Electric|Short circuit in the battery cable|30 A fuse within 300 mm of the battery; lockable switch|Wiring check|4|1|Choose the fuse and holder
+Electric|Mains fault through the adapter|Listed adapter outside the wet area; everything inside is below 35 V|Design|5|1|Plug it into an outlet with ground-fault protection
+Electric|Converter fails and gives too much voltage|Converter's own over-voltage cutoff|Data sheet still to be read|3|1|Confirm the cutoff level; add a clamp at 33 V if it is higher than the valves allow
+Electric|Water gets into the control box|Sealed box, cable glands at the bottom, box above the wet parts|Design|3|2|Spray test; drip loops on all cables
+Electric|Wire works loose or breaks|Leak loop, high switch and stop button are closed circuits; silent data lines raise an alarm|Simulated in part|2|3|Pull test on every crimp in production
+Electric|Controller freezes|Watchdog cuts pumps and valves in 0.9 s; the red lamp now hangs on the watchdog, not on the controller|Simulated|2|2|Test on the real board
+Water|House hose bursts between the tap and the machine|Inlet closes when no flow arrives for 8 s; both shutoffs closed when idle|Simulated without a real hose|3|2|Up to about 3 L can escape at a strong tap; use a burst-rated hose
+Water|Machine leaks for days unseen|Tray holds about 26 L on a slope; its sensor cuts all water|Simulated|3|1|Monthly safety test covers the sensor
+Water|Crop drum leaks or overflows|Float valve, overflow to a drain, floor sensor|Simulated|3|2|Lead the overflow to a real drain, never the floor
+Water|Water freezes in the machine|No new batch below 3 C; can be drained|Simulated|3|2|Write the winter shutdown steps
+Chemistry|A pack goes into the wrong tank|EC check after each stock stops the batch|Simulated|2|2|Three different filler shapes; then empty and rinse that tank, because solids form
+Chemistry|Tank A goes cloudy above 20 mg/L alkalinity|No air in tank A then; the screen asks for hand stirring|PHREEQC|2|2|Best: fill tank A with rain or purified water, about 9 L a week
+Chemistry|Tank A is not fully dissolved|Doses are weighed and the batch EC is checked; up to 15% weak or strong still passes for that one tank|Simulated|2|3|Stir until clear; jar test
+Chemistry|Acid and pH up spill together in the cabinet|Separate cups; both are weak. 1 L of pH up could give off about 24 L of carbon dioxide|Hand calculation|2|1|Vent holes low and high in the cabinet
+Chemistry|All pH probes set with the same bad buffer|Batch pH is compared with the acid that was weighed in; outlet stop|Simulated, 0.3 off both ways|3|2|Fresh buffer packs with a date
+Chemistry|Cucumber pH in hard water|Weaker batches (1.5x) and fine acid: at most about 0.3 above its goal|PHREEQC and simulation|1|3|Nothing to do for the user; rain or purified water brings it to the goal
+Health|Germs grow in warm still water or stock|Black tanks, rinse after each batch, guided cleaning cycle every 30 days, 8 L flush after 3 idle days|Simulated|4|1|Choose a cleaner and prove the amount; crop hoses are not washed by the cycle
+Health|Dirty solution reaches leaves people eat raw|Crops are watered at the root|Design|4|2|Instructions: keep solution off leaves, clean drums between crops
+Data|Recipe or limit is changed by a storage fault|Recipes, limits and saved totals carry a check number; a mismatch holds the batch|Simulated|3|1|Nothing in the design
+Data|Someone on the network sends commands|Screen server listens only inside the machine; every request is checked again|Code|3|1|Keep it so when remote view is added
+Chemistry|Chlorine cleaner meets acid and makes a poisonous gas|The screen says peroxide only; the cycle never doses acid|Design|5|1|Same warning on the acid bottle and the cleaner clip
+Data|People switch an alarm off and forget it|Alarms that matter come back by themselves; critical ones need a press at the machine|Simulated|3|2|Field test with a real user'''.split('\n')]
+for r in R: assert len(r)==7,r
+S=list(csv.DictReader(open(H+'/sweep_results.csv'))); rows=[]
+for r in S:
+    acc={'WV-01 and wand trigger':'Accepted: needs two faults; 3 L from the small water tank at most','Water supply':'Accepted: only the delivery under way is affected; its crop tank holds more than twice as much'} 
+    res='Ends safely' if r['result']=='SAFE' else acc[r['part']]; al=r['first_alarm'] or 'none: no effect on the crops, or hidden until the test that covers it'
+    rows.append(['Machine part',f"{r['part']}: {r['fault']}",'Controller program and hardware stops','9 simulated runs','','',res,al])
+out=[['area','danger','guard','checked_by','severity_1_5','likelihood_1_5','left_to_do_or_result','alarm']]+[r+[''] for r in R]+rows
+csv.writer(open(H+'/hazard_study.csv','w',newline='')).writerows(out)
+top=sorted(R,key=lambda r:-int(r[4])*int(r[5])); print(len(R),'other dangers,',len(S),'part faults'); [print(int(r[4])*int(r[5]),r[1],'->',r[6]) for r in top[:9]]

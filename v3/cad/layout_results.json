@@ -1,0 +1,328 @@
+{
+ "envelope": [
+  -8.0,
+  971.5,
+  -20.0,
+  584.0,
+  -0.0,
+  1060.5
+ ],
+ "size": [
+  979.5,
+  604.0,
+  1060.5
+ ],
+ "extreme_X": [
+  "E-stop",
+  "Push handle outlet end"
+ ],
+ "extreme_Y": [
+  "Tray handle",
+  "BH-02 hose connector"
+ ],
+ "extreme_Z": [
+  "Caster 1",
+  "Push handle outlet end"
+ ],
+ "clashes": [],
+ "joined_overlaps_over_300mm3": [
+  [
+   9600,
+   "Enclosure mounting plate",
+   "Cable transit"
+  ],
+  [
+   2455,
+   "L-02 P-01 riser",
+   "CT concentrate tee"
+  ],
+  [
+   2048,
+   "BH-02 hose connector",
+   "ST-01 strainer"
+  ],
+  [
+   1451,
+   "L-10 dilution water",
+   "WT tee"
+  ],
+  [
+   1339,
+   "L-10 dilution water",
+   "FT-03 water meter"
+  ],
+  [
+   1272,
+   "L-09 water to P-02",
+   "P-02 suction elbow"
+  ],
+  [
+   718,
+   "Cable transit",
+   "W01 loom"
+  ],
+  [
+   603,
+   "Cartridge shelf",
+   "BT-U dry break"
+  ],
+  [
+   603,
+   "Cartridge shelf",
+   "BT-S dry break"
+  ],
+  [
+   603,
+   "Cartridge shelf",
+   "BT-E dry break"
+  ],
+  [
+   603,
+   "Cartridge shelf",
+   "BT-D dry break"
+  ],
+  [
+   558,
+   "L-03 concentrate",
+   "MX-03 static mixer"
+  ],
+  [
+   356,
+   "WV-01",
+   "CV-W check valve and coupler"
+  ],
+  [
+   335,
+   "L-12 outlet to series valve",
+   "SV-01 inlet elbow"
+  ],
+  [
+   331,
+   "P-01",
+   "L-01 batch to P-01"
+  ]
+ ],
+ "parts": 392,
+ "invalid_shapes": [],
+ "in_the_way": {
+  "P-01 batch pump": [
+   "FC-01",
+   "FT-03",
+   "L-01 batch to P-01",
+   "L-02 P-01 riser",
+   "L-06 cell feed",
+   "L-10 dilution water",
+   "L-14 wand feed",
+   "L-DU pH up to dilution water",
+   "Post front 170",
+   "rack",
+   "wand line"
+  ],
+  "P-02 water pump": [
+   "CV-W",
+   "FC-01",
+   "L-06 cell feed",
+   "L-09 water to P-02",
+   "L-10 dilution water",
+   "L-11 water to mixing tank a",
+   "L-14 wand feed",
+   "Post front 170",
+   "WV-01"
+  ],
+  "DP-A nutrient pump": [
+   "DB-01"
+  ],
+  "DP-D acid pump": [
+   "DB-02"
+  ],
+  "IV-01 inlet valve": [
+   "ST-01"
+  ],
+  "ZV-1 zone valve": [
+   "outlet panel"
+  ],
+  "ZV-9 zone valve": [
+   "Post front 885",
+   "ZV-6",
+   "ZV-7",
+   "ZV-8",
+   "outlet panel"
+  ],
+  "SV-01 series valve": [
+   "L-12 outlet to series valve",
+   "MF-01",
+   "outlet panel"
+  ],
+  "Air pump": [
+   "W01 loom"
+  ],
+  "Drip tray": [],
+  "Mixing tank": [
+   "FC-01",
+   "L-01 batch to P-01",
+   "L-03 concentrate",
+   "L-06 cell return",
+   "L-11 water to mixing tank b",
+   "L-13 air",
+   "L-DU pH up to dilution water",
+   "MX-01",
+   "OC-01",
+   "TK-B",
+   "TK-C",
+   "static mixer"
+  ],
+  "Flow cell": [
+   "FT-03",
+   "L-03 concentrate",
+   "L-06 cell feed",
+   "L-10 dilution water",
+   "L-14 wand feed",
+   "L-DU pH up to dilution water",
+   "Post front 170",
+   "static mixer",
+   "wand line"
+  ],
+  "Outlet cell": [
+   "L-DU pH up to dilution water"
+  ]
+ },
+ "modelled_dry_kg": 122.7,
+ "dry_kg": 127.7,
+ "tilt_dry": {
+  "kg": 127.7,
+  "cog": [
+   428,
+   271,
+   537
+  ],
+  "tilt": {
+   "+X": 36.2,
+   "-X": 30.7,
+   "+Y": 21.3,
+   "-Y": 19.6
+  },
+  "worst": 19.6
+ },
+ "tilt_full": {
+  "kg": 187.8,
+  "cog": [
+   463,
+   275,
+   582
+  ],
+  "tilt": {
+   "+X": 31.2,
+   "-X": 30.9,
+   "+Y": 18.9,
+   "-Y": 18.1
+  },
+  "worst": 18.1
+ },
+ "tilt_half": {
+  "kg": 157.7,
+  "cog": [
+   449,
+   273,
+   552
+  ],
+  "tilt": {
+   "+X": 33.5,
+   "-X": 31.1,
+   "+Y": 19.9,
+   "-Y": 18.7
+  },
+  "worst": 18.7
+ },
+ "tilt_top_full_bottom_empty": {
+  "kg": 165.2,
+  "cog": [
+   449,
+   269,
+   601
+  ],
+  "tilt": {
+   "+X": 31.6,
+   "-X": 29.3,
+   "+Y": 19.0,
+   "-Y": 17.2
+  },
+  "worst": 17.2
+ },
+ "tilt_top_half_bottom_empty": {
+  "kg": 146.4,
+  "cog": [
+   440,
+   270,
+   564
+  ],
+  "tilt": {
+   "+X": 33.8,
+   "-X": 30.2,
+   "+Y": 20.0,
+   "-Y": 18.3
+  },
+  "worst": 18.3
+ },
+ "tilt_light_build_full": {
+  "kg": 187.8,
+  "cog": [
+   463,
+   275,
+   582
+  ],
+  "tilt": {
+   "+X": 31.2,
+   "-X": 30.9,
+   "+Y": 18.9,
+   "-Y": 18.1
+  },
+  "worst": 18.1
+ },
+ "caster_need_kg": 62.6,
+ "closest_to_weighed_tank": [
+  [
+   3.9,
+   "WT-01 weighing plate",
+   "FC-01 elbows"
+  ],
+  [
+   6.0,
+   "TK-M mixing tank",
+   "TK-W break tank"
+  ],
+  [
+   6.0,
+   "WT-01 weighing plate",
+   "TK-W break tank"
+  ],
+  [
+   7.0,
+   "TK-M mixing tank",
+   "TK-W level switch"
+  ],
+  [
+   9.7,
+   "TK-M cap",
+   "Outlet elbow C"
+  ],
+  [
+   11.9,
+   "WT-01 weighing plate",
+   "FC-01 batch flow cell"
+  ]
+ ],
+ "litres": {
+  "Stock A": 9.46,
+  "Stock B": 9.46,
+  "Stock C": 9.46,
+  "Acid 1 N": 4.39,
+  "Reagent E": 0.94,
+  "Reagent U": 0.94,
+  "Mixed batch, 19 L": 18.98,
+  "Dilution water": 3.68
+ },
+ "tray_L_level": 29.8,
+ "tray_L_2deg": 25.8,
+ "tray_need_L": 25.0,
+ "seconds_checks": 13
+}

@@ -1,0 +1,60 @@
+terminal,direction,tag,what,name_in_code
+Q1,out,SV-S,Water shutoff at the house tap,source
+Q2,out,IV-01,Water shutoff at the machine,inlet
+Q3,out,FV-01,"Water into the mixing tank, in series with LSHH-M",fillValve
+Q4,out,CV-01,Concentrate to the mixer,concValve
+Q5,out,RV-01,Mixing loop,recirc
+Q6,out,SV-01,"All deliveries, in series with K4",series
+Q7,out,WV-01,Water wand,wand
+Q8,out,ZV-1,Zone 1,zone[0]
+Q9,out,ZV-2,Zone 2,zone[1]
+Q10,out,ZV-3,Zone 3,zone[2]
+Q11,out,ZV-4,Zone 4,zone[3]
+Q12,out,ZV-5,Zone 5,zone[4]
+Q13,out,ZV-6,Zone 6,zone[5]
+Q14,out,ZV-7,Zone 7,zone[6]
+Q15,out,ZV-8,Zone 8,zone[7]
+Q16,out,ZV-9,Drain,drain
+Q17,out,AP-01,Air to the mixing tank,air
+Q18,out,AP-02,Air to tanks B and C,stirBC
+Q19,out,AP-03,Air to tank A,stirA
+Q20,out,H1,Red light,red
+Q21,out,H2,Amber light,amber
+Q22,out,H3,Green light,green
+Q23,out,H4,Horn,horn
+Q24,out,WD-1,"Pulse to the watchdog, solid state",heartbeat
+Q25,out,K3,Changeover: acid pumps or pH up pump,baseSel
+A1,out,P-01,"Batch pump speed, 0 to 10 V",pumpC
+A2,out,P-02,"Water pump speed, 0 to 10 V",pumpW
+S1,out,DP-A,Stock A,dose[P_A]
+S2,out,DP-B,Stock B,dose[P_B]
+S3,out,DP-C,Stock C,dose[P_C]
+S4,out,DP-D,Acid into the batch,dose[P_ACID]
+S5,out,DP-E,EC stock,dose[P_EC]
+S6,out,DP-U,pH up into the dilution water,"dose[P_BASE], baseMlMin"
+S7,out,DP-F,Fine acid into the dilution water,"dose[P_FINE], fineMlMin"
+S8,out,LD-1,Seven filler lights and one inside,"light[], inside"
+B2,out,OS-1,"Self-test of the outlet stop, by data line",testStop
+I1,in,FT-01,"Pulses, interrupt input",flowIn_Lpm
+I2,in,FT-02,"Pulses, interrupt input",flowConc_Lpm
+I3,in,FT-03,"Pulses, interrupt input",flowWater_Lpm
+I4,in,LSHH-M,"Second contact of the high switch, closed when dry",highSwitch
+I5,in,LS-T,"Drip tray, closed loop through the sensor",leak
+I6,in,SR-1,Safety relay is on,estopOK
+I7,in,S1,Reset button,reset
+I8,in,S3,"Wand trigger, 24 V limited to 5 mA",wandTrigger
+I9,in,OS-1,Outlet check has stopped delivery,outletTrip
+U1,in,PT-01,"Pressure switch, closes at 2.6 bar",press_bar
+U2,in,LT-W,0 to 10 V,break_L
+U3,in,P-01,Motor current,ampsC
+U4,in,P-02,Motor current,ampsW
+U5,in,Input bus,"Before the converter, through a divider",volts
+U6,in,TT-P,Control box temperature,panelC
+B1,in,WT-01,Mixing tank scale,scale_kg
+B1,in,WT-02,Acid bottle scale,acid_kg
+B1,in,"LT-A, LT-B, LT-C",Level strips; the bottles are counted,stock_L[]
+B2,in,AT-01A,Batch pH,ph1
+B2,in,AT-01B,Batch pH,ph2
+B2,in,AT-02,Batch EC and temperature,"ec, temp"
+B2,in,OS-1,"Outlet pH and EC, passed on","outPh, outEc"
+B3,in,X20,"Crop-zone kits: level, EC, pH, flow, leak",zone[]

@@ -1,0 +1,17 @@
+NOTE: the mass line below is the paper estimate. The 3D layout (cad/layout_results.json) gives about 109 kg empty and 169 kg full; use those.
+cost 1,000: V1 7455, V2 4301, V3 4496 (+195); range 3915-5403; after savings 4201
+prototype: V1 16264, V2 11198, V3 12657
+mass V3 dry 79.1, full 146.2; with V2 growth allowance 95 / 161
+tray 82 mm: level 28.6 L, 2 deg slope 24.3 L, need 25.0
+tray 90 mm: level 31.4 L, 2 deg slope 27.1 L, need 25.0
+worst load 222 W; x1.3 = 288 W; V1 adapter 221 W
+200 L day: 80 mL pH up; 1 L bottle lasts 12.5 days
+640 L day: 256 mL pH up; 1 L bottle lasts 3.9 days
+V1 1 L acid bottle at 390 mL/day: 2.6 days; V2 4.25 L: 10.9 days
+greens: up to 1.27 x
+herbs: up to 1.21 x
+tomato: up to 1.33 x
+pepper: up to 1.11 x
+cucumber: up to 1.50 x
+strawberry: up to 1.25 x
+outputs needed on the prototype: 20; with 20% spare 24; Opta 4 relays + 3 modules x 8 = 28

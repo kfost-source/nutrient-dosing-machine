@@ -1,0 +1,23 @@
+1. EC bottle: see v3_second_acid.py. +10% by potassium nitrate raises potassium 22%; +3% raises it 7%
+3. Voltage: battery on charge 29.2 V is +22%, coil heat x1.48; lowest allowed 22.0 V is -8%
+   supply must give (222 + 2.1)/0.92 = 244 W, x1.3 spare = 317 W, so a 320 W adapter instead of 300 W; the converter gives 480 W
+   converter heat: 4 W on average, 19 W at the short peak; box sheds 3.6 W per C, so about +1.0 C on average (efficiency 92% assumed)
+4. Cold: dissolving 1.0 mol/L potassium nitrate takes 34.9 kJ/L, cooling the tank about 9 C; air also evens out layers
+5. Tomato: 3.5/1.10/2.5 = 1.27; at 1.33 and EC 2.5 the stop limit would be 3.66, above 3.5. Limits are above the source water
+6. Tray: now 25.7 L on a 2 degree slope only when brim full, 22.4 L with a 10 mm lip; 10 mm deeper 25.7 L with the lip (goal 25)
+Open checks
+   push at the top, empty, wheels turned inward, casters now: tips at 234 N, against 250 N
+   push at the top, empty, wheels turned inward, casters 15 mm further out on each side: tips at 252 N, against 250 N
+   tray pulled right out, brim full (35 kg), machine empty: holding 24, tipping 11 kg m, factor 2.3; slides need 53 kg a pair with 1.5 margin
+   batches: 14 x 34.7 min = 8.1 h, plus two stock refills at about 12 min = 8.5 h (goal 9 h); with 15 min of air and 5 of rest, of which about 10 overlap the next batch, 8.8 h if both refills fall inside the peak
+Cost at 1,000 units
+   second acid pump, tee and check valve, driver, 15 min        79
+   24 V converter, 480 W (217 USD list at one US seller)       162
+   320 W adapter in place of 300 W (assumed)                    15
+   two small air pumps, tubes, check valves                     28
+   tray and shelf posts 10 mm taller                             6
+   vacuum breaker on the wand                                    9
+   box temperature sensor                                        3
+   total +302: machine 4,860 -> about 5160 (after savings 4,560 -> 4860)
+   prototype +627 with 10% overhead and a fourth output module: about 13,500 -> 14100
+   switched outputs: 22 + 2 air + 1 changeover relay = 25, with 20% spare 30; prototype has 28 with three modules, 36 with four

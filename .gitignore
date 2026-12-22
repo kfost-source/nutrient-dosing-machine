@@ -10,3 +10,9 @@ cad/mesh/
 # Supplier CAD is not ours to share. See cad/README.md
 *.brep
 pr01_parts/
+v3/controls/sim/sim
+v3/controls/sim/live
+v3/controls/hmi/screen_code.json
+v3/hazard/sweep
+v3/zone-kit/kits
+v3/cad/mesh/

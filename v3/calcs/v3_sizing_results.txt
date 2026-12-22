@@ -1,0 +1,25 @@
+Shared path at 7.5 L/min with a 13 mm (1/2 in) hose: 0.96 bar
+   outlet line 9.5 mm, 1.2 m, bends           0.15
+   static mixer (e)                           0.10
+   outlet cell (e)                            0.03
+   SV-01, Cv 4.3                              0.01
+   crop valve, full-bore ball                 0.00
+   outlet check valve (e)                     0.07
+   crop hose 13 mm (1/2 in), 15 m             0.21
+   hose couplers and kit strainer (e)         0.10
+   kit flow meter (e)                         0.10
+   float valve and spout (e)                  0.10
+   lift 0.9 m                                 0.09
+   3x batch, normal strength                    water pump 5.0 L/min at 1.13 bar (can do 9.3); batch pump 2.5 at 1.14 (can do 9.2)
+   1.5x batch, cucumber                         water pump 2.5 L/min at 1.07 bar (can do 9.4); batch pump 5.0 at 1.20 (can do 9.1)
+   strongest blend the program allows, 80% from the tank water pump 1.5 L/min at 1.05 bar (can do 9.5); batch pump 6.0 at 1.23 (can do 8.9)
+Shared path at 7.5 L/min with a 10 mm (3/8 in) hose: 1.56 bar
+   3x batch, normal strength                    water pump 5.0 L/min at 1.73 bar (can do 7.5); batch pump 2.5 at 1.73 (can do 7.5)
+   1.5x batch, cucumber                         water pump 2.5 L/min at 1.66 bar (can do 7.7); batch pump 5.0 at 1.79 (can do 7.4)
+   strongest blend the program allows, 80% from the tank water pump 1.5 L/min at 1.65 bar (can do 7.8); batch pump 6.0 at 1.83 (can do 7.3)
+Smallest pressure drop a pilot valve must have to stay open is 4 psi = 0.28 bar (NS211 series). Across SV-01 at 7.5 L/min there is only 0.015 bar, across CV-01 at 2.5 L/min 0.0016 bar.
+   So the pilot type fits only on house pressure (SV-S, IV-01). Everywhere else a valve that opens at zero pressure is needed.
+Eductor with a 4.75 mm opening at 9 L/min: 0.44 bar
+Eductor with a 7.90 mm opening at 9 L/min: 0.06 bar
+Fine acid, 3 mL/min at most: 0.5 mm tube gives 0.016 mL a turn with 3 rollers, so 188 rpm at most and 6 rpm at 0.1 mL/min; the motor could reach 500 rpm = 8.0 mL/min, so the driver has to be limited
+Mixing scale: 19 L batch, tank and fittings about 24 kg (e) on one 50 kg cell; 40 mL dose = 44 g = 1 part in 1136 of the range

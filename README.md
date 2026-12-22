@@ -1,86 +1,77 @@
-# Nutrient Dosing Machine (PR-02)
+# Nutrient Dosing Machine
 
-![The Nutrient Dosing Machine](renders/panel34.jpg)
+![Version 3 of the Nutrient Dosing Machine, with its newest parts in orange](v3/pictures/NDM-V3_layout2_easier_to_run.png)
 
 A cart that fits through a door and acts as the central brain of a hydroponic garden. It mixes three nutrient concentrates (A, B and C),
 adjusts pH and strength, and feeds up to eight crop zones, each with its own recipe. It is sized for about 40 m² of vegetables, herbs and
-fruit for a family of four.
+fruit.
 
-> **Status: a design, not a product. No PR-02 has been built.** Every result here is calculated or simulated. The controller program has
-> only been checked for syntax, never compiled for or run on the real controller. Nothing is certified.
-> The [engineering report](docs/01_engineering_report.md) starts with the targets it misses.
+**Current version: 3.0.0-beta.1**, in [`v3/`](v3/). The original machine (PR-02) is
+[v1.0.0](https://github.com/kfost-source/nutrient-dosing-machine/tree/v1.0.0). [What changed](CHANGELOG.md).
+
+> **Status: a design in progress, not a product. No version has been built.** Every result here is calculated or simulated. The controller
+> program has never run on a real board. Nothing is certified.
+> Version 3 still lacks 19 part numbers and its build drawings: see [what is still open](v3/README.md#what-is-still-open).
 
 ## At a glance
 
-| | |
+| | Version 3 |
 |---|---|
-| Size | 999.5 × 609 × 1000.5 mm (39.4 × 24.0 × 39.4 in) |
-| Mass | 105.5 kg empty, 153.8 kg full (calculated; the target was 60 kg empty) |
+| Size | 979.5 × 604 × 1060.5 mm (38.6 × 23.8 × 41.8 in); the next model will be slightly larger |
+| Mass | about 128 kg empty, 188 kg full (calculated) |
 | Outlets | 8 crop zones, 6 in use, plus a drain |
-| Batch | 19 L of concentrated feed in about 22 minutes |
-| Power | 24 V DC, about 32 W on an average day |
-| Controller | Arduino Opta with three expansion modules, plus a separate 10.1 inch touchscreen |
-| Safety | hard-wired emergency stop, watchdog relay and high-level switch |
-| Fault handling | 22 of 22 simulated cases pass |
+| Batch | up to 19 L mixed at three times strength, then blended with water on the way out: 57 L in about 35 minutes |
+| Power | 24 V DC, about 36 W on a peak day |
+| Controller | prototype: Arduino Opta with five expansion modules, plus a separate 10.1 inch touchscreen |
+| Safety | hard-wired emergency stop, watchdog, high-level switch, and a separate check of pH and strength at the outlet |
+| Fault handling | 85 of 85 simulated cases pass; 115 of 117 part faults end safely in simulation |
+
+## What is new in Version 3
+
+- It weighs the water and every dose instead of trusting pump timing alone.
+- It measures how much acid your water needs, using its own acid.
+- It checks pH and strength again at the outlet, and stops the delivery if they are wrong.
+- A water wand fills the stock tanks with measured water, so there are no jugs to lift.
+- A light beside each filler shows which one to use, and calibration cups sit on a work top.
+- A kit at each crop stores, airs and measures the solution, and waters the plants.
 
 ## Pictures
 
-![In a greenhouse, with lettuce and tomatoes](renders/greenhouse.jpg)
-
 | | |
 |---|---|
-| ![Front, with the valve side on the right](renders/front34.jpg) | ![Rear, with the water inlet and control panel](renders/rear34.jpg) |
-| ![Fill points on top for the concentrates, pH and EC bottles](renders/tanks_top.jpg) | ![Valves for the eight crop zones and the drain](renders/valve_bank.jpg) |
-| ![Touchscreen showing an example alarm](renders/screen.jpg) | ![Inside the control panel](renders/open_panel.jpg) |
-| ![Exploded view](renders/exploded.jpg) | ![Rolling through a doorway](renders/doorway.jpg) |
+| ![Inside the machine, doors off, with parts new in Version 3 in orange](v3/pictures/NDM-V3_layout2_inside.png) | ![Cutaway of the kit that stands at each crop](v3/zone-kit/pictures/NDM-V3_zone_kit_cutaway.png) |
+| Inside, doors off. Orange parts are new in Version 3 | The kit at each crop, cut open |
 
-[![The machine turning through a full circle](renders/turntable.webp)](renders/turntable.mp4)
+![Plumbing of the machine](v3/diagrams/sheet1_plumbing.png)
 
-Click the animation for the sharper 20-second video.
-
-These are computer renders made in Blender, not photographs. Many small fittings are simplified. The model files
-here use plainer [stand-ins](cad/README.md#stand-in-parts) for 57 supplier parts, so they look slightly different. The values on the touchscreen are
-examples.
+These are computer renders and drawings, not photographs. They show the current layout, in which bought parts are simple shapes. A more
+realistic model is under way, and its pictures will replace these. The values on the touchscreen are examples.
 
 ## What is in this repository
 
 | Folder | Contents |
 |---|---|
-| [`docs/`](docs/) | engineering report, guides for assembly, use, calibration and maintenance, the Growing Pod concept, and the engineering data workbook |
-| [`drawings/`](drawings/) | [36-sheet drawing set](drawings/PR-02_drawings.pdf): flow diagram, wiring, panel layout, custom parts |
-| [`controls/`](controls/) | controller logic, simulator, touchscreen and Arduino Opta program |
-| [`cad/`](cad/) | the full FreeCAD and STEP model, the scripts that build it, part data and check results. [57 supplier parts are simple stand-ins](cad/README.md#stand-in-parts) |
-| [`electrical/`](electrical/), [`calc/`](calc/) | wiring data, sizing calculations and their results |
-| [`renders/`](renders/) | pictures and a turntable video |
-| [`blender/`](blender/) | four Blender files (machine, exploded view, doorway, greenhouse), scene scripts and label textures |
+| [`v3/`](v3/) | **Version 3, the current design:** requirements, parts list, 3D model, diagrams, controller program, hazard study and calculations |
+| [`PR-02.md`](PR-02.md) | the front page of the original machine, Version 1, with its pictures and turntable video |
+| `docs/`, `drawings/`, `controls/`, `cad/`, `electrical/`, `calc/`, `renders/`, `blender/` | the original machine, unchanged |
 
 ## Try it
 
-The simulator needs only a C++ compiler:
+The Version 3 simulator needs only a C++ compiler:
 
 ```sh
-cd controls/sim
-g++ -std=c++11 -O2 -I../core sim.cpp -o sim && ./sim
+cd v3/controls/sim
+g++ -std=c++11 -O2 -I../core sim.cpp -o sim -pthread && ./sim
 ```
 
-The touchscreen, connected to the simulator, also needs Python 3:
+The touchscreen, connected to the simulated machine, also needs Python 3:
 
 ```sh
-cd controls/hmi
+cd v3/controls/hmi
 python3 server.py --sim
 ```
 
 Then open http://localhost:8080.
-
-![The touchscreen program running with the simulator](docs/img/screen_overview.png)
-
-To rebuild the FreeCAD and STEP files, run `freecadcmd run.py` in `cad/`. `drawings/extract.py` and `blender/ga.py` use
-fixed paths under `/root/pr02`.
-
-## Growing Pod
-
-A second, untested idea: each machine's owner could list surplus produce for neighbors in an open-source app. It is only a
-[concept study](docs/03_growing_pod_concept.md), kept fully separate from the machine's controls.
 
 ## Licence
 

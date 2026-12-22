@@ -1,0 +1,320 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1188" width="1680" height="1188" font-family="Liberation Sans, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><rect width="1680" height="1188" fill="#fff"/><text x="40" y="46" font-size="24" text-anchor="start" font-weight="700" fill="#1c2529">Plumbing of the machine</text>
+<text x="40" y="72" font-size="14" text-anchor="start" font-weight="400" fill="#5b676d">Water comes in at the lower left. The batch is mixed at the center, blended with plain water, checked, and sent to one crop at a time.</text>
+<rect x="150" y="92" width="1330" height="1010" rx="10" fill="none" stroke="#9aa6ac" stroke-width="1.4" stroke-dasharray="8 6"/>
+<text x="166" y="112" font-size="12" text-anchor="start" font-weight="400" fill="#5b676d">Machine</text>
+<rect x="170" y="1040" width="1180" height="46" rx="6" fill="#f3f6f7" stroke="#9aa6ac" stroke-width="1.4" stroke-dasharray=""/>
+<text x="184" y="1068" font-size="12" text-anchor="start" font-weight="400" fill="#5b676d">Slide-out drip tray under everything wet, 100 mm deep, about 30 L</text>
+<circle cx="1130" cy="1063" r="19" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="1130" y="1062" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">LS</text>
+<text x="1130" y="1075" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">T</text>
+<text x="1160" y="1068" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">drain valve</text>
+<rect x="1262" y="1054" width="64" height="20" rx="3" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1294" y="1069" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">DV-T</text>
+<rect x="555" y="172.0" width="90" height="88.0" fill="#2f9a58" opacity=".28"/>
+<rect x="555" y="150" width="90" height="110" rx="6" fill="none" stroke="#1c2529" stroke-width="2.2" stroke-dasharray=""/>
+<text x="600.0" y="202.8" font-size="14" text-anchor="middle" font-weight="700" fill="#1c2529">TK-A</text>
+<text x="600.0" y="217.8" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">stock A</text>
+<text x="600.0" y="232.8" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">8.5 L</text>
+<rect x="675" y="172.0" width="90" height="88.0" fill="#2f7fc4" opacity=".28"/>
+<rect x="675" y="150" width="90" height="110" rx="6" fill="none" stroke="#1c2529" stroke-width="2.2" stroke-dasharray=""/>
+<text x="720.0" y="202.8" font-size="14" text-anchor="middle" font-weight="700" fill="#1c2529">TK-B</text>
+<text x="720.0" y="217.8" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">stock B</text>
+<text x="720.0" y="232.8" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">8.5 L</text>
+<rect x="795" y="172.0" width="90" height="88.0" fill="#d9812a" opacity=".28"/>
+<rect x="795" y="150" width="90" height="110" rx="6" fill="none" stroke="#1c2529" stroke-width="2.2" stroke-dasharray=""/>
+<text x="840.0" y="202.8" font-size="14" text-anchor="middle" font-weight="700" fill="#1c2529">TK-C</text>
+<text x="840.0" y="217.8" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">stock C</text>
+<text x="840.0" y="232.8" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">8.5 L</text>
+<rect x="920" y="192.0" width="80" height="68.0" fill="#a58a12" opacity=".28"/>
+<rect x="920" y="175" width="80" height="85" rx="6" fill="none" stroke="#1c2529" stroke-width="2.2" stroke-dasharray=""/>
+<text x="960.0" y="215.8" font-size="14" text-anchor="middle" font-weight="700" fill="#1c2529">BT-E</text>
+<text x="960.0" y="230.8" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">EC stock</text>
+<text x="960.0" y="245.8" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">1 L</text>
+<rect x="1040" y="172.0" width="125" height="88.0" fill="#c22f35" opacity=".28"/>
+<rect x="1040" y="150" width="125" height="110" rx="6" fill="none" stroke="#1c2529" stroke-width="2.2" stroke-dasharray=""/>
+<text x="1102.5" y="202.8" font-size="14" text-anchor="middle" font-weight="700" fill="#1c2529">BT-D</text>
+<text x="1102.5" y="217.8" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">pH down, 1 N acid</text>
+<text x="1102.5" y="232.8" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">4.25 L</text>
+<circle cx="1190" cy="205" r="20" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="1190" y="204" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">WT</text>
+<text x="1190" y="217" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">02</text>
+<polyline points="1165,205 1170,205" fill="none" stroke="#33639c" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="1250" y="192.0" width="80" height="68.0" fill="#7b4bb3" opacity=".28"/>
+<rect x="1250" y="175" width="80" height="85" rx="6" fill="none" stroke="#1c2529" stroke-width="2.2" stroke-dasharray=""/>
+<text x="1290.0" y="215.8" font-size="14" text-anchor="middle" font-weight="700" fill="#1c2529">BT-U</text>
+<text x="1290.0" y="230.8" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">pH up</text>
+<text x="1290.0" y="245.8" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">1 L</text>
+<rect x="1375" y="175" width="80" height="85" rx="6" fill="#fafafa" stroke="#9aa6ac" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="1415" y="214" font-size="13" text-anchor="middle" font-weight="700" fill="#5b676d">BT-S</text>
+<text x="1415" y="230" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">spare, capped</text>
+<rect x="520" y="396" width="640" height="18" rx="8" fill="#e9edef" stroke="#1c2529" stroke-width="1.8" stroke-dasharray=""/>
+<text x="1035" y="387" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">MX-01</text>
+<polyline points="600,260 600,394" fill="none" stroke="#2f9a58" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="600,394 603.9,385.3 596.1,385.3" fill="#2f9a58"/>
+<circle cx="600" cy="315" r="16" fill="#fff" stroke="#1c2529" stroke-width="2"/><circle cx="600" cy="308" r="4" fill="#1c2529"/><circle cx="606" cy="320" r="4" fill="#1c2529"/><circle cx="594" cy="320" r="4" fill="#1c2529"/>
+<text x="621" y="320" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">DP-A</text>
+<g transform="translate(600,362) rotate(90)"><path d="M-7 -8L7 0L-7 8Z" fill="#fff" stroke="#1c2529" stroke-width="1.8"/><path d="M7 -9V9" stroke="#1c2529" stroke-width="2.4"/></g>
+<polyline points="720,260 720,394" fill="none" stroke="#2f7fc4" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="720,394 723.9,385.3 716.1,385.3" fill="#2f7fc4"/>
+<circle cx="720" cy="315" r="16" fill="#fff" stroke="#1c2529" stroke-width="2"/><circle cx="720" cy="308" r="4" fill="#1c2529"/><circle cx="726" cy="320" r="4" fill="#1c2529"/><circle cx="714" cy="320" r="4" fill="#1c2529"/>
+<text x="741" y="320" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">DP-B</text>
+<g transform="translate(720,362) rotate(90)"><path d="M-7 -8L7 0L-7 8Z" fill="#fff" stroke="#1c2529" stroke-width="1.8"/><path d="M7 -9V9" stroke="#1c2529" stroke-width="2.4"/></g>
+<polyline points="840,260 840,394" fill="none" stroke="#d9812a" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="840,394 843.9,385.3 836.1,385.3" fill="#d9812a"/>
+<circle cx="840" cy="315" r="16" fill="#fff" stroke="#1c2529" stroke-width="2"/><circle cx="840" cy="308" r="4" fill="#1c2529"/><circle cx="846" cy="320" r="4" fill="#1c2529"/><circle cx="834" cy="320" r="4" fill="#1c2529"/>
+<text x="861" y="320" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">DP-C</text>
+<g transform="translate(840,362) rotate(90)"><path d="M-7 -8L7 0L-7 8Z" fill="#fff" stroke="#1c2529" stroke-width="1.8"/><path d="M7 -9V9" stroke="#1c2529" stroke-width="2.4"/></g>
+<polyline points="960,260 960,394" fill="none" stroke="#a58a12" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="960,394 963.9,385.3 956.1,385.3" fill="#a58a12"/>
+<circle cx="960" cy="315" r="16" fill="#fff" stroke="#1c2529" stroke-width="2"/><circle cx="960" cy="308" r="4" fill="#1c2529"/><circle cx="966" cy="320" r="4" fill="#1c2529"/><circle cx="954" cy="320" r="4" fill="#1c2529"/>
+<text x="981" y="320" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">DP-E</text>
+<g transform="translate(960,362) rotate(90)"><path d="M-7 -8L7 0L-7 8Z" fill="#fff" stroke="#1c2529" stroke-width="1.8"/><path d="M7 -9V9" stroke="#1c2529" stroke-width="2.4"/></g>
+<polyline points="1090,260 1090,394" fill="none" stroke="#c22f35" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1090,394 1093.9,385.3 1086.1,385.3" fill="#c22f35"/>
+<circle cx="1090" cy="315" r="16" fill="#fff" stroke="#1c2529" stroke-width="2"/><circle cx="1090" cy="308" r="4" fill="#1c2529"/><circle cx="1096" cy="320" r="4" fill="#1c2529"/><circle cx="1084" cy="320" r="4" fill="#1c2529"/>
+<text x="1069" y="320" font-size="13" text-anchor="end" font-weight="700" fill="#1c2529">DP-D</text>
+<g transform="translate(1090,362) rotate(90)"><path d="M-7 -8L7 0L-7 8Z" fill="#fff" stroke="#1c2529" stroke-width="1.8"/><path d="M7 -9V9" stroke="#1c2529" stroke-width="2.4"/></g>
+<circle cx="538" cy="240" r="17" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="538" y="239" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">LT</text>
+<text x="538" y="252" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">A</text>
+<circle cx="658" cy="240" r="17" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="658" y="239" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">LT</text>
+<text x="658" y="252" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">B</text>
+<circle cx="778" cy="240" r="17" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="778" y="239" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">LT</text>
+<text x="778" y="252" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">C</text>
+<rect x="300" y="512.2" width="170" height="117.8" fill="#c8641b" opacity=".28"/>
+<rect x="300" y="440" width="170" height="190" rx="6" fill="none" stroke="#1c2529" stroke-width="2.2" stroke-dasharray=""/>
+<text x="385.0" y="531.2" font-size="14" text-anchor="middle" font-weight="700" fill="#1c2529">TK-M</text>
+<text x="385.0" y="546.2" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">mixing tank, 6 gal</text>
+<text x="385.0" y="561.2" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">on scale WT-01</text>
+<circle cx="280" cy="650" r="21" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="280" y="649" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">WT</text>
+<text x="280" y="662" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">01</text>
+<circle cx="500" cy="470" r="22" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="500" y="469" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">LSHH</text>
+<text x="500" y="482" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">M</text>
+<polyline points="520,405 400,405 400,452" fill="none" stroke="#c8641b" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="400,452 404.5,442.0 395.5,442.0" fill="#c8641b"/>
+<polyline points="385,630 385,722" fill="none" stroke="#c8641b" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="385,722 390.1,710.6 379.9,710.6" fill="#c8641b"/>
+<circle cx="385" cy="745" r="20" fill="#fff" stroke="#1c2529" stroke-width="2"/><polygon points="375.0,733.0 400.0,745 375.0,757.0" fill="#1c2529"/>
+<polyline points="405,745 608,745" fill="none" stroke="#c8641b" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="608,745 596.6,739.9 596.6,750.1" fill="#c8641b"/>
+<circle cx="615" cy="745" r="6" fill="#c8641b"/>
+<text x="615" y="770" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">CT</text>
+<polyline points="615,745 615,600 1185,600 1185,405 1160,405" fill="none" stroke="#c8641b" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1160,405 1170.0,409.5 1170.0,400.5" fill="#c8641b"/>
+<polygon points="988,591 1012,609 1012,591 988,609" fill="#fff" stroke="#1c2529" stroke-width="2"/><path d="M1000 600v-17m-8 0h16v-9h-16z" fill="#fff" stroke="#1c2529" stroke-width="1.6"/>
+<text x="1000" y="626" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">RV-01</text>
+<text x="1000" y="640" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">mixing loop</text>
+<rect x="520" y="535" width="75" height="46" rx="4" fill="#fdf3ea" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="557" y="563" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">FC-01</text>
+<polyline points="615,640 615,558 596,558" fill="none" stroke="#c8641b" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="596,558 604.7,561.9 604.7,554.1" fill="#c8641b"/>
+<polyline points="520,558 472,558" fill="none" stroke="#c8641b" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="472,558 480.7,561.9 480.7,554.1" fill="#c8641b"/>
+<polyline points="615,558 615,600" fill="none" stroke="#c8641b" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="530" cy="515" r="19" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="530" y="514" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">AT</text>
+<text x="530" y="527" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">01A</text>
+<circle cx="572" cy="515" r="19" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="572" y="514" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">AT</text>
+<text x="572" y="527" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">01B</text>
+<circle cx="614" cy="515" r="19" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="614" y="514" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">AT</text>
+<text x="614" y="527" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">02</text>
+<polyline points="615,745 985,745" fill="none" stroke="#c8641b" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="985,745 973.6,739.9 973.6,750.1" fill="#c8641b"/>
+<circle cx="690" cy="745" r="21" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="690" y="744" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">FT</text>
+<text x="690" y="757" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">02</text>
+<polygon points="763,736 787,754 787,736 763,754" fill="#fff" stroke="#1c2529" stroke-width="2"/><path d="M775 745v-17m-8 0h16v-9h-16z" fill="#fff" stroke="#1c2529" stroke-width="1.6"/>
+<text x="775" y="771" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">CV-01</text>
+<g transform="translate(850,745) rotate(0)"><path d="M-7 -8L7 0L-7 8Z" fill="#fff" stroke="#1c2529" stroke-width="1.8"/><path d="M7 -9V9" stroke="#1c2529" stroke-width="2.4"/></g>
+<text x="850" y="731" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">CK-C</text>
+<polyline points="30,900 395,900 395,868" fill="none" stroke="#1f6fb5" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<polyline points="395,900 395,850 445,850 445,872" fill="none" stroke="#1f6fb5" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="445,872 450.1,860.6 439.9,860.6" fill="#1f6fb5"/>
+<text x="30" y="868" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">House tap</text>
+<polygon points="83,891 107,909 107,891 83,909" fill="#fff" stroke="#1c2529" stroke-width="2"/><path d="M95 900v-17m-8 0h16v-9h-16z" fill="#fff" stroke="#1c2529" stroke-width="1.6"/>
+<text x="95" y="926" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">SV-S</text>
+<text x="95" y="940" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">at the tap</text>
+<rect x="162" y="890" width="24" height="20" rx="4" fill="#e9edef" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="174" y="930" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">BH-02</text>
+<path d="M205 890h26l-6 20h-14z" fill="#fff" stroke="#1c2529" stroke-width="1.8"/>
+<text x="218" y="930" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">ST-01</text>
+<polygon points="268,891 292,909 292,891 268,909" fill="#fff" stroke="#1c2529" stroke-width="2"/><path d="M280 900v-17m-8 0h16v-9h-16z" fill="#fff" stroke="#1c2529" stroke-width="1.6"/>
+<text x="280" y="926" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">IV-01</text>
+<circle cx="340" cy="900" r="21" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="340" y="899" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">FT</text>
+<text x="340" y="912" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">01</text>
+<rect x="420" y="918.0" width="130" height="72.0" fill="#1f6fb5" opacity=".28"/>
+<rect x="420" y="890" width="130" height="100" rx="6" fill="none" stroke="#1c2529" stroke-width="2.2" stroke-dasharray=""/>
+<text x="485.0" y="938.0" font-size="14" text-anchor="middle" font-weight="700" fill="#1c2529">TK-W</text>
+<text x="485.0" y="953.0" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">water tank, 3.7 L</text>
+<text x="456" y="868" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">air gap</text>
+<circle cx="405" cy="960" r="18" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="405" y="959" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">LT</text>
+<text x="405" y="972" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">W</text>
+<polyline points="440,990 440,1025 345,1025" fill="none" stroke="#1f6fb5" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="345,1025 353.0,1028.6 353.0,1021.4" fill="#1f6fb5"/>
+<text x="338" y="1029" font-size="11" text-anchor="end" font-weight="400" fill="#5b676d">overflow hose</text>
+<polyline points="550,960 596,960" fill="none" stroke="#1f6fb5" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="596,960 584.6,954.9 584.6,965.1" fill="#1f6fb5"/>
+<circle cx="618" cy="960" r="20" fill="#fff" stroke="#1c2529" stroke-width="2"/><polygon points="608.0,948.0 633.0,960 608.0,972.0" fill="#1c2529"/>
+<polyline points="638,960 985,960 985,745" fill="none" stroke="#1f6fb5" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="660" cy="960" r="6" fill="#1f6fb5"/>
+<polyline points="660,960 660,810 255,810 255,425 345,425 345,452" fill="none" stroke="#1f6fb5" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="345,452 349.5,442.0 340.5,442.0" fill="#1f6fb5"/>
+<polygon points="246,688 264,712 246,712 264,688" fill="#fff" stroke="#1c2529" stroke-width="2"/><path d="M255 700h17m0 -8v16h9v-16z" fill="#fff" stroke="#1c2529" stroke-width="1.6"/>
+<text x="172" y="698" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">FV-01</text>
+<text x="172" y="712" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">cut by</text>
+<text x="172" y="724" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">LSHH-M</text>
+<text x="300" y="418" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">rinse ball</text>
+<circle cx="730" cy="960" r="21" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="730" y="959" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">FT</text>
+<text x="730" y="972" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">03</text>
+<circle cx="790" cy="960" r="6" fill="#1f6fb5"/>
+<polyline points="790,960 790,1012 1000,1012" fill="none" stroke="#1f6fb5" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1000,1012 990.0,1007.5 990.0,1016.5" fill="#1f6fb5"/>
+<polygon points="838,1003 862,1021 862,1003 838,1021" fill="#fff" stroke="#1c2529" stroke-width="2"/><path d="M850 1012v-17m-8 0h16v-9h-16z" fill="#fff" stroke="#1c2529" stroke-width="1.6"/>
+<text x="850" y="1034" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">WV-01</text>
+<g transform="translate(910,1012) rotate(0)"><path d="M-7 -8L7 0L-7 8Z" fill="#fff" stroke="#1c2529" stroke-width="1.8"/><path d="M7 -9V9" stroke="#1c2529" stroke-width="2.4"/></g>
+<text x="910" y="998" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">VB-W</text>
+<g transform="translate(960,1012) rotate(0)"><path d="M-7 -8L7 0L-7 8Z" fill="#fff" stroke="#1c2529" stroke-width="1.8"/><path d="M7 -9V9" stroke="#1c2529" stroke-width="2.4"/></g>
+<text x="960" y="998" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">CV-W</text>
+<text x="1006" y="1016" font-size="12" text-anchor="start" font-weight="700" fill="#1c2529">Water wand, 1.5 m hose, plain water only</text>
+<circle cx="915" cy="745" r="9" fill="#fff"/>
+<polyline points="1135,260 1135,362 1225,362 1225,650 915,650 915,952" fill="none" stroke="#c22f35" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="915,952 918.6,944.0 911.4,944.0" fill="#c22f35"/>
+<circle cx="1135" cy="315" r="16" fill="#fff" stroke="#1c2529" stroke-width="2"/><circle cx="1135" cy="308" r="4" fill="#1c2529"/><circle cx="1141" cy="320" r="4" fill="#1c2529"/><circle cx="1129" cy="320" r="4" fill="#1c2529"/>
+<text x="1156" y="320" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">DP-F</text>
+<text x="1156" y="334" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">fine acid,</text>
+<text x="1156" y="347" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">3 mL/min at most</text>
+<circle cx="950" cy="745" r="9" fill="#fff"/>
+<polyline points="1290,260 1290,675 950,675 950,952" fill="none" stroke="#7b4bb3" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="950,952 953.6,944.0 946.4,944.0" fill="#7b4bb3"/>
+<circle cx="1290" cy="315" r="16" fill="#fff" stroke="#1c2529" stroke-width="2"/><circle cx="1290" cy="308" r="4" fill="#1c2529"/><circle cx="1296" cy="320" r="4" fill="#1c2529"/><circle cx="1284" cy="320" r="4" fill="#1c2529"/>
+<text x="1311" y="320" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">DP-U</text>
+<text x="1311" y="334" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">pH up</text>
+<g transform="translate(915,900) rotate(90)"><path d="M-7 -8L7 0L-7 8Z" fill="#fff" stroke="#1c2529" stroke-width="1.8"/><path d="M7 -9V9" stroke="#1c2529" stroke-width="2.4"/></g>
+<g transform="translate(950,900) rotate(90)"><path d="M-7 -8L7 0L-7 8Z" fill="#fff" stroke="#1c2529" stroke-width="1.8"/><path d="M7 -9V9" stroke="#1c2529" stroke-width="2.4"/></g>
+<text x="907" y="942" font-size="12" text-anchor="end" font-weight="700" fill="#1c2529">J-F</text>
+<text x="958" y="942" font-size="12" text-anchor="start" font-weight="700" fill="#1c2529">J-U</text>
+<text x="880" y="870" font-size="11" text-anchor="end" font-weight="400" fill="#5b676d">never both:</text>
+<text x="880" y="884" font-size="11" text-anchor="end" font-weight="400" fill="#5b676d">changeover relay K3</text>
+<polyline points="985,745 1375,745" fill="none" stroke="#2b8a4a" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="1005" y="731" width="100" height="28" rx="4" fill="#eaf5ed" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<path d="M1012 745l12 -9 12 18 12 -18 12 18 12 -18 12 18 12 -9" fill="none" stroke="#1c2529" stroke-width="1.6"/>
+<text x="1055" y="778" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">MX-03</text>
+<text x="1055" y="793" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">static mixer</text>
+<rect x="1140" y="722" width="100" height="46" rx="4" fill="#eaf5ed" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1190" y="750" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">OC-01</text>
+<circle cx="1165" cy="797" r="21" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="1165" y="796" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">AT</text>
+<text x="1165" y="809" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">03</text>
+<circle cx="1215" cy="797" r="21" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="1215" y="796" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">AT</text>
+<text x="1215" y="809" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">04</text>
+<text x="1190" y="834" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">outlet check: stops at pH 5.0</text>
+<text x="1190" y="848" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">or 10% too strong</text>
+<polygon points="1288,736 1312,754 1312,736 1288,754" fill="#fff" stroke="#1c2529" stroke-width="2"/><path d="M1300 745v-17m-8 0h16v-9h-16z" fill="#fff" stroke="#1c2529" stroke-width="1.6"/>
+<text x="1300" y="771" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">SV-01</text>
+<text x="1300" y="785" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">every delivery</text>
+<rect x="1366" y="440" width="18" height="600" rx="8" fill="#e9edef" stroke="#1c2529" stroke-width="1.8" stroke-dasharray=""/>
+<text x="1375" y="428" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">MF-01</text>
+<circle cx="1340" cy="470" r="19" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="1340" y="469" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">PT</text>
+<text x="1340" y="482" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">01</text>
+<polyline points="1384,490 1500,490" fill="none" stroke="#2b8a4a" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1500,490 1490.0,485.5 1490.0,494.5" fill="#2b8a4a"/>
+<polygon points="1413,481 1437,499 1437,481 1413,499" fill="#fff" stroke="#1c2529" stroke-width="2"/><path d="M1425 490v-17m-8 0h16v-9h-16z" fill="#fff" stroke="#1c2529" stroke-width="1.6"/>
+<text x="1425" y="516" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">ZV-1</text>
+<text x="1508" y="495" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Zone 1: Leafy greens</text>
+<polyline points="1384,552 1500,552" fill="none" stroke="#2b8a4a" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1500,552 1490.0,547.5 1490.0,556.5" fill="#2b8a4a"/>
+<polygon points="1413,543 1437,561 1437,543 1413,561" fill="#fff" stroke="#1c2529" stroke-width="2"/><path d="M1425 552v-17m-8 0h16v-9h-16z" fill="#fff" stroke="#1c2529" stroke-width="1.6"/>
+<text x="1425" y="578" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">ZV-2</text>
+<text x="1508" y="557" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Zone 2: Herbs</text>
+<polyline points="1384,614 1500,614" fill="none" stroke="#2b8a4a" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1500,614 1490.0,609.5 1490.0,618.5" fill="#2b8a4a"/>
+<polygon points="1413,605 1437,623 1437,605 1413,623" fill="#fff" stroke="#1c2529" stroke-width="2"/><path d="M1425 614v-17m-8 0h16v-9h-16z" fill="#fff" stroke="#1c2529" stroke-width="1.6"/>
+<text x="1425" y="640" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">ZV-3</text>
+<text x="1508" y="619" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Zone 3: Tomato</text>
+<polyline points="1384,676 1500,676" fill="none" stroke="#2b8a4a" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1500,676 1490.0,671.5 1490.0,680.5" fill="#2b8a4a"/>
+<polygon points="1413,667 1437,685 1437,667 1413,685" fill="#fff" stroke="#1c2529" stroke-width="2"/><path d="M1425 676v-17m-8 0h16v-9h-16z" fill="#fff" stroke="#1c2529" stroke-width="1.6"/>
+<text x="1425" y="702" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">ZV-4</text>
+<text x="1508" y="681" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Zone 4: Pepper</text>
+<polyline points="1384,738 1500,738" fill="none" stroke="#2b8a4a" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1500,738 1490.0,733.5 1490.0,742.5" fill="#2b8a4a"/>
+<polygon points="1413,729 1437,747 1437,729 1413,747" fill="#fff" stroke="#1c2529" stroke-width="2"/><path d="M1425 738v-17m-8 0h16v-9h-16z" fill="#fff" stroke="#1c2529" stroke-width="1.6"/>
+<text x="1425" y="764" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">ZV-5</text>
+<text x="1508" y="743" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Zone 5: Cucumber</text>
+<polyline points="1384,800 1500,800" fill="none" stroke="#2b8a4a" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1500,800 1490.0,795.5 1490.0,804.5" fill="#2b8a4a"/>
+<polygon points="1413,791 1437,809 1437,791 1413,809" fill="#fff" stroke="#1c2529" stroke-width="2"/><path d="M1425 800v-17m-8 0h16v-9h-16z" fill="#fff" stroke="#1c2529" stroke-width="1.6"/>
+<text x="1425" y="826" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">ZV-6</text>
+<text x="1508" y="805" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Zone 6: Strawberry</text>
+<polyline points="1384,862 1500,862" fill="none" stroke="#2b8a4a" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1500,862 1490.0,857.5 1490.0,866.5" fill="#2b8a4a"/>
+<polygon points="1413,853 1437,871 1437,853 1413,871" fill="#fff" stroke="#1c2529" stroke-width="2"/><path d="M1425 862v-17m-8 0h16v-9h-16z" fill="#fff" stroke="#1c2529" stroke-width="1.6"/>
+<text x="1425" y="888" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">ZV-7</text>
+<text x="1508" y="867" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Zone 7: Spare</text>
+<polyline points="1384,924 1500,924" fill="none" stroke="#2b8a4a" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1500,924 1490.0,919.5 1490.0,928.5" fill="#2b8a4a"/>
+<polygon points="1413,915 1437,933 1437,915 1413,933" fill="#fff" stroke="#1c2529" stroke-width="2"/><path d="M1425 924v-17m-8 0h16v-9h-16z" fill="#fff" stroke="#1c2529" stroke-width="1.6"/>
+<text x="1425" y="950" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">ZV-8</text>
+<text x="1508" y="929" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Zone 8: Spare</text>
+<polyline points="1384,986 1500,986" fill="none" stroke="#6b5648" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1500,986 1490.0,981.5 1490.0,990.5" fill="#6b5648"/>
+<polygon points="1413,977 1437,995 1437,977 1413,995" fill="#fff" stroke="#1c2529" stroke-width="2"/><path d="M1425 986v-17m-8 0h16v-9h-16z" fill="#fff" stroke="#1c2529" stroke-width="1.6"/>
+<text x="1425" y="1012" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">ZV-9</text>
+<text x="1508" y="991" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Drain hose</text>
+<circle cx="190" cy="500" r="14" fill="#fff" stroke="#1c2529" stroke-width="2"/><polygon points="183.0,491.6 200.5,500 183.0,508.4" fill="#1c2529"/>
+<circle cx="520" cy="165" r="14" fill="#fff" stroke="#1c2529" stroke-width="2"/><polygon points="513.0,156.6 530.5,165 513.0,173.4" fill="#1c2529"/>
+<circle cx="720" cy="118" r="14" fill="#fff" stroke="#1c2529" stroke-width="2"/><polygon points="713.0,109.6 730.5,118 713.0,126.4" fill="#1c2529"/>
+<circle cx="255" cy="500" r="9" fill="#fff"/>
+<polyline points="204,500 316,500 316,600" fill="none" stroke="#7a8791" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polygon points="316,600 319.3,592.7 312.7,592.7" fill="#7a8791"/>
+<polyline points="534,165 566,165 566,240" fill="none" stroke="#7a8791" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polygon points="566,240 569.3,232.7 562.7,232.7" fill="#7a8791"/>
+<polyline points="734,118 752,118 752,240" fill="none" stroke="#7a8791" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polygon points="752,240 755.3,232.7 748.7,232.7" fill="#7a8791"/>
+<polyline points="752,118 872,118 872,240" fill="none" stroke="#7a8791" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polygon points="872,240 875.3,232.7 868.7,232.7" fill="#7a8791"/>
+<text x="884" y="122" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">air after each refill: 15 min, then 5 min rest</text>
+<polyline points="40,1128 74,1128" fill="none" stroke="#1f6fb5" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="82" y="1133" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">plain water</text>
+<polyline points="205,1128 239,1128" fill="none" stroke="#c8641b" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="247" y="1133" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">batch, 3 x strength</text>
+<polyline points="370,1128 404,1128" fill="none" stroke="#2b8a4a" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="412" y="1133" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">finished solution</text>
+<polyline points="535,1128 569,1128" fill="none" stroke="#c22f35" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="577" y="1133" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">acid</text>
+<polyline points="40,1148 74,1148" fill="none" stroke="#7b4bb3" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="82" y="1153" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">pH up</text>
+<polyline points="205,1148 239,1148" fill="none" stroke="#a58a12" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="247" y="1153" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">EC stock</text>
+<polyline points="370,1148 404,1148" fill="none" stroke="#7a8791" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="412" y="1153" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">air</text>
+<polyline points="535,1148 569,1148" fill="none" stroke="#6b5648" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="577" y="1153" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">to drain</text>
+<text x="720" y="1132" font-size="12" text-anchor="start" font-weight="400" fill="#5b676d">All valves are closed without power. Triangles with a bar let liquid through one way only.</text>
+<text x="720" y="1150" font-size="12" text-anchor="start" font-weight="400" fill="#5b676d">The blue circles are sensors. Line sizes are in tube_list.csv.</text>
+<text x="1640" y="1164" font-size="12" text-anchor="end" font-weight="400" fill="#5b676d">Nutrient Dosing Machine Version 3, sheet 1 of 4, 22 December 2026. Design drawing, not built or certified.</text>
+<rect x="368.5" y="768.0" width="33.0" height="16.9" fill="#fff"/>
+<text x="385" y="781" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">P-01</text>
+<rect x="353.4" y="785.0" width="63.2" height="14.3" fill="#fff"/>
+<text x="385" y="796" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">batch pump</text>
+<rect x="601.5" y="983.0" width="33.0" height="16.9" fill="#fff"/>
+<text x="618" y="996" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">P-02</text>
+<rect x="586.4" y="1000.0" width="63.2" height="14.3" fill="#fff"/>
+<text x="618" y="1011" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">water pump</text>
+<rect x="170.1" y="517.0" width="39.8" height="16.9" fill="#fff"/>
+<text x="190" y="530" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">AP-01</text>
+<rect x="460.2" y="157.0" width="39.8" height="16.9" fill="#fff"/>
+<text x="500" y="170" font-size="13" text-anchor="end" font-weight="700" fill="#1c2529">AP-03</text>
+<rect x="660.2" y="110.0" width="39.8" height="16.9" fill="#fff"/>
+<text x="700" y="123" font-size="13" text-anchor="end" font-weight="700" fill="#1c2529">AP-02</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5ZWU4ZDE4My1iNTc4LTQxZjktYjViMi1lMGYwYTI2NmE5M2QAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMelTxc6eDJjYZKWcv/+G5AAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2MjgzNzg2My1hMDE3LTQyOGItODJlNS0xZTdkZWY1YjE0MjhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo1sCEuudhIC4bw20f4635eAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggHEtgspHiUBZXVXZB0JsxDLZYqx2mqQw+iu8kC00OPw2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLQFFeGxNIFb7VxgI331bgQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHKoZH3AZS2idKgNYvBwZj3n/5/hJL+EHwfobj+X99n3ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GZB/Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjllZThkMTgzLWI1NzgtNDFmOS1iNWIyLWUwZjBhMjY2YTkzZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjdlZDZjM2RjLWM4MzctNGEyNS05YzQwLTdlNDlmZDJiMjczYnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAcS2CykeJQFldVdkHQmzEMtlirHaapDD6K7yQLTQ4/DaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg3gMDmFw6bWuRjaF8nbOCmgKsschubqXJLUVXUjjpao2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggvQ13bkFJsDDd9yDwoco6sqZUh2phNxva/mYEGBQyuoB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHJ/bFkQSvDOO7Bm9VBGz8uMfheF8+HyqCMWYox7e3jwIE2iKN+2BM+87/vbDQ8n1WjiOXvTdkE7RSZYDGsJLIU=</c2pa:manifest></metadata></svg>

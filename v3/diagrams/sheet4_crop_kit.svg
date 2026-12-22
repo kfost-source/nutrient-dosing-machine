@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1188" width="1680" height="1188" font-family="Liberation Sans, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><rect width="1680" height="1188" fill="#fff"/><text x="40" y="46" font-size="24" text-anchor="start" font-weight="700" fill="#1c2529">Crop-zone kit, plumbing and wiring</text>
+<text x="40" y="72" font-size="14" text-anchor="start" font-weight="400" fill="#5b676d">One of these stands at each crop. Tanks: 55 gal drum for lettuce and pepper, two joined for tomato and strawberry, 30 gal drum for herbs and cucumber.</text>
+<text x="60" y="130" font-size="17" text-anchor="start" font-weight="700" fill="#1c2529">Plumbing</text>
+<text x="960" y="130" font-size="17" text-anchor="start" font-weight="700" fill="#1c2529">Wiring</text>
+<polyline points="920,110 920,1080" fill="none" stroke="#c9d2d7" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="300" y="444.4" width="330" height="405.6" fill="#2b8a4a" opacity=".28"/>
+<rect x="300" y="330" width="330" height="520" rx="6" fill="none" stroke="#1c2529" stroke-width="2.2" stroke-dasharray=""/>
+<text x="465.0" y="579.6" font-size="14" text-anchor="middle" font-weight="700" fill="#1c2529">Crop tank</text>
+<text x="465.0" y="594.6" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">black drum, locked lid</text>
+<polyline points="60,240 420,240 420,296" fill="none" stroke="#2b8a4a" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="420,296 425.1,284.6 414.9,284.6" fill="#2b8a4a"/>
+<text x="60" y="204" font-size="12" text-anchor="start" font-weight="700" fill="#1c2529">From the machine&#x27;s zone outlet, 15 m hose</text>
+<circle cx="200" cy="240" r="21" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="200" y="239" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">FT</text>
+<text x="200" y="252" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">K</text>
+<polygon points="288,231 312,249 312,231 288,249" fill="#fff" stroke="#1c2529" stroke-width="2"/><path d="M300 240v-17m-8 0h16v-9h-16z" fill="#fff" stroke="#1c2529" stroke-width="1.6"/>
+<text x="300" y="266" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">FLV-K</text>
+<text x="300" y="280" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">float valve, shuts when full</text>
+<rect x="395" y="296" width="50" height="18" rx="4" fill="#e9edef" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="456" y="303" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">fill head, 25 mm</text>
+<text x="456" y="317" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">above the overflow</text>
+<polyline points="630,435 720,435 720,900" fill="none" stroke="#6b5648" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="720,900 724.5,890.0 715.5,890.0" fill="#6b5648"/>
+<text x="732" y="440" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">overflow, 38 mm with trap</text>
+<text x="732" y="456" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">to a safe drain</text>
+<circle cx="460" cy="810" r="20" fill="#fff" stroke="#1c2529" stroke-width="2"/><polygon points="450.0,798.0 475.0,810 450.0,822.0" fill="#1c2529"/>
+<text x="490" y="824" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">watering, 18 W</text>
+<polyline points="460,790 460,700 590,700 590,200 700,200" fill="none" stroke="#2b8a4a" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="700,200 690.0,195.5 690.0,204.5" fill="#2b8a4a"/>
+<text x="708" y="205" font-size="12" text-anchor="start" font-weight="700" fill="#1c2529">to drippers, returns to the tank</text>
+<g transform="translate(590,262) rotate(-90)"><path d="M-7 -8L7 0L-7 8Z" fill="#fff" stroke="#1c2529" stroke-width="1.8"/><path d="M7 -9V9" stroke="#1c2529" stroke-width="2.4"/></g>
+<text x="604" y="266" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">check valve</text>
+<circle cx="190" cy="520" r="15" fill="#fff" stroke="#1c2529" stroke-width="2"/><polygon points="182.5,511.0 201.25,520 182.5,529.0" fill="#1c2529"/>
+<polyline points="190,505 190,300 345,300 345,800" fill="none" stroke="#7a8791" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polygon points="345,800 348.3,792.7 341.7,792.7" fill="#7a8791"/>
+<text x="338" y="804" font-size="11" text-anchor="end" font-weight="400" fill="#5b676d">air</text>
+<g transform="translate(250,300) rotate(0)"><path d="M-7 -8L7 0L-7 8Z" fill="#fff" stroke="#1c2529" stroke-width="1.8"/><path d="M7 -9V9" stroke="#1c2529" stroke-width="2.4"/></g>
+<polyline points="380,360 380,825" fill="none" stroke="#33639c" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="380" cy="345" r="19" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="380" y="344" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">LT</text>
+<text x="380" y="357" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">K</text>
+<polyline points="560,360 560,640" fill="none" stroke="#1c2529" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polyline points="530,360 530,640" fill="none" stroke="#1c2529" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="530" cy="660" r="19" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="530" y="659" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">AT</text>
+<text x="530" y="672" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">Kp</text>
+<circle cx="570" cy="660" r="19" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="570" y="659" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">AT</text>
+<text x="570" y="672" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">Ke</text>
+<text x="408" y="366" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">level by a dip tube</text>
+<text x="520" y="632" font-size="11" text-anchor="end" font-weight="400" fill="#5b676d">pH, EC, temp.</text>
+<rect x="270" y="900" width="390" height="16" rx="4" fill="#f3f6f7" stroke="#9aa6ac" stroke-width="1.6" stroke-dasharray=""/>
+<text x="465" y="935" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">floor</text>
+<circle cx="240" cy="905" r="19" fill="#eef5fb" stroke="#33639c" stroke-width="1.6"/>
+<text x="240" y="904" font-size="11" text-anchor="middle" font-weight="700" fill="#33639c">LS</text>
+<text x="240" y="917" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">K</text>
+<text x="170" y="940" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">floor leak sensor</text>
+<polyline points="465,850 465,898" fill="none" stroke="#9aa6ac" stroke-width="0.01" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="960" y="170" width="170" height="86" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1045.0" y="190" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">X20</text>
+<text x="1045.0" y="206" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">socket on the machine</text>
+<text x="1045.0" y="220" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">24 V steady, fuse F3 4 A</text>
+<text x="1045.0" y="234" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">stays on after a stop</text>
+<polyline points="1130,200 1290,200" fill="none" stroke="#b3261e" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1290,200 1280.0,195.5 1280.0,204.5" fill="#b3261e"/>
+<polyline points="1130,228 1290,228" fill="none" stroke="#33639c" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1290,228 1281.3,224.1 1281.3,231.9" fill="#33639c"/>
+<text x="1140" y="192" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">24 V and return, 18 AWG</text>
+<text x="1140" y="246" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">shielded pair, RS-485 B3</text>
+<rect x="1290" y="160" width="190" height="100" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1385.0" y="180" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">JB-K</text>
+<text x="1385.0" y="196" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">plug box at each crop;</text>
+<text x="1385.0" y="210" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">the cable goes on to the</text>
+<text x="1385.0" y="224" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">next kit; last one ends</text>
+<text x="1385.0" y="238" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">with 120 ohm</text>
+<polyline points="1480,210 1600,210" fill="none" stroke="#b3261e" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1600,210 1590.0,205.5 1590.0,214.5" fill="#b3261e"/>
+<text x="1490" y="200" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">to the next kit</text>
+<polyline points="1385,260 1385,330" fill="none" stroke="#b3261e" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1385,330 1389.5,320.0 1380.5,320.0" fill="#b3261e"/>
+<rect x="1290" y="330" width="190" height="120" rx="4" fill="#eef5fb" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1385.0" y="350" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">NB-K</text>
+<text x="1385.0" y="366" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">kit controller in an</text>
+<text x="1385.0" y="380" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">IP67 box, fuse 2 A,</text>
+<text x="1385.0" y="394" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">runs zone_kit.h, keeps</text>
+<text x="1385.0" y="408" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">watering if the link</text>
+<text x="1385.0" y="422" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">to the machine is lost</text>
+<polyline points="1385,450 1385,480 990,480 990,892" fill="none" stroke="#33639c" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray=""/>
+<polyline points="990,520 1040,520" fill="none" stroke="#33639c" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1040,520 1032.0,516.4 1032.0,523.6" fill="#33639c"/>
+<rect x="1040" y="500" width="600" height="40" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1052" y="525" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">FT-K</text>
+<text x="1120" y="525" font-size="12.5" text-anchor="start" font-weight="400" fill="#1c2529">flow meter</text>
+<text x="1628" y="525" font-size="12" text-anchor="end" font-weight="400" fill="#5b676d">pulses in</text>
+<polyline points="990,582 1040,582" fill="none" stroke="#33639c" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1040,582 1032.0,578.4 1032.0,585.6" fill="#33639c"/>
+<rect x="1040" y="562" width="600" height="40" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1052" y="587" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">LT-K</text>
+<text x="1120" y="587" font-size="12.5" text-anchor="start" font-weight="400" fill="#1c2529">level: pressure sensor on the dip tube</text>
+<text x="1628" y="587" font-size="12" text-anchor="end" font-weight="400" fill="#5b676d">0.5 to 4.5 V in</text>
+<polyline points="990,644 1040,644" fill="none" stroke="#33639c" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1040,644 1032.0,640.4 1032.0,647.6" fill="#33639c"/>
+<rect x="1040" y="624" width="600" height="40" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1052" y="649" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">AT-Kp</text>
+<text x="1120" y="649" font-size="12.5" text-anchor="start" font-weight="400" fill="#1c2529">pH probe</text>
+<text x="1628" y="649" font-size="12" text-anchor="end" font-weight="400" fill="#5b676d">RS-485, isolated</text>
+<polyline points="990,706 1040,706" fill="none" stroke="#33639c" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1040,706 1032.0,702.4 1032.0,709.6" fill="#33639c"/>
+<rect x="1040" y="686" width="600" height="40" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1052" y="711" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">AT-Ke</text>
+<text x="1120" y="711" font-size="12.5" text-anchor="start" font-weight="400" fill="#1c2529">EC and temperature probe</text>
+<text x="1628" y="711" font-size="12" text-anchor="end" font-weight="400" fill="#5b676d">RS-485, isolated</text>
+<polyline points="990,768 1040,768" fill="none" stroke="#33639c" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1040,768 1032.0,764.4 1032.0,771.6" fill="#33639c"/>
+<rect x="1040" y="748" width="600" height="40" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1052" y="773" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">LS-K</text>
+<text x="1120" y="773" font-size="12.5" text-anchor="start" font-weight="400" fill="#1c2529">floor leak sensor</text>
+<text x="1628" y="773" font-size="12" text-anchor="end" font-weight="400" fill="#5b676d">closed loop; a cut wire counts as wet</text>
+<polyline points="990,830 1040,830" fill="none" stroke="#33639c" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1040,830 1032.0,826.4 1032.0,833.6" fill="#33639c"/>
+<rect x="1040" y="810" width="600" height="40" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1052" y="835" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">IP-K</text>
+<text x="1120" y="835" font-size="12.5" text-anchor="start" font-weight="400" fill="#1c2529">watering pump, 18 W</text>
+<text x="1628" y="835" font-size="12" text-anchor="end" font-weight="400" fill="#5b676d">switched 24 V, motor current watched</text>
+<polyline points="990,892 1040,892" fill="none" stroke="#33639c" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1040,892 1032.0,888.4 1032.0,895.6" fill="#33639c"/>
+<rect x="1040" y="872" width="600" height="40" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1052" y="897" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">AP-K</text>
+<text x="1120" y="897" font-size="12.5" text-anchor="start" font-weight="400" fill="#1c2529">air pump, 4.5 W</text>
+<text x="1628" y="897" font-size="12" text-anchor="end" font-weight="400" fill="#5b676d">switched 24 V</text>
+<text x="960" y="985" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">The kits stop their pumps and air while the machine is delivering to them.</text>
+<text x="960" y="1002" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">After an emergency stop the kits keep watering, because they can only move solution</text>
+<text x="960" y="1019" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">that is already in the crop tank.</text>
+<text x="960" y="1043" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">The machine checks each delivery twice: with FT-K while it flows, and with LT-K afterwards.</text>
+<text x="1640" y="1164" font-size="12" text-anchor="end" font-weight="400" fill="#5b676d">Nutrient Dosing Machine Version 3, sheet 4 of 4, 22 December 2026. Design drawing, not built or certified.</text>
+<rect x="487.0" y="795.0" width="33.0" height="16.9" fill="#fff"/>
+<text x="490" y="808" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">IP-K</text>
+<rect x="173.5" y="538.0" width="33.0" height="16.9" fill="#fff"/>
+<text x="190" y="551" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">AP-K</text>
+<rect x="129.8" y="555.0" width="120.4" height="14.3" fill="#fff"/>
+<text x="190" y="566" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">air, on the lid side</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplNDMwN2Q2MS0zNjY5LTQ3YWItOWQzNi0zODM5N2RhNWIzZDkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaH/wE89kESxcdcfMSxVzvqoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxMjhlYWRmNy0yZTcyLTRiNjUtOGI0OC1jMjJkNmIyOGJiMzBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoJcRZLkWTweD3PJcda9qLMAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggLvgJoaT5Ou096yeQ6DBOI7wAUeKU1UYuF3Gl5RVJgQSkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMfz0XCusecmZsbrrTI6FPUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIN94x4g79YcAl6kI8qwAiBnNFNzG/xGWOw0rlTWcm7d/ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUC6Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmU0MzA3ZDYxLTM2NjktNDdhYi05ZDM2LTM4Mzk3ZGE1YjNkOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjUyOTkxNmE2LTY5ZDQtNDNhZi04NTU5LWI1Nzg0NTMzMjM5M3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAu+AmhpPk67T3rJ5DoME4jvABR4pTVRi4XcaXlFUmBBKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg1wb1onr7T2yT+TK2oUafnf8LyCW6SKsWOeXg6RYmKCOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggjCdszUscKJMzbb5iFC96pUcrbcG3YbPAhUsb4HG0FGF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHj0gtRnRDxB3mSebHEdsauULF5MW3j+c4gKrJjDQ4ljlZ/lP24WOb4IPgrA/KVAWlwSaU86a0QEXXH2cDxwFTU=</c2pa:manifest></metadata></svg>

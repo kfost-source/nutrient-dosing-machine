@@ -1,0 +1,70 @@
+from,to,line,inside_diameter_mm,carries
+House tap,SV-S,W1,12.7,water
+SV-S,BH-02,W2 hose,12.7,water
+BH-02,ST-01,W3,12.7,water
+ST-01,IV-01,W3,12.7,water
+IV-01,FT-01,W3,12.7,water
+FT-01,Air gap,W3,12.7,water
+Air gap,TK-W,open fall,0,water
+TK-W,Overflow hose,W4,19,water
+TK-W,P-02,L-09,12.7,water
+P-02,FV-01,L-11,9.5,water
+FV-01,TK-M,"L-11, rinse ball",9.5,water
+P-02,FT-03,L-10,9.5,water
+FT-03,WV-01,L-14,9.5,water
+WV-01,VB-W,L-14,9.5,water
+VB-W,CV-W,L-14,9.5,water
+CV-W,Wand,1.5 m hose,9.5,water
+FT-03,J-F,L-10,9.5,water
+J-F,J-U,L-10,9.5,water with fine acid
+J-U,MX-03,L-10,9.5,"water, pH set"
+TK-M,P-01,L-01,12.7,concentrate
+P-01,CT,L-02,9.5,concentrate
+CT,RV-01,L-02,9.5,concentrate
+RV-01,MX-01,L-04,9.5,concentrate
+MX-01,TK-M,L-04,9.5,concentrate
+CT,FC-01,L-06,6.35,concentrate
+FC-01,TK-M,L-06,6.35,concentrate
+CT,FT-02,L-03,9.5,concentrate
+FT-02,CV-01,L-03,9.5,concentrate
+CV-01,CK-C,L-03,9.5,concentrate
+CK-C,MX-03,L-03,9.5,concentrate
+MX-03,OC-01,L-12,9.5,finished
+OC-01,SV-01,L-12,9.5,finished
+SV-01,MF-01,L-12,9.5,finished
+TK-A,DP-A,L-SA,4.8,stock A
+DP-A,MX-01,L-DA,4.8,stock A
+TK-B,DP-B,L-SB,4.8,stock B
+DP-B,MX-01,L-DB,4.8,stock B
+TK-C,DP-C,L-SC,4.8,stock C
+DP-C,MX-01,L-DC,4.8,stock C
+BT-D,DP-D,L-SD,3.2,acid
+DP-D,MX-01,L-DD,3.2,acid
+BT-D,DP-F,L-SF,1.6,acid
+DP-F,J-F,L-DF,1.6,acid
+BT-E,DP-E,L-SE,3.2,EC stock
+DP-E,MX-01,L-DE,3.2,EC stock
+BT-U,DP-U,L-SU,3.2,pH up
+DP-U,J-U,L-DU,3.2,pH up
+MF-01,ZV-1,manifold,12.7,finished
+ZV-1,Outlet 1,O-1,9.5,finished
+MF-01,ZV-2,manifold,12.7,finished
+ZV-2,Outlet 2,O-2,9.5,finished
+MF-01,ZV-3,manifold,12.7,finished
+ZV-3,Outlet 3,O-3,9.5,finished
+MF-01,ZV-4,manifold,12.7,finished
+ZV-4,Outlet 4,O-4,9.5,finished
+MF-01,ZV-5,manifold,12.7,finished
+ZV-5,Outlet 5,O-5,9.5,finished
+MF-01,ZV-6,manifold,12.7,finished
+ZV-6,Outlet 6,O-6,9.5,finished
+MF-01,ZV-7,manifold,12.7,finished
+ZV-7,Outlet 7,O-7,9.5,finished
+MF-01,ZV-8,manifold,12.7,finished
+ZV-8,Outlet 8,O-8,9.5,finished
+MF-01,ZV-9,manifold,12.7,finished
+ZV-9,Drain hose,O-9,12.7,reject
+AP-01,TK-M,air,4,air
+AP-02,TK-B,air,4,air
+AP-02,TK-C,air,4,air
+AP-03,TK-A,air,4,air

@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1188" width="1680" height="1188" font-family="Liberation Sans, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><rect width="1680" height="1188" fill="#fff"/><text x="40" y="46" font-size="24" text-anchor="start" font-weight="700" fill="#1c2529">Power and safety wiring</text>
+<text x="40" y="72" font-size="14" text-anchor="start" font-weight="400" fill="#5b676d">One regulated 24 V rail feeds everything. The emergency stop, the watchdog and the outlet check cut power by hardware, not by software.</text>
+<rect x="40" y="120" width="150" height="70" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="115.0" y="140" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">BAT-1</text>
+<text x="115.0" y="156" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">24 V LiFePO4 battery,</text>
+<text x="115.0" y="170" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">22 to 29.2 V, or solar</text>
+<rect x="40" y="215" width="150" height="70" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="115.0" y="235" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">PS-01</text>
+<text x="115.0" y="251" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">listed adapter, 360 W,</text>
+<text x="115.0" y="265" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">instead of a battery</text>
+<polyline points="190,155 230,155" fill="none" stroke="#b3261e" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polyline points="190,250 210,250 210,155" fill="none" stroke="#b3261e" stroke-width="4" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<rect x="230" y="130" width="90" height="56" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="275.0" y="150" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">F0</text>
+<text x="275.0" y="166" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">30 A, within</text>
+<text x="275.0" y="180" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">300 mm</text>
+<polyline points="320,155 350,155" fill="none" stroke="#b3261e" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="350,155 340.0,150.5 340.0,159.5" fill="#b3261e"/>
+<rect x="350" y="130" width="120" height="56" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="410.0" y="150" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">QS-1</text>
+<text x="410.0" y="166" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">lockable switch</text>
+<polyline points="470,155 500,155" fill="none" stroke="#b3261e" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="500,155 490.0,150.5 490.0,159.5" fill="#b3261e"/>
+<rect x="500" y="130" width="140" height="56" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="570.0" y="150" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">SP-1</text>
+<text x="570.0" y="166" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">surge and reversed-</text>
+<text x="570.0" y="180" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">battery protection</text>
+<polyline points="640,155 690,155" fill="none" stroke="#b3261e" stroke-width="4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="690,155 680.0,150.5 680.0,159.5" fill="#b3261e"/>
+<rect x="690" y="120" width="170" height="76" rx="4" fill="#fff6e5" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="775.0" y="140" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">PS-02</text>
+<text x="775.0" y="156" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">24 V converter, 480 W</text>
+<text x="775.0" y="170" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">16.8 to 33.6 V in</text>
+<text x="775.0" y="184" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">24 V out, always steady</text>
+<polyline points="665,155 665,222" fill="none" stroke="#33639c" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="665,222 668.1,215.0 661.9,215.0" fill="#33639c"/>
+<text x="673" y="238" font-size="11" text-anchor="middle" font-weight="400" fill="#33639c">battery voltage to U5</text>
+<polyline points="860,155 930,155" fill="none" stroke="#b3261e" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="880" y="142" font-size="12" text-anchor="start" font-weight="700" fill="#b3261e">24 V</text>
+<polyline points="930,155 930,440" fill="none" stroke="#b3261e" stroke-width="6" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="950" y="172" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Bus 1: always on</text>
+<polyline points="930,205 990,205" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="990" y="192" width="92" height="26" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1010" y="210" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">F1</text>
+<text x="1030" y="210" font-size="13" text-anchor="start" font-weight="400" fill="#1c2529">4 A</text>
+<polyline points="1082,205 1165,205" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1165,205 1156.3,201.1 1156.3,208.9" fill="#b3261e"/>
+<text x="1090" y="199" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">18 AWG</text>
+<rect x="1165" y="188" width="475" height="34" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1177" y="210" font-size="11.4" text-anchor="start" font-weight="400" fill="#1c2529">Controller, pump and light board, probes, screen, beacon, horn, lights, 24 W at most</text>
+<polyline points="930,257 990,257" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="990" y="244" width="92" height="26" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1010" y="262" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">F2</text>
+<text x="1030" y="262" font-size="13" text-anchor="start" font-weight="400" fill="#1c2529">1 A</text>
+<polyline points="1082,257 1165,257" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1165,257 1156.3,253.1 1156.3,260.9" fill="#b3261e"/>
+<text x="1090" y="251" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">20 AWG</text>
+<rect x="1165" y="240" width="475" height="34" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1177" y="262" font-size="12.5" text-anchor="start" font-weight="400" fill="#1c2529">Outlet check processor OS-1 with AT-03 and AT-04, 3 W at most</text>
+<polyline points="930,309 990,309" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="990" y="296" width="92" height="26" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1010" y="314" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">F3</text>
+<text x="1030" y="314" font-size="13" text-anchor="start" font-weight="400" fill="#1c2529">4 A</text>
+<polyline points="1082,309 1165,309" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1165,309 1156.3,305.1 1156.3,312.9" fill="#b3261e"/>
+<text x="1090" y="303" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">18 AWG</text>
+<rect x="1165" y="292" width="475" height="34" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1177" y="314" font-size="12.5" text-anchor="start" font-weight="400" fill="#1c2529">Crop-zone kits: socket X20, cable to six kits, 64 W at most</text>
+<polyline points="930,361 990,361" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="990" y="348" width="92" height="26" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1010" y="366" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">F4</text>
+<text x="1030" y="366" font-size="13" text-anchor="start" font-weight="400" fill="#1c2529">1 A</text>
+<polyline points="1082,361 1165,361" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1165,361 1156.3,357.1 1156.3,364.9" fill="#b3261e"/>
+<text x="1090" y="355" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">20 AWG</text>
+<rect x="1165" y="344" width="475" height="34" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1177" y="366" font-size="12.5" text-anchor="start" font-weight="400" fill="#1c2529">Safety relay SR-1 and watchdog WD-1, 4 W at most</text>
+<polyline points="930,440 700,440 700,500" fill="none" stroke="#b3261e" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="666" y="500" width="68" height="46" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<path d="M700 504v12m0 14v12M700 530l-14 -14" stroke="#1c2529" stroke-width="2.4" fill="none"/>
+<text x="742" y="522" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">K1</text>
+<text x="742" y="537" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">contact 1 of the safety relay</text>
+<polyline points="700,546 700,570" fill="none" stroke="#b3261e" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="666" y="570" width="68" height="46" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<path d="M700 574v12m0 14v12M700 600l-14 -14" stroke="#1c2529" stroke-width="2.4" fill="none"/>
+<text x="742" y="592" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">K2</text>
+<text x="742" y="607" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">contact 2 of the safety relay</text>
+<polyline points="700,616 700,650 930,650 930,980" fill="none" stroke="#b3261e" stroke-width="6" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="950" y="665" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Bus 2: machine power, gone after an emergency stop</text>
+<polyline points="930,695 990,695" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="990" y="682" width="92" height="26" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1010" y="700" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">F5</text>
+<text x="1030" y="700" font-size="13" text-anchor="start" font-weight="400" fill="#1c2529">5 A</text>
+<polyline points="1082,695 1165,695" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1165,695 1156.3,691.1 1156.3,698.9" fill="#b3261e"/>
+<text x="1090" y="689" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">16 AWG</text>
+<rect x="1165" y="678" width="475" height="34" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1177" y="700" font-size="12.5" text-anchor="start" font-weight="400" fill="#1c2529">Batch pump P-01 through its speed driver, 65 W at most</text>
+<polyline points="930,743 990,743" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="990" y="730" width="92" height="26" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1010" y="748" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">F6</text>
+<text x="1030" y="748" font-size="13" text-anchor="start" font-weight="400" fill="#1c2529">5 A</text>
+<polyline points="1082,743 1165,743" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1165,743 1156.3,739.1 1156.3,746.9" fill="#b3261e"/>
+<text x="1090" y="737" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">16 AWG</text>
+<rect x="1165" y="726" width="475" height="34" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1177" y="748" font-size="12.5" text-anchor="start" font-weight="400" fill="#1c2529">Water pump P-02 through its speed driver, 65 W at most</text>
+<polyline points="930,791 990,791" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="990" y="778" width="92" height="26" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1010" y="796" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">F7</text>
+<text x="1030" y="796" font-size="13" text-anchor="start" font-weight="400" fill="#1c2529">3 A</text>
+<polyline points="1082,791 1165,791" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1165,791 1156.3,787.1 1156.3,794.9" fill="#b3261e"/>
+<text x="1090" y="785" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">18 AWG</text>
+<rect x="1165" y="774" width="475" height="34" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1177" y="796" font-size="12.5" text-anchor="start" font-weight="400" fill="#1c2529">Stock pumps DP-A, DP-B, DP-C, DP-E: one at a time, 29 W at most</text>
+<polyline points="930,839 990,839" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="990" y="826" width="92" height="26" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1010" y="844" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">F8</text>
+<text x="1030" y="844" font-size="13" text-anchor="start" font-weight="400" fill="#1c2529">3 A</text>
+<polyline points="1082,839 1165,839" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1165,839 1156.3,835.1 1156.3,842.9" fill="#b3261e"/>
+<text x="1090" y="833" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">18 AWG</text>
+<rect x="1165" y="822" width="475" height="34" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1177" y="844" font-size="11.4" text-anchor="start" font-weight="400" fill="#1c2529">Valves SV-S, IV-01, FV-01, CV-01, RV-01, WV-01, ZV-1 to ZV-9, 35 W at most</text>
+<polyline points="930,887 990,887" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="990" y="874" width="92" height="26" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1010" y="892" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">F9</text>
+<text x="1030" y="892" font-size="13" text-anchor="start" font-weight="400" fill="#1c2529">2 A</text>
+<polyline points="1082,887 1165,887" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1165,887 1156.3,883.1 1156.3,890.9" fill="#b3261e"/>
+<text x="1090" y="881" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">18 AWG</text>
+<rect x="1165" y="870" width="475" height="34" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1177" y="892" font-size="12.5" text-anchor="start" font-weight="400" fill="#1c2529">Air pumps AP-01, AP-02, AP-03, 12 W at most</text>
+<polyline points="930,935 990,935" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="990" y="922" width="92" height="26" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1010" y="940" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">F11</text>
+<text x="1030" y="940" font-size="13" text-anchor="start" font-weight="400" fill="#1c2529">2 A</text>
+<polyline points="1082,935 1165,935" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1165,935 1156.3,931.1 1156.3,938.9" fill="#b3261e"/>
+<text x="1090" y="929" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">18 AWG</text>
+<rect x="1165" y="918" width="475" height="34" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1177" y="940" font-size="12.5" text-anchor="start" font-weight="400" fill="#1c2529">Acid pump DP-D, through the other pole of K3, 15 W at most</text>
+<polyline points="930,980 930,1000" fill="none" stroke="#b3261e" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<polyline points="930,1000 700,1000 700,1020" fill="none" stroke="#b3261e" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="666" y="1020" width="68" height="46" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<path d="M700 1024v12m0 14v12M700 1050l-14 -14" stroke="#1c2529" stroke-width="2.4" fill="none"/>
+<text x="742" y="1042" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">K4</text>
+<text x="742" y="1057" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">outlet check OS-1</text>
+<polyline points="700,1066 700,1090 930,1090" fill="none" stroke="#b3261e" stroke-width="5" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="950" y="1062" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Bus 3: liquid may leave</text>
+<polyline points="930,1090 990,1090" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<rect x="990" y="1077" width="92" height="26" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1010" y="1095" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">F10</text>
+<text x="1030" y="1095" font-size="13" text-anchor="start" font-weight="400" fill="#1c2529">2 A</text>
+<polyline points="1082,1090 1165,1090" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1165,1090 1156.3,1086.1 1156.3,1093.9" fill="#b3261e"/>
+<text x="1090" y="1084" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">18 AWG</text>
+<rect x="1165" y="1073" width="475" height="34" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1177" y="1095" font-size="11.4" text-anchor="start" font-weight="400" fill="#1c2529">SV-01, and through K3 the pH up pump DP-U or fine acid pump DP-F, 20 W at most</text>
+<rect x="40" y="330" width="560" height="760" rx="8" fill="#fbfcfd" stroke="#9aa6ac" stroke-width="1.4" stroke-dasharray=""/>
+<text x="56" y="356" font-size="15" text-anchor="start" font-weight="700" fill="#1c2529">Safety chain</text>
+<rect x="60" y="380" width="200" height="76" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="160.0" y="400" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">S0</text>
+<text x="160.0" y="416" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">emergency stop, two separate</text>
+<text x="160.0" y="430" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">closed contacts</text>
+<polyline points="260,404 350,404" fill="none" stroke="#1c2529" stroke-width="2" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="350,404 342.7,400.7 342.7,407.3" fill="#1c2529"/>
+<polyline points="260,430 350,430" fill="none" stroke="#1c2529" stroke-width="2" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="350,430 342.7,426.7 342.7,433.3" fill="#1c2529"/>
+<text x="268" y="398" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">channel 1</text>
+<text x="268" y="446" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">channel 2</text>
+<rect x="350" y="375" width="230" height="120" rx="4" fill="#fdeeee" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="465.0" y="395" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">SR-1</text>
+<text x="465.0" y="411" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">safety relay with two channels</text>
+<text x="465.0" y="425" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">drives K1 and K2</text>
+<text x="465.0" y="439" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">starts only after S1 is pressed</text>
+<text x="465.0" y="453" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">and both contacts are seen open</text>
+<polyline points="465,495 465,593 664,593" fill="none" stroke="#1c2529" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polygon points="664,593 656.7,589.7 656.7,596.3" fill="#1c2529"/>
+<polyline points="465,523 664,523" fill="none" stroke="#1c2529" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polygon points="664,523 656.7,519.7 656.7,526.3" fill="#1c2529"/>
+<rect x="60" y="490" width="200" height="62" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="160.0" y="510" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">S1</text>
+<text x="160.0" y="526" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">reset button, watched for</text>
+<text x="160.0" y="540" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">a stuck contact</text>
+<polyline points="260,515 380,515 380,497" fill="none" stroke="#1c2529" stroke-width="2" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="380,497 376.7,504.3 383.3,504.3" fill="#1c2529"/>
+<rect x="60" y="590" width="200" height="93" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="160.0" y="610" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">WD-1</text>
+<text x="160.0" y="626" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">watchdog: opens both</text>
+<text x="160.0" y="640" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">channels if the controller&#x27;s</text>
+<text x="160.0" y="654" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">pulse stops for 0.9 s,</text>
+<text x="160.0" y="668" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">and lights the red lamp H1</text>
+<polyline points="260,636 420,636 420,497" fill="none" stroke="#1c2529" stroke-width="2" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="420,497 416.7,504.3 423.3,504.3" fill="#1c2529"/>
+<rect x="60" y="715" width="200" height="62" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="160.0" y="735" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">Controller</text>
+<text x="160.0" y="751" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">pulse from output Q24</text>
+<polyline points="160,715 160,684" fill="none" stroke="#33639c" stroke-width="2" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="160,684 156.7,691.3 163.3,691.3" fill="#33639c"/>
+<rect x="60" y="815" width="520" height="120" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="74" y="836" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">High switch LSHH-M in the mixing tank</text>
+<text x="74" y="856" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Its closed contact is in series with valve FV-01, so an overfull tank stops</text>
+<text x="74" y="872" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">its own filling. A second contact tells the controller (I4).</text>
+<rect x="68" y="890" width="64" height="28" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="100" y="909" font-size="12" text-anchor="middle" font-weight="700" fill="#1c2529">F8</text>
+<rect x="198" y="890" width="64" height="28" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="230" y="909" font-size="12" text-anchor="middle" font-weight="700" fill="#1c2529">Q3</text>
+<rect x="328" y="890" width="64" height="28" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="360" y="909" font-size="12" text-anchor="middle" font-weight="700" fill="#1c2529">LSHH-M</text>
+<rect x="468" y="890" width="64" height="28" rx="4" fill="#f7f9fa" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="500" y="909" font-size="12" text-anchor="middle" font-weight="700" fill="#1c2529">FV-01</text>
+<polyline points="132,904 198,904" fill="none" stroke="#b3261e" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="198,904 190.0,900.4 190.0,907.6" fill="#b3261e"/>
+<polyline points="262,904 328,904" fill="none" stroke="#b3261e" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="328,904 320.0,900.4 320.0,907.6" fill="#b3261e"/>
+<polyline points="392,904 468,904" fill="none" stroke="#b3261e" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="468,904 460.0,900.4 460.0,907.6" fill="#b3261e"/>
+<rect x="60" y="950" width="520" height="126" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="74" y="971" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Changeover relay K3: acid and pH up can never have power together</text>
+<text x="74" y="992" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Pole 1, from F10 after K4:  resting = fine acid DP-F     switched = pH up DP-U</text>
+<text x="74" y="1010" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Pole 2, from F11 after K2:  resting = acid DP-D            switched = nothing</text>
+<text x="74" y="1032" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">The controller&#x27;s output Q25 switches K3. If that output fails, pH up has no power,</text>
+<text x="74" y="1048" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">and the outlet check then stops the delivery.</text>
+<rect x="330" y="680" width="250" height="97" rx="4" fill="#fdeeee" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="455.0" y="700" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">OS-1</text>
+<text x="455.0" y="716" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">outlet check, its own small processor</text>
+<text x="455.0" y="730" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">reads AT-03 and AT-04, opens K4 below</text>
+<text x="455.0" y="744" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">pH 5.0 or above the limit for 1.5 s</text>
+<polyline points="580,740 640,740 640,1043 664,1043" fill="none" stroke="#1c2529" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polygon points="664,1043 656.7,1039.7 656.7,1046.3" fill="#1c2529"/>
+<text x="40" y="1120" font-size="12" text-anchor="start" font-weight="400" fill="#5b676d">Every 24 V branch is fused on the positive side. All coils and motors have a diode or clamp. Returns are not switched. Wire sizes and voltage drops are in wire_list.csv.</text>
+<text x="40" y="1138" font-size="12" text-anchor="start" font-weight="400" fill="#5b676d">The frame, tray and deck are bonded to one earth point. All parts inside stay below 35 V DC. A qualified person must review this before anyone builds it.</text>
+<text x="1640" y="1164" font-size="12" text-anchor="end" font-weight="400" fill="#5b676d">Nutrient Dosing Machine Version 3, sheet 2 of 4, 22 December 2026. Design drawing, not built or certified.</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmODVlOWViZS0zM2FmLTRiNDEtYTVhNy1iNGY1ODA5NGQyZjkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHGCtQpbgxdnuXHGa+ZYns0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiNmNmMDZkMS0wODQ5LTRmZmEtOTNiZi0xNjlkODA1ZDM1ZTJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoHg7cCBFxHCEdRp7TDX+WrAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggOSXk8MvBVkIvEpA8PK3kA+x6SoHRbv1rFYQULn0fwqKkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIj9r+21oc3ncc8CkVmSzXAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHQGVGuTA9OqdW9a9HTvJN3idSns0aztHPBWpe0W6HelZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GW4kZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmY4NWU5ZWJlLTMzYWYtNGI0MS1hNWE3LWI0ZjU4MDk0ZDJmOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmU1OGRiNDg2LWJhMGUtNGFjOC1iOWUwLWRiYzFmZDIyYTUyNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA5JeTwy8FWQi8SkDw8reQD7HpKgdFu/WsVhBQufR/CoqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggBf0H7rHZr/nNOnn2DU+BeKTQu2zHWDWlqIRd7KqRbxCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg90716KU/ahpn3bErU8m0h3pLvaKeDG4mOPGeqZUU3EJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAYaTTK0riGqS1a84B4vLgdK9JsqQf56EcAmAoLnWKSvhKJsy4CPXvp4xqZ4yB7APpPOYdOFF/eNZO28VCapo+I=</c2pa:manifest></metadata></svg>

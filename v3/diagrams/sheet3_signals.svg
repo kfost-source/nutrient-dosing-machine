@@ -1,0 +1,348 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1188" width="1680" height="1188" font-family="Liberation Sans, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><rect width="1680" height="1188" fill="#fff"/><text x="40" y="46" font-size="24" text-anchor="start" font-weight="700" fill="#1c2529">Controller connections</text>
+<text x="40" y="72" font-size="14" text-anchor="start" font-weight="400" fill="#5b676d">Every signal in the controller code has one terminal here. The names on the right are the names in the code.</text>
+<rect x="40" y="100" width="520" height="28" rx="3" fill="#e6eef4" stroke="#33639c" stroke-width="1.2" stroke-dasharray=""/>
+<text x="50" y="119" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Switched 24 V outputs, 25 of 36</text>
+<rect x="40" y="128" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="145" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q1</text>
+<text x="88" y="145" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">SV-S</text>
+<text x="174" y="145" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Water shutoff at the house tap</text>
+<text x="552" y="145" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">source</text>
+<rect x="40" y="152" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="169" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q2</text>
+<text x="88" y="169" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">IV-01</text>
+<text x="174" y="169" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Water shutoff at the machine</text>
+<text x="552" y="169" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">inlet</text>
+<rect x="40" y="176" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="193" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q3</text>
+<text x="88" y="193" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">FV-01</text>
+<text x="174" y="193" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Water into the mixing tank, in series with LSHH-M</text>
+<text x="552" y="193" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">fillValve</text>
+<rect x="40" y="200" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="217" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q4</text>
+<text x="88" y="217" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">CV-01</text>
+<text x="174" y="217" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Concentrate to the mixer</text>
+<text x="552" y="217" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">concValve</text>
+<rect x="40" y="224" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="241" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q5</text>
+<text x="88" y="241" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">RV-01</text>
+<text x="174" y="241" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Mixing loop</text>
+<text x="552" y="241" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">recirc</text>
+<rect x="40" y="248" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="265" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q6</text>
+<text x="88" y="265" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">SV-01</text>
+<text x="174" y="265" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">All deliveries, in series with K4</text>
+<text x="552" y="265" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">series</text>
+<rect x="40" y="272" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="289" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q7</text>
+<text x="88" y="289" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">WV-01</text>
+<text x="174" y="289" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Water wand</text>
+<text x="552" y="289" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">wand</text>
+<rect x="40" y="296" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="313" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q8</text>
+<text x="88" y="313" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">ZV-1</text>
+<text x="174" y="313" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Zone 1</text>
+<text x="552" y="313" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">zone[0]</text>
+<rect x="40" y="320" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="337" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q9</text>
+<text x="88" y="337" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">ZV-2</text>
+<text x="174" y="337" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Zone 2</text>
+<text x="552" y="337" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">zone[1]</text>
+<rect x="40" y="344" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="361" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q10</text>
+<text x="88" y="361" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">ZV-3</text>
+<text x="174" y="361" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Zone 3</text>
+<text x="552" y="361" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">zone[2]</text>
+<rect x="40" y="368" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="385" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q11</text>
+<text x="88" y="385" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">ZV-4</text>
+<text x="174" y="385" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Zone 4</text>
+<text x="552" y="385" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">zone[3]</text>
+<rect x="40" y="392" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="409" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q12</text>
+<text x="88" y="409" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">ZV-5</text>
+<text x="174" y="409" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Zone 5</text>
+<text x="552" y="409" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">zone[4]</text>
+<rect x="40" y="416" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="433" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q13</text>
+<text x="88" y="433" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">ZV-6</text>
+<text x="174" y="433" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Zone 6</text>
+<text x="552" y="433" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">zone[5]</text>
+<rect x="40" y="440" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="457" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q14</text>
+<text x="88" y="457" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">ZV-7</text>
+<text x="174" y="457" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Zone 7</text>
+<text x="552" y="457" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">zone[6]</text>
+<rect x="40" y="464" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="481" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q15</text>
+<text x="88" y="481" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">ZV-8</text>
+<text x="174" y="481" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Zone 8</text>
+<text x="552" y="481" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">zone[7]</text>
+<rect x="40" y="488" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="505" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q16</text>
+<text x="88" y="505" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">ZV-9</text>
+<text x="174" y="505" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Drain</text>
+<text x="552" y="505" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">drain</text>
+<rect x="40" y="512" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="529" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q17</text>
+<text x="88" y="529" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">AP-01</text>
+<text x="174" y="529" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Air to the mixing tank</text>
+<text x="552" y="529" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">air</text>
+<rect x="40" y="536" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="553" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q18</text>
+<text x="88" y="553" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">AP-02</text>
+<text x="174" y="553" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Air to tanks B and C</text>
+<text x="552" y="553" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">stirBC</text>
+<rect x="40" y="560" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="577" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q19</text>
+<text x="88" y="577" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">AP-03</text>
+<text x="174" y="577" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Air to tank A</text>
+<text x="552" y="577" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">stirA</text>
+<rect x="40" y="584" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="601" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q20</text>
+<text x="88" y="601" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">H1</text>
+<text x="174" y="601" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Red light</text>
+<text x="552" y="601" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">red</text>
+<rect x="40" y="608" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="625" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q21</text>
+<text x="88" y="625" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">H2</text>
+<text x="174" y="625" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Amber light</text>
+<text x="552" y="625" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">amber</text>
+<rect x="40" y="632" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="649" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q22</text>
+<text x="88" y="649" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">H3</text>
+<text x="174" y="649" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Green light</text>
+<text x="552" y="649" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">green</text>
+<rect x="40" y="656" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="673" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q23</text>
+<text x="88" y="673" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">H4</text>
+<text x="174" y="673" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Horn</text>
+<text x="552" y="673" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">horn</text>
+<rect x="40" y="680" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="697" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q24</text>
+<text x="88" y="697" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">WD-1</text>
+<text x="174" y="697" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Pulse to the watchdog, solid state</text>
+<text x="552" y="697" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">heartbeat</text>
+<rect x="40" y="704" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="50" y="721" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q25</text>
+<text x="88" y="721" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">K3</text>
+<text x="174" y="721" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Changeover: acid pumps or pH up pump</text>
+<text x="552" y="721" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">baseSel</text>
+<text x="40" y="750" font-size="12" text-anchor="start" font-weight="400" fill="#5b676d">Prototype: controller with four output modules. Production: one own board.</text>
+<rect x="580" y="100" width="520" height="28" rx="3" fill="#e6eef4" stroke="#33639c" stroke-width="1.2" stroke-dasharray=""/>
+<text x="590" y="119" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Speed, pump and data outputs</text>
+<rect x="580" y="128" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="145" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">A1</text>
+<text x="628" y="145" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">P-01</text>
+<text x="698" y="145" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Batch pump speed, 0 to 10 V</text>
+<text x="1092" y="145" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">pumpC</text>
+<rect x="580" y="152" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="169" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">A2</text>
+<text x="628" y="169" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">P-02</text>
+<text x="698" y="169" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Water pump speed, 0 to 10 V</text>
+<text x="1092" y="169" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">pumpW</text>
+<rect x="580" y="176" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="193" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">S1</text>
+<text x="628" y="193" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">DP-A</text>
+<text x="698" y="193" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Stock A</text>
+<text x="1092" y="193" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">dose[P_A]</text>
+<rect x="580" y="200" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="217" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">S2</text>
+<text x="628" y="217" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">DP-B</text>
+<text x="698" y="217" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Stock B</text>
+<text x="1092" y="217" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">dose[P_B]</text>
+<rect x="580" y="224" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="241" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">S3</text>
+<text x="628" y="241" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">DP-C</text>
+<text x="698" y="241" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Stock C</text>
+<text x="1092" y="241" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">dose[P_C]</text>
+<rect x="580" y="248" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="265" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">S4</text>
+<text x="628" y="265" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">DP-D</text>
+<text x="698" y="265" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Acid into the batch</text>
+<text x="1092" y="265" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">dose[P_ACID]</text>
+<rect x="580" y="272" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="289" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">S5</text>
+<text x="628" y="289" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">DP-E</text>
+<text x="698" y="289" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">EC stock</text>
+<text x="1092" y="289" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">dose[P_EC]</text>
+<rect x="580" y="296" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="313" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">S6</text>
+<text x="628" y="313" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">DP-U</text>
+<text x="698" y="313" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">pH up into the dilution water</text>
+<text x="1092" y="313" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">dose[P_BASE], baseMlMin</text>
+<rect x="580" y="320" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="337" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">S7</text>
+<text x="628" y="337" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">DP-F</text>
+<text x="698" y="337" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Fine acid into the dilution water</text>
+<text x="1092" y="337" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">dose[P_FINE], fineMlMin</text>
+<rect x="580" y="344" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="361" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">S8</text>
+<text x="628" y="361" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">LD-1</text>
+<text x="698" y="361" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Seven filler lights and one inside</text>
+<text x="1092" y="361" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">light[], inside</text>
+<rect x="580" y="368" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="385" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B2</text>
+<text x="628" y="385" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">OS-1</text>
+<text x="698" y="385" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Self-test of the outlet stop, by data line</text>
+<text x="1092" y="385" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">testStop</text>
+<rect x="580" y="416" width="520" height="28" rx="3" fill="#e6eef4" stroke="#33639c" stroke-width="1.2" stroke-dasharray=""/>
+<text x="590" y="435" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Digital inputs, 24 V</text>
+<rect x="580" y="444" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="461" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">I1</text>
+<text x="628" y="461" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">FT-01</text>
+<text x="698" y="461" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Pulses, interrupt input</text>
+<text x="1092" y="461" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">flowIn_Lpm</text>
+<rect x="580" y="468" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="485" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">I2</text>
+<text x="628" y="485" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">FT-02</text>
+<text x="698" y="485" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Pulses, interrupt input</text>
+<text x="1092" y="485" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">flowConc_Lpm</text>
+<rect x="580" y="492" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="509" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">I3</text>
+<text x="628" y="509" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">FT-03</text>
+<text x="698" y="509" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Pulses, interrupt input</text>
+<text x="1092" y="509" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">flowWater_Lpm</text>
+<rect x="580" y="516" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="533" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">I4</text>
+<text x="628" y="533" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">LSHH-M</text>
+<text x="698" y="533" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Second contact of the high switch, closed when dry</text>
+<text x="1092" y="533" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">highSwitch</text>
+<rect x="580" y="540" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="557" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">I5</text>
+<text x="628" y="557" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">LS-T</text>
+<text x="698" y="557" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Drip tray, closed loop through the sensor</text>
+<text x="1092" y="557" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">leak</text>
+<rect x="580" y="564" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="581" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">I6</text>
+<text x="628" y="581" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">SR-1</text>
+<text x="698" y="581" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Safety relay is on</text>
+<text x="1092" y="581" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">estopOK</text>
+<rect x="580" y="588" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="605" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">I7</text>
+<text x="628" y="605" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">S1</text>
+<text x="698" y="605" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Reset button</text>
+<text x="1092" y="605" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">reset</text>
+<rect x="580" y="612" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="629" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">I8</text>
+<text x="628" y="629" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">S3</text>
+<text x="698" y="629" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Wand trigger, 24 V limited to 5 mA</text>
+<text x="1092" y="629" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">wandTrigger</text>
+<rect x="580" y="636" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="653" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">I9</text>
+<text x="628" y="653" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">OS-1</text>
+<text x="698" y="653" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Outlet check has stopped delivery</text>
+<text x="1092" y="653" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">outletTrip</text>
+<rect x="580" y="684" width="520" height="28" rx="3" fill="#e6eef4" stroke="#33639c" stroke-width="1.2" stroke-dasharray=""/>
+<text x="590" y="703" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Analog inputs</text>
+<rect x="580" y="712" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="729" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">U1</text>
+<text x="628" y="729" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">PT-01</text>
+<text x="710" y="729" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Pressure switch, closes at 2.6 bar</text>
+<text x="1092" y="729" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">press_bar</text>
+<rect x="580" y="736" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="753" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">U2</text>
+<text x="628" y="753" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">LT-W</text>
+<text x="710" y="753" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">0 to 10 V</text>
+<text x="1092" y="753" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">break_L</text>
+<rect x="580" y="760" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="777" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">U3</text>
+<text x="628" y="777" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">P-01</text>
+<text x="710" y="777" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Motor current</text>
+<text x="1092" y="777" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">ampsC</text>
+<rect x="580" y="784" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="801" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">U4</text>
+<text x="628" y="801" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">P-02</text>
+<text x="710" y="801" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Motor current</text>
+<text x="1092" y="801" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">ampsW</text>
+<rect x="580" y="808" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="825" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">U5</text>
+<text x="628" y="825" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">Input bus</text>
+<text x="710" y="825" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Before the converter, through a divider</text>
+<text x="1092" y="825" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">volts</text>
+<rect x="580" y="832" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="590" y="849" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">U6</text>
+<text x="628" y="849" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">TT-P</text>
+<text x="710" y="849" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Control box temperature</text>
+<text x="1092" y="849" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">panelC</text>
+<rect x="1120" y="100" width="520" height="28" rx="3" fill="#e6eef4" stroke="#33639c" stroke-width="1.2" stroke-dasharray=""/>
+<text x="1130" y="119" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Data lines, RS-485</text>
+<rect x="1120" y="128" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="1130" y="145" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B1</text>
+<text x="1168" y="145" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">WT-01</text>
+<text x="1308" y="145" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Mixing tank scale</text>
+<text x="1632" y="145" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">scale_kg</text>
+<rect x="1120" y="152" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="1130" y="169" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B1</text>
+<text x="1168" y="169" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">WT-02</text>
+<text x="1308" y="169" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Acid bottle scale</text>
+<text x="1632" y="169" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">acid_kg</text>
+<rect x="1120" y="176" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="1130" y="193" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B1</text>
+<text x="1168" y="193" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">LT-A, LT-B, LT-C</text>
+<text x="1308" y="193" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Level strips; the bottles are counted</text>
+<text x="1632" y="193" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">stock_L[]</text>
+<rect x="1120" y="200" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="1130" y="217" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B2</text>
+<text x="1168" y="217" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">AT-01A</text>
+<text x="1308" y="217" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Batch pH</text>
+<text x="1632" y="217" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">ph1</text>
+<rect x="1120" y="224" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="1130" y="241" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B2</text>
+<text x="1168" y="241" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">AT-01B</text>
+<text x="1308" y="241" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Batch pH</text>
+<text x="1632" y="241" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">ph2</text>
+<rect x="1120" y="248" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="1130" y="265" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B2</text>
+<text x="1168" y="265" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">AT-02</text>
+<text x="1308" y="265" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Batch EC and temperature</text>
+<text x="1632" y="265" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">ec, temp</text>
+<rect x="1120" y="272" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="1130" y="289" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B2</text>
+<text x="1168" y="289" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">OS-1</text>
+<text x="1308" y="289" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Outlet pH and EC, passed on</text>
+<text x="1632" y="289" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">outPh, outEc</text>
+<rect x="1120" y="296" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="1130" y="313" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B3</text>
+<text x="1168" y="313" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">X20</text>
+<text x="1308" y="313" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Crop-zone kits: level, EC, pH, flow, leak</text>
+<text x="1632" y="313" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">zone[]</text>
+<text x="1120" y="342" font-size="12" text-anchor="start" font-weight="400" fill="#5b676d">B1 scales and levels. B2 probes, each isolated. B3 crop-zone kits.</text>
+<text x="1120" y="358" font-size="12" text-anchor="start" font-weight="400" fill="#5b676d">Each line has a 120 ohm resistor at both ends and its own shielded pair.</text>
+<rect x="1290" y="492" width="180" height="90" rx="4" fill="#eef5fb" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1380.0" y="512" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">PLC-1</text>
+<text x="1380.0" y="528" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">controller, runs</text>
+<text x="1380.0" y="542" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">ndm3_core.h</text>
+<text x="1380.0" y="556" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">works with no screen</text>
+<rect x="1120" y="382" width="150" height="74" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1195.0" y="402" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">HMI-1</text>
+<text x="1195.0" y="418" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">touchscreen: may ask,</text>
+<text x="1195.0" y="432" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">never bypass</text>
+<rect x="1490" y="382" width="150" height="74" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1565.0" y="402" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">SB-1</text>
+<text x="1565.0" y="418" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">stepper and light board</text>
+<text x="1565.0" y="432" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">S1 to S8</text>
+<rect x="1120" y="622" width="150" height="74" rx="4" fill="#fdeeee" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1195.0" y="642" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">OS-1</text>
+<text x="1195.0" y="658" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">outlet check: gets only</text>
+<text x="1195.0" y="672" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">the strength limit</text>
+<rect x="1490" y="622" width="150" height="74" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1565.0" y="642" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">X20</text>
+<text x="1565.0" y="658" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">to six crop-zone kits</text>
+<polyline points="1270,419 1330,419 1330,490" fill="none" stroke="#33639c" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1330,490 1333.5,482.1 1326.5,482.1" fill="#33639c"/>
+<text x="1278" y="412" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">Ethernet</text>
+<polyline points="1430,490 1430,419 1488,419" fill="none" stroke="#33639c" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1488,419 1480.1,415.5 1480.1,422.5" fill="#33639c"/>
+<text x="1436" y="412" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">RS-485</text>
+<polyline points="1330,584 1330,659 1272,659" fill="none" stroke="#33639c" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1272,659 1279.9,662.5 1279.9,655.5" fill="#33639c"/>
+<text x="1276" y="678" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">RS-485, I9</text>
+<polyline points="1430,584 1430,659 1488,659" fill="none" stroke="#33639c" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1488,659 1480.1,655.5 1480.1,662.5" fill="#33639c"/>
+<text x="1440" y="678" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">B3</text>
+<text x="1120" y="727" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">A broken wire is safe: the leak loop, the high switch and the emergency stop</text>
+<text x="1120" y="743" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">are closed circuits, 4 to 20 mA and data lines are checked for silence,</text>
+<text x="1120" y="759" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">and a probe out of range stops delivery.</text>
+<text x="1120" y="783" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">The three flow meters need inputs that count pulses by interrupt.</text>
+<text x="1120" y="799" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Q24 must be solid state, because it switches four times a second.</text>
+<text x="1640" y="1164" font-size="12" text-anchor="end" font-weight="400" fill="#5b676d">Nutrient Dosing Machine Version 3, sheet 3 of 4, 22 December 2026. Design drawing, not built or certified.</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiOWY0NmM3OC1lNDg4LTQ3OTctOWM2OC1lODdlMmQ0OGVhYjIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPpHPY/9yiCfXr7WiJqpX68AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphODNhNjExZi0xZjM3LTRmOTItYmIwNS02MmU0NGIyMDdkM2ZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoQ44xLiRt3CqM4XY9TP4+awAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggdcx17Kqhp/qvL2pSCxNI2p9XDLT978v3CDHRmTClt3ykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPMdGhEhtJ+7Jm0iLHF4n1MAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPlBwg7AlbluxmnSHcxD4yWZxzpXe0CimAVWb3/AnNZIZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GZsPZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmI5ZjQ2Yzc4LWU0ODgtNDc5Ny05YzY4LWU4N2UyZDQ4ZWFiMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjFlNDFhNmY5LTA4YTgtNDI3Mi1iNGRhLWRhMWYwNTExMDM1OXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB1zHXsqqGn+q8valILE0jan1cMtP3vy/cIMdGZMKW3fKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggKovC7GjphQaWvnxatMmK0GxGZRUsB99rFgnN+cjO1zGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggu/qlo5aC0XES7ljkTmru7TTpMNLPCdwr3IcVDuEKPJB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEo1pCooDFk6/qRBYlBsCg3EomWd/jizRENNdPxaqDGuznT62/84MpWyAeGDAf21IAfPPe5J2DQom2AifBZpKNg=</c2pa:manifest></metadata></svg>
