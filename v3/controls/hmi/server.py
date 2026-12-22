@@ -36,6 +36,52 @@ class Sim:
         for l in s.p.stdout:
             with LOCK: STATE['data'] = json.loads(l); STATE['t'] = time.time()
     def send(s, c): s.p.stdin.write(c + '\n'); s.p.stdin.flush()
+class History:
+    """The machine's diary, copied from its memory chip into journal.csv, which any spreadsheet opens. The machine keeps the last two years by itself, so nothing is missing after this computer was off.
+    It asks for the pages it lacks, one at a time. A machine with a new memory chip counts from the start again: the old file is then kept under another name."""
+    HEAD = 'number;local time;machine hours;event;crop;details\n'
+    LINE = re.compile(r'^\d{1,9};[ -~]{0,300}$')
+    def __init__(s, path):
+        s.path, s.asked, s.next, s.gate = path, 0, 0, threading.Lock()
+        try:
+            if os.path.exists(path):
+                with open(path, 'r+b') as f:                                                       # a power cut can leave half a line at the end: drop it, the machine sends it again
+                    n = f.seek(0, 2); f.seek(max(0, n - 4096)); t = f.read(); k = t.rfind(b'\n') + 1; f.truncate(n - len(t) + k); l = t[:k].splitlines()
+                    if l and re.match(rb'^\d{1,9};', l[-1]): s.next = int(l[-1].split(b';')[0]) + 1
+        except OSError as e: print('The diary cannot be read:', e, flush=True)
+    def want(s, end):
+        """The request to send now, or nothing. end: number of the next entry the machine will write, 0 when its memory chip does not answer."""
+        if not end or time.monotonic() - s.asked < (3 if s.asked else 0): return ''
+        if s.next > end:
+            if os.path.exists(s.path): os.replace(s.path, '%s-until-%s.csv' % (s.path[:-4] if s.path.endswith('.csv') else s.path, time.strftime('%Y%m%d-%H%M%S'))); s.next = 0
+        if s.next == end: return ''
+        s.asked = time.monotonic(); return 'journal %d' % s.next
+    def got(s, d):
+        try: s.keep(d)
+        except OSError as e: s.asked = time.monotonic() + 60; print('The diary cannot be saved:', e, flush=True)     # a full or broken disk must not take the screen away
+    def keep(s, d):
+        l = d.get('lines')
+        if not isinstance(l, list): return
+        l = [x for x in l if isinstance(x, str) and s.LINE.match(x) and int(x.split(';')[0]) >= s.next]; s.asked = 0
+        if not l: return
+        with s.gate:
+            new = not os.path.exists(s.path) or not os.path.getsize(s.path)
+            with open(s.path, 'a', encoding='ascii') as f: f.write((s.HEAD if new else '') + '\n'.join(l) + '\n'); f.flush(); os.fsync(f.fileno())
+            s.next = int(l[-1].split(';')[0]) + 1
+    def last(s, kind, before, n=40):
+        """The newest entries of one kind before a number, newest first. Reads the file from its end."""
+        K = {'batch': (b'batch sent',), 'alarm': (b'alarm', b'alarm over'), 'crop': (b'crop',), 'work': (b'start', b'recipe changed', b'calibration', b'safety test', b'cleaned', b'wand', b'entries lost')}.get(kind); o = []
+        with s.gate:
+            if not os.path.exists(s.path): return o
+            with open(s.path, 'rb') as f:
+                at = f.seek(0, 2); rest = b''
+                while at > 0 and len(o) < n:
+                    k = min(at, 65536); at -= k; f.seek(at); L = (f.read(k) + rest).split(b'\n'); rest = L.pop(0) if at else b''
+                    for l in reversed(L):
+                        w = l.split(b';', 5)
+                        if len(w) == 6 and w[0].isdigit() and (not before or int(w[0]) < before) and (not K or w[3] in K): o.append([x.decode('ascii', 'replace') for x in w])
+                        if len(o) >= n: break
+        return o
 class Board:
     """The real controller at the end of a USB cable: one line of JSON twice a second, one line of text for each request. Opens the cable again whenever it was pulled."""
     def __init__(s, path): s.path, s.f, s.told, s.gate = path, None, 0, threading.Lock(); threading.Thread(target=s.run, daemon=True).start()
@@ -55,6 +101,11 @@ class Board:
                         l, buf = buf.split(b'\n', 1)
                         try: d = json.loads(l)
                         except ValueError: continue                                # the first line after plugging in is often cut
+                        if isinstance(d, dict) and 'journal' in d: HISTORY.got(d); d = {'jend': d.get('end')}                 # and ask for the next page at once
+                        if isinstance(d, dict) and isinstance(d.get('jend'), int):
+                            try: c = HISTORY.want(d['jend'])
+                            except OSError: c = ''
+                            if c: s.send(c)
                         if isinstance(d, dict) and 'state' in d:
                             with LOCK: STATE['data'] = d; STATE['t'] = time.time()
             except (OSError, termios.error): pass
@@ -74,6 +125,8 @@ class Hd(http.server.BaseHTTPRequestHandler):
         if s.path == '/state':
             with LOCK: d = dict(STATE['data'] or {}); d['age'] = round(time.time() - STATE['t'], 1); d['sim'] = SIMULATED; d['locked'] = LOCKER.locked(); d['nocode'] = not LOCKER.isset()
             return s.out(json.dumps(d).encode())
+        m = re.match(r'^/history\?kind=(all|batch|alarm|crop|work)&before=(\d{1,9})$', s.path)
+        if m: return s.out(json.dumps(HISTORY.last(m[1], int(m[2]))).encode())
         if s.path.split('?')[0] in ('/', '/index.html'): return s.out(open(H + '/index.html', 'rb').read(), 'text/html; charset=utf-8')
         s.out(b'{}', code=404)
     def do_POST(s):
@@ -89,6 +142,6 @@ class Hd(http.server.BaseHTTPRequestHandler):
         if ALLOWED.match(c) or (SIMULATED and SIM_ONLY.match(c)): SRC.send(c); return s.out(b'{"ok":true}')
         s.out(b'{"ok":false,"why":"request not allowed"}', code=400)
 if __name__ == '__main__':
-    a = argparse.ArgumentParser(); a.add_argument('--sim', action='store_true'); a.add_argument('--serial', metavar='DEVICE'); a.add_argument('--port', type=int, default=8080); a.add_argument('--code-file', default=H + '/screen_code.json'); a = a.parse_args()
+    a = argparse.ArgumentParser(); a.add_argument('--sim', action='store_true'); a.add_argument('--serial', metavar='DEVICE'); a.add_argument('--port', type=int, default=8080); a.add_argument('--code-file', default=H + '/screen_code.json'); a.add_argument('--history', default=H + '/journal.csv', help='where the copy of the diary is kept'); a = a.parse_args()
     if bool(a.sim) == bool(a.serial): raise SystemExit('Say either --serial DEVICE, for the machine, or --sim, for the simulation.')
-    LOCKER = Code(a.code_file); GATE = threading.Lock(); SIMULATED = a.sim; SRC = Sim() if a.sim else Board(a.serial); print('open http://localhost:%d' % a.port, flush=True); http.server.ThreadingHTTPServer(('127.0.0.1', a.port), Hd).serve_forever()
+    LOCKER = Code(a.code_file); GATE = threading.Lock(); SIMULATED = a.sim; HISTORY = History(a.history if a.serial else os.devnull + '.none'); SRC = Sim() if a.sim else Board(a.serial); print('open http://localhost:%d' % a.port, flush=True); http.server.ThreadingHTTPServer(('127.0.0.1', a.port), Hd).serve_forever()

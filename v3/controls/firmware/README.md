@@ -3,10 +3,10 @@ They join the controller code (../core) to the terminals, data lines, memory and
 - main/main.cpp: main controller with four output modules. Its first lines are the wiring list
 - safety/safety.cpp: second controller in place of our board OS-1: outlet check and water stop, with its own probes and its own relays
 - machine.h: what the main controller does: data line, memory, crop kits, link to the safety controller, clock, status
-- safety.h: the same for the safety controller. store.h: what survives a power cut. screen.h: what the screen may ask, and what it is told
+- safety.h: the same for the safety controller. store.h: what survives a power cut. journal.h: the diary. screen.h: what the screen may ask, and what it is told
 - platformio.ini: loads both programs. Not tried
-- test_firmware.cpp, cases.h, pc/: both programs, unchanged, on a PC. Behind their terminals stand the simulated machine, the programs of our own boards, six crop kits, five probes and a memory chip. Every message goes byte by byte at its real speed. 19 cases, all pass: results.csv
-- check_screen_link.py: the real screen server on a simulated USB cable: 10 checks, all pass
+- test_firmware.cpp, cases.h, pc/: both programs, unchanged, on a PC. Behind their terminals stand the simulated machine, the programs of our own boards, six crop kits, five probes and a memory chip. Every message goes byte by byte at its real speed. 21 cases, all pass: results.csv
+- check_screen_link.py: the real screen server on a simulated USB cable: 14 checks, all pass
 
 Run: g++ -std=c++11 -O2 -w -I. -Ipc -I../core -I../boards -I../sim -I../../zone-kit test_firmware.cpp -o tf -pthread && ./tf; python3 check_screen_link.py ./tf
 
@@ -32,10 +32,13 @@ Run: g++ -std=c++11 -O2 -w -I. -Ipc -I../core -I../boards -I../sim -I../../zone-
 - With 2% of all messages damaged the machine still made 18 batches in 12 hours.
 - A probe that misses three questions in a row counts as silent. Single lost answers are asked again.
 - Memory: 64 blocks used in turn, two good copies at any time, each with a check sum. Ten years of use come to about 8,200 of the 100,000 erasures the chip stands. If the memory fails, the machine says so and starts no new batch.
+- The diary takes 5 MB behind those blocks, 32 bytes for each entry with its own check sum, written round and round. It holds 874 of the busiest days. Room is made only while no valve or pump has power, and if there is none the entry is dropped and counted: the diary never delays the machine. A power cut costs one entry at most.
+- The screen computer copies new entries into journal.csv beside its program, or where --history says: number, local time, machine hours, event, crop, details, with semicolons between. After it was off it fetches what it missed. If it cannot save, the screen goes on.
 - The controller's own clock runs about ten days without power. The screen computer sets it; an impossible time is refused.
 
 ## Open
 - First build with the real tools, then every terminal by hand, before any pump has power
 - The programs of our own boards are ready to load (../boards/chip) and have run on a simulated chip only
+- Whether the memory library takes 32 bytes at a time, as the diary and the state need. By the chip's data it can
 - PLC-1, our own controller for production, still needs its own version of this program
 - Whether the reason for a restart can be read on this controller. If not, a restart by the watchdog shows as a power cut, which is handled the same safe way

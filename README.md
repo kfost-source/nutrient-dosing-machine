@@ -6,7 +6,7 @@ A cart that fits through a door and acts as the central brain of a hydroponic ga
 adjusts pH and strength, and feeds up to eight crop zones, each with its own recipe. It is sized for about 40 m² of vegetables, herbs and
 fruit.
 
-**Current version: 3.9.0**, in [`v3/`](v3/). The original machine (PR-02) is version
+**Current version: 3.10.0**, in [`v3/`](v3/). The original machine (PR-02) is version
 1.0.0: [see it as it was](https://github.com/kfost-source/nutrient-dosing-machine/tree/60a69491a74221d244316ca855be12d0e9bd1692). [What changed](CHANGELOG.md).
 
 > **Status: a design on paper, not a product. No version has been built or run on hardware.**
@@ -20,8 +20,14 @@ fruit.
 > - **Don't use the controller programs on a real machine yet.** They were never built with the makers' real tools and never ran on a real
 >   controller. The programs of our own boards have only run on a simulated chip. The [building guide](v3/guides/building_guide.md) now covers all
 >   11 stages, but whoever builds the first machine needs someone who can read the programs and correct them at the bench.
+> - **Don't order the later controller board PLC-1.** Two of its chips share one address, in every version so far, and that isn't corrected yet.
+>   The first machine doesn't use this board.
 > - Nobody has built or used a machine with the guides. A welder, a machinist and a qualified electrician should look at the plans before work
 >   starts. Nothing is certified.
+>
+> **Correction to 3.0.0 through 3.9.0:** a pump for EC stock that never stops could make the machine take a healthy crop for a weak one and feed it
+> up to 14% too strong, in the simulation. After a power cut or a stop, the outlet check could also stop the next delivery for no reason. Version
+> 3.10.0 fixes both, in simulation. Don't use the older controller programs.
 >
 > **Correction to 3.0.0 through 3.7.0:** joining all the parts for the real controller showed more mistakes. The worst is in 3.5.0 through 3.7.0:
 > the program for the probes asked for the wrong value and would have read the water temperature as pH. The EC stock and pH up bottles had no
@@ -63,7 +69,7 @@ fruit.
 | Guides | [building guide](v3/guides/building_guide.md) and [user guide](v3/guides/user_guide.md), not tried on a real machine |
 | Build drawings | [88 sheets](v3/drawings/NDM-V3_build_drawings.pdf) |
 | Circuits | [31 pages of schematics](v3/electronics/NDM-V3_circuits.pdf) and [layouts](v3/electronics/) for all ten boards of our own |
-| Fault handling | 111 of 111 simulated test lines and 19 of 19 tests of the prototype's controller programs pass; 31 of 31 tests of our own boards' programs pass on a simulated chip; 144 of 145 part faults end safely in simulation |
+| Fault handling | 112 of 112 simulated test lines and 21 of 21 tests of the prototype's controller programs pass; 31 of 31 tests of our own boards' programs pass on a simulated chip; 144 of 145 part faults end safely in simulation |
 
 ## What is new in Version 3
 
@@ -73,6 +79,8 @@ fruit.
 - A water wand fills the stock tanks with measured water, so there are no jugs to lift.
 - A light beside each filler shows which one to use, and calibration cups sit on a work top.
 - A new machine leads you through its first setup on the screen, in seven steps.
+- It keeps a diary of more than two years, which the screen computer copies into a table.
+- Updates go in only if they carry the owner's own signature.
 - A kit at each crop stores, airs and measures the solution, and waters the plants.
 
 ## Pictures

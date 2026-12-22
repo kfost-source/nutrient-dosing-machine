@@ -6,6 +6,7 @@
 #include "boards2.h"
 #include "store.h"
 #include "screen.h"
+#include "journal.h"
 namespace ndmf {
 using ndmb::Frame;
 // terminals Q1 to Q25 in the order of diagrams/signal_list.csv
@@ -19,6 +20,7 @@ struct Contact { bool on = false; int n = 0; bool take(bool x) { if (x == on) n 
 // ------------------------------------------------------------------ data lines: one question at a time on each, in the order of urgency
 enum Kind { K_SB, K_WB, K_LT, K_PH, K_EC, K_KIT };
 struct Device { uint8_t kind, idx, adr, port; uint16_t every, wait; uint32_t due; uint16_t missed; uint32_t good; bool use; };       // every: ms between questions. wait: ms for an answer
+static const int PROGRAM = 10;                                                                 // one more for every program that leaves this folder; an update checks it after loading
 struct Lines { int ports; uint8_t boards, probes, kits; };                                     // which port each group is on
 static const Lines ONE_LINE = {1, 0, 0, 0}, THREE_LINES = {3, 0, 1, 2};                       // the bought controller has one RS-485 port, our own board PLC-1 has three
 static const uint8_t PROBE_ADR[3] = {2, 3, 4};                                                 // AT-01A, AT-01B, AT-02: must be given to the probes before they are wired in, address 1 is the pump board
@@ -33,23 +35,26 @@ struct Record { Controller::Nv nv; uint32_t wall; };
 //   and for the store: read(at, to, n), write(at, from, n), erase(at)
 template <class H> class Machine {
  public:
-  Controller c; Inputs in; ndmb::B1Master boards; ndmb::Bridge bridge; ndmb::OsLink link; Screen screen; Store<H> store; Device dev[17]; Kit kit[NZ]; Probe probe[3]; bool q[NQ]; bool restored = false; uint32_t slowest = 0, badAnswers = 0, asked = 0, busyMs = 0;   // slowest: longest pause between two orders to the pump board, ms
-  Machine(H& h, const Lines& l) : store(h), hw(h), lines(l) { memset(&in, 0, sizeof in); memset(q, 0, sizeof q); memset(&pins, 0, sizeof pins); memset(old, 0, sizeof old); memset(&saved, 0, sizeof saved); int n = 0; auto add = [&](int kind, int idx, int adr, int port, int every, int wait) { Device d = {(uint8_t)kind, (uint8_t)idx, (uint8_t)adr, (uint8_t)port, (uint16_t)every, (uint16_t)wait, 0, 0, 0, true}; dev[n++] = d; };
+  Controller c; Inputs in; ndmb::B1Master boards; ndmb::Bridge bridge; ndmb::OsLink link; Screen screen; Store<H> store; Diary<H> diary; Device dev[17]; Kit kit[NZ]; Probe probe[3]; bool q[NQ]; bool restored = false; uint32_t slowest = 0, badAnswers = 0, asked = 0, busyMs = 0;   // slowest: longest pause between two orders to the pump board, ms
+  Machine(H& h, const Lines& l) : store(h), diary(h), hw(h), lines(l) { memset(&in, 0, sizeof in); memset(q, 0, sizeof q); memset(&pins, 0, sizeof pins); memset(old, 0, sizeof old); memset(&saved, 0, sizeof saved); int n = 0; auto add = [&](int kind, int idx, int adr, int port, int every, int wait) { Device d = {(uint8_t)kind, (uint8_t)idx, (uint8_t)adr, (uint8_t)port, (uint16_t)every, (uint16_t)wait, 0, 0, 0, true}; dev[n++] = d; };
     add(K_SB, 0, 1, l.boards, 100, 20); add(K_WB, 0, 10, l.boards, 100, 20); for (int i = 0; i < 4; i++) add(K_LT, i, 20 + i, l.boards, 400, 20); for (int i = 0; i < 3; i++) add(i < 2 ? K_PH : K_EC, i, PROBE_ADR[i], l.probes, 500, 60); for (int i = 0; i < NZ; i++) add(K_KIT, i, 40 + i, l.kits, 2000, 20);
     for (int i = 0; i < 3; i++) { cur[i] = -1; again[i] = false; at[i] = freeAt[i] = 0; } cropPlan(c.cfg, 6); }
   // once after the start, with every output off. watchdog: the start came from the controller's own watchdog
-  void begin(bool watchdog) { Record r; last = lastRead = lastOrder = bootAt = hw.ms(); restored = store.begin(&r, sizeof r); uint32_t w = hw.wall(); if (restored) { bool known = w && r.wall && w >= r.wall && w - r.wall < 400u * 86400u; c.restore(r.nv, watchdog, known ? w - r.wall : 0); offBefore = known ? 0 : r.wall; } day = w / 86400; for (int i = 0; i < 17; i++) dev[i].due = bootAt; for (int i = 0; i < 3; i++) freeAt[i] = bootAt; hw.write(q); }
+  void begin(bool watchdog) { Record r; last = lastRead = lastOrder = bootAt = hw.ms(); restored = store.begin(&r, sizeof r); uint32_t w = hw.wall(); if (restored) { bool known = w && r.wall && w >= r.wall && w - r.wall < 400u * 86400u; c.restore(r.nv, watchdog, known ? w - r.wall : 0); offBefore = known ? 0 : r.wall; } diary.begin(c, w, restored, watchdog); day = w / 86400; for (int i = 0; i < 17; i++) dev[i].due = bootAt; for (int i = 0; i < 3; i++) freeAt[i] = bootAt; hw.write(q); }
   // call it as often as possible
   void poll() { uint32_t t = hw.ms(); if (t - lastRead >= 10) { lastRead = t; Pins p = pins; bool ok = hw.read(p); module(0, ok); if (ok) contacts(p); } talk(); os(); if (t - last >= 100) { uint32_t n = t - last >= 1000 ? t - last : 100; last += n; tick(n); } }
   // one line from the screen computer
-  bool command(const char* l) { if (!strncmp(l, "clock ", 6)) { uint32_t v = 0; for (const char* p = l + 6; *p >= '0' && *p <= '9'; p++) v = v * 10 + (*p - '0'); if (v < 1700000000u) return false; setClock(v); return true; } return screen.command(c, in, l); }
-  void status(Text& t) const { char x[200]; Text e(x, sizeof x); e.s(",\"real\":1,\"clock\":").i(hw.wall() ? 1 : 0).s(",\"modules\":").i(!dead()).s(",\"os\":").i(link.alive).s(",\"wstop\":").i(link.waterTrip).s(",\"probes\":[").i(alive(0)).c(','); e.i(alive(1)).c(','); e.i(alive(2)).c(']'); e.s(",\"saves\":").i((long)store.writes); More m = {c.sec / 3600.f, 1, pins.safety, q[Q_SVS], pins.wand, x}; screen.json(t, c, in, m); }
+  bool command(const char* l) { if (!strncmp(l, "clock ", 6)) { uint32_t v = 0; for (const char* p = l + 6; *p >= '0' && *p <= '9'; p++) v = v * 10 + (*p - '0'); if (v < 1700000000u) return false; setClock(v); return true; } if (!strncmp(l, "journal ", 8)) { uint32_t v = 0; int k = 0; for (const char* p = l + 8; *p >= '0' && *p <= '9'; p++, k++) v = v * 10 + (*p - '0'); if (!k || k > 9 || l[8 + k]) return false; pageAt = v; pageWaits = true; return true; } return screen.command(c, in, l); }
+  // a page of the diary for the screen computer, from the number it asked for. It asks again from the last number, so nothing is lost when the cable was out
+  bool pageWaits = false;
+  void page(Text& t) { pageWaits = false; uint32_t n = pageAt < diary.j.oldest() ? diary.j.oldest() : pageAt, e = diary.j.end(); t.s("{\"journal\":").i((long)n).s(",\"lines\":["); for (int k = 0; k < 30 && n < e && t.n < t.cap - 400; k++, n++) { t.s(k ? ",\"" : "\""); diary.line(t, n); t.c('"'); } t.s("],\"next\":").i((long)n).s(",\"end\":").i((long)e).s("}\n"); }
+  void status(Text& t) const { char x[240]; Text e(x, sizeof x); e.s(",\"real\":1,\"clock\":").i(hw.wall() ? 1 : 0).s(",\"modules\":").i(!dead()).s(",\"os\":").i(link.alive).s(",\"wstop\":").i(link.waterTrip).s(",\"probes\":[").i(alive(0)).c(','); e.i(alive(1)).c(','); e.i(alive(2)).c(']'); e.s(",\"saves\":").i((long)store.writes); e.s(",\"prog\":").i(PROGRAM); e.s(",\"jend\":").i(diary.j.on ? (long)diary.j.end() : 0); More m = {c.sec / 3600.f, 1, pins.safety, q[Q_SVS], pins.wand, x}; screen.json(t, c, in, m); }
   bool dead() const { return missing[0] >= 3 || missing[1] >= 3; }                                                    // an input or output module is silent: three readings or orders in a row
   bool alive(int p) const { return probe[p].any && hw.ms() - probe[p].heard < 3000; }
   bool resting() const { for (int i = 0; i <= Q_AIR_A; i++) if (q[i]) return false; return !q[Q_K3] && c.out.pumpC <= 0 && c.out.pumpW <= 0; }   // no valve, pump or relay has power
   uint32_t kitClock() const { uint32_t w = hw.wall(); return w ? w : c.sec; }
  private:
-  H& hw; Lines lines; Pins pins; Contact in_[7]; uint32_t old[3]; bool first = true; float win[3][5] = {{0}}; int wi = 0; uint32_t last = 0, lastRead = 0, lastOrder = 0, osAt = 0, day = 0, offBefore = 0, savedAt = 0, triedAt = 0; int missing[2] = {0, 0}; bool resetWas = false; Controller::Nv saved; bool any = false; float dayRun = 0, w1 = 0;
+  H& hw; Lines lines; Pins pins; Contact in_[7]; uint32_t old[3]; bool first = true; float win[3][5] = {{0}}; int wi = 0; uint32_t last = 0, lastRead = 0, lastOrder = 0, osAt = 0, day = 0, offBefore = 0, savedAt = 0, triedAt = 0; int missing[2] = {0, 0}; bool resetWas = false; Controller::Nv saved; bool any = false; float dayRun = 0, w1 = 0; uint32_t pageAt = 0;
   int cur[3]; bool again[3]; uint32_t at[3], freeAt[3]; Frame got[3];
   void module(int way, bool ok) { int& m = missing[way]; m = ok ? 0 : m < 1000 ? m + 1 : m; }       // reading and writing are counted apart: only one module has inputs
   void contacts(const Pins& p) { memcpy(pins.pulses, p.pulses, sizeof p.pulses); pins.busV = p.busV; pins.boxC = p.boxC; pins.highDry = in_[0].take(p.highDry); pins.trayDry = in_[1].take(p.trayDry); pins.safety = in_[2].take(p.safety); pins.reset = in_[3].take(p.reset); pins.wand = in_[4].take(p.wand); pins.osFine = in_[5].take(p.osFine); pins.press = in_[6].take(p.press); }
@@ -66,12 +71,12 @@ template <class H> class Machine {
     uint32_t w = hw.wall(); if (w ? w / 86400 != day : (dayRun += dt) >= 86400) { day = w / 86400; dayRun = 0; c.newDay(); }
     if (starting) { if ((!boards.sick() && alive(0) && alive(1) && alive(2) && osSeen && pins.osFine && asked1()) || hw.ms() - bootAt > 5000) starting = false; else { link = ndmb::OsLink(); module(1, hw.write(q)); return; } } clock += n; c.tick(clock, in);                      // the core gets its own even clock, so a late loop never makes a pump run longer than the core knows
     Outputs o = c.out; if (dead()) { memset(&o, 0, sizeof o); o.op = 0; o.red = o.horn = true; }     // without its modules nothing may run. The watchdog pulse stops too, so relays K1 and K2 drop within a second
-    keep(); toTerminals(o, q); module(1, hw.write(q)); bridge.orders(boards, o, c.cfg); dev[0].due = hw.ms(); }
+    diary.watch(c, in, w, link.ph, link.ec); keep(); toTerminals(o, q); module(1, hw.write(q)); bridge.orders(boards, o, c.cfg); dev[0].due = hw.ms(); }
   bool asked1() const { for (int i = 0; i < 17; i++) if (dev[i].kind == K_KIT && c.cfg.z[dev[i].idx].enabled && !dev[i].good && dev[i].missed < 2) return false; return true; }
   bool starting = true, osSeen = false; uint32_t clock = 1000, bootAt = 0;                                   // after the start every board gets up to 5 s to answer before anybody calls it silent. Until then nothing runs
   // ------------ memory: at once when something changed that must not be forgotten, otherwise every 10 minutes
   void keep() { Controller::Nv n = c.save(); bool ch = !any || n.dirty != saved.dirty || n.ball != saved.ball || n.st != saved.st || n.primed != saved.primed || n.safeOk != saved.safeOk || n.fineOff != saved.fineOff || n.onlyWater != saved.onlyWater || n.recipes != saved.recipes || n.safeT != saved.safeT || n.cleanT != saved.cleanT || n.alk != saved.alk || memcmp(n.locked, saved.locked, sizeof n.locked) || memcmp(n.blocked, saved.blocked, sizeof n.blocked) || memcmp(n.cal, saved.cal, sizeof n.cal) || memcmp(n.z, saved.z, sizeof n.z);
-    if (ch || c.sec - savedAt >= 600) { Record r; memset(&r, 0, sizeof r); r.nv = n; r.wall = hw.wall(); store.save(&r, sizeof r); saved = n; any = true; savedAt = c.sec; } else if (resting() && (store.failed < 3 || c.sec - triedAt >= 60)) { triedAt = c.sec; store.prepare(); } }
+    if (ch || c.sec - savedAt >= 600) { Record r; memset(&r, 0, sizeof r); r.nv = n; r.wall = hw.wall(); store.save(&r, sizeof r); saved = n; any = true; savedAt = c.sec; } else if (resting() && (store.failed < 3 || c.sec - triedAt >= 60)) { triedAt = c.sec; if (!store.prepare()) diary.j.prepare(); } }
   // ------------ safety controller: a message every 200 ms
   void os() { uint8_t b[16]; int n = hw.osReceive(b, sizeof b); if (n > 0) { Frame f; for (int i = 0; i < n; i++) f.u8(b[i]); link.got(f); osSeen = true; } uint32_t t = hw.ms(); if (t - osAt < 200) return; osAt = t; bool crop = c.cropDelivery(); Frame f = ndmb::OsLink::ask(c.rawLimit(), crop, c.out.testStop, c.out.series && !crop, c.calOut.gain, c.calOut.off); hw.osSend(f.b, f.n); }
   // ------------ data lines

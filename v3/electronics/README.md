@@ -68,7 +68,9 @@ The checks found four mistakes before the first release: a watchdog that could h
 ## Not checked, not done
 Heat on a real board, radio noise, real parts. Pin tables were read from the makers' data and KiCad's libraries, but every new symbol needs a second pair of eyes. The level strip must be tried on the real black tank wall. On WB-1 the plugs of the two scales are the same size: label them. 
 The output chip on PLC-1 and NB-K is now ITS724G, in stock at two sellers on 22 December 2026. The first choice, ITS716G, has the same pins but is on back order until mid 2027.
-Still open: the charge controller for solar panels, signed updates, the two-year log program, and a safety performance level.
+**Known mistake on PLC-1, found on 22 December 2026 while its program was being planned, not corrected yet:** the memory for saved totals and the clock sit on the same two wires, and that memory (FM24CL16B) also answers at the clock's address. They would disturb each other. The state is kept in the flash memory anyway, so that part will most likely go. Do not order this board before it is corrected. The prototype does not use it.
+
+Still open: the charge controller for solar panels, the program of PLC-1 with its own check of signatures, and a safety performance level.
 
 ## Run
 python3 make_boards.py writes the projects from boards.py (set KICAD_SYMBOLS to KiCad's symbols folder). Then, for each board, with KiCad 9: kicad-cli sch erc --format json --severity-all -o erc.json <board>.kicad_sch and kicad-cli sch export netlist -o <board>.net <board>.kicad_sch

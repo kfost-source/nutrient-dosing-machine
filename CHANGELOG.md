@@ -2,6 +2,42 @@
 
 No version has been built, tested on hardware or certified.
 
+## 3.10.0, 22 December 2026
+
+Two more controller mistakes are fixed in simulation, and the machine keeps a diary and takes signed updates.
+
+Corrected
+- **with the controller programs of 3.0.0 to 3.9.0, a pump for EC stock that never stops could make the machine feed a healthy crop up to 14% too
+  strong.** A wrong reading from a batch that was thrown away made the crop look weak. The same fault now ends at 4%
+- **with the same versions, the outlet check could stop the next delivery for no reason after a power cut or a stop.** The strong rest of the old
+  batch was still in the outlet pipe. The machine now rinses that pipe with about a litre of plain water first
+
+Known mistake, not corrected yet
+- **don't order the later controller board PLC-1, from any version.** The memory for saved totals and the clock answer at the same address and would
+  disturb each other. The prototype doesn't use this board
+
+Added
+- a diary in the controller's memory: deliveries, alarms, readings, calibrations and recipe changes of more than two years. The screen shows it, and
+  the screen computer copies it into a table
+- [signed updates](v3/controls/update/) for the screen computer and the main controller. Every owner makes their own key, and none comes with this
+  project
+- one more simulated test line, 112 in all, two more tests of the controllers' programs, 21 in all, and 21 checks of the updates. All pass
+- a step in the building guide for the key and the screen computer, and the diary in the user guide
+
+Known limits
+- **don't use the programs on a real machine without someone who can read them and correct them at the bench.** The two bought controllers' programs
+  were never built with the makers' real tools. The boards' programs have only run on a simulated chip
+- loading an update onto a real controller was never tried. The bought controller itself takes any program through its USB socket
+- the level sensor and scale programs were compared with summaries of the maker's data sheets, not the full documents. The settings of the voltage
+  converter inside the chips haven't been compared yet
+- the 3D model doesn't show the two 12 V converters and the isolating hub yet, about 0.2 kg together
+- nobody has built or used a machine with the guides. A welder, a machinist and a qualified electrician should look at the plans before work
+  starts
+- no board has been made or tried, and an electronics engineer should review them all before anyone orders them
+- cable sizes and paths are estimates, and strength figures are hand calculations
+- no seller has quoted
+- the sizes of the motor valves are assumed: measure the real parts first
+
 ## 3.9.0, 22 December 2026
 
 The last missing program part is written, so the building guide now covers all 11 stages. Nothing has run on a real board or controller.

@@ -7,7 +7,7 @@ P1-05,"First brief: sends a slightly concentrated formula to a downstream tank, 
 P1-06,First brief: feeds a family of four off-grid (scope later set by the owner to fresh produce only),Not met,"Vegetables 99%, fruit 25% of the guideline from 40 m2; none of the fruit at half yield"
 P1-07,First brief: adjusts the recipe to what each tank asks for,Met on paper,"Zone level, pH, EC, temperature drive each batch, delivery strength and pH up"
 P1-08,"First brief: three black tanks A, B, C plus pH up, pH down and EC adjustment",Met on paper,All fitted. Version 2 had left pH up and the EC bottle out
-P1-09,"First brief: feedback, fault resistance, screen alerts",Needs a physical test,Reworked code passes 111 of 111 simulated cases, with the programs of our own boards in between, and 19 of 19 with the prototype's controller programs; never run on a real board
+P1-09,"First brief: feedback, fault resistance, screen alerts",Needs a physical test,Reworked code passes 112 of 112 simulated cases, with the programs of our own boards in between, and 21 of 21 with the prototype's controller programs; never run on a real board
 P1-10,"First brief: quality for 1,000 paying customers",Still to be designed,Production package starts after detailed design
 P1-11,First brief: open source,Met on paper,Licenses already chosen; supplier shapes must be replaced before CAD is published
 P1-12,First brief: Growing Pod sales with decentralized payment,Met on paper,Concept and threat model done in Version 1; no software
@@ -85,12 +85,12 @@ DOS-25,Rejected batch diluted to pH 5.0 before drain,Needs a physical test,In th
 DOS-26,Zone pH inside the crop range over 7 days (target),Not met,"Much closer. By calculation every crop settles within 0.4 of its goal for waters from 0 to 125 mg/L, 0.12 on average. Cucumber ends at 5.8 at most against a range of 5.0 to 5.5. Plant uptake over 7 days is not included"
 CTL-01,Runs with no screen or network,Met on paper,"Version 3 code, simulated"
 CTL-02,"Screen can request, never bypass",Met on paper,
-CTL-03,Free archived tools and a second controller,Still to be designed,"Same code on the bought controller and on own board PLC-1. Its circuit is drawn in KiCad, free and open; the program for the bought controllers is written and passes 19 cases on a PC, never built with the real tools; the programs of the own boards pass 31 tests on a simulated chip; the part for PLC-1's own chip is not written"
+CTL-03,Free archived tools and a second controller,Still to be designed,"Same code on the bought controller and on own board PLC-1. Its circuit is drawn in KiCad, free and open; the program for the bought controllers is written and passes 21 cases on a PC, never built with the real tools; the programs of the own boards pass 31 tests on a simulated chip; the part for PLC-1's own chip is not written"
 CTL-04,"Dose limits by rate, batch and day",Met on paper,
 CTL-05,Crops survive 24 h alone,Met on paper,Simulated: every crop gets a full peak day of water with the machine off
 CTL-06,Harm limits per crop and stage,Met on paper,Limits table carried over
-CTL-07,Two years of logs,Still to be designed,PLC-1 has two 16 MB memory chips; two years of logs need about 5 MB. The program that writes them is not written
-CTL-08,"No default password, signed updates",Still to be designed,"No factory code, salted hash, tested on the simulated machine. The processor on PLC-1 can refuse unsigned programs; the update path is not written"
+CTL-07,Two years of logs,Needs a physical test,"5 MB of the memory chip hold every delivery, alarm, hourly reading, calibration and recipe change of 874 of the busiest days, more than two years. Copied by itself to a table on the screen computer. Simulated, with 111 power cuts in the middle of writing: each costs one entry at most"
+CTL-08,"No default password, signed updates",Needs a physical test,"No factory code, salted hash. Updates need the owner's signature; changed, foreign, older and half files are refused, 21 checks on a PC. The bought controller itself would still load any program through its USB socket; the processor on PLC-1 can refuse unsigned ones, which comes with its program"
 CTL-09,Hardware watchdog within 1 s,Needs a physical test,"Two watchdogs of different kinds on safety board OS-1, one in each emergency stop channel: they let go after 0.62 to 0.91 s in a circuit simulation of 512 part tolerances. The prototype uses a bought watchdog relay"
 CTL-10,Checksums on recipes,Met on paper,Check number on recipes and limits; a change by itself holds the batch; simulated
 CTL-11,Daily totals survive power loss,Needs a physical test,Simulated: daily totals and the pump corrections survive a power loss

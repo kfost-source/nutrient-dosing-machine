@@ -1,0 +1,11 @@
+# The screen program as a service on the screen computer. Copy to /etc/systemd/system, then: systemctl enable --now ndm3
+[Unit]
+Description=Nutrient Dosing Machine screen
+[Service]
+ExecStart=/usr/bin/python3 /opt/ndm3/current/server.py --serial /dev/ttyACM0 --code-file /opt/ndm3/data/screen_code.json --history /opt/ndm3/data/journal.csv
+User=ndm3
+Group=dialout
+Restart=always
+RestartSec=2
+[Install]
+WantedBy=multi-user.target

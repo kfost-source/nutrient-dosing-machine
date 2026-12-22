@@ -29,7 +29,12 @@ study that is not published here.
 - **Whoever builds the first machine needs someone who can read the programs and correct them at the bench.** Expect small corrections.
 - **Nobody has built or used a machine with the guides.** The [building guide](guides/building_guide.md) now covers all 11 stages, because every
   program of the prototype is written.
-- **The later controller board PLC-1 has no finished program yet.** The prototype uses bought controllers instead.
+- **Don't order the later controller board PLC-1, from any version.** Two of its chips answer at the same address and would disturb each other.
+  That isn't corrected yet, and the board has no finished program. The prototype uses bought controllers instead.
+- **Don't use the controller programs of versions 3.0.0 to 3.9.0.** A stuck EC pump could make the machine take a healthy crop for a weak one and
+  feed it up to 14% too strong. After a power cut or a stop, the outlet check could also stop the next delivery for no reason. Both are fixed in
+  simulation.
+- **Loading a signed update onto a real controller was never tried.** The bought controller itself takes any program through its USB socket.
 - **Don't use the controller or board programs of versions 3.0.0 to 3.7.0.** Joining all the parts showed more mistakes. The program for the
   probes, added in 3.5.0, asked for the wrong value and would have read the water temperature as pH. The EC stock and pH up bottles had no level
   reading. A wet tray also raised a false outlet alarm. All are fixed in simulation, and [`controls/README.md`](controls/README.md) has the full list.
@@ -56,7 +61,7 @@ study that is not published here.
 - **Strength is calculated by hand,** with simple beams and joints. Lifting one end of the full machine by a handle stays just under our own
   safety margin (2.8 against 3), so empty it first.
 - **The mixing recipe needs jar tests,** and the acid step needs a test with real water.
-- Of 144 requirements, 66 are met on paper, 50 need a physical test, 20 still have to be designed, 6 are not met and 2 were waived: see
+- Of 144 requirements, 66 are met on paper, 52 need a physical test, 18 still have to be designed, 6 are not met and 2 were waived: see
   [`v3_requirements.csv`](v3_requirements.csv).
 - One of the 145 simulated part faults does not end safely: a wand leak that needs two faults at once and spills about 3 L on the floor.
 
@@ -73,7 +78,7 @@ study that is not published here.
 | [`v3_stock_packs.csv`](v3_stock_packs.csv) | grams of each salt in a stock pack |
 | [`electronics/`](electronics/) | [schematics of our own ten boards in one PDF](electronics/NDM-V3_circuits.pdf), 31 pages, with the KiCad 9 projects, the reasons for each board, checks, parts and cost. Each board also has a PDF of its layers, a picture, a 3D shape and the files a board maker asks for |
 | [`diagrams/`](diagrams/) | [plumbing, power, controller wiring and crop kit](diagrams/NDM-V3_plumbing_and_wiring.pdf), with lists and a rule check |
-| [`controls/`](controls/) | controller program, [the programs of the prototype's two bought controllers](controls/firmware/) with their wiring list, [the programs of our own boards](controls/boards/) with [files ready to load](controls/boards/chip/), simulated machine, 111 test lines, 60 board tests, 19 tests of the controllers' programs, 31 tests on a simulated chip, and touchscreen |
+| [`controls/`](controls/) | controller program, [the programs of the prototype's two bought controllers](controls/firmware/) with their wiring list, [the programs of our own boards](controls/boards/) with [files ready to load](controls/boards/chip/), [signed updates](controls/update/), simulated machine, 112 test lines, 60 board tests, 21 tests of the controllers' programs, 31 tests on a simulated chip, and touchscreen |
 | [`hazard/`](hazard/) | part-by-part hazard study |
 | [`zone-kit/`](zone-kit/) | the kit that stands at each crop: sizes, cost, program, 13 test cases, 3D model |
 | [`calcs/`](calcs/) | calculations for cost, pressure and flow, pH, shelves, joints, handles and casters, with their results |

@@ -3,12 +3,13 @@ Reworked copy of Version 1's portable core, simulator and screens (MIT license, 
 - core/ndm3_core.h: the controller. Portable C++11, no heap. Also holds OutletStop, the separate outlet check, and WaterStop, the limit on house water. Both are meant for the processor on safety board OS-1, each with its own relay.
 - sim/plant.h: simulated machine: volumes, flows, scale, simple carbonate and phosphate chemistry, faults. Flows and stock strengths are design estimates.
 - boards/: the programs of our own circuit boards, with their own README and 60 tests, and in boards/chip the finished programs for their chips with 31 tests on a simulated chip. Every case below runs through them.
-- sim/sim.cpp: 111 test lines. S, F and R are Version 1's 22 cases; its one random double-fault case is now four sets of 40. N cases are new. Z cases cover the crop-zone kits. W cases cover the water stop. B cases break a board or its cable. U cases are the first start. Results in sim/results.csv.
-- firmware/: the programs of the prototype's two bought controllers, with their own README, wiring and 19 test cases on a PC.
+- sim/sim.cpp: 112 test lines. S, F and R are Version 1's 22 cases; its one random double-fault case is now four sets of 40. N cases are new. Z cases cover the crop-zone kits. W cases cover the water stop. B cases break a board or its cable. U cases are the first start. Results in sim/results.csv.
+- firmware/: the programs of the prototype's two bought controllers, with their own README, wiring and 21 test cases on a PC. Also the diary: more than two years of deliveries, alarms and readings in the controller's memory.
+- update/: signed updates of the screen computer and the main controller, 21 checks on a PC.
 - sim/live.cpp, hmi/server.py, hmi/index.html: the screens, on the simulated machine or, with --serial, on the real controller.
 Run the tests: cd sim; g++ -std=c++11 -O2 -Wall -Wno-misleading-indentation -I../core sim.cpp -o sim -pthread; ./sim
 Run the screens: cd hmi; python3 server.py --sim, then open http://localhost:8080
-Not done: a first build with the real Arduino tools, a first run on real chips, the same part for the later controller PLC-1, two years of logs, signed updates.
+Not done: a first build with the real Arduino tools, a first run on real chips, the same part for the later controller PLC-1.
 Process: weigh in water, titrate it with the machine's own acid, add acid to 91% of the need, air, A, B, C each by weight and EC, check strength (a weak batch gets more A, B and C together, EC stock for the last 3% at most), blend with plain water on the way out, test both valves, rinse.
 Crop areas, strengths and tank sizes now follow the 40 m2 crop plan. The first run used Version 1 areas and small tanks by mistake; all cases were rerun.
 First start (screen page Set up, 22 December 2026): a new machine makes nothing until seven steps are done: scales set with a known weight, small water tank, level strips set with 4 L of plain water in each stock tank, probes in the cups, pumps and tubes (every pump runs and is weighed, about an hour by itself), the house's water measured with the machine's own acid, and the safety test. The machine does about 1.3 h of it by itself in the simulation. The same page fills the tube of a new pump and sets a new scale or strip board. It also sends 10 L of plain water through one outlet to test hose, valve and meter. Outlets are switched on and off on the Recipes page, and an outlet without a kit can be given one batch from the Overview page.
@@ -50,3 +51,7 @@ Found by joining all parts for the real controller, wrong in every version up to
 - A wet tray also raised a false "outlet check" alarm, and three lost answers from an outlet probe stopped a delivery.
 - Later safety board OS-1 could be reset by a message only. It now has a wire of its own from the reset button, and no message can reset it.
 - A dead output module or a failed memory is now named on the screen, and nothing runs with either.
+
+Found by the diary's power cut test, wrong in every version up to 3.9.0 and corrected here (N-38, L-09, L-10):
+- After a power cut or a stop, the strong rest of the old batch stayed in the outlet pipe. If the next crop wanted a weaker solution, the outlet check stopped that delivery and waited for a person, although nothing was broken. The check did its job; the machine now rinses that pipe with ten seconds of plain water to the drain first, about a litre. The new case fails with the old code.
+- A pump for EC stock that never stops spoiled the measurement of the plain water in a batch that was then thrown away. The machine kept that wrong number, took a healthy crop for a weak one and sent it a stronger mix, up to 114% in the simulation. It now uses only the number of the last good batch, and the same fault ends at 104%. Until now the needless stop above had hidden this.

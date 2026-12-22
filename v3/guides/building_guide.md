@@ -35,6 +35,7 @@ Usual torque for stainless screws, not tested here: M3 on circuit boards 0.5 N m
 | 1.5 | Load the programs of SB-1, WB-1 and the four level strips on the bench, one board at a time, and see the green light blink. Set the solder bridges of the strips first. | controls/boards/chip/README.md |
 | 1.6 | Load the programs of the two bought controllers. This is their first build with the real tools, so expect to correct small things. | controls/firmware/README.md |
 | 1.7 | Stick one level strip LT on a real black tank and try it with water. The whole idea of reading through the wall depends on this. | Sheet 301 |
+| 1.8 | Make the owner's key for updates, and set up the screen computer: user, folders, service. | controls/update/README.md |
 
 **Check:** a list with all 16 measured sizes, and every sheet that needs another hole is changed.
 

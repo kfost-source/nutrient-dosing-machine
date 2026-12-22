@@ -90,13 +90,20 @@ The machine reminds you and stops making batches when these are late: calibratio
 
 **Also look at:** the strainer bowl at the water inlet, the drip tray (empty it through its valve before you pull it out), the pump tubes for cracks, all hoses for drips, and the casters.
 
+## What happened when: the diary
+Page **Alarms**. At the top are the alarms since the last start, below them the diary: **Deliveries** with amount, strength and pH, **Alarms**, **Crop tanks** hour by hour, and **Care and changes** with calibrations, tests, refills and new recipes. **Older** goes back in time.
+
+The machine keeps more than two years by itself, also without power. The screen computer copies it into the file journal.csv, which any spreadsheet program opens. Nothing is sent anywhere.
+
 ## Changing a recipe
 Page **Recipes**. **+** and **-** change the strength goal of a crop. The machine refuses anything above the limit of that crop, and it sets the pH itself. **On** and **Off** switch an outlet. Switch off an outlet whose hose is not connected.
 
 A code of 4 to 8 digits protects every change. You choose it at first use. If you forget it on the prototype, delete the file screen_code.json on the screen computer and choose a new one.
 
+**Updates** go in only if they carry the owner's signature, and only while the machine waits. How to make a key and an update is in controls/update/README.md, a job for the person who looks after the programs.
+
 ## After a power cut
-The machine does not start by itself. Press **OK** on the message. A half-made batch goes to the drain. It remembers calibration, test dates, recipes and blocked crops.
+The machine does not start by itself. Press **OK** on the message. A half-made batch goes to the drain, and the outlet pipe is rinsed with about a litre of plain water. It remembers calibration, test dates, recipes and blocked crops.
 
 ## Moving it
 1. Page Fill and clean, **Park to move it**. It works only when the mixing tank is empty.
