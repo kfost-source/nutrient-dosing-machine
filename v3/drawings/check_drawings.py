@@ -13,7 +13,7 @@ for p in D.L:
     if not s.isValid(): inv.append(p['no'])
 t(not off,'Sizes on the sheets match the shapes %s'%(off or '')); t(not inv,'All shapes are sound %s'%(inv or ''))
 # custom lines of the parts list -> sheets
-B={'TK-W':[205],'wand':[207],'MX-01':[201],'MF-01':[202,208],'LT-A, LT-B, LT-C, LT-W':[301],'LS-T':[302],'FC-01':[203],'OC-01':[204],'BT-E, BT-U, spare':[211],'BT-D':[213],'EN-02':[156,155,174],'LD-1':[303],'FR, SK':list(range(100,113))+[120,121,122,123,124,130,131,132,133,134,135,136,137,138,148],'FR-02':[113,116],'FR-03':[117],'TR-01':[140,141,142,143,144,145],'CA-02':[114,115],'HD-01, LE-01':[146,147,150,151],'DB-01, DB-02':[160,161]}
+B={'TK-W':[205],'wand':[207],'MX-01':[201],'MF-01':[202,208],'LT-A, LT-B, LT-C, LT-W':[301],'LS-T':[302],'FC-01':[203],'OC-01':[204],'BT-E, BT-U, spare':[211],'BT-D':[213],'EN-02':[156,155,174],'LD-1':[303],'FR, SK':list(range(100,113))+[120,121,122,123,124,130,131,132,133,134,135,136,137,138,148],'FR-02':[113,116],'FR-03':[117],'TR-01':[140,141,142,143,144,145],'CA-02':[114,115],'HD-01, LE-01':[146,147,150,151],'DB-01, DB-02':[160,161,180]}
 W={'Rinse ball':[206],'Cups under':[212],'Work top':[152,153,154,157,162],'Acid cover':[139],'Brackets, hangers':[163,164,165,166,167,168,169,175,179],'Tray, splash cover':[176,177,178],'Keyed filler':[170,171,172,173]}
 OWN='own board, circuit in electronics/'     # own circuit boards: the schematic is in electronics/, a sheet here shows only an outline
 used=set([2]); lack=[]; op=[]

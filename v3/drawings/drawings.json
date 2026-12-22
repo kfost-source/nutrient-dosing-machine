@@ -1229,21 +1229,21 @@
   "scale": 0.25,
   "size": [
    510.0,
-   70.0,
+   66.5,
    120.0
   ],
   "rows": [
    [
     "A",
     "Front",
-    8,
-    3.2
+    2,
+    5.4
    ],
    [
     "B",
     "Front",
-    12,
-    3.5
+    2,
+    5.4
    ],
    [
     "C",
@@ -1253,16 +1253,22 @@
    ],
    [
     "D",
+    "Front",
+    12,
+    6.8
+   ],
+   [
+    "E",
     "Right",
     1,
-    12.5
+    50.0
    ]
   ],
-  "name": "Dry box for the stock pumps",
+  "name": "Dry box for the stock pumps, tray",
   "qty": 1,
   "material": "5052-H32 aluminium 2 mm",
   "finish": "White polyester powder coat, 60 to 80 um, holes masked",
-  "mass_kg": 1.064
+  "mass_kg": 0.857
  },
  "NDM3-161": {
   "scale": 0.25,
@@ -1276,7 +1282,7 @@
     "A",
     "Front",
     1,
-    12.5
+    25.0
    ],
    [
     "B",
@@ -1295,7 +1301,7 @@
   "qty": 1,
   "material": "5052-H32 aluminium 2 mm",
   "finish": "White polyester powder coat, 60 to 80 um, holes masked",
-  "mass_kg": 1.014
+  "mass_kg": 1.012
  },
  "NDM3-162": {
   "scale": 1,
@@ -1616,6 +1622,33 @@
   "material": "316 stainless steel sheet 2 mm",
   "finish": "None",
   "mass_kg": 0.019
+ },
+ "NDM3-180": {
+  "scale": 0.3333333333333333,
+  "size": [
+   510.0,
+   2.0,
+   102.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    12,
+    3.5
+   ],
+   [
+    "B",
+    "Front",
+    12,
+    4.5
+   ]
+  ],
+  "name": "Dry box for the stock pumps, lid",
+  "qty": 1,
+  "material": "5052-H32 aluminium 2 mm",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 0.248
  },
  "NDM3-201": {
   "scale": 0.3333333333333333,

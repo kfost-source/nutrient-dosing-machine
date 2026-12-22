@@ -2,7 +2,7 @@
 S = public price seen on 22 December 2026 (lowest price step shown by the seller), e = estimate. Nobody has quoted."""
 import csv,json,os,re,sys,collections
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H); import boards
-S={'TI DRV8825':1.57,'ST STM32C031C6T6':1.15,'ST STM32C011F6P6':.91,'Infineon BTN8982TA':2.78,'TI ADS1232':1.59,'Analog Devices LTC4368':12.29,'TI TPS54360':.39,'Infineon ITS716G':2.18,'Infineon ITS4141N':.92,'Raspberry Pi RP2350B':1.10,'Omron G6S-2':.75,'TI FDC1004':2.29,'Mornsun B2412S':.70}
+S={'TI DRV8825':1.57,'ST STM32C031C6T6':1.15,'ST STM32C011F6P6':.91,'Infineon BTN8982TA':2.78,'TI ADS1232':1.59,'Analog Devices LTC4368':12.29,'TI TPS54360':.39,'Infineon ITS724G':2.33,'Infineon ITS4141N':.92,'Raspberry Pi RP2350B':1.10,'Omron G6S-2':.75,'TI FDC1004':2.29,'Mornsun B2412S':.70}
 E={'Winbond W25Q128':1.6,'Infineon FM24CL16B':1.3,'Micro Crystal RV-3028':1.7,'TI THVD1450':.6,'TI LM2936':.8,'TI CSD19536':1.9,'Semtech SM712':.15,'Nexperia PESD5V0':.08,'TI ULN2803':.35,'Toshiba TLP293-4':.55,'Nexperia 74HC123':.15,'TI LMV331':.12,'TI TPS3839':.3,'TI INA180':.3,'ST USBLC6':.12,'Abracon ABM8':.25,'Abracon AOTA':.2,'Vishay IHLP6767':1.6,'APV APH1040':.35,'Eaton KR':.9,'Panasonic EEV':.45,'Panasonic EEE':.22,'Littelfuse 1812':.2,'Littelfuse 0154':.7,'Cree JB2835':.06,'any, 74':.12,'any, 2 mohm':.25,'any, PC817':.06,'any, 3-way':.35,'any, 6x6':.05,'any, 1x':.15,'JST':.2,'M4 screw':.25,'copper only':0,'any, BA':.03,'BSS':.03,'2N7002':.03,'AO3401':.05,'SMCJ':.15,'SMAJ':.08,'SS54':.08,'SS14':.03,'S1M':.02,'B360':.08,'1N4148':.01}
 def price(p):
     m=p.mpn
@@ -14,8 +14,8 @@ def price(p):
     if p.ref[0]=='C': return .15 if '1210' in m and '22uF' in m else .10 if '1210' in m or '100V' in m else .04 if '1206' in m or '0805' in m else .008,'e'
     if 'LED' in m: return .02,'e'
     raise SystemExit(f'no price for {m}')
-# board: length and width in mm (first guess, the layout decides), layers, how many in one machine or kit
-SIZE={'SP-1':(100,70,2,1),'PLC-1':(300,88,4,1),'OS-1':(150,88,4,1),'SB-1':(110,100,4,1),'WB-1':(70,45,2,1),'LT':(338,30,2,4),'LD-1':(520,12,2,1),'NB-K':(110,80,2,1)}
+# board: length and width in mm (SB-1 from its layout, the others a first guess), layers, how many in one machine or kit
+SIZE={'SP-1':(100,70,2,1),'PLC-1':(300,88,4,1),'OS-1':(150,88,4,1),'SB-1':(130,90,4,1),'WB-1':(70,45,2,1),'LT':(338,30,2,4),'LD-1':(520,12,2,1),'NB-K':(110,80,2,1)}
 rows=[]; tot={}; parts=[]
 for f in boards.ALL:
     b=f(); k=b.key.split('_')[0]; P=[p for p in b.parts if p.ref[0]!='#']; w,h,la,q=SIZE[k]; c=collections.Counter(); pub=0

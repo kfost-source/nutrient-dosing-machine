@@ -18,7 +18,15 @@ def at(n): return [[(q['box'][i]+q['box'][i+3])/2 for i in range(3)] for q in PJ
 def pan():
     "with its welded studs, as plain pins at the model's places"
     s=get('Drip tray pan'); return s.fuse([cyl(2.5,31,(x,30.2,z),'y',-1) for x,y,z in at('Tray front stud M5, welded')]+[cyl(2,8.2,(208.1 if x<500 else 871.9,y,z),'x',-1 if x<500 else 1) for x,y,z in at('Tray slide stud M4, welded')])
-def dry(n,x): return get(n).cut(cyl(6.25,8,(x,107,745) if n[4]=='1' else (800,x,740),'x' if n[4]=='1' else 'y'))   # hole for the cable gland, not in the model
+BX=(205,715,72,142,644,764); LX=[211.5,330,400,520,590,708.5]; LZ=(650.5,739.5); LT=746   # stock pump box: outside size, lid screws, top of the lid. Model coordinates; the model still shows it welded shut
+def boxtray():
+    "open tray. The rim is 13 mm at the bottom and the ends and 31 mm at the top, so the lid comes out under the frame rail and the inside light"
+    x0,x1,_,y1,z0,z1=BX; y0=75.5; r=lambda b,q:b.makeFillet(q,b.Edges); o=r(box(x0,x1,y0,y1,z0,z1),3.2); i=r(box(x0+2,x1-2,y0+2,y1-2,z0+2,z1-2),1.2); s=o.cut(i).cut(pp.rb(x0+13,x1-13,y0-1,y0+3,z0+13,LT-13,4,'y'))
+    return s.cut([cyl(3.4,6,(x,y0-1,z),'y') for x in LX for z in LZ]+[cyl(2.7,5,(370+sx*61,y1-3,699+sz*41),'y') for sx in(-1,1) for sz in(-1,1)]+[cyl(2.75,5,(x,y1-3,670),'y') for x in(244,648)]+[cyl(25,6,(x0-1,108.5,704),'x')])
+def boxlid():
+    "carries the three stock pumps; openings and pump screw holes are those of the model"
+    x0,x1,y0,_,z0,z1=BX; f=get('DB-01 dry box').common(box(x0+3.3,x1-3.3,y0,y0+2,z0+3.3,LT-3.3)); return f.fuse(pp.rb(x0,x1,y0,y0+2,z0,LT,3.2,'y').cut(box(x0+4,x1-4,y0-1,y0+3,z0+4,LT-4))).removeSplitter().cut([cyl(2.25,6,(x,y0-1,z),'y') for x in LX for z in LZ])
+def dry2(): return get('DB-02 dry box').cut(cyl(12.5,8,(800,527,735),'y'))   # hole for the four-cable grommet, not in the model
 def tank(): return get('TK-W break tank').fuse(get('Break tank rim')).removeSplitter()
 FR=['Base rail front','Base rail rear','Inner base rail front','Inner base rail rear','Base cross 20','Base cross 170','Base cross 380','Base cross 620','Base cross 885','Shelf rail front','Shelf rail rear','Cradle rail front','Cradle rail rear','Top rail front','Top rail rear','Top cross 170','Top cross 885','Post front 170','Post front 885','Post rear 170','Post rear 885']
 frame=lambda: Part.makeCompound([s for n in FR+['Scale beam','Cradle cross tube'] for s in alln(n)]+sleeves())
@@ -33,8 +41,8 @@ JOB={2:ga,100:frame,101:N('Post front 170'),102:N('Post front 885'),103:N('Post 
  120:N('Tank shelf'),121:N('Tank cradle plate'),122:N('Cartridge shelf'),123:N('WT-01 weighing plate'),124:N('Acid scale plate'),130:N('Enclosure mounting plate'),131:N('Rear skin'),132:N('Top deck'),133:N('Outlet panel'),134:N('Bay divider'),135:N('Front door frame'),136:N('Front door window'),137:N('Service door frame'),138:N('Service door window'),139:N('Acid cover, key locked'),
  140:pan,141:N('Drip tray front'),142:N('Tray handle'),143:N('Tray front spacer'),144:N('Tray end stop'),145:N('Tray stop lug'),146:N('Handle flange'),147:N('Handle backing plate'),148:N('Divider bracket'),
  150:N('Push handle outlet end'),151:N('Push handle screen end'),152:N('Work top mat'),153:N('Care cabinet'),154:N('Care cabinet door'),155:N('Sun hood, slides out over the screen'),157:N('Care cabinet shelf'),
- 160:lambda: dry('DB-01 dry box',202),161:lambda: dry('DB-02 dry box',527),162:N('Calibration cup pH 4'),163:N('DB-01 hanger'),164:N('DB-02 hanger'),165:N('P-02 rack'),166:N('AP-01 bracket'),167:N('AP-02 and AP-03 bracket'),168:N('PS-01 tray'),169:N('PS-02 side bracket'),
- 170:N('TK-A keyed filler plate'),171:N('TK-B keyed filler plate'),172:N('TK-C keyed filler plate'),173:N('Fill collar A'),174:N('Wall standoff'),175:N('E-stop recess cup'),176:N('Probe box tray'),177:N('Probe box splash cover'),178:N('Probe box shelf'),179:N('MX-01 hanger plate'),
+ 160:boxtray,161:dry2,162:N('Calibration cup pH 4'),163:N('DB-01 hanger'),164:N('DB-02 hanger'),165:N('P-02 rack'),166:N('AP-01 bracket'),167:N('AP-02 and AP-03 bracket'),168:N('PS-01 tray'),169:N('PS-02 side bracket'),
+ 170:N('TK-A keyed filler plate'),171:N('TK-B keyed filler plate'),172:N('TK-C keyed filler plate'),173:N('Fill collar A'),174:N('Wall standoff'),175:N('E-stop recess cup'),176:N('Probe box tray'),177:N('Probe box splash cover'),178:N('Probe box shelf'),179:N('MX-01 hanger plate'),180:boxlid,
  201:P('MX-01'),202:P('MF-01L'),203:P('FC-01'),204:P('OC-01'),205:tank,206:P('RB-01'),207:P('WD-02'),208:P('MF-01U'),211:P('BT-01'),212:N('BT-E cup'),213:N('BT-D pH down jug, 4.4 L'),301:P('LT-01'),302:P('LS-01'),303:P('LD-01'),
  156:lambda: pp.rb(0,360,0,560,0,2.5,6).cut([cyl(4.3,5,(x,y,-1)) for x in(15,345) for y in(15,545)])}
 if __name__=='__main__':

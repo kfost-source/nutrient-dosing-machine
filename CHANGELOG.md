@@ -2,6 +2,33 @@
 
 No version has been built, tested on hardware or certified.
 
+## 3.2.0, 22 December 2026
+
+The first of our own boards has a layout, and the pump box can be opened.
+
+Added
+- layout of the pump board, SB-1 (130 x 90 mm, 4 layers), with 36 layout checks, a picture, a 3D shape and the files a board maker asks for, in
+  [`v3/electronics/`](v3/electronics/)
+- sheet 180, the lid of the stock pump box
+- eight new simulated faults, for two dosing pump plugs exchanged by mistake: 129 of 131 part faults now end safely
+
+Changed
+- the stock pump box is now an open tray with a screwed lid that carries the three stock pumps, because no board fitted through the old
+  openings. Sheets 160, 161 and 180 are revision D
+- the eight driver board holes on sheet 160 are gone, and four holes for SB-1 take their place, so the warning about them no longer applies
+- the back-ordered output chip is replaced by ITS724G, which has the same pins and was in stock at two sellers on 22 December 2026
+- estimated cost is now about $6,840 each at 1,000 units and $17,490 for one prototype
+
+Known limits
+- SB-1 has not been made or tried, and an electronics engineer should review it before anyone orders it
+- the other seven boards are schematics only, and no board has a program
+- the 3D model and pictures still show the old closed pump box
+- nothing has been built or run on hardware, and the controller program has only run in simulation
+- strength figures are hand calculations
+- no seller has quoted
+- the sizes of the motor valves are assumed: measure the real parts first
+- the wiring needs review by a qualified person
+
 ## 3.1.0, 22 December 2026
 
 The circuits of our own boards, and a correction to 3.0.0.

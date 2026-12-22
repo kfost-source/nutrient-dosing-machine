@@ -15,18 +15,18 @@ study that is not published here.
 - **Size:** 997.1 x 609.5 x 1,079.5 mm.
 - **Weight:** 161.5 kg empty, 220.9 kg full, calculated from the 3D model.
 - **Stability:** tips only past 20.0 degrees at worst. The empty machine takes about 312 N sideways at the top; the goal is 250 N.
-- **Cost:** about $6,810 each at 1,000 units and $17,390 for one prototype. These are estimates: see [Cost](#cost).
-- **Drawings:** 85 build drawings, for a first prototype.
-- **Circuits:** schematics for the eight circuit boards of our own.
+- **Cost:** about $6,840 each at 1,000 units and $17,490 for one prototype. These are estimates: see [Cost](#cost).
+- **Drawings:** 86 build drawings, for a first prototype.
+- **Circuits:** schematics for the eight circuit boards of our own, and the finished layout of the pump board, SB-1.
 
 ## Before you build
 
-- **The circuits of our own boards are schematics only.** No board has been laid out, built or programmed. An electronics engineer should
-  review them first. Even one prototype needs five of the eight boards, and its crop kits need a sixth.
-- **Don't drill the eight driver board holes on sheet 160 yet.** Our own pump board, SB-1, replaces the two bought boards they were for, and
-  its layout will give the new holes.
-- **The output chip ITS716G is on back order until mid 2027,** and so is its second source, BTS716G. The production controller and the crop
-  kit board use it.
+- **None of our own circuit boards has been made, tried or programmed.** The pump board, SB-1, has a layout. An electronics engineer should
+  review it before anyone orders it. The other seven boards are schematics only. Even one prototype needs five of the eight boards, and its
+  crop kits need a sixth.
+- **Use sheets 160, 161 and 180 at revision D for the pump boxes.** The bigger box is now an open tray with a screwed lid that carries the
+  three stock pumps, because no board fitted through the old openings. The eight driver board holes of the older sheet 160 are gone. The 3D
+  model and the pictures still show the old closed box.
 - **The wiring needs review by a qualified person.** Fuse and wire sizes are first choices from calculated loads.
 - **A welder and a machinist should review the drawings** before work starts.
 - **Some sizes are assumed,** above all the motor valves. Measure the real parts first.
@@ -37,26 +37,26 @@ study that is not published here.
 - **The mixing recipe needs jar tests,** and the acid step needs a test with real water.
 - Of 144 requirements, 64 are met on paper, 49 need a physical test, 23 still have to be designed, 6 are not met and 2 were waived: see
   [`v3_requirements.csv`](v3_requirements.csv).
-- Two of the 123 simulated part faults do not end safely: a wand leak that needs two faults at once, and one delivery under way when the
+- Two of the 131 simulated part faults do not end safely: a wand leak that needs two faults at once, and one delivery under way when the
   house water suddenly changes.
 
 ## Files
 
 | File or folder | Contents |
 |---|---|
-| [`drawings/`](drawings/) | [85 build drawings in one PDF](drawings/NDM-V3_build_drawings.pdf), each sheet as SVG, each part as STEP, and the scripts that make and check them |
+| [`drawings/`](drawings/) | [86 build drawings in one PDF](drawings/NDM-V3_build_drawings.pdf), each sheet as SVG, each part as STEP, and the scripts that make and check them |
 | [`cad/layout-3/`](cad/layout-3/) | **the current 3D model:** the full model for FreeCAD, a lighter one as STEP, the scripts, and the check results |
 | [`v3_bom.csv`](v3_bom.csv) | every part with candidate, price and how sure the price is |
 | [`v3_parts.csv`](v3_parts.csv) | the choice made for each part of the machine, and what is open |
 | [`v3_requirements.csv`](v3_requirements.csv) | 144 requirements with the status of each |
 | [`v3_stock_packs.csv`](v3_stock_packs.csv) | grams of each salt in a stock pack |
-| [`electronics/`](electronics/) | [schematics of our own eight boards in one PDF](electronics/NDM-V3_circuits.pdf), 27 pages, with the KiCad 9 projects, the reasons for each board, checks, parts and cost |
+| [`electronics/`](electronics/) | [schematics of our own eight boards in one PDF](electronics/NDM-V3_circuits.pdf), 27 pages, with the KiCad 9 projects, the reasons for each board, checks, parts and cost. The pump board also has [its layout](electronics/SB-1_pump_board/SB-1_pump_board_layout.pdf), [a picture](electronics/SB-1_pump_board/SB-1_pump_board.png) and the files a board maker asks for |
 | [`diagrams/`](diagrams/) | [plumbing, power, controller wiring and crop kit](diagrams/NDM-V3_plumbing_and_wiring.pdf), with lists and a rule check |
 | [`controls/`](controls/) | controller program, simulated machine, 88 test lines and touchscreen |
 | [`hazard/`](hazard/) | part-by-part hazard study |
 | [`zone-kit/`](zone-kit/) | the kit that stands at each crop: sizes, cost, program, 13 test cases, 3D model |
 | [`calcs/`](calcs/) | calculations for cost, pressure and flow, pH, shelves, joints, handles and casters, with their results |
-| [`pictures/layout-3/`](pictures/layout-3/) | 13 computer renders of the current model. The two files in `pictures/` show the earlier layout 2 |
+| [`pictures/layout-3/`](pictures/layout-3/) | 13 computer renders of the current model, which still shows the old closed pump box. The two files in `pictures/` show the earlier layout 2 |
 | [`tools/`](tools/) | `check_numbers.py` compares sizes, weights, part counts and cost between all of these files |
 | [`3D_MODEL_CHANGES.md`](3D_MODEL_CHANGES.md) | the working list behind the 3D model |
 | [`cad/`](cad/) | the earlier, simpler layout 2, kept for its scripts and the frame strength check |
@@ -68,8 +68,8 @@ published sizes, and the rest are stand-ins: [`part-sources.csv`](cad/layout-3/p
 
 ## Cost
 
-About $6,810 each at 1,000 units and $17,390 for one prototype. No seller has quoted. The first figure assumes a 28% volume discount on the
-parts that have a public price; without it the figure is about $8,170. The kits at the crops are extra, about $2,460 for six at volume.
+About $6,840 each at 1,000 units and $17,490 for one prototype. No seller has quoted. The first figure assumes a 28% volume discount on the
+parts that have a public price; without it the figure is about $8,200. The kits at the crops are extra, about $2,460 for six at volume.
 
 ## Measure before cutting
 
@@ -90,7 +90,7 @@ These sizes are assumed or come from a sister part. Buy the part and measure it 
 13. Control box: corner hole pattern, door cutouts and the size of the two contactors (45 mm wide, 59 mm deep). Sheet 156.
 14. Air pumps, door latches, hinges and key lock: drill from the real parts. Sheets 135, 137, 139, 154, 166 and 167.
 15. Probe boxes: lid, screws and cable exits. Sheets 176 to 178.
-16. Pump board SB-1 inside the stock pump box: wait for its layout before drilling the eight board holes of sheet 160. It replaces the two bought driver boards.
+16. Stock pump box: the M4 sealing rivet nuts (6.8 mm holes), the pressed M3 standoffs (5.4 mm) and the two rubber cable entries (50 and 25 mm). Sheets 160, 161 and 180. Board SB-1 is 130 x 90 mm with holes 122 x 82 mm apart, final.
 
 ## Not included in the parts list
 

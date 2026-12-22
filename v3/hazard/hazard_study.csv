@@ -17,6 +17,7 @@ Electric,Wire works loose or breaks,"Leak loop, high switch and stop button are 
 Electric,Controller freezes,"Two watchdogs of different kinds, one in each stop channel, cut pumps and valves in 0.9 s; a resting watchdog lights the red lamp",Simulated; circuit simulated for 512 part tolerances,2,2,Test on the real board,
 Electric,"One watchdog, relay or supply on the safety board fails",The other channel still stops the machine; the two watchdogs share only the pulse,Netlist check,3,1,Stop the pulse of one watchdog at a time in the monthly test,
 Electric,A program error in the controller,"What it must never do is held by parts outside it: high switch, outlet check, water stop, pump timer, one pump at a time, changeover relay K3",Netlist check and simulated in part,3,2,The programs of the boards are not written yet,
+Electric,Two dosing pump plugs are exchanged on board SB-1 during service,"Acid, pH and EC checks of every batch and the outlet check stop it; the water pump, power, data and light plugs differ in size or poles and fit no other place","Simulated, eight exchanges",2,2,Coding pins and labels on the seven dosing pump plugs; exchanging A and C gives no alarm and does no harm,
 Water,House hose bursts between the tap and the machine,Inlet closes when no flow arrives for 8 s; both shutoffs closed when idle,Simulated without a real hose,3,2,Up to about 3 L can escape at a strong tap; use a burst-rated hose,
 Water,House valves stay open by a program error,"Water stop on the safety board cuts both house valves with relay K5: wet tray, 90 L without a pause, or 30 minutes","Simulated: shut with 0.3 L in the tray; with a dead tray sensor too, after 90 L",3,1,Add K5 to the monthly test of the tray sensor,
 Water,Machine leaks for days unseen,Tray holds about 26 L on a slope; its sensor cuts all water,Simulated,3,1,Monthly safety test covers the sensor,
@@ -158,3 +159,11 @@ Machine part,"SB-1 pump board: dead: no pump runs, no current reading",Controlle
 Machine part,"Data line B1: cut: scales, levels and pumps gone",Controller program and hardware stops,9 simulated runs,,,Ends safely,Stock is low
 Machine part,"OS-1 safety board: dead: K4 and K5 open, no outlet reading",Controller program and hardware stops,9 simulated runs,,,Ends safely,No water supply; Valve stuck closed
 Machine part,"PLC-1 controller: program runs wild, holds both house valves open",Controller program and hardware stops,9 simulated runs,,,Ends safely,Valve stuck open; Leak detected
+Machine part,SB-1 pump plugs: DP-A and DP-B exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,EC reading is not believable
+Machine part,SB-1 pump plugs: DP-A and DP-C exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,"none: no effect on the crops, or hidden until the test that covers it"
+Machine part,SB-1 pump plugs: DP-B and DP-C exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,EC reading is not believable
+Machine part,SB-1 pump plugs: DP-A and DP-D acid exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; Acid is leaving the bottle
+Machine part,SB-1 pump plugs: DP-D acid and DP-U pH up exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed
+Machine part,SB-1 pump plugs: DP-D acid and DP-F fine acid exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; Fine acid pump needs a look
+Machine part,SB-1 pump plugs: DP-F fine acid and DP-U pH up exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Delivery stopped by the outlet check; Fine acid pump needs a look
+Machine part,SB-1 pump plugs: DP-E EC and DP-D acid exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed

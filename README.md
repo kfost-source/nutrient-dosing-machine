@@ -6,7 +6,7 @@ A cart that fits through a door and acts as the central brain of a hydroponic ga
 adjusts pH and strength, and feeds up to eight crop zones, each with its own recipe. It is sized for about 40 m² of vegetables, herbs and
 fruit.
 
-**Current version: 3.1.0**, in [`v3/`](v3/). The original machine (PR-02) is version
+**Current version: 3.2.0**, in [`v3/`](v3/). The original machine (PR-02) is version
 1.0.0: [see it as it was](https://github.com/kfost-source/nutrient-dosing-machine/tree/60a69491a74221d244316ca855be12d0e9bd1692). [What changed](CHANGELOG.md).
 
 > **Status: a design on paper, not a product. No version has been built or run on hardware.**
@@ -14,13 +14,13 @@ fruit.
 > - The controller program has only run in simulation, and strength figures are hand calculations.
 > - No seller has quoted, so every cost is an estimate.
 > - The sizes of the motor valves are assumed. Measure the real parts first.
-> - The circuits of our own boards are schematics only: nothing is laid out, built or programmed, and an electronics engineer should review
->   them first. Their output chip and its second source are on back order until mid 2027.
-> - Don't drill the eight driver board holes on sheet 160 yet, because our own board SB-1 replaces the two boards they were for.
+> - None of our own circuit boards has been made, tried or programmed. The pump board, SB-1, has a layout, and an electronics engineer should
+>   review it before anyone orders it. The other seven boards are schematics only.
+> - The 3D model and pictures still show the old closed pump box. Sheets 160, 161 and 180 show the new one, which has a lid.
 > - The wiring needs review by a qualified person. Nothing is certified.
 >
 > **Correction to 3.0.0:** its plan had nothing that told the dosing pump motors when to step, and its level sensors couldn't reach the
-> controller. Version 3.1.0 fixes both.
+> controller. Version 3.1.0 and later fix both.
 >
 > See [Before you build](v3/README.md#before-you-build) and [Measure before cutting](v3/README.md#measure-before-cutting).
 
@@ -36,10 +36,10 @@ fruit.
 | Power | 24 V DC, about 36 W on a peak day |
 | Controller | prototype: Arduino Opta with four output modules, our own pump and scale boards, and a separate 10.1 inch touchscreen |
 | Safety | hard-wired emergency stop, watchdog, high-level switch, a limit on house water, and a separate check of pH and strength at the outlet |
-| Cost | about $6,810 each at 1,000 units, about $17,390 for one prototype (estimates) |
-| Build drawings | [85 sheets](v3/drawings/NDM-V3_build_drawings.pdf) |
-| Circuits | [27 pages of schematics](v3/electronics/NDM-V3_circuits.pdf) for eight boards |
-| Fault handling | 88 of 88 simulated test lines pass; 121 of 123 part faults end safely in simulation |
+| Cost | about $6,840 each at 1,000 units, about $17,490 for one prototype (estimates) |
+| Build drawings | [86 sheets](v3/drawings/NDM-V3_build_drawings.pdf) |
+| Circuits | [27 pages of schematics](v3/electronics/NDM-V3_circuits.pdf) for eight boards, and [the layout](v3/electronics/SB-1_pump_board/SB-1_pump_board_layout.pdf) of the pump board |
+| Fault handling | 88 of 88 simulated test lines pass; 129 of 131 part faults end safely in simulation |
 
 ## What is new in Version 3
 

@@ -45,9 +45,9 @@ Tanks and bottles,BT-D,4.5 L keyed acid bottle and coupler,custom drawing,1,40,2
 Tanks and bottles,,Cups under the bottles,custom drawing,3,9,4.5,e,both,
 Tanks and bottles,,Stirring paddle with clip,like part,1,10,4,e,both,For stirring stock by hand
 Electrical,PLC,Controller with four output modules,"Arduino Opta AFX00001, AFX00006 x4",1,795.2,572.54,S,prototype,Prototype only. The analog module (229) is no longer needed: SB-1 sets the pump speeds and reads their currents
-Electrical,PLC-1,Controller board,"own board, circuit in electronics/PLC-1_controller",1,400,122.29,e,production,Production only. Does the work of the bought controller set
+Electrical,PLC-1,Controller board,"own board, circuit in electronics/PLC-1_controller",1,405,123.19,e,production,Production only. Does the work of the bought controller set
 Electrical,OS-1,"Safety board: outlet check, water stop, watchdog","own board, circuit in electronics/OS-1_safety_board",1,235,47.62,e,production,Production only. Does the work of the second bought controller and the bought watchdog relay
-Electrical,SB-1,"Pump and light board: seven dosing pumps, speed of both pumps, lights","own board, circuit in electronics/SB-1_pump_board",1,255,67.33,e,both,"Replaces seven bought drivers, a bought speed driver and two current sensors. In the prototype nothing made the pulses for them before"
+Electrical,SB-1,"Pump and light board: seven dosing pumps, speed of both pumps, lights","own board, circuit in electronics/SB-1_pump_board",1,255,68.49,e,both,"Replaces seven bought drivers, a bought speed driver and two current sensors. In the prototype nothing made the pulses for them before"
 Electrical,OS-1,Outlet check processor: a second small controller with its own data line and relays,Arduino Opta AFX00001,1,192,138.24,S,prototype,Prototype only; price from Version 1's list
 Electrical,WD-1,Watchdog relay,Dold MK7850N.82/200/61,1,188,135.36,S,prototype,"Prototype only; 141.39 pounds, assumed rate 1.33. Check that it restarts its time on every pulse"
 Electrical,HMI,10.1 in touchscreen computer,Seeed reTerminal DM 114070262,1,489.5,352.44,S,prototype,Prototype only
@@ -83,7 +83,8 @@ Frame and body,TR-02,"Two tray slides, 22 in, 100 lb a pair, weather resistant, 
 Frame and body,CA-02,"Caster plates, tapped sleeves and M8 screws",custom drawing,1,110,44,e,both,
 Frame and body,FR-02,"Beam under the scale, two tubes under the stock tanks, folded shelf edges",custom drawing,1,45,16,e,both,Without them two shelves sag by centimetres
 Frame and body,FR-03,Steel plate 5 mm low in the base,custom drawing,1,60,28,e,both,14 kg that make the empty machine harder to push over
-Frame and body,"DB-01, DB-02",Dry boxes for the dosing pumps,custom drawing,2,60,22,e,both,
+Frame and body,"DB-01, DB-02","Dry boxes for the dosing pumps; the bigger one opens at the front, so its board can be reached",custom drawing,2,85,27,e,both,A tray and a screwed lid with a foam seal (sheets 160 and 180); the small one is welded shut (161)
+Frame and body,"DB-01, DB-02 seals","Rubber cable entries for 12 and 4 cables, 16 sealing screws and rivet nuts, four pressed standoffs",icotek KEL-DP 50|12 A (43551) and 25|4 A (43533); M4 sealing rivet nuts,1,45,18,e,both,
 Frame and body,,"Brackets, hangers and trays for pumps, air pumps, dosing manifold, adapter and converter, stop-button cup",custom drawing,1,115,38,e,both,
 Frame and body,,"Tray, splash cover and shelf for the five probe boxes, with pads and straps",custom drawing,1,45,14,e,both,
 Frame and body,,Keyed filler plates and collars for the three stock tanks,custom drawing,3,15,3,e,both,

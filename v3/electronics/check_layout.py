@@ -1,0 +1,91 @@
+"""Tests the finished board layouts. Run with KiCad's own Python (needs numpy, scipy and pillow): python3 check_layout.py [board ...]
+It reads the .kicad_pcb file, cuts the copper of each power net into 0.1 mm squares and solves the current through them, vias included. Rules and arithmetic only: no board has been made or measured."""
+import pcbnew as K,sys,os,json,math,re,subprocess,tempfile
+import numpy as np, scipy.sparse as S, scipy.sparse.linalg as SL
+from PIL import Image,ImageDraw
+from scipy.ndimage import uniform_filter
+H=os.path.dirname(os.path.abspath(__file__)); RHO=2.1e-5 # ohm mm, copper at 60 C
+T={'F':.045,'I':.033,'B':.045}   # finished copper thickness, mm: outer 1 oz plated, inner 1 oz
+PLATE=.02; bad=0; out=[]
+def ok(n,c,ev=''):
+    global bad; bad+=not c; t=('PASS  ' if c else 'FAIL  ')+n+(f': {ev}' if ev!='' else ''); out.append(t); print(t,flush=True)
+S1='/Batch pump, water pump and lights/'
+def dp(p,u,v,i,j): return [(f'{p} supply',v,i,['J3'],[u],None)]+[(f'{p} motor wire {w}',f'{p[-1]}_{w}',i,[u],[j],None) for w in('A1','A2','B1','B2')]
+# name, net, ampere, in at, out at (part or part.pin)
+BOARDS={'SB-1_pump_board':dict(size=(130,90),holes=[(4,4),(126,4),(4,86),(126,86)],high=45,cases=
+   [c for a,o,g,j,u,cs in(('5','P01','P-01','J11','U14',''),('6','P02','P-02','J12','U15','')) for c in((f'{g} supply, at its limit',S1+'+24V_F'+a,4.5,[j],[u],None),(f'{g} motor wire, at its limit',S1+o+'_OUT',4.5,[u+'.8'],[j],None),(f'{g} return, at its limit','GND',4.5,[u+'.1'],[j],None))]
+   +dp('DP-A','U7','+24V_F7',1.2,'J4')+[(f'{p} supply',f'+24V_K3_{n}',.7,['J3'],[u],None) for p,u,n in(('DP-U','U11','BASE'),('DP-F','U12','FINE'),('DP-D','U13','ACID'))]+[('converter supply','+24V_F1',.6,['J1'],['U1'],None),('lights supply','+24V_F1',.5,['J1'],['F1'],None),('lights supply after the fuse',S1+'+24V_LD',.5,['F1'],['J13'],None),('3.3 V to the processor','+3V3',.3,['L1'],['U2'],None),('converter coil','/Power, processor and data line/BK3_SW',.6,['U1'],['L1'],None)]
+   +[(f'light return {i}',S1+f'LD_{i}',.2,['J13'],['U16'],None) for i in(1,8)],
+   pumps=True,caps=[(r'DRV8825',r'\+24V',5),(r'BTN8982',r'\+24V',14),(r'STM32',r'\+3V3',4),(r'TPS54360',r'\+24V',5),(r'74HC|THVD',r'\+3V3',6)],
+   heat=[('dosing pump driver, one at a time',.95,31.6),('P-01 or P-02 driver at 4.5 A, all the time',1.9,27),('3.3 V converter',.35,42),('light driver, one light',.25,55)])}
+def rings(ps):
+    for i in range(ps.OutlineCount()):
+        o=ps.Outline(i); yield [(o.CPoint(k).x,o.CPoint(k).y) for k in range(o.PointCount())],[[(q.CPoint(k).x,q.CPoint(k).y) for k in range(q.PointCount())] for q in [ps.Hole(i,h) for h in range(ps.HoleCount(i))]]
+class Net:
+    def __init__(s,b,net,c,org,size):
+        s.c=c; s.L=[K.F_Cu]+[K.In1_Cu,K.In2_Cu][:max(0,b.GetCopperLayerCount()-2)]+[K.B_Cu]; n=len(s.L); s.t=[T['F']]+[T['I']]*(n-2)+[T['B']]; s.nx,s.ny=int(size[0]/c)+1,int(size[1]/c)+1; s.o=org; s.m=[]; s.pads={}; gap=1.6/(n-1)
+        im=[Image.new('1',(s.nx,s.ny)) for _ in s.L]; d=[ImageDraw.Draw(i) for i in im]; vias=[]
+        P=lambda pts:[((x/1e6-org[0])/c-.5,(y/1e6-org[1])/c-.5) for x,y in pts]
+        def put(ps,l):
+            for o,hs in rings(ps):
+                d[l].polygon(P(o),fill=1)
+                for h in hs: d[l].polygon(P(h),fill=0)
+        for l,ly in enumerate(s.L):
+            for z in b.Zones():
+                if not z.GetIsRuleArea() and z.GetNetname()==net and z.IsOnLayer(ly):
+                    ps=z.GetFilledPolysList(ly)
+                    for o,hs in rings(ps): d[l].polygon(P(o),fill=1); assert not hs
+        for l,ly in enumerate(s.L):
+            for t in b.GetTracks():
+                if t.GetNetname()==net and t.IsOnLayer(ly): ps=K.SHAPE_POLY_SET(); t.TransformShapeToPolygon(ps,ly,0,5000,K.ERROR_INSIDE); put(ps,l)
+            for f in b.GetFootprints():
+                for p in f.Pads():
+                    if p.GetNetname()==net and p.IsOnLayer(ly): ps=K.SHAPE_POLY_SET(); p.TransformShapeToPolygon(ps,ly,0,5000,K.ERROR_INSIDE); put(ps,l); tmp=Image.new('1',(s.nx,s.ny)); ImageDraw.Draw(tmp).polygon(P(next(rings(ps))[0]),fill=1); s.pads.setdefault((f.GetReference(),p.GetNumber()),[]).append((l,np.array(tmp)))
+        s.m=np.array([np.array(i) for i in im])
+        for t in b.GetTracks():
+            if t.Type()==K.PCB_VIA_T and t.GetNetname()==net: q=t.GetPosition(); vias.append((q.x/1e6,q.y/1e6,t.GetDrillValue()/1e6))
+        for f in b.GetFootprints():
+            for p in f.Pads():
+                if p.GetNetname()==net and p.GetAttribute()==K.PAD_ATTRIB_PTH: q=p.GetPosition(); vias.append((q.x/1e6,q.y/1e6,-p.GetDrillSize().x/1e6))
+        idx=-np.ones(s.m.shape,int); idx[s.m]=np.arange(s.m.sum()); s.idx=idx; s.E=[]; I=[];J=[];G=[]
+        for l in range(n):
+            g=s.t[l]/RHO
+            for a,b_ in((idx[l][:,:-1],idx[l][:,1:]),(idx[l][:-1],idx[l][1:])): k=(a>=0)&(b_>=0); I.append(a[k]);J.append(b_[k]);G.append(np.full(k.sum(),g))
+        s.v=[]
+        for x,y,dr in vias:
+            i,j=int((x-org[0])/c),int((y-org[1])/c); g=math.pi*abs(dr)*PLATE/(RHO*gap); ly=[l for l in range(n) if idx[l][j,i]>=0]
+            for a,b_ in zip(ly,ly[1:]): I.append(np.array([idx[a][j,i]]));J.append(np.array([idx[b_][j,i]]));G.append(np.array([g/(b_-a)])); s.v.append((dr>0,x,y))
+        s.nv=len(s.v); s.I,s.J,s.G=map(np.concatenate,(I,J,G))
+    def at(s,spec):
+        r,_,p=spec.partition('.'); q=[a for (f,n),v in s.pads.items() if f==r and (not p or n==p) for a in v]; assert q,(spec,'has no pad on this net'); return np.unique(np.concatenate([s.idx[l][m&s.m[l]] for l,m in q]))
+    def solve(s,amp,src,dst):
+        n=s.m.sum(); a=np.concatenate([s.at(x) for x in src]); z=np.unique(np.concatenate([s.at(x) for x in dst])); V=np.zeros(n)
+        # each end is a solid lump of metal: join its squares to one point
+        mp=np.arange(n); mp[a]=n; mp[z]=n+1; u,inv=np.unique(mp,return_inverse=True); N=len(u); i,j=inv[s.I],inv[s.J]; k=i!=j
+        A=S.coo_matrix((np.r_[-s.G[k],-s.G[k]],(np.r_[i[k],j[k]],np.r_[j[k],i[k]])),(N,N)).tocsr(); A=A-S.diags(np.asarray(A.sum(1)).ravel()); nc,lab=S.csgraph.connected_components(A); A0=inv[a[0]]; Z0=inv[z[0]]
+        assert lab[A0]==lab[Z0],'not joined'; keep=np.flatnonzero((lab==lab[A0])&(np.arange(N)!=Z0)); r=np.zeros(N); r[A0]=amp; x=np.zeros(N); x[keep]=SL.spsolve(A[keep][:,keep].tocsc(),r[keep]); V=x[inv]; V[lab[inv]!=lab[A0]]=0
+        cur=(V[s.I]-V[s.J])*s.G; w=(V[s.I]-V[s.J])*cur; q=np.zeros(n); np.add.at(q,s.I,w/2); np.add.at(q,s.J,w/2); f=np.zeros(s.m.shape); f[s.m]=q; f=f.sum(0); k=round(10/s.c); hot=uniform_filter(f,k,mode='constant').max()*k*k/1e-4/20
+        vi=np.abs(cur[-s.nv:]) if s.nv else np.zeros(0); vi=[x for x,(small,*_) in zip(vi,s.v) if small]
+        return x[A0]*1000,w.sum(),hot,max(vi,default=0)
+def board(key):
+    d=BOARDS[key]; f=f'{H}/{key}/{key}.kicad_pcb'; b=K.LoadBoard(f); k=key.split('_')[0]; bb=K.SHAPE_POLY_SET(); b.GetBoardPolygonOutlines(bb); r=bb.BBox(); org=(r.GetX()/1e6,r.GetY()/1e6); sz=(r.GetWidth()/1e6,r.GetHeight()/1e6)
+    with tempfile.TemporaryDirectory() as t: subprocess.run(['kicad-cli','pcb','drc','--format','json','--schematic-parity','--severity-all','-o',t+'/d.json',f],capture_output=True); j=json.load(open(t+'/d.json'))
+    j={q:j.get(q,[]) for q in('violations','unconnected_items','schematic_parity')}; er=[v for v in j['violations'] if v['severity']=='error']; ok(f'{k}: KiCad layout rules check',not er,f"0 errors, {len(j['violations'])} notes on printed outlines" if not er else [v['type'] for v in er][:5]); ok(f'{k}: every connection of the schematic is there, and no other',not j['unconnected_items'] and not j['schematic_parity'])
+    ok(f'{k}: size',abs(sz[0]-d['size'][0])<.01 and abs(sz[1]-d['size'][1])<.01,'%g x %g mm, %d copper layers'%(*d['size'],b.GetCopperLayerCount())); hs=sorted((round(p.GetPosition().x/1e6-org[0],2),round(p.GetPosition().y/1e6-org[1],2)) for q in b.GetFootprints() if q.GetReference()[0]=='H' for p in q.Pads()); ok(f'{k}: screw holes',hs==sorted(d['holes']),'%d of 3.2 mm'%len(hs))
+    cp=[x for x in b.GetFootprints() if x.GetReference()[0] not in'H']; low=[x.GetReference() for x in cp if x.IsFlipped()]; ok(f'{k}: all parts are on the top side',not low,f'{len(cp)} parts')
+    pos=lambda p:(p.GetPosition().x/1e6,p.GetPosition().y/1e6); C=[(f.GetReference(),p.GetNetname(),pos(p)) for f in cp if f.GetReference()[0]=='C' for p in f.Pads()]
+    for part,net,lim in d.get('caps',[]):
+        far=[(min(math.dist(pos(p),q) for _,n,q in C if n==p.GetNetname()),f.GetReference()) for f in cp if f.GetReference()[0]=='U' and re.search(part,f.GetValue()) for nn in {p.GetNetname() for p in f.Pads()} if re.search(net,nn) for p in [min((p for p in f.Pads() if p.GetNetname()==nn),key=lambda p:min(math.dist(pos(p),q) for _,n,q in C if n==nn))]]; ok(f'{k}: supply capacitor close to each {part.split("|")[0]} type chip',far and max(far)[0]<=lim,'farthest %.1f mm'%max(far)[0])
+    if d.get('pumps'):
+        far=[]; fp={f.GetReference():f for f in cp}
+        for i in range(7):
+            u,j_=fp[f'U{7+i}'],fp[f'J{4+i}']; a={p.GetNetname() for p in u.Pads()}; n=[p.GetNetname() for p in j_.Pads()]; far.append(all(x in a for x in n))
+        ok(f'{k}: each pump plug goes to the driver right behind it',all(far))
+    cache={}
+    for name,net,amp,src,dst,_ in d['cases']:
+        c=.2 if net=='GND' else .1
+        if net not in cache: cache={net:Net(b,net,c,org,sz)}
+        mv,w,hot,via=cache[net].solve(amp,src,dst); ok(f'{k}: {name}, {amp} A',mv<150 and hot<20 and via<1.2,f'loses {mv:.0f} mV and {w*1000:.0f} mW, copper at most {hot:.0f} C warmer, at most {via:.2f} A in one via')
+    for n,w,r in d.get('heat',[]): ok(f'{k}: {n}',55+w*r<125,f'{w} W, about {55+w*r:.0f} C inside the chip with 55 C air (limit 150 C)')
+for k in sys.argv[1:] or [k for k in BOARDS if os.path.exists(f'{H}/{k}/{k}.kicad_pcb')]: board(k)
+print(f'{len(out)} checks, {bad} failed'); open(H+'/layout_results.txt','w').write('\n'.join(out)+f'\n{len(out)} checks, {bad} failed\n'); sys.exit(bad>0)

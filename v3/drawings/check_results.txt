@@ -1,4 +1,4 @@
-PASS  85 sheets, each with a shape file and a drawing 
+PASS  86 sheets, each with a shape file and a drawing 
 PASS  No shape file without a sheet 
 PASS  Sizes on the sheets match the shapes 
 PASS  All shapes are sound 

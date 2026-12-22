@@ -14,7 +14,8 @@ software, and the README files and pictures are documents.
 
 **One file has another licence.** `v3/electronics/ndm3.kicad_sym` holds circuit symbols, some of them adapted from the KiCad libraries by the KiCad
 community. The whole file is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode): if you share a changed version of
-it, use the same licence. The schematics also use KiCad's symbols, and KiCad's exception for designs lets us share them under CERN-OHL-P-2.0. See
+it, use the same licence. The schematics and board layouts also use KiCad's symbols, land patterns and part shapes, and KiCad's exception for designs lets us share them
+under CERN-OHL-P-2.0. See
 [KiCad's licence note](LICENSES/KiCad-libraries.md).
 
 None of these requires you to publish your own changes. The one file above only asks for the same licence if you share it.

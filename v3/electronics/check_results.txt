@@ -74,6 +74,7 @@ PASS  PLC-1: every valve, pump and relay output has a diode
 PASS  The link cable PLC-1 to OS-1 has the same order at both ends
 PASS  The meter and tray cable has the same order at both ends
 PASS  Every plug on data line B1 has the same order: ['24V', 'GND', 'B1_A', 'B1_B']
+PASS  SB-1: a plug for power, data or lights fits no pump socket and no other place: 6 kinds of plug
 PASS  Lights: SB-1 and LD-1 plugs match
 PASS  PLC-1 switches exactly the outputs Q1 to Q25 of the wiring diagrams, Q24 is the watchdog pulse: 24 outputs and the pulse
 PASS  PLC-1 has every input of the wiring diagrams; pump currents come from SB-1: 14 inputs
@@ -97,4 +98,4 @@ PASS  All voltage readings stay under 3.3 V when a supply reads 33 V
 PASS  LD-1: LED current: 17 mA
 PASS  LS-T: dry, wet, cut and shorted read differently: dry 2.7 V, wet below 1.6 V, cut 3.3 V, shorted 0 V
 PASS  Wand trigger: 5 mA at most with both wires shorted, and still a clear signal: 5.1 mA, 2.9 V
-99 checks, 0 failed
+100 checks, 0 failed
