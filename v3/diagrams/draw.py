@@ -23,6 +23,7 @@ class S:
         z=12; p=f'{x-z},{y-9} {x+z},{y+9} {x+z},{y-9} {x-z},{y+9}' if not vert else f'{x-9},{y-z} {x+9},{y+z} {x-9},{y+z} {x+9},{y-z}'
         s.add(f'<polygon points="{p}" fill="#fff" stroke="{C["ink"]}" stroke-width="2"/>'+(f'<path d="M{x} {y}v-17m-8 0h16v-9h-16z" fill="#fff" stroke="{C["ink"]}" stroke-width="1.6"/>' if not vert else f'<path d="M{x} {y}h17m0 -8v16h9v-16z" fill="#fff" stroke="{C["ink"]}" stroke-width="1.6"/>')); lx=x if lx is None else lx; ly=(y+26 if not vert else y+5) if ly is None else ly; s.tag(lx if not vert or lx!=x else x+32,ly,v,a=a if not vert else 'start'); note and s.t(lx if not vert or lx!=x else x+32,ly+14,note,11,a if not vert else 'start',c=C['mu'])
     def chk(s,x,y,v='',g=0): s.add(f'<g transform="translate({x},{y}) rotate({g})"><path d="M-7 -8L7 0L-7 8Z" fill="#fff" stroke="{C["ink"]}" stroke-width="1.8"/><path d="M7 -9V9" stroke="{C["ink"]}" stroke-width="2.4"/></g>'); v and s.tag(x,y-14,v)
+    def hand(s,x,y,v): s.add(f'<polygon points="{x-8},{y-9} {x+8},{y+9} {x-8},{y+9} {x+8},{y-9}" fill="#fff" stroke="{C["ink"]}" stroke-width="2"/><path d="M{x} {y}h13m0 -6v12" stroke="{C["ink"]}" stroke-width="2" fill="none"/>'); s.tag(x+18,y+4,v,10,a='start')
     def ins(s,x,y,v,r=21): s.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#eef5fb" stroke="{C["sig"]}" stroke-width="1.6"/>'); a,b=(v.split('-',1)+[''])[:2]; s.tags.add(v); s.t(x,y-1,a,11,'middle',1,C['sig']); s.t(x,y+12,b,11,'middle',c=C['sig'])
     def tank(s,x,y,w,h,v,f,lv=.75,note=''): s.add(f'<rect x="{x}" y="{y+h*(1-lv):.1f}" width="{w}" height="{h*lv:.1f}" fill="{f}" opacity=".28"/>'); s.box(x,y,w,h,'none',sw=2.2,r=6); s.tag(x+w/2,y+h*.48,v,14); note and [s.t(x+w/2,y+h*.48+15*(i+1),n,11,'middle',c=C['mu']) for i,n in enumerate(note.split('/'))]
     def key(s,x,y,items):
@@ -41,7 +42,7 @@ s.box(1375,175,80,85,'#fafafa','#9aa6ac',1.4,6,'5 4'); s.t(1415,214,'BT-S',13,'m
 s.box(520,396,640,18,'#e9edef',sw=1.8,r=8); s.tag(1035,387,'MX-01',a='middle'); 
 for k,c in(('A','a'),('B','b'),('C','c'),('E','ec'),('D','acid')):
     s.l([(X[k],260),(X[k],394)],C[c],3); s.dose(X[k],315,'DP-'+k,*((X[k]-21,320,'end') if k=='D' else ())); s.chk(X[k],362,g=90)
-for k in 'ABC': s.ins(X[k]-62,240,'LT-'+k,17)
+for k in 'ABC': s.ins(X[k]-62,240,'LT-'+k,17); s.hand(X[k],278,'HV-'+k)
 # mixing tank
 s.tank(300,440,170,190,'TK-M',C['conc'],.62,'mixing tank, 6 gal/on scale WT-01'); s.ins(280,650,'WT-01'); s.ins(500,470,'LSHH-M',22)
 s.l([(520,405),(400,405),(400,452)],C['conc'],4)
@@ -84,7 +85,7 @@ s=S(2,'Power and safety wiring','One regulated 24 V rail feeds everything. The e
 def blk(x,y,w,h,v,n='',f='#fff'): s.box(x,y,w,h,f); s.tag(x+w/2,y+20,v); [s.t(x+w/2,y+36+14*i,q,11,'middle',c=C['mu']) for i,q in enumerate(n.split('/')) if q]
 P=C['pw']
 blk(40,120,150,70,'BAT-1','24 V LiFePO4 battery,/22 to 29.2 V, or solar'); blk(40,215,150,70,'PS-01','listed adapter, 360 W,/instead of a battery')
-s.l([(190,155),(230,155)],P,4,0); s.l([(190,250),(210,250),(210,155)],P,4,0,d='7 5'); blk(230,130,90,56,'F0','30 A, within/300 mm of BAT-1'.replace('300 mm of BAT-1','300 mm')); s.l([(320,155),(350,155)],P,4); blk(350,130,120,56,'QS-1','lockable switch'); s.l([(470,155),(500,155)],P,4); blk(500,130,140,56,'SP-1','surge and reversed-/battery protection'); s.l([(640,155),(690,155)],P,4); blk(690,120,170,76,'PS-02','24 V converter, 480 W/16.8 to 33.6 V in/24 V out, always steady','#fff6e5')
+s.l([(190,155),(230,155)],P,4,0); s.l([(190,250),(210,250),(210,155)],P,4,0,d='7 5'); blk(230,130,90,56,'F0','30 A, within/300 mm of BAT-1'.replace('300 mm of BAT-1','300 mm')); s.l([(320,155),(340,155)],P,4); blk(340,130,92,56,'QS-1','lockable/switch'); s.l([(432,155),(446,155)],P,4,0); blk(446,130,70,56,'CB-1','breaker/20 A'); s.l([(516,155),(530,155)],P,4,0); blk(530,130,130,56,'SP-1','surge and reversed-/battery protection'); s.l([(660,155),(690,155)],P,4); blk(690,120,170,76,'PS-02','24 V converter, 480 W/16.8 to 33.6 V in/24 V out, always steady','#fff6e5')
 s.l([(665,155),(665,222)],C['sig'],1.8); s.t(673,238,'battery voltage to U5',11,'middle',c=C['sig'])
 s.l([(860,155),(930,155)],P,5,0); s.t(880,142,'24 V',12,b=1,c=P); s.l([(930,155),(930,440)],P,6,0); s.t(918,140,'Bus 1, always on',13,'end',1) if 0 else None
 def row(y,b,x0,c=P):
@@ -94,7 +95,7 @@ s.t(950,172,'Bus 1: always on',13,b=1);
 for i,b in enumerate(B1): row(205+i*52,b,930)
 s.l([(930,440),(700,440),(700,500)],P,5,0)
 def cont(x,y,v,n): s.box(x-34,y,68,46,'#fff'); s.add(f'<path d="M{x} {y+4}v12m0 14v12M{x} {y+30}l-14 -14" stroke="{C["ink"]}" stroke-width="2.4" fill="none"/>'); s.tag(x+42,y+22,v,a='start'); s.t(x+42,y+37,n,11,c=C['mu'])
-cont(700,500,'K1','contact 1 of the safety relay'); s.l([(700,546),(700,570)],P,5,0); cont(700,570,'K2','contact 2 of the safety relay'); s.l([(700,616),(700,650),(930,650),(930,980)],P,6,0)
+cont(700,500,'K1','contactor, driven by SR-1'); s.l([(700,546),(700,570)],P,5,0); cont(700,570,'K2','contactor, driven by SR-1'); s.l([(700,616),(700,650),(930,650),(930,980)],P,6,0)
 s.t(950,665,'Bus 2: machine power, gone after an emergency stop',13,b=1)
 for i,b in enumerate(B2): row(695+i*48,b,930)
 s.l([(930,980),(930,1000)],P,5,0); s.l([(930,1000),(700,1000),(700,1020)],P,5,0); cont(700,1020,'K4','outlet check OS-1'); s.l([(700,1066),(700,1090),(930,1090)],P,5,0); s.t(950,1062,'Bus 3: liquid may leave',13,b=1); row(1090,B3[0],930)

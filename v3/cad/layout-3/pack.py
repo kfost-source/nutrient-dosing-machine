@@ -1,7 +1,7 @@
 """Smooth-shaded copies of every mesh in one Blender library, so each picture loads in seconds."""
 import sys,os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from rlib import *
-M=os.environ.get('V3OUT',os.path.join(os.path.dirname(os.path.abspath(__file__)),'mesh3')); L=M+'/pack.blend'; idx=json.load(open(M+'/index.json')); ks={q['f'][:-4] for q in idx if q['grp']!='Fluids'}; old={}
+M=os.environ.get('V3OUT',os.path.join(os.path.dirname(os.path.abspath(__file__)),'build','mesh')); L=M+'/pack.blend'; idx=json.load(open(M+'/index.json')); ks={q['f'][:-4] for q in idx if q['grp']!='Fluids'}; old={}
 bpy.ops.wm.read_factory_settings(use_empty=True)
 if os.path.exists(L):
     t=os.path.getmtime(L); new=[k for k in ks if os.path.getmtime('%s/%s.stl'%(M,k))>t]

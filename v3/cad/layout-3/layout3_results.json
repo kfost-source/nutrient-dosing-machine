@@ -29,11 +29,11 @@
   610,
   1100
  ],
- "solids": 1605,
- "unique_shapes": 643,
- "threaded_pieces": 415,
+ "solids": 1924,
+ "unique_shapes": 757,
+ "threaded_pieces": 546,
  "invalid_shapes": [],
- "pairs_checked": 1979,
+ "pairs_checked": 2469,
  "clashes": [],
  "joined_overlaps_over_250mm3": [
   [
@@ -60,11 +60,6 @@
    475,
    "Wand hose, 1.5 m",
    "Wand"
-  ],
-  [
-   295,
-   "Rinse ball",
-   "L-11 water to mixing tank b"
   ],
   [
    270,
@@ -119,10 +114,12 @@
    "W01 loom"
   ],
   "ZV-1 zone valve": [
+   "MF-01",
    "W02 loom",
    "outlet panel"
   ],
   "ZV-9 zone valve": [
+   "MF-01",
    "Post front 885",
    "W02 loom",
    "ZV-6",
@@ -150,8 +147,6 @@
    "L-06 cell return",
    "L-11 water to mixing tank b",
    "L-13 air",
-   "L-DB",
-   "L-DC",
    "L-DF fine acid to dilution water",
    "L-DU pH up to dilution water",
    "L-SB",
@@ -186,131 +181,131 @@
    "static mixer"
   ]
  },
- "modelled_dry_kg": 135.5,
+ "modelled_dry_kg": 156.5,
  "allowance_kg": 5.0,
- "dry_kg": 140.5,
+ "dry_kg": 161.5,
  "kg_by_group": {
-  "Frame": 32.99,
-  "Control box": 23.07,
-  "Skins": 12.61,
+  "Frame": 49.52,
+  "Control box": 23.74,
+  "Skins": 12.6,
   "Doors": 6.85,
-  "Valves": 6.49,
+  "Valves": 6.82,
   "Stock tanks": 5.72,
-  "Drip tray": 5.65,
+  "Drip tray": 5.72,
   "Casters": 5.33,
-  "Dosing pumps": 5.05,
+  "Dosing pumps": 5.2,
   "Pumps": 4.81,
   "Handles": 3.06,
+  "Sensors": 3.01,
+  "Hardware": 2.51,
   "Mixing tank": 2.38,
   "Adjustment bottles": 2.26,
+  "Outlets": 2.24,
   "Power": 2.21,
   "Care cabinet": 2.05,
-  "Hardware": 2.03,
   "Aeration": 1.94,
   "Scale": 1.94,
-  "Sensors": 1.62,
-  "Outlets": 1.46,
+  "Fittings": 1.15,
   "Water wand": 1.0,
-  "Break tank": 0.87,
-  "Cables": 0.81,
-  "Fittings": 0.81,
-  "Outlet check": 0.6,
+  "Cables": 0.99,
+  "Break tank": 0.84,
+  "Water inlet": 0.71,
+  "Outlet check": 0.61,
   "Calibration": 0.59,
-  "Water inlet": 0.52,
   "Tubing": 0.43,
-  "Welds": 0.13,
+  "Welds": 0.15,
   "Labels": 0.07,
-  "Cleaning": 0.05,
-  "Lights": 0.05
+  "Lights": 0.05,
+  "Cleaning": 0.01
  },
  "tilt_dry": {
-  "kg": 140.5,
+  "kg": 161.5,
   "cog": [
-   436,
-   272,
-   548
+   438,
+   275,
+   510
   ],
   "tilt": {
-   "+X": 34.9,
-   "-X": 30.6,
-   "+Y": 22.4,
-   "-Y": 21.0
+   "+X": 36.7,
+   "-X": 32.6,
+   "+Y": 23.6,
+   "-Y": 22.6
   },
-  "worst": 21.0
+  "worst": 22.6
  },
  "tilt_full": {
-  "kg": 199.8,
+  "kg": 220.9,
   "cog": [
-   465,
-   276,
-   592
+   464,
+   277,
+   561
   ],
   "tilt": {
-   "+X": 30.5,
-   "-X": 30.5,
-   "+Y": 20.1,
-   "-Y": 19.4
+   "+X": 32.0,
+   "-X": 31.8,
+   "+Y": 21.0,
+   "-Y": 20.5
   },
-  "worst": 19.4
+  "worst": 20.5
  },
  "tilt_half": {
-  "kg": 170.1,
+  "kg": 191.2,
   "cog": [
    453,
-   274,
-   563
+   276,
+   530
+  ],
+  "tilt": {
+   "+X": 34.2,
+   "-X": 32.4,
+   "+Y": 22.1,
+   "-Y": 21.4
+  },
+  "worst": 21.4
+ },
+ "tilt_top_full_bottom_empty": {
+  "kg": 198.5,
+  "cog": [
+   452,
+   273,
+   572
   ],
   "tilt": {
    "+X": 32.5,
-   "-X": 30.8,
-   "+Y": 21.0,
-   "-Y": 20.1
+   "-X": 30.7,
+   "+Y": 21.2,
+   "-Y": 20.0
   },
-  "worst": 20.1
- },
- "tilt_top_full_bottom_empty": {
-  "kg": 177.4,
-  "cog": [
-   453,
-   271,
-   608
-  ],
-  "tilt": {
-   "+X": 30.9,
-   "-X": 29.2,
-   "+Y": 20.2,
-   "-Y": 18.7
-  },
-  "worst": 18.7
+  "worst": 20.0
  },
  "tilt_top_half_bottom_empty": {
-  "kg": 158.9,
+  "kg": 180.0,
   "cog": [
-   445,
-   271,
-   573
+   446,
+   274,
+   537
   ],
   "tilt": {
-   "+X": 32.9,
-   "-X": 30.1,
-   "+Y": 21.2,
-   "-Y": 19.7
+   "+X": 34.6,
+   "-X": 31.8,
+   "+Y": 22.3,
+   "-Y": 21.2
   },
-  "worst": 19.7
+  "worst": 21.2
  },
  "push_at_top": {
   "rule": "250 N sideways at the highest point, empty machine, all wheels turned inward",
   "overturning_Nm": 269.9,
-  "holding_Nm": 288.8,
-  "factor": 1.07,
+  "holding_Nm": 336.7,
+  "factor": 1.25,
   "wheel_contacts_apart_mm": 435.0
  },
  "tray_out_full": {
   "rule": "tray pulled out 500 mm and brim full, everything else empty",
-  "tray_kg": 38.0,
-  "factor": 2.63
+  "tray_kg": 38.1,
+  "factor": 3.07
  },
- "caster_need_kg": 66.6,
+ "caster_need_kg": 73.6,
  "caster_rating_kg": 250,
  "litres": {
   "Stock A": 9.47,
@@ -329,14 +324,19 @@
    "Hose clip"
   ],
   [
+   3.4,
+   "TK-M mixing tank",
+   "Rinse ball push-fit joiner"
+  ],
+  [
    4.0,
    "TK-M mixing tank",
    "Break tank rim"
   ],
   [
-   4.0,
+   5.0,
    "TK-M mixing tank",
-   "TK-W level switch"
+   "Rinse ball push-fit joiner"
   ],
   [
    6.0,
@@ -347,15 +347,10 @@
    6.0,
    "WT-01 weighing plate",
    "TK-W break tank"
-  ],
-  [
-   9.0,
-   "TK-M mixing tank",
-   "MX-01 outlet elbow"
   ]
  ],
  "tray_L_level": 32.4,
  "tray_L_2deg": 28.6,
  "tray_need_L": 25.0,
- "seconds": 373
+ "seconds": 367
 }

@@ -2,24 +2,35 @@
 
 ![Version 3 from the screen end](pictures/layout-3/02-finished-screen-end.jpg)
 
-> **Status: a design in progress, not a product. Nothing here has been built.** Every result is calculated or simulated. The controller
-> program has never run on a real board. Nothing is certified. Do not build from these files yet.
+> **Status: a design on paper, not a product. Nothing has been built or run on hardware.** The controller program has only run in
+> simulation. Strength figures are hand calculations. No seller has quoted. Nothing is certified.
+> Read [Before you build](#before-you-build) and [Measure before cutting](#measure-before-cutting) first.
 
 Version 3 combines two earlier designs. The cart, the 3D model and the portable program come from the original machine
 ([PR-02, Version 1](../PR-02.md)). The weighing, the self-mixed acid step and the blending on the way out come from Version 2, a design
 study that is not published here.
 
-## What is still open
+## At a glance
 
-- 19 parts have no part number yet, and no supplier has quoted. [`v3_bom.csv`](v3_bom.csv) marks each price as public or estimated.
-- There are no build drawings yet.
-- The sizes of the eleven motor valves in the 3D model are assumed, because the seller gives none. Other stand-ins are named in
-  [`part-sources.csv`](cad/layout-3/part-sources.csv).
-- A second round of model changes is coming: see [`3D_MODEL_CHANGES.md`](3D_MODEL_CHANGES.md) and the
-  [points the model raised](cad/layout-3/notes-for-the-design.md). Among them: the probe boxes have no place yet, the power converter does not
-  fit its box the normal way, and by a first hand calculation the shelves need steel tubes under them.
-- The parts list, requirements, diagrams and costs were written for the earlier layout 2 and do not reflect the new model yet.
-- Six requirements are not met, 44 need a physical test and 29 still have to be designed: see [`v3_requirements.csv`](v3_requirements.csv).
+- **Size:** 997.1 x 609.5 x 1,079.5 mm.
+- **Weight:** 161.5 kg empty, 220.9 kg full, calculated from the 3D model.
+- **Stability:** tips only past 20.0 degrees at worst. The empty machine takes about 312 N sideways at the top; the goal is 250 N.
+- **Cost:** about $6,690 each at 1,000 units and $17,330 for one prototype. These are estimates: see [Cost](#cost).
+- **Drawings:** 85 build drawings, for a first prototype.
+
+## Before you build
+
+- **The circuits of our own boards are not designed.** That covers the production controller board, the light board and the level strips. The
+  prototype uses bought controllers instead of the controller board.
+- **The wiring needs review by a qualified person.** Fuse and wire sizes are first choices from calculated loads.
+- **A welder and a machinist should review the drawings** before work starts.
+- **Some sizes are assumed,** above all the motor valves and the holes for the driver boards. Measure the real parts first.
+- **The program has never run on a real board.** The link between the program and a real board's inputs and outputs is not written.
+- **Strength is calculated by hand,** with simple beams and joints. Lifting one end of the full machine by a handle stays just under our own
+  safety margin (2.8 against 3), so empty it first.
+- **The mixing recipe needs jar tests,** and the acid step needs a test with real water.
+- Of 144 requirements, 64 are met on paper, 46 need a physical test, 26 still have to be designed, 6 are not met and 2 were waived: see
+  [`v3_requirements.csv`](v3_requirements.csv).
 - Two of the 117 simulated part faults do not end safely: a wand leak that needs two faults at once, and one delivery under way when the
   house water suddenly changes.
 
@@ -27,32 +38,64 @@ study that is not published here.
 
 | File or folder | Contents |
 |---|---|
-| [`v3_requirements.csv`](v3_requirements.csv) | 144 requirements with the status of each |
-| [`v3_parts.csv`](v3_parts.csv) | the choice made for each part of the machine, and what is open |
-| [`v3_bom.csv`](v3_bom.csv) | every part with candidate, price and how sure the price is |
-| [`v3_stock_packs.csv`](v3_stock_packs.csv) | grams of each salt in a stock pack |
+| [`drawings/`](drawings/) | [85 build drawings in one PDF](drawings/NDM-V3_build_drawings.pdf), each sheet as SVG, each part as STEP, and the scripts that make and check them |
 | [`cad/layout-3/`](cad/layout-3/) | **the current 3D model:** the full model for FreeCAD, a lighter one as STEP, the scripts, and the check results |
-| [`cad/`](cad/) | the earlier, simpler layout 2, and the frame strength check |
+| [`v3_bom.csv`](v3_bom.csv) | every part with candidate, price and how sure the price is |
+| [`v3_parts.csv`](v3_parts.csv) | the choice made for each part of the machine, and what is open |
+| [`v3_requirements.csv`](v3_requirements.csv) | 144 requirements with the status of each |
+| [`v3_stock_packs.csv`](v3_stock_packs.csv) | grams of each salt in a stock pack |
 | [`diagrams/`](diagrams/) | [plumbing, power, controller wiring and crop kit](diagrams/NDM-V3_plumbing_and_wiring.pdf), with lists and a rule check |
 | [`controls/`](controls/) | controller program, simulated machine, 85 test cases and touchscreen |
 | [`hazard/`](hazard/) | part-by-part hazard study |
 | [`zone-kit/`](zone-kit/) | the kit that stands at each crop: sizes, cost, program, 13 test cases, 3D model |
-| [`calcs/`](calcs/) | calculations for cost, pressure and flow, pH, frame joints and casters, with their results |
-| [`pictures/layout-3/`](pictures/layout-3/) | computer renders of the current model. The two files in `pictures/` show layout 2 |
+| [`calcs/`](calcs/) | calculations for cost, pressure and flow, pH, shelves, joints, handles and casters, with their results |
+| [`pictures/layout-3/`](pictures/layout-3/) | 13 computer renders of the current model. The two files in `pictures/` show the earlier layout 2 |
+| [`tools/`](tools/) | `check_numbers.py` compares sizes, weights, part counts and cost between all of these files |
+| [`3D_MODEL_CHANGES.md`](3D_MODEL_CHANGES.md) | the working list behind the 3D model |
+| [`cad/`](cad/) | the earlier, simpler layout 2, kept for its scripts and the frame strength check |
 
 Every shape in the 3D files was drawn for this project. No supplier CAD, drawing or logo is included. Many bought parts follow the maker's
-published sizes, and the rest are stand-ins, so use the supplier's own drawings before you cut or buy anything.
+published sizes, and the rest are stand-ins: [`part-sources.csv`](cad/layout-3/part-sources.csv) says which.
 
 `calcs/v3_checks.py` is the first paper estimate. Its cost and mass are out of date: use `v3_bom.csv` and `cad/layout-3/layout3_results.json`.
 
 ## Cost
 
-About $6,540 each at 1,000 units and about $16,100 for a single prototype. These are estimates. The first assumes a 28% volume discount
-on the parts that have a public price. Without it the figure is about $7,920. The kits at the crops are extra, about $2,380 for six at volume.
+About $6,690 each at 1,000 units and $17,330 for one prototype. No seller has quoted. The first figure assumes a 28% volume discount on the
+parts that have a public price; without it the figure is about $8,240. The kits at the crops are extra, about $2,380 for six at volume.
 
-## Run the simulations
+## Measure before cutting
 
-They need only a C++ compiler. From this folder:
+These sizes are assumed or come from a sister part. Buy the part and measure it before any metal or plastic is cut for it.
+
+1. Motor ball valves (ZV-1 to ZV-9, RV-01, WV-01): 92 mm high, motor box 69 x 61 mm, taken from a sister model's manual. At most 104 mm from the pipe center to the top fits under the upper row. Sheets 134, 202 and 208.
+2. Tray slides, Accuride CH3832E 22 in: 550 mm long by the maker's table, which leaves 0.7 mm to the rear skin. Also the bolt holes. Sheets 101 to 104, 140 and 145.
+3. Scale Zemic L6D: 130 x 30 x 22 mm and its bolt holes. Sheets 113, 120 and 123.
+4. Acid scale: outline and bolt holes. Sheet 124.
+5. Main switch QS-1: how much of its 102 mm depth stands outside the door. More than 25 mm makes the machine longer; only 2.9 mm is left to 1,000.
+6. Fuse block: height of 38 mm with cover.
+7. Casters: plate holes 80 x 60 mm, 150 mm high, wheel offset 38 mm. Sheet 114.
+8. Outlet fittings, John Guest PP1216W: hole 26.9 mm. Sheet 133.
+9. Elbows on the dosing manifold for lines A, B and C: only 14 mm is free under the pump box. Sheet 201.
+10. Low-flow pumps DP-F and DP-U: bolt holes and motor length. Sheet 161.
+11. pH and conductivity probes: must slide through 23.4 and 18 mm holes. Sheets 203 and 204.
+12. Tanks: moulded tanks vary by about 2%. Sheets 120, 121 and 170 to 173.
+13. Control box: corner hole pattern, door cutouts and the size of the two contactors (45 mm wide, 59 mm deep). Sheet 156.
+14. Air pumps, door latches, hinges and key lock: drill from the real parts. Sheets 135, 137, 139, 154, 166 and 167.
+15. Probe boxes: lid, screws and cable exits. Sheets 176 to 178.
+16. Driver boards inside the stock pump box (prototype only): hole pattern of the speed driver, 84.5 x 62 mm, and of the stepper board. Sheet 160.
+
+## Not included in the parts list
+
+Battery or solar supply, stock salts, acid and other chemicals, pH and conductivity buffers, gloves and goggles, crop hoses, and the kits at the crop tanks (zone-kit/).
+
+## Names that differ
+
+The 3D model labels the seven small check valves CV-A to CV-U; the diagrams and the parts list call them CK-A to CK-U. The model's TE-1 is TT-P, F-1 is fuses F1 to F11, U-1 is SP-1, K-1 to K-4 are K1 to K4.
+
+## Run the simulations and checks
+
+The simulations need only a C++ compiler. From this folder:
 
 ```sh
 cd controls/sim
@@ -64,7 +107,8 @@ cd zone-kit
 g++ -std=c++11 -O2 -I. -I../controls/core -I../controls/sim zone_kit_sim.cpp -o kits -pthread && ./kits
 ```
 
-The hazard run takes a few minutes: see [`hazard/README.md`](hazard/README.md). `python3 diagrams/check.py` runs the wiring and plumbing rules.
+The hazard run takes a few minutes: see [`hazard/README.md`](hazard/README.md). `python3 diagrams/check.py` runs the wiring and plumbing
+rules, and `python3 tools/check_numbers.py` compares the numbers in all the files.
 
 The touchscreen on the simulated machine also needs Python 3:
 
@@ -75,4 +119,4 @@ python3 server.py --sim
 
 Then open http://localhost:8080.
 
-The CAD scripts need FreeCAD 26.3, and the picture scripts need Blender's `bpy` 5.3. The pH calculations need `phreeqpython`.
+The CAD and drawing scripts need FreeCAD 26.3, and the picture scripts need Blender's `bpy` 5.3. The pH calculations need `phreeqpython`.

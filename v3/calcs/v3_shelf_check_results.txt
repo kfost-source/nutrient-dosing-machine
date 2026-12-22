@@ -1,0 +1,11 @@
+Mixing tank, scale and 19 L batch: 259 N in the middle
+  tank shelf alone, 3 mm aluminium, whole width helping        sag   7.7 mm  stress   33 of 193 MPa
+  tank shelf alone, 300 mm of its width helping                sag  17.7 mm  stress   77 of 193 MPa
+  with a 25 x 25 x 2.5 steel tube under the scale              sag   0.2 mm  stress   23 of 205 MPa
+Three full stock tanks: 357 N spread
+  cradle plate alone, only 61 mm of plate left beside the openings sag  74.7 mm  stress  259 of 193 MPa
+  one of two 20 x 15 x 2 steel tubes, a third of the load each sag   0.3 mm  stress   16 of 205 MPa
+  each folded edge, 3 x 20 mm, a sixth of the load             sag   0.9 mm  stress   20 of 193 MPa
+Acid, small bottles and the small pumps: 151 N spread
+  small shelf alone, 145 x 3 mm                                sag  13.4 mm  stress   47 of 193 MPa
+  with both long edges folded down 20 mm                       sag   0.3 mm  stress   11 of 193 MPa

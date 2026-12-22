@@ -6,7 +6,7 @@ Run: <freecad env>/bin/python v3_layout.py     Writes FCStd, STEP, parts json, l
 import sys,os,json,math,time
 import FreeCAD as App, Part
 import sys,os,json,math,time  # FreeCAD start-up clears these names
-V=App.Vector; HERE=os.path.dirname(os.path.abspath(__file__)); OUT=os.environ.get('V3OUT',os.path.join(os.path.dirname(os.path.abspath(__file__)),'mesh')); os.makedirs(OUT,exist_ok=True)
+V=App.Vector; HERE=os.path.dirname(os.path.abspath(__file__)); OUT=os.environ.get('V3OUT','mesh'); os.makedirs(OUT,exist_ok=True)
 # ---------------- parameters (what changed from Version 1) ----------------
 S=-20      # everything from the bay divider outward moves in by 20 mm
 L=8        # tray 82 -> 90 mm deep lifts the shelf by 8

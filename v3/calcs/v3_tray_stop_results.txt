@@ -1,0 +1,8 @@
+Frame leaves (690-680)/2 = 5 mm a side; common 100 to 250 lb side slides need 13 to 19 mm. Narrowing the pan 28 mm would cut it from 25.8 to about 24.7 L, under the 25 L goal.
+pulled out 200 mm: 328 mm of pan still on the strips; brim full the rear rim pushes up with    0 N on the shelf rail above it
+pulled out 300 mm: 228 mm of pan still on the strips; brim full the rear rim pushes up with   33 N on the shelf rail above it
+pulled out 350 mm: 178 mm of pan still on the strips; brim full the rear rim pushes up with  139 N on the shelf rail above it
+pulled out 400 mm: 128 mm of pan still on the strips; brim full the rear rim pushes up with  327 N on the shelf rail above it
+Tipping the empty cart with the tray out 350 mm and brim full: 3.1 kg m, against 11 kg m pulled right out
+Stop: two M6 screws through the strips catch the front edge of the rear wall. Lift the empty tray 6 mm to take it out for washing.
+Rear rim to shelf rail: 6 mm, so a full tray at the stop droops about 12 mm at its front before the rail holds it.

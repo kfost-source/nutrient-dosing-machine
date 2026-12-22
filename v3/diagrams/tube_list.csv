@@ -32,20 +32,23 @@ CK-C,MX-03,L-03,9.5,concentrate
 MX-03,OC-01,L-12,9.5,finished
 OC-01,SV-01,L-12,9.5,finished
 SV-01,MF-01,L-12,9.5,finished
-TK-A,DP-A,L-SA,4.8,stock A
-DP-A,MX-01,L-DA,4.8,stock A
-TK-B,DP-B,L-SB,4.8,stock B
-DP-B,MX-01,L-DB,4.8,stock B
-TK-C,DP-C,L-SC,4.8,stock C
-DP-C,MX-01,L-DC,4.8,stock C
-BT-D,DP-D,L-SD,3.2,acid
-DP-D,MX-01,L-DD,3.2,acid
+TK-A,HV-A,L-SA,3.2,stock A
+HV-A,DP-A,L-SA,3.2,stock A
+DP-A,MX-01,L-DA,3.2,stock A
+TK-B,HV-B,L-SB,3.2,stock B
+HV-B,DP-B,L-SB,3.2,stock B
+DP-B,MX-01,L-DB,3.2,stock B
+TK-C,HV-C,L-SC,3.2,stock C
+HV-C,DP-C,L-SC,3.2,stock C
+DP-C,MX-01,L-DC,3.2,stock C
+BT-D,DP-D,L-SD,1.6,acid
+DP-D,MX-01,L-DD,1.6,acid
 BT-D,DP-F,L-SF,1.6,acid
 DP-F,J-F,L-DF,1.6,acid
-BT-E,DP-E,L-SE,3.2,EC stock
-DP-E,MX-01,L-DE,3.2,EC stock
-BT-U,DP-U,L-SU,3.2,pH up
-DP-U,J-U,L-DU,3.2,pH up
+BT-E,DP-E,L-SE,1.6,EC stock
+DP-E,MX-01,L-DE,1.6,EC stock
+BT-U,DP-U,L-SU,1.6,pH up
+DP-U,J-U,L-DU,1.6,pH up
 MF-01,ZV-1,manifold,12.7,finished
 ZV-1,Outlet 1,O-1,9.5,finished
 MF-01,ZV-2,manifold,12.7,finished
@@ -63,7 +66,7 @@ ZV-7,Outlet 7,O-7,9.5,finished
 MF-01,ZV-8,manifold,12.7,finished
 ZV-8,Outlet 8,O-8,9.5,finished
 MF-01,ZV-9,manifold,12.7,finished
-ZV-9,Drain hose,O-9,12.7,reject
+ZV-9,Drain hose,O-9,9.5,reject
 AP-01,TK-M,air,4,air
 AP-02,TK-B,air,4,air
 AP-02,TK-C,air,4,air

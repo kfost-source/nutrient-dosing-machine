@@ -1,0 +1,2016 @@
+{
+ "NDM3-002": {
+  "scale": 0.1,
+  "size": [
+   970.9,
+   609.0,
+   918.5
+  ],
+  "rows": [],
+  "name": "General arrangement",
+  "qty": 1,
+  "material": "see the parts",
+  "finish": "see the parts",
+  "mass_kg": null
+ },
+ "NDM3-100": {
+  "scale": 0.1,
+  "size": [
+   890.0,
+   560.0,
+   841.0
+  ],
+  "rows": [],
+  "name": "Frame weldment",
+  "qty": 1,
+  "material": "316 stainless steel tube, ASTM A554",
+  "finish": "Passivated after welding",
+  "mass_kg": 26.872
+ },
+ "NDM3-101": {
+  "scale": 0.2,
+  "size": [
+   25.0,
+   25.0,
+   776.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Right",
+    1,
+    4.4
+   ],
+   [
+    "B",
+    "Right",
+    12,
+    7.0
+   ]
+  ],
+  "name": "Post, front, screen end",
+  "qty": 1,
+  "material": "316 stainless steel tube 25 x 25 x 2.5",
+  "finish": "Passivated after welding",
+  "mass_kg": 1.286
+ },
+ "NDM3-102": {
+  "scale": 0.2,
+  "size": [
+   25.0,
+   25.0,
+   776.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Right",
+    1,
+    4.4
+   ],
+   [
+    "B",
+    "Right",
+    3,
+    7.0
+   ]
+  ],
+  "name": "Post, front, outlet end",
+  "qty": 1,
+  "material": "316 stainless steel tube 25 x 25 x 2.5",
+  "finish": "Passivated after welding",
+  "mass_kg": 1.295
+ },
+ "NDM3-103": {
+  "scale": 0.2,
+  "size": [
+   25.0,
+   25.0,
+   776.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    5,
+    7.0
+   ],
+   [
+    "B",
+    "Right",
+    1,
+    4.4
+   ],
+   [
+    "C",
+    "Right",
+    6,
+    7.0
+   ]
+  ],
+  "name": "Post, rear, screen end",
+  "qty": 1,
+  "material": "316 stainless steel tube 25 x 25 x 2.5",
+  "finish": "Passivated after welding",
+  "mass_kg": 1.287
+ },
+ "NDM3-104": {
+  "scale": 0.2,
+  "size": [
+   25.0,
+   25.0,
+   776.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    5,
+    7.0
+   ],
+   [
+    "B",
+    "Right",
+    1,
+    4.4
+   ],
+   [
+    "C",
+    "Right",
+    3,
+    7.0
+   ]
+  ],
+  "name": "Post, rear, outlet end",
+  "qty": 1,
+  "material": "316 stainless steel tube 25 x 25 x 2.5",
+  "finish": "Passivated after welding",
+  "mass_kg": 1.29
+ },
+ "NDM3-105": {
+  "scale": 0.2,
+  "size": [
+   690.0,
+   25.0,
+   25.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    4,
+    5.5
+   ]
+  ],
+  "name": "Shelf rail, front",
+  "qty": 1,
+  "material": "316 stainless steel tube 25 x 25 x 2.5",
+  "finish": "Passivated after welding",
+  "mass_kg": 1.153
+ },
+ "NDM3-106": {
+  "scale": 0.2,
+  "size": [
+   690.0,
+   25.0,
+   25.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    3,
+    7.0
+   ],
+   [
+    "B",
+    "Top",
+    4,
+    5.5
+   ]
+  ],
+  "name": "Shelf rail, rear",
+  "qty": 1,
+  "material": "316 stainless steel tube 25 x 25 x 2.5",
+  "finish": "Passivated after welding",
+  "mass_kg": 1.15
+ },
+ "NDM3-107": {
+  "scale": 0.2,
+  "size": [
+   690.0,
+   25.0,
+   25.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    6,
+    5.5
+   ]
+  ],
+  "name": "Cradle rail, front",
+  "qty": 1,
+  "material": "316 stainless steel tube 25 x 25 x 2.5",
+  "finish": "Passivated after welding",
+  "mass_kg": 1.152
+ },
+ "NDM3-108": {
+  "scale": 0.2,
+  "size": [
+   690.0,
+   25.0,
+   25.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    3,
+    7.0
+   ],
+   [
+    "B",
+    "Top",
+    6,
+    5.5
+   ]
+  ],
+  "name": "Cradle rail, rear",
+  "qty": 1,
+  "material": "316 stainless steel tube 25 x 25 x 2.5",
+  "finish": "Passivated after welding",
+  "mass_kg": 1.149
+ },
+ "NDM3-109": {
+  "scale": 0.2,
+  "size": [
+   740.0,
+   25.0,
+   25.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    2,
+    6.6
+   ],
+   [
+    "B",
+    "Top",
+    5,
+    7.5
+   ]
+  ],
+  "name": "Top rail, front",
+  "qty": 1,
+  "material": "316 stainless steel sheet 1.5 mm, folded",
+  "finish": "Passivated after welding",
+  "mass_kg": 0.613
+ },
+ "NDM3-110": {
+  "scale": 0.2,
+  "size": [
+   740.0,
+   25.0,
+   25.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    3,
+    7.5
+   ],
+   [
+    "B",
+    "Top",
+    2,
+    6.6
+   ],
+   [
+    "C",
+    "Top",
+    5,
+    7.5
+   ]
+  ],
+  "name": "Top rail, rear",
+  "qty": 1,
+  "material": "316 stainless steel sheet 1.5 mm, folded",
+  "finish": "Passivated after welding",
+  "mass_kg": 0.611
+ },
+ "NDM3-111": {
+  "scale": 0.25,
+  "size": [
+   25.0,
+   510.0,
+   25.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    2,
+    6.6
+   ],
+   [
+    "B",
+    "Top",
+    2,
+    10.8
+   ]
+  ],
+  "name": "Top cross",
+  "qty": 2,
+  "material": "316 stainless steel sheet 1.5 mm, folded",
+  "finish": "Passivated after welding",
+  "mass_kg": 0.423
+ },
+ "NDM3-112": {
+  "scale": 0.125,
+  "size": [
+   890.0,
+   25.0,
+   40.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    3,
+    9.0
+   ],
+   [
+    "B",
+    "Top",
+    4,
+    14.04
+   ]
+  ],
+  "name": "Base rail",
+  "qty": 4,
+  "material": "316 stainless steel tube 25 x 40 x 2",
+  "finish": "Passivated after welding",
+  "mass_kg": 1.635
+ },
+ "NDM3-113": {
+  "scale": 0.25,
+  "size": [
+   25.0,
+   510.0,
+   25.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    2,
+    6.6
+   ]
+  ],
+  "name": "Scale beam under the mixing tank",
+  "qty": 1,
+  "material": "316 stainless steel tube 25 x 25 x 2.5",
+  "finish": "Passivated after welding",
+  "mass_kg": 0.851
+ },
+ "NDM3-114": {
+  "scale": 0.5,
+  "size": [
+   110.0,
+   106.0,
+   10.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    4,
+    6.8
+   ],
+   [
+    "B",
+    "Top",
+    4,
+    8.5
+   ]
+  ],
+  "name": "Caster adapter plate",
+  "qty": 4,
+  "material": "316 stainless steel plate 10 mm",
+  "finish": "Passivated",
+  "mass_kg": 0.879
+ },
+ "NDM3-115": {
+  "scale": 2,
+  "size": [
+   14.0,
+   14.0,
+   40.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    1,
+    6.8
+   ]
+  ],
+  "name": "Caster sleeve",
+  "qty": 16,
+  "material": "316 stainless steel bar 14 mm",
+  "finish": "Welded into the base rails",
+  "mass_kg": 0.037
+ },
+ "NDM3-116": {
+  "scale": 0.25,
+  "size": [
+   20.0,
+   510.0,
+   15.0
+  ],
+  "rows": [],
+  "name": "Cradle cross tube",
+  "qty": 2,
+  "material": "316 stainless steel tube 20 x 15 x 2",
+  "finish": "Passivated after welding",
+  "mass_kg": 0.465
+ },
+ "NDM3-117": {
+  "scale": 0.125,
+  "size": [
+   660.0,
+   560.0,
+   5.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    12,
+    6.6
+   ],
+   [
+    "B",
+    "Top",
+    4,
+    12.0
+   ]
+  ],
+  "name": "Ballast plate",
+  "qty": 1,
+  "material": "Steel plate 5 mm",
+  "finish": "Dark grey powder coat",
+  "mass_kg": 14.459
+ },
+ "NDM3-120": {
+  "scale": 0.125,
+  "size": [
+   690.0,
+   560.0,
+   3.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    20,
+    5.5
+   ],
+   [
+    "B",
+    "Top",
+    8,
+    5.5
+   ],
+   [
+    "C",
+    "Top",
+    2,
+    6.6
+   ]
+  ],
+  "name": "Tank shelf",
+  "qty": 1,
+  "material": "5052-H32 aluminium 3 mm",
+  "finish": "Clear anodised or bare",
+  "mass_kg": 3.121
+ },
+ "NDM3-121": {
+  "scale": 0.125,
+  "size": [
+   540.0,
+   560.0,
+   23.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    8,
+    5.5
+   ],
+   [
+    "B",
+    "Top",
+    2,
+    5.5
+   ],
+   [
+    "C",
+    "Top",
+    2,
+    11.2
+   ]
+  ],
+  "name": "Tank cradle plate",
+  "qty": 1,
+  "material": "5052-H32 aluminium 3 mm",
+  "finish": "Clear anodised or bare",
+  "mass_kg": 1.31
+ },
+ "NDM3-122": {
+  "scale": 0.2,
+  "size": [
+   145.0,
+   560.0,
+   23.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    4,
+    5.5
+   ],
+   [
+    "B",
+    "Top",
+    2,
+    5.5
+   ],
+   [
+    "C",
+    "Top",
+    4,
+    18.4
+   ]
+  ],
+  "name": "Shelf for acid and small bottles",
+  "qty": 1,
+  "material": "5052-H32 aluminium 3 mm",
+  "finish": "Epoxy coat, it can get acid drips",
+  "mass_kg": 0.799
+ },
+ "NDM3-123": {
+  "scale": 0.25,
+  "size": [
+   305.0,
+   381.0,
+   5.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    2,
+    6.6
+   ]
+  ],
+  "name": "Weighing plate for the mixing tank",
+  "qty": 1,
+  "material": "5052-H32 aluminium 5 mm",
+  "finish": "Clear anodised",
+  "mass_kg": 1.561
+ },
+ "NDM3-124": {
+  "scale": 0.5,
+  "size": [
+   129.0,
+   177.0,
+   4.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    1,
+    24.0
+   ]
+  ],
+  "name": "Acid scale plate",
+  "qty": 1,
+  "material": "316 stainless steel plate 4 mm",
+  "finish": "Passivated",
+  "mass_kg": 0.705
+ },
+ "NDM3-130": {
+  "scale": 0.125,
+  "size": [
+   3.0,
+   560.0,
+   801.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Right",
+    26,
+    5.5
+   ],
+   [
+    "B",
+    "Right",
+    1,
+    14.7
+   ],
+   [
+    "C",
+    "Right",
+    1,
+    15.6
+   ],
+   [
+    "D",
+    "Right",
+    1,
+    19.1
+   ],
+   [
+    "E",
+    "Right",
+    1,
+    22.0
+   ]
+  ],
+  "name": "Enclosure mounting plate",
+  "qty": 1,
+  "material": "5052-H32 aluminium 3 mm",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 3.616
+ },
+ "NDM3-131": {
+  "scale": 0.2,
+  "size": [
+   740.0,
+   2.0,
+   801.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    19,
+    5.5
+   ],
+   [
+    "B",
+    "Front",
+    1,
+    34.0
+   ]
+  ],
+  "name": "Rear skin",
+  "qty": 1,
+  "material": "5052-H32 aluminium 2 mm",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 3.18
+ },
+ "NDM3-132": {
+  "scale": 0.125,
+  "size": [
+   740.0,
+   560.0,
+   3.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    14,
+    5.5
+   ],
+   [
+    "B",
+    "Top",
+    8,
+    6.6
+   ],
+   [
+    "C",
+    "Top",
+    4,
+    10.8
+   ],
+   [
+    "D",
+    "Top",
+    5,
+    45.0
+   ],
+   [
+    "E",
+    "Top",
+    3,
+    98.0
+   ],
+   [
+    "F",
+    "Top",
+    3,
+    172.0
+   ]
+  ],
+  "name": "Top deck",
+  "qty": 1,
+  "material": "5052-H32 aluminium 3 mm",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 2.319
+ },
+ "NDM3-133": {
+  "scale": 0.125,
+  "size": [
+   3.0,
+   560.0,
+   416.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Right",
+    6,
+    5.5
+   ],
+   [
+    "B",
+    "Right",
+    9,
+    26.9
+   ]
+  ],
+  "name": "Outlet panel",
+  "qty": 1,
+  "material": "5052-H32 aluminium 3 mm",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 1.843
+ },
+ "NDM3-134": {
+  "scale": 0.2,
+  "size": [
+   3.0,
+   510.0,
+   412.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Right",
+    8,
+    5.5
+   ],
+   [
+    "B",
+    "Right",
+    8,
+    6.6
+   ],
+   [
+    "C",
+    "Right",
+    1,
+    19.0
+   ]
+  ],
+  "name": "Bay divider",
+  "qty": 1,
+  "material": "5052-H32 aluminium 3 mm",
+  "finish": "Clear anodised or bare",
+  "mass_kg": 1.642
+ },
+ "NDM3-135": {
+  "scale": 0.2,
+  "size": [
+   736.0,
+   9.0,
+   690.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    6,
+    5.2
+   ],
+   [
+    "B",
+    "Front",
+    2,
+    22.5
+   ],
+   [
+    "C",
+    "Front",
+    2,
+    52.0
+   ]
+  ],
+  "name": "Front door frame",
+  "qty": 1,
+  "material": "5052-H32 aluminium 9 mm, cut from plate",
+  "finish": "Dark grey powder coat",
+  "mass_kg": 1.604
+ },
+ "NDM3-136": {
+  "scale": 0.25,
+  "size": [
+   698.0,
+   4.0,
+   652.0
+  ],
+  "rows": [],
+  "name": "Front door window",
+  "qty": 1,
+  "material": "Clear polycarbonate 4 mm, UV stable",
+  "finish": "Edges polished",
+  "mass_kg": 2.147
+ },
+ "NDM3-137": {
+  "scale": 0.2,
+  "size": [
+   9.0,
+   556.0,
+   380.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Right",
+    4,
+    5.2
+   ],
+   [
+    "B",
+    "Right",
+    2,
+    22.5
+   ],
+   [
+    "C",
+    "Right",
+    2,
+    52.0
+   ]
+  ],
+  "name": "Service door frame",
+  "qty": 1,
+  "material": "5052-H32 aluminium 9 mm, cut from plate",
+  "finish": "Dark grey powder coat",
+  "mass_kg": 1.051
+ },
+ "NDM3-138": {
+  "scale": 0.2,
+  "size": [
+   4.0,
+   518.0,
+   342.0
+  ],
+  "rows": [],
+  "name": "Service door window",
+  "qty": 1,
+  "material": "Clear polycarbonate 4 mm, UV stable",
+  "finish": "Edges polished",
+  "mass_kg": 0.816
+ },
+ "NDM3-139": {
+  "scale": 0.5,
+  "size": [
+   145.5,
+   201.0,
+   34.8
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    1,
+    19.2
+   ]
+  ],
+  "name": "Acid cover",
+  "qty": 1,
+  "material": "5052-H32 aluminium 2 mm",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 0.268
+ },
+ "NDM3-140": {
+  "scale": 0.125,
+  "size": [
+   680.2,
+   533.4,
+   100.6
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    1,
+    13.6
+   ]
+  ],
+  "name": "Drip tray pan, 100 mm deep",
+  "qty": 1,
+  "material": "5052-H32 aluminium 1.5 mm",
+  "finish": "Epoxy powder coat inside and out",
+  "mass_kg": 2.305
+ },
+ "NDM3-141": {
+  "scale": 0.25,
+  "size": [
+   684.0,
+   12.0,
+   102.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    6,
+    5.5
+   ],
+   [
+    "B",
+    "Front",
+    1,
+    14.4
+   ]
+  ],
+  "name": "Drip tray front",
+  "qty": 1,
+  "material": "5052-H32 aluminium 3 mm",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 0.601
+ },
+ "NDM3-142": {
+  "scale": 0.5,
+  "size": [
+   156.0,
+   34.0,
+   16.0
+  ],
+  "rows": [],
+  "name": "Tray handle",
+  "qty": 1,
+  "material": "316 stainless steel rod 8 mm",
+  "finish": "Polished",
+  "mass_kg": 0.081
+ },
+ "NDM3-143": {
+  "scale": 5,
+  "size": [
+   10.0,
+   21.0,
+   10.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    1,
+    5.4
+   ]
+  ],
+  "name": "Tray front spacer",
+  "qty": 4,
+  "material": "316 stainless steel tube 10 x 2.3",
+  "finish": "None",
+  "mass_kg": 0.009
+ },
+ "NDM3-144": {
+  "scale": 5,
+  "size": [
+   10.2,
+   12.0,
+   12.0
+  ],
+  "rows": [],
+  "name": "Tray end stop",
+  "qty": 2,
+  "material": "316 stainless steel",
+  "finish": "None",
+  "mass_kg": 0.011
+ },
+ "NDM3-145": {
+  "scale": 5,
+  "size": [
+   9.4,
+   14.0,
+   12.0
+  ],
+  "rows": [],
+  "name": "Tray stop lug",
+  "qty": 2,
+  "material": "316 stainless steel",
+  "finish": "None",
+  "mass_kg": 0.012
+ },
+ "NDM3-146": {
+  "scale": 1,
+  "size": [
+   24.0,
+   68.0,
+   4.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    2,
+    6.6
+   ],
+   [
+    "B",
+    "Top",
+    1,
+    20.4
+   ]
+  ],
+  "name": "Handle flange",
+  "qty": 4,
+  "material": "316 stainless steel plate 4 mm",
+  "finish": "Polished",
+  "mass_kg": 0.038
+ },
+ "NDM3-147": {
+  "scale": 1,
+  "size": [
+   21.0,
+   72.0,
+   4.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    2,
+    6.6
+   ]
+  ],
+  "name": "Handle backing plate",
+  "qty": 4,
+  "material": "316 stainless steel plate 4 mm",
+  "finish": "None",
+  "mass_kg": 0.045
+ },
+ "NDM3-148": {
+  "scale": 2,
+  "size": [
+   22.0,
+   40.0,
+   22.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    2,
+    5.5
+   ],
+   [
+    "B",
+    "Right",
+    2,
+    6.8
+   ]
+  ],
+  "name": "Divider bracket",
+  "qty": 4,
+  "material": "316 stainless steel sheet 2 mm, folded",
+  "finish": "None",
+  "mass_kg": 0.024
+ },
+ "NDM3-150": {
+  "scale": 0.25,
+  "size": [
+   83.0,
+   505.0,
+   62.5
+  ],
+  "rows": [],
+  "name": "Push handle, outlet end",
+  "qty": 1,
+  "material": "316 stainless steel tube 25 x 2.5",
+  "finish": "Polished",
+  "mass_kg": 0.913
+ },
+ "NDM3-151": {
+  "scale": 0.25,
+  "size": [
+   147.0,
+   505.0,
+   62.5
+  ],
+  "rows": [],
+  "name": "Push handle, screen end",
+  "qty": 1,
+  "material": "316 stainless steel tube 25 x 2.5",
+  "finish": "Polished",
+  "mass_kg": 1.078
+ },
+ "NDM3-152": {
+  "scale": 0.25,
+  "size": [
+   523.0,
+   158.0,
+   8.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    5,
+    45.0
+   ]
+  ],
+  "name": "Work top mat with rim",
+  "qty": 1,
+  "material": "EPDM rubber, 60 Shore A",
+  "finish": "None",
+  "mass_kg": 0.239
+ },
+ "NDM3-153": {
+  "scale": 0.3333333333333333,
+  "size": [
+   148.18,
+   70.0,
+   460.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Right",
+    4,
+    5.5
+   ]
+  ],
+  "name": "Care cabinet body",
+  "qty": 1,
+  "material": "5052-H32 aluminium 1.5 mm",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 0.652
+ },
+ "NDM3-154": {
+  "scale": 0.3333333333333333,
+  "size": [
+   2.6,
+   71.0,
+   461.0
+  ],
+  "rows": [],
+  "name": "Care cabinet door",
+  "qty": 1,
+  "material": "5052-H32 aluminium 2.5 mm",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 0.228
+ },
+ "NDM3-155": {
+  "scale": 0.3333333333333333,
+  "size": [
+   137.5,
+   344.0,
+   3.0
+  ],
+  "rows": [],
+  "name": "Sun hood",
+  "qty": 1,
+  "material": "5052-H32 aluminium 3 mm",
+  "finish": "Dark grey powder coat",
+  "mass_kg": 0.382
+ },
+ "NDM3-156": {
+  "scale": 0.125,
+  "size": [
+   360.0,
+   560.0,
+   2.5
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    4,
+    8.6
+   ]
+  ],
+  "name": "Back panel of the control box",
+  "qty": 1,
+  "material": "Galvanised steel 2.5 mm",
+  "finish": "None",
+  "mass_kg": 3.951
+ },
+ "NDM3-157": {
+  "scale": 0.5,
+  "size": [
+   144.0,
+   66.0,
+   1.5
+  ],
+  "rows": [],
+  "name": "Care cabinet shelf",
+  "qty": 2,
+  "material": "5052-H32 aluminium 1.5 mm",
+  "finish": "None",
+  "mass_kg": 0.038
+ },
+ "NDM3-160": {
+  "scale": 0.25,
+  "size": [
+   510.0,
+   70.0,
+   120.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    8,
+    3.2
+   ],
+   [
+    "B",
+    "Front",
+    12,
+    3.5
+   ],
+   [
+    "C",
+    "Front",
+    2,
+    5.5
+   ],
+   [
+    "D",
+    "Right",
+    1,
+    12.5
+   ]
+  ],
+  "name": "Dry box for the stock pumps",
+  "qty": 1,
+  "material": "5052-H32 aluminium 2 mm",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 1.064
+ },
+ "NDM3-161": {
+  "scale": 0.25,
+  "size": [
+   70.0,
+   500.0,
+   114.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    1,
+    12.5
+   ],
+   [
+    "B",
+    "Right",
+    16,
+    3.5
+   ],
+   [
+    "C",
+    "Right",
+    2,
+    23.0
+   ]
+  ],
+  "name": "Dry box for the small pumps",
+  "qty": 1,
+  "material": "5052-H32 aluminium 2 mm",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 1.014
+ },
+ "NDM3-162": {
+  "scale": 1,
+  "size": [
+   52.0,
+   52.0,
+   43.8
+  ],
+  "rows": [],
+  "name": "Calibration cup",
+  "qty": 5,
+  "material": "Polypropylene, five colours",
+  "finish": "Moulded or turned",
+  "mass_kg": 0.013
+ },
+ "NDM3-163": {
+  "scale": 2,
+  "size": [
+   30.0,
+   26.0,
+   18.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    1,
+    5.5
+   ]
+  ],
+  "name": "Hanger for the stock pump box",
+  "qty": 2,
+  "material": "316 stainless steel tube 30 x 18, or folded",
+  "finish": "None",
+  "mass_kg": 0.04
+ },
+ "NDM3-164": {
+  "scale": 2,
+  "size": [
+   30.0,
+   30.0,
+   24.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    1,
+    5.5
+   ]
+  ],
+  "name": "Hanger for the small pump box",
+  "qty": 2,
+  "material": "316 stainless steel tube 30 x 24, or folded",
+  "finish": "None",
+  "mass_kg": 0.052
+ },
+ "NDM3-165": {
+  "scale": 0.5,
+  "size": [
+   158.0,
+   94.0,
+   116.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    4,
+    5.5
+   ]
+  ],
+  "name": "Rack for the water pump",
+  "qty": 1,
+  "material": "5052-H32 aluminium 2 mm, folded",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 0.237
+ },
+ "NDM3-166": {
+  "scale": 1,
+  "size": [
+   120.0,
+   2.0,
+   138.0
+  ],
+  "rows": [],
+  "name": "Bracket for air pump 1",
+  "qty": 1,
+  "material": "316 stainless steel sheet 2 mm",
+  "finish": "None",
+  "mass_kg": 0.262
+ },
+ "NDM3-167": {
+  "scale": 1,
+  "size": [
+   116.0,
+   2.0,
+   188.0
+  ],
+  "rows": [],
+  "name": "Bracket for air pumps 2 and 3",
+  "qty": 1,
+  "material": "316 stainless steel sheet 2 mm",
+  "finish": "None",
+  "mass_kg": 0.345
+ },
+ "NDM3-168": {
+  "scale": 0.3333333333333333,
+  "size": [
+   142.0,
+   233.0,
+   19.84
+  ],
+  "rows": [],
+  "name": "Tray for the wall adapter",
+  "qty": 1,
+  "material": "5052-H32 aluminium 2 mm, folded",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 0.222
+ },
+ "NDM3-169": {
+  "scale": 1,
+  "size": [
+   86.0,
+   10.2,
+   80.0
+  ],
+  "rows": [],
+  "name": "Side bracket for the converter",
+  "qty": 1,
+  "material": "Galvanised steel 2 mm, folded",
+  "finish": "None",
+  "mass_kg": 0.118
+ },
+ "NDM3-170": {
+  "scale": 0.5,
+  "size": [
+   128.8,
+   128.8,
+   29.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    1,
+    60.8
+   ]
+  ],
+  "name": "Filler plate, tank A",
+  "qty": 1,
+  "material": "Polypropylene, green",
+  "finish": "Moulded or 3D printed",
+  "mass_kg": 0.04
+ },
+ "NDM3-171": {
+  "scale": 0.5,
+  "size": [
+   128.8,
+   128.8,
+   29.0
+  ],
+  "rows": [],
+  "name": "Filler plate, tank B",
+  "qty": 1,
+  "material": "Polypropylene, blue",
+  "finish": "Moulded or 3D printed",
+  "mass_kg": 0.04
+ },
+ "NDM3-172": {
+  "scale": 0.5,
+  "size": [
+   128.8,
+   128.8,
+   29.0
+  ],
+  "rows": [],
+  "name": "Filler plate, tank C",
+  "qty": 1,
+  "material": "Polypropylene, orange",
+  "finish": "Moulded or 3D printed",
+  "mass_kg": 0.039
+ },
+ "NDM3-173": {
+  "scale": 0.3333333333333333,
+  "size": [
+   181.0,
+   181.0,
+   3.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    1,
+    171.6
+   ]
+  ],
+  "name": "Filler collar",
+  "qty": 3,
+  "material": "Polypropylene, one in each tank colour",
+  "finish": "Cut from sheet",
+  "mass_kg": 0.007
+ },
+ "NDM3-174": {
+  "scale": 5,
+  "size": [
+   17.0,
+   18.0,
+   18.0
+  ],
+  "rows": [],
+  "name": "Standoff for the control box",
+  "qty": 4,
+  "material": "316 stainless steel bar 18 mm",
+  "finish": "None",
+  "mass_kg": 0.034
+ },
+ "NDM3-175": {
+  "scale": 0.5,
+  "size": [
+   24.4,
+   106.0,
+   106.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Right",
+    1,
+    22.6
+   ],
+   [
+    "B",
+    "Right",
+    1,
+    90.0
+   ]
+  ],
+  "name": "Recess cup for the stop button",
+  "qty": 1,
+  "material": "Polypropylene, yellow",
+  "finish": "Moulded or turned",
+  "mass_kg": 0.027
+ },
+ "NDM3-176": {
+  "scale": 0.5,
+  "size": [
+   143.0,
+   108.0,
+   15.79
+  ],
+  "rows": [],
+  "name": "Tray for the probe boxes",
+  "qty": 1,
+  "material": "5052-H32 aluminium 1.5 mm, folded",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 0.076
+ },
+ "NDM3-177": {
+  "scale": 0.5,
+  "size": [
+   141.0,
+   105.6,
+   145.5
+  ],
+  "rows": [],
+  "name": "Splash cover for the probe boxes",
+  "qty": 1,
+  "material": "5052-H32 aluminium 1.5 mm, folded",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 0.142
+ },
+ "NDM3-178": {
+  "scale": 0.5,
+  "size": [
+   140.9,
+   124.0,
+   37.8
+  ],
+  "rows": [
+   [
+    "A",
+    "Right",
+    2,
+    5.5
+   ]
+  ],
+  "name": "Shelf for the fifth probe box",
+  "qty": 1,
+  "material": "5052-H32 aluminium 1.8 mm, folded",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 0.076
+ },
+ "NDM3-179": {
+  "scale": 2,
+  "size": [
+   14.0,
+   2.0,
+   90.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    1,
+    4.4
+   ],
+   [
+    "B",
+    "Front",
+    1,
+    5.5
+   ]
+  ],
+  "name": "Hanger plate for the dosing manifold",
+  "qty": 2,
+  "material": "316 stainless steel sheet 2 mm",
+  "finish": "None",
+  "mass_kg": 0.019
+ },
+ "NDM3-201": {
+  "scale": 0.3333333333333333,
+  "size": [
+   448.0,
+   32.0,
+   32.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    2,
+    4.2
+   ],
+   [
+    "B",
+    "Top",
+    5,
+    3.2
+   ],
+   [
+    "C",
+    "Top",
+    5,
+    8.4
+   ],
+   [
+    "D",
+    "Right",
+    1,
+    12.8
+   ],
+   [
+    "E",
+    "Right",
+    1,
+    14.5
+   ]
+  ],
+  "name": "Dosing manifold MX-01",
+  "qty": 1,
+  "material": "PVC-U bar, drinking-water grade",
+  "finish": "As machined, all burrs out",
+  "mass_kg": 0.551
+ },
+ "NDM3-202": {
+  "scale": 0.3333333333333333,
+  "size": [
+   470.0,
+   34.0,
+   40.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    4,
+    6.8
+   ],
+   [
+    "B",
+    "Front",
+    5,
+    18.0
+   ],
+   [
+    "C",
+    "Top",
+    1,
+    14.5
+   ],
+   [
+    "D",
+    "Right",
+    1,
+    16.0
+   ],
+   [
+    "E",
+    "Right",
+    1,
+    18.0
+   ]
+  ],
+  "name": "Outlet manifold MF-01, lower",
+  "qty": 1,
+  "material": "PVC-U bar, drinking-water grade",
+  "finish": "As machined, all burrs out",
+  "mass_kg": 0.72
+ },
+ "NDM3-203": {
+  "scale": 0.5,
+  "size": [
+   190.0,
+   58.0,
+   97.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    4,
+    4.2
+   ],
+   [
+    "B",
+    "Top",
+    1,
+    16.7
+   ],
+   [
+    "C",
+    "Top",
+    1,
+    18.0
+   ],
+   [
+    "D",
+    "Top",
+    2,
+    23.4
+   ],
+   [
+    "E",
+    "Right",
+    1,
+    12.8
+   ],
+   [
+    "F",
+    "Right",
+    1,
+    14.5
+   ]
+  ],
+  "name": "Flow cell FC-01",
+  "qty": 1,
+  "material": "Clear acrylic (PMMA) block",
+  "finish": "Bore polished",
+  "mass_kg": 0.739
+ },
+ "NDM3-204": {
+  "scale": 1,
+  "size": [
+   112.0,
+   54.0,
+   97.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    4,
+    4.2
+   ],
+   [
+    "B",
+    "Top",
+    1,
+    16.7
+   ],
+   [
+    "C",
+    "Top",
+    1,
+    18.0
+   ],
+   [
+    "D",
+    "Top",
+    1,
+    23.4
+   ],
+   [
+    "E",
+    "Right",
+    1,
+    12.8
+   ],
+   [
+    "F",
+    "Right",
+    1,
+    14.5
+   ]
+  ],
+  "name": "Outlet cell OC-01",
+  "qty": 1,
+  "material": "Clear acrylic (PMMA) block",
+  "finish": "Bore polished",
+  "mass_kg": 0.454
+ },
+ "NDM3-205": {
+  "scale": 0.3333333333333333,
+  "size": [
+   322.0,
+   79.0,
+   189.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Right",
+    1,
+    19.8
+   ]
+  ],
+  "name": "Water tank TK-W",
+  "qty": 1,
+  "material": "Polypropylene sheet 3 mm, welded",
+  "finish": "Inside smooth",
+  "mass_kg": 0.454
+ },
+ "NDM3-206": {
+  "scale": 2,
+  "size": [
+   26.0,
+   26.0,
+   45.0
+  ],
+  "rows": [],
+  "name": "Rinse ball",
+  "qty": 1,
+  "material": "Polypropylene",
+  "finish": "Moulded or turned in two halves and welded",
+  "mass_kg": 0.005
+ },
+ "NDM3-207": {
+  "scale": 0.5,
+  "size": [
+   52.0,
+   32.0,
+   310.0
+  ],
+  "rows": [],
+  "name": "Wand with spring trigger valve",
+  "qty": 1,
+  "material": "Polypropylene",
+  "finish": "Moulded in two halves",
+  "mass_kg": 0.087
+ },
+ "NDM3-208": {
+  "scale": 0.3333333333333333,
+  "size": [
+   470.0,
+   34.0,
+   40.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    4,
+    6.8
+   ],
+   [
+    "B",
+    "Front",
+    5,
+    18.0
+   ],
+   [
+    "C",
+    "Top",
+    1,
+    11.1
+   ],
+   [
+    "D",
+    "Top",
+    1,
+    14.5
+   ],
+   [
+    "E",
+    "Right",
+    1,
+    16.0
+   ],
+   [
+    "F",
+    "Right",
+    1,
+    18.0
+   ]
+  ],
+  "name": "Outlet manifold MF-01, upper",
+  "qty": 1,
+  "material": "PVC-U bar, drinking-water grade",
+  "finish": "As machined, all burrs out",
+  "mass_kg": 0.718
+ },
+ "NDM3-211": {
+  "scale": 0.5,
+  "size": [
+   88.0,
+   88.0,
+   227.5
+  ],
+  "rows": [],
+  "name": "Bottle, 1 L",
+  "qty": 3,
+  "material": "HDPE, blow moulded",
+  "finish": "None",
+  "mass_kg": 0.15
+ },
+ "NDM3-212": {
+  "scale": 0.5,
+  "size": [
+   100.0,
+   100.0,
+   60.0
+  ],
+  "rows": [],
+  "name": "Cup under a 1 L bottle",
+  "qty": 3,
+  "material": "Polypropylene",
+  "finish": "Moulded",
+  "mass_kg": 0.072
+ },
+ "NDM3-213": {
+  "scale": 0.3333333333333333,
+  "size": [
+   137.0,
+   185.0,
+   228.5
+  ],
+  "rows": [],
+  "name": "Acid bottle, 4.4 L",
+  "qty": 1,
+  "material": "HDPE, blow moulded",
+  "finish": "Red cap, acid label on two sides",
+  "mass_kg": 0.489
+ },
+ "NDM3-301": {
+  "scale": 0.3333333333333333,
+  "size": [
+   30.0,
+   338.0,
+   3.8
+  ],
+  "rows": [],
+  "name": "Level strip",
+  "qty": 4,
+  "material": "Flexible circuit, polyimide, 0.5 mm with tape",
+  "finish": "Covered copper",
+  "mass_kg": 0.01
+ },
+ "NDM3-302": {
+  "scale": 2,
+  "size": [
+   46.0,
+   26.0,
+   14.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    2,
+    4.2
+   ],
+   [
+    "B",
+    "Top",
+    2,
+    5.1
+   ]
+  ],
+  "name": "Leak sensor for the tray",
+  "qty": 1,
+  "material": "Polypropylene block, two 316 M5 screws",
+  "finish": "None",
+  "mass_kg": 0.013
+ },
+ "NDM3-303": {
+  "scale": 0.25,
+  "size": [
+   520.0,
+   12.0,
+   1.6
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    4,
+    3.4
+   ]
+  ],
+  "name": "Light board",
+  "qty": 1,
+  "material": "FR-4 circuit board 1.6 mm",
+  "finish": "White solder mask, clear coat",
+  "mass_kg": 0.018
+ }
+}

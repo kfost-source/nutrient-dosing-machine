@@ -5,7 +5,7 @@
 "group": "Frame",
 "finish": "ss",
 "basis": "custom",
-"mass_kg": 1.639,
+"mass_kg": 1.6349,
 "box": [
 20.0,
 -0.0,
@@ -21,7 +21,7 @@
 "group": "Frame",
 "finish": "ss",
 "basis": "custom",
-"mass_kg": 1.639,
+"mass_kg": 1.6349,
 "box": [
 20.0,
 60.0,
@@ -117,7 +117,7 @@
 "group": "Frame",
 "finish": "ss",
 "basis": "custom",
-"mass_kg": 1.639,
+"mass_kg": 1.6349,
 "box": [
 20.0,
 535.0,
@@ -133,7 +133,7 @@
 "group": "Frame",
 "finish": "ss",
 "basis": "custom",
-"mass_kg": 1.639,
+"mass_kg": 1.6349,
 "box": [
 20.0,
 475.0,
@@ -221,6 +221,54 @@
 910.0,
 560.0,
 984.0
+]
+},
+{
+"name": "Scale beam",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"basis": "custom",
+"mass_kg": 0.8507,
+"box": [
+602.9,
+25.0,
+317.0,
+627.9,
+535.0,
+342.0
+]
+},
+{
+"name": "Cradle cross tube",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"basis": "custom",
+"mass_kg": 0.4653,
+"box": [
+360.0,
+25.0,
+767.0,
+380.0,
+535.0,
+782.0
+]
+},
+{
+"name": "Cradle cross tube",
+"system": "frame",
+"group": "Frame",
+"finish": "ss",
+"basis": "custom",
+"mass_kg": 0.4653,
+"box": [
+542.0,
+25.0,
+767.0,
+562.0,
+535.0,
+782.0
 ]
 },
 {
@@ -1483,6 +1531,198 @@
 531.7,
 758.5,
 885.0,
+535.0,
+780.5
+]
+},
+{
+"name": "Weld",
+"system": "frame",
+"group": "Welds",
+"finish": "weld",
+"basis": "custom",
+"mass_kg": 0.0014,
+"box": [
+627.9,
+25.0,
+318.5,
+631.2,
+28.3,
+340.5
+]
+},
+{
+"name": "Weld",
+"system": "frame",
+"group": "Welds",
+"finish": "weld",
+"basis": "custom",
+"mass_kg": 0.0014,
+"box": [
+599.6,
+25.0,
+318.5,
+602.9,
+28.3,
+340.5
+]
+},
+{
+"name": "Weld",
+"system": "frame",
+"group": "Welds",
+"finish": "weld",
+"basis": "custom",
+"mass_kg": 0.0014,
+"box": [
+627.9,
+531.7,
+318.5,
+631.2,
+535.0,
+340.5
+]
+},
+{
+"name": "Weld",
+"system": "frame",
+"group": "Welds",
+"finish": "weld",
+"basis": "custom",
+"mass_kg": 0.0014,
+"box": [
+599.6,
+531.7,
+318.5,
+602.9,
+535.0,
+340.5
+]
+},
+{
+"name": "Weld",
+"system": "frame",
+"group": "Welds",
+"finish": "weld",
+"basis": "custom",
+"mass_kg": 0.0008,
+"box": [
+380.0,
+25.0,
+768.5,
+383.3,
+28.3,
+780.5
+]
+},
+{
+"name": "Weld",
+"system": "frame",
+"group": "Welds",
+"finish": "weld",
+"basis": "custom",
+"mass_kg": 0.0008,
+"box": [
+356.7,
+25.0,
+768.5,
+360.0,
+28.3,
+780.5
+]
+},
+{
+"name": "Weld",
+"system": "frame",
+"group": "Welds",
+"finish": "weld",
+"basis": "custom",
+"mass_kg": 0.0008,
+"box": [
+380.0,
+531.7,
+768.5,
+383.3,
+535.0,
+780.5
+]
+},
+{
+"name": "Weld",
+"system": "frame",
+"group": "Welds",
+"finish": "weld",
+"basis": "custom",
+"mass_kg": 0.0008,
+"box": [
+356.7,
+531.7,
+768.5,
+360.0,
+535.0,
+780.5
+]
+},
+{
+"name": "Weld",
+"system": "frame",
+"group": "Welds",
+"finish": "weld",
+"basis": "custom",
+"mass_kg": 0.0008,
+"box": [
+562.0,
+25.0,
+768.5,
+565.3,
+28.3,
+780.5
+]
+},
+{
+"name": "Weld",
+"system": "frame",
+"group": "Welds",
+"finish": "weld",
+"basis": "custom",
+"mass_kg": 0.0008,
+"box": [
+538.7,
+25.0,
+768.5,
+542.0,
+28.3,
+780.5
+]
+},
+{
+"name": "Weld",
+"system": "frame",
+"group": "Welds",
+"finish": "weld",
+"basis": "custom",
+"mass_kg": 0.0008,
+"box": [
+562.0,
+531.7,
+768.5,
+565.3,
+535.0,
+780.5
+]
+},
+{
+"name": "Weld",
+"system": "frame",
+"group": "Welds",
+"finish": "weld",
+"basis": "custom",
+"mass_kg": 0.0008,
+"box": [
+538.7,
+531.7,
+768.5,
+542.0,
 535.0,
 780.5
 ]
@@ -3280,12 +3520,412 @@
 ]
 },
 {
+"name": "Ballast plate, 5 mm steel",
+"system": "frame",
+"group": "Frame",
+"finish": "dark",
+"basis": "custom",
+"mass_kg": 14.47,
+"box": [
+134.0,
+-1.0,
+163.0,
+796.0,
+561.0,
+168.0
+]
+},
+{
+"name": "Screw M6x16",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+149.7,
+7.2,
+159.7,
+160.3,
+17.8,
+163.0
+]
+},
+{
+"name": "Rivet nut M6",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.006,
+"box": [
+148.4,
+5.9,
+168.0,
+161.6,
+19.1,
+183.0
+]
+},
+{
+"name": "Screw M6x16",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+149.7,
+67.2,
+159.7,
+160.3,
+77.8,
+163.0
+]
+},
+{
+"name": "Rivet nut M6",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.006,
+"box": [
+148.4,
+65.9,
+168.0,
+161.6,
+79.1,
+183.0
+]
+},
+{
+"name": "Screw M6x16",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+149.7,
+482.2,
+159.7,
+160.3,
+492.8,
+163.0
+]
+},
+{
+"name": "Rivet nut M6",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.006,
+"box": [
+148.4,
+480.9,
+168.0,
+161.6,
+494.1,
+183.0
+]
+},
+{
+"name": "Screw M6x16",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+149.7,
+542.2,
+159.7,
+160.3,
+552.8,
+163.0
+]
+},
+{
+"name": "Rivet nut M6",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.006,
+"box": [
+148.4,
+540.9,
+168.0,
+161.6,
+554.1,
+183.0
+]
+},
+{
+"name": "Screw M6x16",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+459.7,
+7.2,
+159.7,
+470.3,
+17.8,
+163.0
+]
+},
+{
+"name": "Rivet nut M6",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.006,
+"box": [
+458.4,
+5.9,
+168.0,
+471.6,
+19.1,
+183.0
+]
+},
+{
+"name": "Screw M6x16",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+459.7,
+67.2,
+159.7,
+470.3,
+77.8,
+163.0
+]
+},
+{
+"name": "Rivet nut M6",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.006,
+"box": [
+458.4,
+65.9,
+168.0,
+471.6,
+79.1,
+183.0
+]
+},
+{
+"name": "Screw M6x16",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+459.7,
+482.2,
+159.7,
+470.3,
+492.8,
+163.0
+]
+},
+{
+"name": "Rivet nut M6",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.006,
+"box": [
+458.4,
+480.9,
+168.0,
+471.6,
+494.1,
+183.0
+]
+},
+{
+"name": "Screw M6x16",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+459.7,
+542.2,
+159.7,
+470.3,
+552.8,
+163.0
+]
+},
+{
+"name": "Rivet nut M6",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.006,
+"box": [
+458.4,
+540.9,
+168.0,
+471.6,
+554.1,
+183.0
+]
+},
+{
+"name": "Screw M6x16",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+769.7,
+7.2,
+159.7,
+780.3,
+17.8,
+163.0
+]
+},
+{
+"name": "Rivet nut M6",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.006,
+"box": [
+768.4,
+5.9,
+168.0,
+781.6,
+19.1,
+183.0
+]
+},
+{
+"name": "Screw M6x16",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+769.7,
+67.2,
+159.7,
+780.3,
+77.8,
+163.0
+]
+},
+{
+"name": "Rivet nut M6",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.006,
+"box": [
+768.4,
+65.9,
+168.0,
+781.6,
+79.1,
+183.0
+]
+},
+{
+"name": "Screw M6x16",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+769.7,
+482.2,
+159.7,
+780.3,
+492.8,
+163.0
+]
+},
+{
+"name": "Rivet nut M6",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.006,
+"box": [
+768.4,
+480.9,
+168.0,
+781.6,
+494.1,
+183.0
+]
+},
+{
+"name": "Screw M6x16",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+769.7,
+542.2,
+159.7,
+780.3,
+552.8,
+163.0
+]
+},
+{
+"name": "Rivet nut M6",
+"system": "frame",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.006,
+"box": [
+768.4,
+540.9,
+168.0,
+781.6,
+554.1,
+183.0
+]
+},
+{
 "name": "Tank shelf",
 "system": "frame",
 "group": "Frame",
 "finish": "al",
 "basis": "custom",
-"mass_kg": 3.1243,
+"mass_kg": 3.1211,
 "box": [
 195.0,
 -0.0,
@@ -3301,7 +3941,7 @@
 "group": "Skins",
 "finish": "white",
 "basis": "custom",
-"mass_kg": 3.6189,
+"mass_kg": 3.6161,
 "box": [
 167.0,
 -0.0,
@@ -5177,10 +5817,10 @@
 "box": [
 164.6,
 -12.4,
-273.8,
+373.8,
 199.7,
 -2.6,
-334.2
+434.2
 ]
 },
 {
@@ -5193,10 +5833,10 @@
 "box": [
 164.6,
 -12.4,
-273.8,
+373.8,
 174.4,
 22.7,
-334.2
+434.2
 ]
 },
 {
@@ -5209,10 +5849,10 @@
 "box": [
 182.2,
 -14.8,
-282.2,
+382.2,
 191.8,
 -12.0,
-291.8
+391.8
 ]
 },
 {
@@ -5225,10 +5865,10 @@
 "box": [
 162.2,
 7.8,
-282.2,
+382.2,
 165.0,
 17.2,
-291.8
+391.8
 ]
 },
 {
@@ -5241,10 +5881,10 @@
 "box": [
 170.0,
 7.2,
-281.7,
+381.7,
 183.0,
 17.8,
-292.3
+392.3
 ]
 },
 {
@@ -5257,10 +5897,10 @@
 "box": [
 182.2,
 -14.8,
-316.2,
+416.2,
 191.8,
 -12.0,
-325.8
+425.8
 ]
 },
 {
@@ -5273,10 +5913,10 @@
 "box": [
 162.2,
 7.8,
-316.2,
+416.2,
 165.0,
 17.2,
-325.8
+425.8
 ]
 },
 {
@@ -5289,10 +5929,10 @@
 "box": [
 170.0,
 7.2,
-315.7,
+415.7,
 183.0,
 17.8,
-326.3
+426.3
 ]
 },
 {
@@ -5813,7 +6453,7 @@
 "group": "Doors",
 "finish": "dark",
 "basis": "custom",
-"mass_kg": 1.6062,
+"mass_kg": 1.6036,
 "box": [
 171.3,
 -10.0,
@@ -6565,7 +7205,7 @@
 "group": "Skins",
 "finish": "al",
 "basis": "custom",
-"mass_kg": 1.6453,
+"mass_kg": 1.6422,
 "box": [
 737.0,
 25.0,
@@ -6581,34 +7221,50 @@
 "group": "Hardware",
 "finish": "ss",
 "basis": "custom",
-"mass_kg": 0.025,
+"mass_kg": 0.0238,
 "box": [
 740.0,
-100.0,
+90.0,
 345.0,
 762.0,
-140.0,
+130.0,
 367.0
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Countersunk screw M5",
 "system": "divider",
 "group": "Hardware",
 "finish": "ss",
 "basis": "standard",
-"mass_kg": 0.003,
+"mass_kg": 0.002,
 "box": [
+739.0,
+97.5,
+355.5,
 742.0,
-105.2,
-353.2,
-744.8,
-114.8,
-362.8
+102.5,
+360.5
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Nut M5",
+"system": "divider",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+732.3,
+95.4,
+353.4,
+737.0,
+104.6,
+362.6
+]
+},
+{
+"name": "Screw M5x12",
 "system": "divider",
 "group": "Hardware",
 "finish": "ss",
@@ -6616,31 +7272,63 @@
 "mass_kg": 0.003,
 "box": [
 748.2,
-105.2,
+95.2,
 347.0,
 757.8,
-114.8,
+104.8,
 349.8
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Nut M5",
 "system": "divider",
 "group": "Hardware",
 "finish": "ss",
 "basis": "standard",
-"mass_kg": 0.003,
+"mass_kg": 0.001,
 "box": [
-742.0,
-125.2,
-353.2,
-744.8,
-134.8,
-362.8
+748.4,
+95.4,
+337.3,
+757.6,
+104.6,
+342.0
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Countersunk screw M5",
+"system": "divider",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+739.0,
+117.5,
+355.5,
+742.0,
+122.5,
+360.5
+]
+},
+{
+"name": "Nut M5",
+"system": "divider",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+732.3,
+115.4,
+353.4,
+737.0,
+124.6,
+362.6
+]
+},
+{
+"name": "Screw M5x12",
 "system": "divider",
 "group": "Hardware",
 "finish": "ss",
@@ -6648,11 +7336,27 @@
 "mass_kg": 0.003,
 "box": [
 748.2,
-125.2,
+115.2,
 347.0,
 757.8,
-134.8,
+124.8,
 349.8
+]
+},
+{
+"name": "Nut M5",
+"system": "divider",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+748.4,
+115.4,
+337.3,
+757.6,
+124.6,
+342.0
 ]
 },
 {
@@ -6661,34 +7365,50 @@
 "group": "Hardware",
 "finish": "ss",
 "basis": "custom",
-"mass_kg": 0.025,
+"mass_kg": 0.0238,
 "box": [
 740.0,
-220.0,
+250.0,
 345.0,
 762.0,
-260.0,
+290.0,
 367.0
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Countersunk screw M5",
 "system": "divider",
 "group": "Hardware",
 "finish": "ss",
 "basis": "standard",
-"mass_kg": 0.003,
+"mass_kg": 0.002,
 "box": [
+739.0,
+257.5,
+355.5,
 742.0,
-225.2,
-353.2,
-744.8,
-234.8,
-362.8
+262.5,
+360.5
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Nut M5",
+"system": "divider",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+732.3,
+255.4,
+353.4,
+737.0,
+264.6,
+362.6
+]
+},
+{
+"name": "Screw M5x12",
 "system": "divider",
 "group": "Hardware",
 "finish": "ss",
@@ -6696,31 +7416,63 @@
 "mass_kg": 0.003,
 "box": [
 748.2,
-225.2,
+255.2,
 347.0,
 757.8,
-234.8,
+264.8,
 349.8
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Nut M5",
 "system": "divider",
 "group": "Hardware",
 "finish": "ss",
 "basis": "standard",
-"mass_kg": 0.003,
+"mass_kg": 0.001,
 "box": [
-742.0,
-245.2,
-353.2,
-744.8,
-254.8,
-362.8
+748.4,
+255.4,
+337.3,
+757.6,
+264.6,
+342.0
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Countersunk screw M5",
+"system": "divider",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+739.0,
+277.5,
+355.5,
+742.0,
+282.5,
+360.5
+]
+},
+{
+"name": "Nut M5",
+"system": "divider",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+732.3,
+275.4,
+353.4,
+737.0,
+284.6,
+362.6
+]
+},
+{
+"name": "Screw M5x12",
 "system": "divider",
 "group": "Hardware",
 "finish": "ss",
@@ -6728,11 +7480,27 @@
 "mass_kg": 0.003,
 "box": [
 748.2,
-245.2,
+275.2,
 347.0,
 757.8,
-254.8,
+284.8,
 349.8
+]
+},
+{
+"name": "Nut M5",
+"system": "divider",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+748.4,
+275.4,
+337.3,
+757.6,
+284.6,
+342.0
 ]
 },
 {
@@ -6741,34 +7509,50 @@
 "group": "Hardware",
 "finish": "ss",
 "basis": "custom",
-"mass_kg": 0.025,
+"mass_kg": 0.0238,
 "box": [
 740.0,
-340.0,
+338.0,
 345.0,
 762.0,
-380.0,
+378.0,
 367.0
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Countersunk screw M5",
 "system": "divider",
 "group": "Hardware",
 "finish": "ss",
 "basis": "standard",
-"mass_kg": 0.003,
+"mass_kg": 0.002,
 "box": [
+739.0,
+345.5,
+355.5,
 742.0,
-345.2,
-353.2,
-744.8,
-354.8,
-362.8
+350.5,
+360.5
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Nut M5",
+"system": "divider",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+732.3,
+343.4,
+353.4,
+737.0,
+352.6,
+362.6
+]
+},
+{
+"name": "Screw M5x12",
 "system": "divider",
 "group": "Hardware",
 "finish": "ss",
@@ -6776,31 +7560,63 @@
 "mass_kg": 0.003,
 "box": [
 748.2,
-345.2,
+343.2,
 347.0,
 757.8,
-354.8,
+352.8,
 349.8
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Nut M5",
 "system": "divider",
 "group": "Hardware",
 "finish": "ss",
 "basis": "standard",
-"mass_kg": 0.003,
+"mass_kg": 0.001,
 "box": [
-742.0,
-365.2,
-353.2,
-744.8,
-374.8,
-362.8
+748.4,
+343.4,
+337.3,
+757.6,
+352.6,
+342.0
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Countersunk screw M5",
+"system": "divider",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+739.0,
+365.5,
+355.5,
+742.0,
+370.5,
+360.5
+]
+},
+{
+"name": "Nut M5",
+"system": "divider",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+732.3,
+363.4,
+353.4,
+737.0,
+372.6,
+362.6
+]
+},
+{
+"name": "Screw M5x12",
 "system": "divider",
 "group": "Hardware",
 "finish": "ss",
@@ -6808,11 +7624,27 @@
 "mass_kg": 0.003,
 "box": [
 748.2,
-365.2,
+363.2,
 347.0,
 757.8,
-374.8,
+372.8,
 349.8
+]
+},
+{
+"name": "Nut M5",
+"system": "divider",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+748.4,
+363.4,
+337.3,
+757.6,
+372.6,
+342.0
 ]
 },
 {
@@ -6821,34 +7653,50 @@
 "group": "Hardware",
 "finish": "ss",
 "basis": "custom",
-"mass_kg": 0.025,
+"mass_kg": 0.0238,
 "box": [
 740.0,
-450.0,
+384.0,
 345.0,
 762.0,
-490.0,
+424.0,
 367.0
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Countersunk screw M5",
 "system": "divider",
 "group": "Hardware",
 "finish": "ss",
 "basis": "standard",
-"mass_kg": 0.003,
+"mass_kg": 0.002,
 "box": [
+739.0,
+391.5,
+355.5,
 742.0,
-455.2,
-353.2,
-744.8,
-464.8,
-362.8
+396.5,
+360.5
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Nut M5",
+"system": "divider",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+732.3,
+389.4,
+353.4,
+737.0,
+398.6,
+362.6
+]
+},
+{
+"name": "Screw M5x12",
 "system": "divider",
 "group": "Hardware",
 "finish": "ss",
@@ -6856,31 +7704,63 @@
 "mass_kg": 0.003,
 "box": [
 748.2,
-455.2,
+389.2,
 347.0,
 757.8,
-464.8,
+398.8,
 349.8
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Nut M5",
 "system": "divider",
 "group": "Hardware",
 "finish": "ss",
 "basis": "standard",
-"mass_kg": 0.003,
+"mass_kg": 0.001,
 "box": [
-742.0,
-475.2,
-353.2,
-744.8,
-484.8,
-362.8
+748.4,
+389.4,
+337.3,
+757.6,
+398.6,
+342.0
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Countersunk screw M5",
+"system": "divider",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+739.0,
+411.5,
+355.5,
+742.0,
+416.5,
+360.5
+]
+},
+{
+"name": "Nut M5",
+"system": "divider",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+732.3,
+409.4,
+353.4,
+737.0,
+418.6,
+362.6
+]
+},
+{
+"name": "Screw M5x12",
 "system": "divider",
 "group": "Hardware",
 "finish": "ss",
@@ -6888,11 +7768,27 @@
 "mass_kg": 0.003,
 "box": [
 748.2,
-475.2,
+409.2,
 347.0,
 757.8,
-484.8,
+418.8,
 349.8
+]
+},
+{
+"name": "Nut M5",
+"system": "divider",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+748.4,
+409.4,
+337.3,
+757.6,
+418.6,
+342.0
 ]
 },
 {
@@ -6901,7 +7797,7 @@
 "group": "Drip tray",
 "finish": "al",
 "basis": "custom",
-"mass_kg": 2.2976,
+"mass_kg": 2.297,
 "box": [
 204.3,
 26.4,
@@ -6917,7 +7813,7 @@
 "group": "Drip tray",
 "finish": "white",
 "basis": "custom",
-"mass_kg": 0.6016,
+"mass_kg": 0.6008,
 "box": [
 197.6,
 6.0,
@@ -6925,6 +7821,438 @@
 882.4,
 18.0,
 313.4
+]
+},
+{
+"name": "Tray front stud M5, welded",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.004,
+"box": [
+293.8,
+-1.4,
+228.8,
+306.2,
+30.8,
+240.9
+]
+},
+{
+"name": "Tray front spacer",
+"system": "tray",
+"group": "Drip tray",
+"finish": "ss",
+"basis": "custom",
+"mass_kg": 0.009,
+"box": [
+294.6,
+9.0,
+229.6,
+305.4,
+30.0,
+240.4
+]
+},
+{
+"name": "Dome nut M5",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+295.4,
+-3.2,
+230.5,
+304.6,
+6.0,
+239.5
+]
+},
+{
+"name": "Tray front stud M5, welded",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.004,
+"box": [
+293.8,
+-1.4,
+283.8,
+306.2,
+30.8,
+295.9
+]
+},
+{
+"name": "Tray front spacer",
+"system": "tray",
+"group": "Drip tray",
+"finish": "ss",
+"basis": "custom",
+"mass_kg": 0.009,
+"box": [
+294.6,
+9.0,
+284.6,
+305.4,
+30.0,
+295.4
+]
+},
+{
+"name": "Dome nut M5",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+295.4,
+-3.2,
+285.5,
+304.6,
+6.0,
+294.5
+]
+},
+{
+"name": "Tray front stud M5, welded",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.004,
+"box": [
+773.8,
+-1.4,
+228.8,
+786.2,
+30.8,
+240.9
+]
+},
+{
+"name": "Tray front spacer",
+"system": "tray",
+"group": "Drip tray",
+"finish": "ss",
+"basis": "custom",
+"mass_kg": 0.009,
+"box": [
+774.6,
+9.0,
+229.6,
+785.4,
+30.0,
+240.4
+]
+},
+{
+"name": "Dome nut M5",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+775.4,
+-3.2,
+230.5,
+784.6,
+6.0,
+239.5
+]
+},
+{
+"name": "Tray front stud M5, welded",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.004,
+"box": [
+773.8,
+-1.4,
+283.8,
+786.2,
+30.8,
+295.9
+]
+},
+{
+"name": "Tray front spacer",
+"system": "tray",
+"group": "Drip tray",
+"finish": "ss",
+"basis": "custom",
+"mass_kg": 0.009,
+"box": [
+774.6,
+9.0,
+284.6,
+785.4,
+30.0,
+295.4
+]
+},
+{
+"name": "Dome nut M5",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+775.4,
+-3.2,
+285.5,
+784.6,
+6.0,
+294.5
+]
+},
+{
+"name": "Tray slide stud M4, welded",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+199.6,
+66.6,
+256.5,
+208.8,
+73.4,
+263.5
+]
+},
+{
+"name": "Slide nut M4",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+203.0,
+66.0,
+256.0,
+206.2,
+74.0,
+264.0
+]
+},
+{
+"name": "Tray slide stud M4, welded",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+199.6,
+276.6,
+256.5,
+208.8,
+283.4,
+263.5
+]
+},
+{
+"name": "Slide nut M4",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+203.0,
+276.0,
+256.0,
+206.2,
+284.0,
+264.0
+]
+},
+{
+"name": "Tray slide stud M4, welded",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+199.6,
+486.6,
+256.5,
+208.8,
+493.4,
+263.5
+]
+},
+{
+"name": "Slide nut M4",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+203.0,
+486.0,
+256.0,
+206.2,
+494.0,
+264.0
+]
+},
+{
+"name": "Tray slide stud M4, welded",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+871.2,
+66.6,
+256.5,
+880.4,
+73.4,
+263.5
+]
+},
+{
+"name": "Slide nut M4",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+873.8,
+66.0,
+256.0,
+877.0,
+74.0,
+264.0
+]
+},
+{
+"name": "Tray slide stud M4, welded",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+871.2,
+276.6,
+256.5,
+880.4,
+283.4,
+263.5
+]
+},
+{
+"name": "Slide nut M4",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+873.8,
+276.0,
+256.0,
+877.0,
+284.0,
+264.0
+]
+},
+{
+"name": "Tray slide stud M4, welded",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+871.2,
+486.6,
+256.5,
+880.4,
+493.4,
+263.5
+]
+},
+{
+"name": "Slide nut M4",
+"system": "tray",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+873.8,
+486.0,
+256.0,
+877.0,
+494.0,
+264.0
+]
+},
+{
+"name": "Tray drain fitting",
+"system": "tray",
+"group": "Drip tray",
+"finish": "brass",
+"basis": "stand-in",
+"mass_kg": 0.02,
+"box": [
+232.9,
+7.6,
+216.9,
+247.1,
+32.1,
+231.1
+]
+},
+{
+"name": "Tray drain fitting",
+"system": "tray",
+"group": "Drip tray",
+"finish": "brass",
+"basis": "stand-in",
+"mass_kg": 0.01,
+"box": [
+229.1,
+31.0,
+213.2,
+250.9,
+36.2,
+234.8
+]
+},
+{
+"name": "Tray drain fitting",
+"system": "tray",
+"group": "Drip tray",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.002,
+"box": [
+228.1,
+28.0,
+212.1,
+251.9,
+29.9,
+235.9
 ]
 },
 {
@@ -6984,10 +8312,10 @@
 "mass_kg": 0.42,
 "box": [
 194.9,
-9.5,
+9.3,
 237.4,
 204.6,
-557.5,
+559.3,
 282.6
 ]
 },
@@ -7000,10 +8328,10 @@
 "mass_kg": 0.42,
 "box": [
 196.8,
-9.5,
+9.3,
 242.5,
 205.9,
-557.5,
+559.3,
 277.5
 ]
 },
@@ -7015,11 +8343,11 @@
 "basis": "stand-in",
 "mass_kg": 0.42,
 "box": [
-198.5,
-9.5,
+198.6,
+9.3,
 247.5,
-207.6,
-557.5,
+207.7,
+559.3,
 272.5
 ]
 },
@@ -7032,10 +8360,10 @@
 "mass_kg": 0.42,
 "box": [
 875.4,
-9.5,
+9.3,
 237.4,
 885.1,
-557.5,
+559.3,
 282.6
 ]
 },
@@ -7048,10 +8376,10 @@
 "mass_kg": 0.42,
 "box": [
 874.1,
-9.5,
+9.3,
 242.5,
 883.2,
-557.5,
+559.3,
 277.5
 ]
 },
@@ -7063,11 +8391,11 @@
 "basis": "stand-in",
 "mass_kg": 0.42,
 "box": [
-872.4,
-9.5,
+872.3,
+9.3,
 247.5,
-881.5,
-557.5,
+881.4,
+559.3,
 272.5
 ]
 },
@@ -7973,13 +9301,13 @@
 "group": "Frame",
 "finish": "al",
 "basis": "custom",
-"mass_kg": 1.1641,
+"mass_kg": 1.3094,
 "box": [
 188.5,
--0.0,
+-0.1,
 677.5,
-735.0,
-560.0,
+735.3,
+560.1,
 801.0
 ]
 },
@@ -8176,50 +9504,50 @@
 ]
 },
 {
-"name": "LS-A level strip",
+"name": "LT-A level strip",
 "system": "TK-A",
 "group": "Stock tanks",
 "finish": "teal",
-"basis": "stand-in",
+"basis": "custom",
 "mass_kg": 0.02,
 "box": [
-263.8,
-91.3,
-808.8,
-294.2,
-92.9,
-949.2
+264.0,
+91.5,
+688.5,
+294.0,
+246.2,
+949.0
 ]
 },
 {
-"name": "LS-A level strip",
+"name": "LT-A level strip",
 "system": "TK-A",
 "group": "Stock tanks",
 "finish": "pp",
-"basis": "stand-in",
+"basis": "custom",
 "mass_kg": 0.005,
 "box": [
 269.8,
 88.5,
 928.8,
 288.2,
-91.4,
+92.3,
 947.2
 ]
 },
 {
-"name": "LS-A level strip",
+"name": "LT-A level strip",
 "system": "TK-A",
 "group": "Stock tanks",
 "finish": "labelw",
-"basis": "stand-in",
+"basis": "custom",
 "mass_kg": 0,
 "box": [
 275.9,
-91.1,
+92.1,
 860.6,
 282.1,
-91.3,
+92.3,
 897.4
 ]
 },
@@ -8416,50 +9744,50 @@
 ]
 },
 {
-"name": "LS-B level strip",
+"name": "LT-B level strip",
 "system": "TK-B",
 "group": "Stock tanks",
 "finish": "teal",
-"basis": "stand-in",
+"basis": "custom",
 "mass_kg": 0.02,
 "box": [
-445.8,
-91.3,
-808.8,
-476.2,
-92.9,
-949.2
+446.0,
+91.5,
+688.5,
+476.0,
+246.2,
+949.0
 ]
 },
 {
-"name": "LS-B level strip",
+"name": "LT-B level strip",
 "system": "TK-B",
 "group": "Stock tanks",
 "finish": "pp",
-"basis": "stand-in",
+"basis": "custom",
 "mass_kg": 0.005,
 "box": [
 451.8,
 88.5,
 928.8,
 470.2,
-91.4,
+92.3,
 947.2
 ]
 },
 {
-"name": "LS-B level strip",
+"name": "LT-B level strip",
 "system": "TK-B",
 "group": "Stock tanks",
 "finish": "labelw",
-"basis": "stand-in",
+"basis": "custom",
 "mass_kg": 0,
 "box": [
 457.9,
-91.1,
+92.1,
 860.5,
 464.1,
-91.3,
+92.3,
 897.5
 ]
 },
@@ -8656,50 +9984,50 @@
 ]
 },
 {
-"name": "LS-C level strip",
+"name": "LT-C level strip",
 "system": "TK-C",
 "group": "Stock tanks",
 "finish": "teal",
-"basis": "stand-in",
+"basis": "custom",
 "mass_kg": 0.02,
 "box": [
-627.8,
-91.3,
-808.8,
-658.2,
-92.9,
-949.2
+628.0,
+91.5,
+688.5,
+658.0,
+246.2,
+949.0
 ]
 },
 {
-"name": "LS-C level strip",
+"name": "LT-C level strip",
 "system": "TK-C",
 "group": "Stock tanks",
 "finish": "pp",
-"basis": "stand-in",
+"basis": "custom",
 "mass_kg": 0.005,
 "box": [
 633.8,
 88.5,
 928.8,
 652.2,
-91.4,
+92.3,
 947.2
 ]
 },
 {
-"name": "LS-C level strip",
+"name": "LT-C level strip",
 "system": "TK-C",
 "group": "Stock tanks",
 "finish": "labelw",
-"basis": "stand-in",
+"basis": "custom",
 "mass_kg": 0,
 "box": [
 639.8,
-91.1,
+92.1,
 860.4,
 646.2,
-91.3,
+92.3,
 897.6
 ]
 },
@@ -8709,7 +10037,7 @@
 "group": "Dosing pumps",
 "finish": "white",
 "basis": "custom",
-"mass_kg": 1.0657,
+"mass_kg": 1.0651,
 "box": [
 205.0,
 72.0,
@@ -8733,6 +10061,582 @@
 835.0,
 530.0,
 758.0
+]
+},
+{
+"name": "Stepper driver board for the dosing pumps",
+"system": "DB-01",
+"group": "Dosing pumps",
+"finish": "green",
+"basis": "stand-in",
+"mass_kg": 0.03,
+"box": [
+319.8,
+132.0,
+653.8,
+420.2,
+133.6,
+754.2
+]
+},
+{
+"name": "Stepper driver board for the dosing pumps",
+"system": "DB-01",
+"group": "Dosing pumps",
+"finish": "dark",
+"basis": "stand-in",
+"mass_kg": 0.02,
+"box": [
+327.9,
+123.6,
+676.9,
+412.1,
+132.0,
+728.1
+]
+},
+{
+"name": "Stepper driver board for the dosing pumps",
+"system": "DB-01",
+"group": "Dosing pumps",
+"finish": "green",
+"basis": "stand-in",
+"mass_kg": 0.01,
+"box": [
+327.9,
+122.0,
+676.8,
+412.1,
+123.6,
+728.2
+]
+},
+{
+"name": "Stepper driver board for the dosing pumps",
+"system": "DB-01",
+"group": "Dosing pumps",
+"finish": "al",
+"basis": "stand-in",
+"mass_kg": 0.01,
+"box": [
+331.0,
+115.6,
+682.5,
+409.6,
+122.0,
+722.5
+]
+},
+{
+"name": "Stepper driver board for the dosing pumps",
+"system": "DB-01",
+"group": "Dosing pumps",
+"finish": "green",
+"basis": "stand-in",
+"mass_kg": 0.02,
+"box": [
+328.3,
+116.3,
+649.0,
+410.1,
+133.6,
+758.0
+]
+},
+{
+"name": "Stepper driver board for the dosing pumps",
+"system": "DB-01",
+"group": "Dosing pumps",
+"finish": "dark",
+"basis": "stand-in",
+"mass_kg": 0.006,
+"box": [
+399.1,
+116.0,
+673.6,
+409.9,
+132.0,
+697.4
+]
+},
+{
+"name": "Board standoff",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ppw",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+320.6,
+133.6,
+654.7,
+327.4,
+139.6,
+661.3
+]
+},
+{
+"name": "Board screw M3",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+321.1,
+130.3,
+655.1,
+326.9,
+132.0,
+660.9
+]
+},
+{
+"name": "Board screw M3",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+321.1,
+142.0,
+655.1,
+326.9,
+143.7,
+660.9
+]
+},
+{
+"name": "Board standoff",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ppw",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+320.6,
+133.6,
+746.7,
+327.4,
+139.6,
+753.3
+]
+},
+{
+"name": "Board screw M3",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+321.1,
+130.3,
+747.1,
+326.9,
+132.0,
+752.9
+]
+},
+{
+"name": "Board screw M3",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+321.1,
+142.0,
+747.1,
+326.9,
+143.7,
+752.9
+]
+},
+{
+"name": "Board standoff",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ppw",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+412.6,
+133.6,
+654.7,
+419.4,
+139.6,
+661.3
+]
+},
+{
+"name": "Board screw M3",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+413.1,
+130.3,
+655.1,
+418.9,
+132.0,
+660.9
+]
+},
+{
+"name": "Board screw M3",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+413.1,
+142.0,
+655.1,
+418.9,
+143.7,
+660.9
+]
+},
+{
+"name": "Board standoff",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ppw",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+412.6,
+133.6,
+746.7,
+419.4,
+139.6,
+753.3
+]
+},
+{
+"name": "Board screw M3",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+413.1,
+130.3,
+747.1,
+418.9,
+132.0,
+752.9
+]
+},
+{
+"name": "Board screw M3",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+413.1,
+142.0,
+747.1,
+418.9,
+143.7,
+752.9
+]
+},
+{
+"name": "Speed driver for P-01 and P-02",
+"system": "DB-01",
+"group": "Dosing pumps",
+"finish": "dark",
+"basis": "replica",
+"mass_kg": 0.03,
+"box": [
+520.8,
+132.0,
+661.5,
+583.2,
+133.6,
+746.5
+]
+},
+{
+"name": "Speed driver for P-01 and P-02",
+"system": "DB-01",
+"group": "Dosing pumps",
+"finish": "green",
+"basis": "replica",
+"mass_kg": 0.012,
+"box": [
+529.4,
+118.0,
+664.4,
+574.6,
+132.0,
+675.6
+]
+},
+{
+"name": "Speed driver for P-01 and P-02",
+"system": "DB-01",
+"group": "Dosing pumps",
+"finish": "dark",
+"basis": "replica",
+"mass_kg": 0.004,
+"box": [
+528.0,
+129.6,
+685.0,
+576.0,
+132.0,
+711.0
+]
+},
+{
+"name": "Speed driver for P-01 and P-02",
+"system": "DB-01",
+"group": "Dosing pumps",
+"finish": "dark",
+"basis": "replica",
+"mass_kg": 0.008,
+"box": [
+537.2,
+112.0,
+713.2,
+566.8,
+132.0,
+726.8
+]
+},
+{
+"name": "Speed driver for P-01 and P-02",
+"system": "DB-01",
+"group": "Dosing pumps",
+"finish": "greyl",
+"basis": "replica",
+"mass_kg": 0.002,
+"box": [
+532.0,
+127.6,
+719.0,
+572.0,
+132.0,
+735.0
+]
+},
+{
+"name": "Speed driver for P-01 and P-02",
+"system": "DB-01",
+"group": "Dosing pumps",
+"finish": "ppw",
+"basis": "replica",
+"mass_kg": 0.002,
+"box": [
+545.0,
+123.6,
+737.5,
+559.0,
+132.0,
+743.5
+]
+},
+{
+"name": "Board standoff",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ppw",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+521.1,
+133.6,
+662.0,
+527.9,
+139.6,
+668.6
+]
+},
+{
+"name": "Board screw M3",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+521.6,
+130.3,
+662.4,
+527.4,
+132.0,
+668.1
+]
+},
+{
+"name": "Board screw M3",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+521.6,
+142.0,
+662.4,
+527.4,
+143.7,
+668.1
+]
+},
+{
+"name": "Board standoff",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ppw",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+521.1,
+133.6,
+739.4,
+527.9,
+139.6,
+746.0
+]
+},
+{
+"name": "Board screw M3",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+521.6,
+130.3,
+739.9,
+527.4,
+132.0,
+745.6
+]
+},
+{
+"name": "Board screw M3",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+521.6,
+142.0,
+739.9,
+527.4,
+143.7,
+745.6
+]
+},
+{
+"name": "Board standoff",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ppw",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+576.1,
+133.6,
+662.0,
+582.9,
+139.6,
+668.6
+]
+},
+{
+"name": "Board screw M3",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+576.6,
+130.3,
+662.4,
+582.4,
+132.0,
+668.1
+]
+},
+{
+"name": "Board screw M3",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+576.6,
+142.0,
+662.4,
+582.4,
+143.7,
+668.1
+]
+},
+{
+"name": "Board standoff",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ppw",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+576.1,
+133.6,
+739.4,
+582.9,
+139.6,
+746.0
+]
+},
+{
+"name": "Board screw M3",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+576.6,
+130.3,
+739.9,
+582.4,
+132.0,
+745.6
+]
+},
+{
+"name": "Board screw M3",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+576.6,
+142.0,
+739.9,
+582.4,
+143.7,
+745.6
 ]
 },
 {
@@ -9093,9 +10997,9 @@
 "group": "Tubing",
 "finish": "bpt",
 "basis": "standard",
-"mass_kg": 0.0045,
+"mass_kg": 0.0044,
 "box": [
-256.5,
+257.7,
 50.6,
 631.2,
 283.4,
@@ -9109,13 +11013,13 @@
 "group": "Tubing",
 "finish": "bpt",
 "basis": "standard",
-"mass_kg": 0.0031,
+"mass_kg": 0.0028,
 "box": [
 293.8,
 50.7,
-627.6,
+634.4,
 300.2,
-165.9,
+155.0,
 659.0
 ]
 },
@@ -9493,13 +11397,13 @@
 "group": "Tubing",
 "finish": "bpt",
 "basis": "standard",
-"mass_kg": 0.0031,
+"mass_kg": 0.0028,
 "box": [
 475.8,
 50.7,
-627.6,
+634.4,
 482.2,
-165.9,
+155.0,
 659.0
 ]
 },
@@ -9877,13 +11781,13 @@
 "group": "Tubing",
 "finish": "bpt",
 "basis": "standard",
-"mass_kg": 0.0031,
+"mass_kg": 0.0029,
 "box": [
-657.8,
+632.7,
 50.7,
-627.6,
-664.2,
-165.9,
+634.4,
+665.3,
+155.0,
 659.0
 ]
 },
@@ -10853,14 +12757,14 @@
 "group": "Frame",
 "finish": "al",
 "basis": "custom",
-"mass_kg": 0.6468,
+"mass_kg": 0.799,
 "box": [
-740.0,
--0.0,
-782.0,
-885.0,
-560.0,
-785.0
+739.7,
+-0.1,
+761.9,
+885.3,
+560.1,
+785.1
 ]
 },
 {
@@ -11589,14 +13493,14 @@
 "group": "Tubing",
 "finish": "bpt",
 "basis": "standard",
-"mass_kg": 0.019,
+"mass_kg": 0.0187,
 "box": [
 254.7,
-4.7,
+4.8,
 392.7,
 855.3,
 213.3,
-776.3
+770.3
 ]
 },
 {
@@ -11637,13 +13541,13 @@
 "group": "Tubing",
 "finish": "bpt",
 "basis": "standard",
-"mass_kg": 0.0129,
+"mass_kg": 0.0125,
 "box": [
-231.7,
+248.7,
 100.7,
-633.1,
+640.9,
 855.3,
-167.1,
+166.9,
 776.3
 ]
 },
@@ -11653,11 +13557,11 @@
 "group": "Tubing",
 "finish": "bpt",
 "basis": "standard",
-"mass_kg": 0.0088,
+"mass_kg": 0.0087,
 "box": [
 536.7,
 156.7,
-633.7,
+641.7,
 855.3,
 260.3,
 776.3
@@ -11685,7 +13589,7 @@
 "group": "Scale",
 "finish": "al",
 "basis": "custom",
-"mass_kg": 1.563,
+"mass_kg": 1.5613,
 "box": [
 408.7,
 88.8,
@@ -11693,6 +13597,70 @@
 716.1,
 472.2,
 380.0
+]
+},
+{
+"name": "Countersunk screw M6x20",
+"system": "WT-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+506.4,
+270.0,
+359.9,
+512.4,
+276.0,
+376.9
+]
+},
+{
+"name": "Screw M6x45",
+"system": "WT-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.011,
+"box": [
+610.1,
+267.7,
+313.7,
+620.7,
+278.3,
+362.0
+]
+},
+{
+"name": "Countersunk screw M6x20",
+"system": "WT-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+506.4,
+285.0,
+359.9,
+512.4,
+291.0,
+376.9
+]
+},
+{
+"name": "Screw M6x45",
+"system": "WT-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.011,
+"box": [
+610.1,
+282.7,
+313.7,
+620.7,
+293.3,
+362.0
 ]
 },
 {
@@ -12211,16 +14179,64 @@
 "name": "Rinse ball",
 "system": "TK-M",
 "group": "Cleaning",
-"finish": "ss",
-"basis": "stand-in",
-"mass_kg": 0.05,
+"finish": "ppw",
+"basis": "custom",
+"mass_kg": 0.005,
 "box": [
 427.0,
 359.0,
 553.0,
 453.0,
 385.0,
-588.0
+598.0
+]
+},
+{
+"name": "Rinse ball push-fit joiner",
+"system": "L-11 water to mixing tank b",
+"group": "Fittings",
+"finish": "ppw",
+"basis": "standard",
+"mass_kg": 0.01,
+"box": [
+428.7,
+360.7,
+590.0,
+451.3,
+383.3,
+616.0
+]
+},
+{
+"name": "Rinse ball push-fit joiner",
+"system": "L-11 water to mixing tank b",
+"group": "Fittings",
+"finish": "grey",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+430.7,
+362.7,
+588.4,
+449.3,
+381.3,
+589.9
+]
+},
+{
+"name": "Rinse ball push-fit joiner",
+"system": "L-11 water to mixing tank b",
+"group": "Fittings",
+"finish": "grey",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+430.7,
+362.7,
+616.1,
+449.3,
+381.3,
+617.6
 ]
 },
 {
@@ -12277,12 +14293,12 @@
 "group": "Water inlet",
 "finish": "brass",
 "basis": "stand-in",
-"mass_kg": 0.1,
+"mass_kg": 0.12,
 "box": [
 216.4,
 498.4,
 580.4,
-250.0,
+261.0,
 548.0,
 607.6
 ]
@@ -12291,32 +14307,48 @@
 "name": "ST-01 strainer",
 "system": "ST-01",
 "group": "Water inlet",
-"finish": "ppw",
+"finish": "pp",
 "basis": "stand-in",
-"mass_kg": 0.05,
+"mass_kg": 0.12,
 "box": [
-245.9,
-496.4,
-580.0,
-277.1,
-527.6,
-607.8
+250.0,
+477.0,
+574.0,
+326.0,
+547.0,
+616.0
 ]
 },
 {
 "name": "ST-01 strainer",
 "system": "ST-01",
 "group": "Water inlet",
-"finish": "tube",
+"finish": "pp",
 "basis": "stand-in",
-"mass_kg": 0.02,
+"mass_kg": 0.04,
 "box": [
-245.1,
-498.6,
-549.0,
-271.9,
-525.4,
-580.1
+249.0,
+473.0,
+563.0,
+327.0,
+551.0,
+583.7
+]
+},
+{
+"name": "ST-01 strainer",
+"system": "ST-01",
+"group": "Water inlet",
+"finish": "pp",
+"basis": "stand-in",
+"mass_kg": 0.05,
+"box": [
+254.4,
+478.4,
+508.0,
+321.6,
+545.6,
+583.6
 ]
 },
 {
@@ -12325,14 +14357,30 @@
 "group": "Water inlet",
 "finish": "ss",
 "basis": "stand-in",
-"mass_kg": 0.01,
+"mass_kg": 0.02,
 "box": [
-251.1,
-504.6,
-556.0,
-265.9,
-519.4,
-580.0
+263.3,
+487.3,
+522.0,
+312.7,
+536.7,
+583.0
+]
+},
+{
+"name": "ST-01 outlet nipple",
+"system": "ST-01",
+"group": "Water inlet",
+"finish": "ppw",
+"basis": "standard",
+"mass_kg": 0.02,
+"box": [
+316.4,
+498.0,
+580.0,
+334.2,
+526.0,
+608.0
 ]
 },
 {
@@ -12343,10 +14391,10 @@
 "basis": "replica",
 "mass_kg": 0.12,
 "box": [
-275.6,
+334.2,
 483.9,
 580.0,
-344.4,
+403.0,
 540.0,
 610.2
 ]
@@ -12359,10 +14407,10 @@
 "basis": "replica",
 "mass_kg": 0.004,
 "box": [
-281.6,
+340.2,
 483.6,
 610.2,
-338.4,
+397.0,
 540.4,
 611.6
 ]
@@ -12375,10 +14423,10 @@
 "basis": "replica",
 "mass_kg": 0.05,
 "box": [
-281.4,
+340.0,
 483.4,
 611.6,
-338.6,
+397.2,
 540.6,
 632.4
 ]
@@ -12391,10 +14439,10 @@
 "basis": "replica",
 "mass_kg": 0.004,
 "box": [
-284.4,
+343.0,
 486.4,
 617.0,
-293.2,
+351.8,
 495.2,
 620.5
 ]
@@ -12407,74 +14455,10 @@
 "basis": "replica",
 "mass_kg": 0.001,
 "box": [
-284.4,
+343.0,
 486.4,
 597.8,
-293.2,
-495.2,
-602.5
-]
-},
-{
-"name": "IV-01",
-"system": "IV-01",
-"group": "Valves",
-"finish": "zinc",
-"basis": "replica",
-"mass_kg": 0.004,
-"box": [
-284.4,
-528.8,
-617.0,
-293.2,
-537.6,
-620.5
-]
-},
-{
-"name": "IV-01",
-"system": "IV-01",
-"group": "Valves",
-"finish": "zinc",
-"basis": "replica",
-"mass_kg": 0.001,
-"box": [
-284.4,
-528.8,
-597.8,
-293.2,
-537.6,
-602.5
-]
-},
-{
-"name": "IV-01",
-"system": "IV-01",
-"group": "Valves",
-"finish": "zinc",
-"basis": "replica",
-"mass_kg": 0.004,
-"box": [
-326.8,
-486.4,
-617.0,
-335.6,
-495.2,
-620.5
-]
-},
-{
-"name": "IV-01",
-"system": "IV-01",
-"group": "Valves",
-"finish": "zinc",
-"basis": "replica",
-"mass_kg": 0.001,
-"box": [
-326.8,
-486.4,
-597.8,
-335.6,
+351.8,
 495.2,
 602.5
 ]
@@ -12487,10 +14471,10 @@
 "basis": "replica",
 "mass_kg": 0.004,
 "box": [
-326.8,
+343.0,
 528.8,
 617.0,
-335.6,
+351.8,
 537.6,
 620.5
 ]
@@ -12503,10 +14487,74 @@
 "basis": "replica",
 "mass_kg": 0.001,
 "box": [
-326.8,
+343.0,
 528.8,
 597.8,
-335.6,
+351.8,
+537.6,
+602.5
+]
+},
+{
+"name": "IV-01",
+"system": "IV-01",
+"group": "Valves",
+"finish": "zinc",
+"basis": "replica",
+"mass_kg": 0.004,
+"box": [
+385.4,
+486.4,
+617.0,
+394.2,
+495.2,
+620.5
+]
+},
+{
+"name": "IV-01",
+"system": "IV-01",
+"group": "Valves",
+"finish": "zinc",
+"basis": "replica",
+"mass_kg": 0.001,
+"box": [
+385.4,
+486.4,
+597.8,
+394.2,
+495.2,
+602.5
+]
+},
+{
+"name": "IV-01",
+"system": "IV-01",
+"group": "Valves",
+"finish": "zinc",
+"basis": "replica",
+"mass_kg": 0.004,
+"box": [
+385.4,
+528.8,
+617.0,
+394.2,
+537.6,
+620.5
+]
+},
+{
+"name": "IV-01",
+"system": "IV-01",
+"group": "Valves",
+"finish": "zinc",
+"basis": "replica",
+"mass_kg": 0.001,
+"box": [
+385.4,
+528.8,
+597.8,
+394.2,
 537.6,
 602.5
 ]
@@ -12519,10 +14567,10 @@
 "basis": "replica",
 "mass_kg": 0.18,
 "box": [
-283.9,
+342.5,
 489.8,
 633.0,
-332.2,
+390.8,
 534.2,
 675.5
 ]
@@ -12535,10 +14583,10 @@
 "basis": "replica",
 "mass_kg": 0.02,
 "box": [
-301.3,
+359.9,
 503.3,
 675.5,
-318.7,
+377.3,
 520.7,
 682.6
 ]
@@ -12551,10 +14599,10 @@
 "basis": "replica",
 "mass_kg": 0.02,
 "box": [
-255.0,
+313.6,
 498.0,
 646.0,
-283.7,
+342.3,
 526.0,
 673.5
 ]
@@ -12567,10 +14615,10 @@
 "basis": "replica",
 "mass_kg": 0.001,
 "box": [
-254.8,
+313.4,
 509.0,
 656.5,
-256.4,
+315.0,
 515.0,
 662.7
 ]
@@ -12583,10 +14631,10 @@
 "basis": "standard",
 "mass_kg": 0.004,
 "box": [
-260.0,
+318.6,
 502.5,
 673.4,
-279.0,
+337.6,
 521.5,
 692.4
 ]
@@ -12599,10 +14647,10 @@
 "basis": "replica",
 "mass_kg": 0.03,
 "box": [
-337.5,
+396.1,
 503.4,
 585.4,
-392.5,
+451.1,
 520.6,
 607.5
 ]
@@ -12615,10 +14663,10 @@
 "basis": "replica",
 "mass_kg": 0.01,
 "box": [
-356.6,
+415.2,
 503.8,
 607.5,
-378.0,
+436.6,
 520.2,
 615.5
 ]
@@ -12631,10 +14679,10 @@
 "basis": "replica",
 "mass_kg": 0.01,
 "box": [
-377.0,
+435.6,
 509.9,
 608.7,
-393.8,
+452.4,
 514.1,
 634.0
 ]
@@ -12647,10 +14695,10 @@
 "basis": "stand-in",
 "mass_kg": 0.02,
 "box": [
-384.0,
+442.6,
 500.1,
 581.9,
-414.0,
+472.6,
 523.9,
 606.1
 ]
@@ -12663,10 +14711,10 @@
 "basis": "standard",
 "mass_kg": 0.0041,
 "box": [
-393.0,
+451.6,
 505.6,
 566.0,
-458.0,
+516.6,
 518.4,
 602.0
 ]
@@ -12720,67 +14768,35 @@
 ]
 },
 {
-"name": "TK-W level switch",
+"name": "LT-W level strip",
 "system": "TK-W",
 "group": "Break tank",
-"finish": "ppw",
-"basis": "stand-in",
+"finish": "teal",
+"basis": "custom",
 "mass_kg": 0.01,
 "box": [
+544.8,
+552.1,
+351.8,
+575.2,
+552.6,
+512.2
+]
+},
+{
+"name": "LT-W level strip",
+"system": "TK-W",
+"group": "Break tank",
+"finish": "pp",
+"basis": "custom",
+"mass_kg": 0.005,
+"box": [
+550.8,
+552.5,
+491.8,
+569.2,
 556.0,
-508.0,
-468.0,
-564.0,
-516.0,
-534.0
-]
-},
-{
-"name": "TK-W level switch",
-"system": "TK-W",
-"group": "Break tank",
-"finish": "ppw",
-"basis": "stand-in",
-"mass_kg": 0.01,
-"box": [
-547.0,
-499.0,
-494.0,
-573.0,
-525.0,
-510.0
-]
-},
-{
-"name": "TK-W level switch",
-"system": "TK-W",
-"group": "Break tank",
-"finish": "ppw",
-"basis": "stand-in",
-"mass_kg": 0.01,
-"box": [
-547.0,
-499.0,
-468.0,
-573.0,
-525.0,
-484.0
-]
-},
-{
-"name": "TK-W level switch",
-"system": "TK-W",
-"group": "Break tank",
-"finish": "ppw",
-"basis": "stand-in",
-"mass_kg": 0.02,
-"box": [
-545.7,
-474.7,
-535.2,
-574.3,
-552.3,
-555.9
+510.2
 ]
 },
 {
@@ -14048,7 +16064,7 @@
 ]
 },
 {
-"name": "Screw M5x10",
+"name": "Screw M5x12",
 "system": "rack",
 "group": "Hardware",
 "finish": "ss",
@@ -14064,7 +16080,23 @@
 ]
 },
 {
-"name": "Screw M5x10",
+"name": "Nut M5",
+"system": "rack",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+197.4,
+219.4,
+337.3,
+206.6,
+228.6,
+342.0
+]
+},
+{
+"name": "Screw M5x12",
 "system": "rack",
 "group": "Hardware",
 "finish": "ss",
@@ -14080,7 +16112,23 @@
 ]
 },
 {
-"name": "Screw M5x10",
+"name": "Nut M5",
+"system": "rack",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+345.4,
+219.4,
+337.3,
+354.6,
+228.6,
+342.0
+]
+},
+{
+"name": "Screw M5x12",
 "system": "rack",
 "group": "Hardware",
 "finish": "ss",
@@ -14096,7 +16144,23 @@
 ]
 },
 {
-"name": "Screw M5x10",
+"name": "Nut M5",
+"system": "rack",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+197.4,
+281.4,
+337.3,
+206.6,
+290.6,
+342.0
+]
+},
+{
+"name": "Screw M5x12",
 "system": "rack",
 "group": "Hardware",
 "finish": "ss",
@@ -14109,6 +16173,22 @@
 354.8,
 290.8,
 350.8
+]
+},
+{
+"name": "Nut M5",
+"system": "rack",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+345.4,
+281.4,
+337.3,
+354.6,
+290.6,
+342.0
 ]
 },
 {
@@ -14213,12 +16293,12 @@
 "group": "Tubing",
 "finish": "tube",
 "basis": "standard",
-"mass_kg": 0.0319,
+"mass_kg": 0.032,
 "box": [
 184.5,
 165.0,
 388.3,
-206.4,
+210.4,
 448.7,
 622.7
 ]
@@ -14231,11 +16311,11 @@
 "basis": "stand-in",
 "mass_kg": 0.26,
 "box": [
-183.8,
-215.6,
+187.8,
+218.2,
 597.8,
-216.2,
-284.4,
+220.2,
+281.8,
 630.2
 ]
 },
@@ -14245,14 +16325,14 @@
 "group": "Valves",
 "finish": "dark",
 "basis": "stand-in",
-"mass_kg": 0.17,
+"mass_kg": 0.2,
 "box": [
-177.1,
-219.6,
+173.0,
+215.0,
 636.0,
-222.9,
-280.4,
-708.5
+235.0,
+285.0,
+690.6
 ]
 },
 {
@@ -14263,12 +16343,12 @@
 "basis": "stand-in",
 "mass_kg": 0.004,
 "box": [
-182.4,
-225.4,
-706.2,
-217.6,
-274.6,
-707.6
+179.4,
+221.4,
+688.4,
+228.6,
+278.6,
+689.8
 ]
 },
 {
@@ -14279,12 +16359,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-192.4,
+196.4,
 242.4,
-708.2,
-207.6,
+690.4,
+211.6,
 257.6,
-709.6
+692.0
 ]
 },
 {
@@ -14295,12 +16375,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-194.4,
-280.0,
-686.4,
-205.6,
-287.0,
-697.6
+198.4,
+284.5,
+658.4,
+209.6,
+291.5,
+669.6
 ]
 },
 {
@@ -14311,12 +16391,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-177.2,
+173.2,
 227.8,
-649.8,
-177.7,
+647.3,
+173.7,
 272.2,
-676.2
+669.7
 ]
 },
 {
@@ -14327,12 +16407,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-177.1,
+173.1,
 230.8,
-666.0,
-177.2,
+660.5,
+173.2,
 269.2,
-670.0
+664.5
 ]
 },
 {
@@ -14343,12 +16423,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-177.1,
+173.1,
 229.3,
-656.9,
-177.2,
+652.9,
+173.2,
 270.7,
-659.1
+655.1
 ]
 },
 {
@@ -14359,11 +16439,11 @@
 "basis": "standard",
 "mass_kg": 0.018,
 "box": [
-186.2,
-273.6,
+190.2,
+270.9,
 600.2,
-213.8,
-308.4,
+217.8,
+305.8,
 627.8
 ]
 },
@@ -14375,11 +16455,11 @@
 "basis": "standard",
 "mass_kg": 0.002,
 "box": [
-189.8,
-303.6,
+193.8,
+300.9,
 603.8,
-210.2,
-310.8,
+214.2,
+308.1,
 624.2
 ]
 },
@@ -14391,11 +16471,11 @@
 "basis": "standard",
 "mass_kg": 0.018,
 "box": [
-186.2,
-191.6,
+190.2,
+194.2,
 600.2,
-213.8,
-226.4,
+217.8,
+229.1,
 627.8
 ]
 },
@@ -14407,11 +16487,11 @@
 "basis": "standard",
 "mass_kg": 0.002,
 "box": [
-189.8,
-189.2,
+193.8,
+191.9,
 603.8,
-210.2,
-196.4,
+214.2,
+199.1,
 624.2
 ]
 },
@@ -14421,13 +16501,13 @@
 "group": "Tubing",
 "finish": "tube",
 "basis": "standard",
-"mass_kg": 0.0016,
+"mass_kg": 0.0017,
 "box": [
-193.7,
+197.7,
 175.0,
 607.6,
-206.3,
-206.0,
+210.3,
+209.0,
 620.4
 ]
 },
@@ -14439,11 +16519,11 @@
 "basis": "standard",
 "mass_kg": 0.02,
 "box": [
-188.5,
+192.5,
 153.5,
 602.5,
-222.0,
-187.0,
+224.0,
+185.0,
 625.5
 ]
 },
@@ -14453,14 +16533,14 @@
 "group": "Fittings",
 "finish": "pvc",
 "basis": "custom",
-"mass_kg": 0.2271,
+"mass_kg": 0.55,
 "box": [
 222.0,
-151.5,
-600.5,
+149.0,
+598.0,
 670.0,
-178.5,
-627.5
+181.0,
+630.0
 ]
 },
 {
@@ -14488,11 +16568,11 @@
 "mass_kg": 0.01,
 "box": [
 290.7,
-158.8,
-623.3,
+153.6,
+627.4,
 303.3,
 171.2,
-642.7
+643.6
 ]
 },
 {
@@ -14504,11 +16584,11 @@
 "mass_kg": 0.01,
 "box": [
 472.7,
-158.8,
-623.3,
+153.6,
+627.4,
 485.3,
 171.2,
-642.7
+643.6
 ]
 },
 {
@@ -14519,12 +16599,12 @@
 "basis": "stand-in",
 "mass_kg": 0.01,
 "box": [
-654.7,
-158.8,
-623.3,
-667.3,
+630.7,
+153.6,
+627.4,
+643.3,
 171.2,
-642.7
+643.6
 ]
 },
 {
@@ -14535,12 +16615,12 @@
 "basis": "stand-in",
 "mass_kg": 0.01,
 "box": [
-228.7,
+245.7,
 158.8,
-623.3,
-241.3,
+627.4,
+258.3,
 171.2,
-642.7
+646.8
 ]
 },
 {
@@ -14553,10 +16633,202 @@
 "box": [
 533.7,
 158.8,
-623.3,
+627.4,
 546.3,
 171.2,
-642.7
+646.8
+]
+},
+{
+"name": "MX-01 hanger plate",
+"system": "MX-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "custom",
+"mass_kg": 0.019,
+"box": [
+236.8,
+142.1,
+593.8,
+251.2,
+144.1,
+684.2
+]
+},
+{
+"name": "Screw M5x10",
+"system": "MX-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+239.2,
+144.1,
+665.2,
+248.8,
+146.8,
+674.8
+]
+},
+{
+"name": "Nut M5",
+"system": "MX-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+239.4,
+135.3,
+665.4,
+248.6,
+140.0,
+674.6
+]
+},
+{
+"name": "Spacer 5 mm",
+"system": "MX-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "custom",
+"mass_kg": 0.002,
+"box": [
+239.1,
+144.1,
+598.1,
+248.9,
+149.0,
+607.9
+]
+},
+{
+"name": "Screw M4x45",
+"system": "MX-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+240.2,
+181.0,
+599.2,
+247.8,
+183.2,
+606.8
+]
+},
+{
+"name": "Nut M4",
+"system": "MX-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+240.0,
+138.9,
+599.0,
+248.0,
+142.1,
+607.0
+]
+},
+{
+"name": "MX-01 hanger plate",
+"system": "MX-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "custom",
+"mass_kg": 0.019,
+"box": [
+640.8,
+142.1,
+593.8,
+655.2,
+144.1,
+684.2
+]
+},
+{
+"name": "Screw M5x10",
+"system": "MX-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+643.2,
+144.1,
+665.2,
+652.8,
+146.8,
+674.8
+]
+},
+{
+"name": "Nut M5",
+"system": "MX-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+643.4,
+135.3,
+665.4,
+652.6,
+140.0,
+674.6
+]
+},
+{
+"name": "Spacer 5 mm",
+"system": "MX-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "custom",
+"mass_kg": 0.002,
+"box": [
+643.1,
+144.1,
+598.1,
+652.9,
+149.0,
+607.9
+]
+},
+{
+"name": "Screw M4x45",
+"system": "MX-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+644.2,
+181.0,
+599.2,
+651.8,
+183.2,
+606.8
+]
+},
+{
+"name": "Nut M4",
+"system": "MX-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+644.0,
+138.9,
+599.0,
+652.0,
+142.1,
+607.0
 ]
 },
 {
@@ -15317,12 +17589,12 @@
 "group": "Tubing",
 "finish": "tubeb",
 "basis": "standard",
-"mass_kg": 0.0118,
+"mass_kg": 0.011,
 "box": [
 332.9,
 365.6,
 522.0,
-448.1,
+447.9,
 378.4,
 632.1
 ]
@@ -15568,18 +17840,82 @@
 ]
 },
 {
+"name": "Screw M5x12",
+"system": "FC-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+211.2,
+55.2,
+339.2,
+220.8,
+64.8,
+342.0
+]
+},
+{
+"name": "Screw M5x12",
+"system": "FC-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+211.2,
+97.2,
+339.2,
+220.8,
+106.8,
+342.0
+]
+},
+{
+"name": "Screw M5x12",
+"system": "FC-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+385.2,
+55.2,
+339.2,
+394.8,
+64.8,
+342.0
+]
+},
+{
+"name": "Screw M5x12",
+"system": "FC-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+385.2,
+97.2,
+339.2,
+394.8,
+106.8,
+342.0
+]
+},
+{
 "name": "FC-01 batch flow cell",
 "system": "FC-01",
 "group": "Sensors",
 "finish": "acr",
 "basis": "custom",
-"mass_kg": 0.7164,
+"mass_kg": 0.7388,
 "box": [
-207.6,
-51.6,
+208.0,
+52.0,
 349.0,
-398.4,
-110.4,
+398.0,
+110.0,
 446.0
 ]
 },
@@ -15589,7 +17925,7 @@
 "group": "Sensors",
 "finish": "pp",
 "basis": "custom",
-"mass_kg": 0.0033,
+"mass_kg": 0.0032,
 "box": [
 212.8,
 54.8,
@@ -15605,7 +17941,7 @@
 "group": "Sensors",
 "finish": "pp",
 "basis": "custom",
-"mass_kg": 0.0033,
+"mass_kg": 0.0032,
 "box": [
 374.8,
 54.8,
@@ -15792,18 +18128,82 @@
 ]
 },
 {
+"name": "Screw M5x12",
+"system": "OC-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+607.2,
+16.2,
+339.2,
+616.8,
+25.8,
+342.0
+]
+},
+{
+"name": "Screw M5x12",
+"system": "OC-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+607.2,
+54.2,
+339.2,
+616.8,
+63.8,
+342.0
+]
+},
+{
+"name": "Screw M5x12",
+"system": "OC-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+703.2,
+16.2,
+339.2,
+712.8,
+25.8,
+342.0
+]
+},
+{
+"name": "Screw M5x12",
+"system": "OC-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+703.2,
+54.2,
+339.2,
+712.8,
+63.8,
+342.0
+]
+},
+{
 "name": "OC-01 outlet check cell",
 "system": "OC-01",
 "group": "Outlet check",
 "finish": "acr",
 "basis": "custom",
-"mass_kg": 0.4404,
+"mass_kg": 0.4538,
 "box": [
-603.6,
-12.6,
+604.0,
+13.0,
 349.0,
-716.4,
-67.4,
+716.0,
+67.0,
 446.0
 ]
 },
@@ -15813,7 +18213,7 @@
 "group": "Sensors",
 "finish": "pp",
 "basis": "custom",
-"mass_kg": 0.0031,
+"mass_kg": 0.0029,
 "box": [
 608.8,
 15.8,
@@ -15829,7 +18229,7 @@
 "group": "Sensors",
 "finish": "pp",
 "basis": "custom",
-"mass_kg": 0.0031,
+"mass_kg": 0.0029,
 "box": [
 692.8,
 15.8,
@@ -16183,12 +18583,12 @@
 "basis": "standard",
 "mass_kg": 0.0092,
 "box": [
-171.6,
+171.4,
 76.3,
 381.7,
-200.4,
+204.2,
 170.8,
-607.5
+607.8
 ]
 },
 {
@@ -16213,11 +18613,11 @@
 "group": "Tubing",
 "finish": "tube",
 "basis": "standard",
-"mass_kg": 0.0494,
+"mass_kg": 0.0498,
 "box": [
-725.0,
-32.0,
-366.2,
+723.3,
+25.0,
+366.1,
 875.0,
 498.0,
 642.0
@@ -16229,14 +18629,14 @@
 "group": "Outlets",
 "finish": "pvc",
 "basis": "custom",
-"mass_kg": 0.35,
+"mass_kg": 0.72,
 "box": [
-747.2,
-53.0,
-355.2,
-780.8,
-532.0,
-388.8
+742.3,
+45.0,
+351.8,
+776.7,
+515.0,
+392.2
 ]
 },
 {
@@ -16245,14 +18645,14 @@
 "group": "Outlets",
 "finish": "pvc",
 "basis": "standard",
-"mass_kg": 0.006,
+"mass_kg": 0.01,
 "box": [
-776.4,
-61.4,
-363.4,
-781.4,
-78.6,
-380.6
+776.5,
+61.6,
+363.6,
+781.6,
+78.4,
+380.4
 ]
 },
 {
@@ -16261,14 +18661,14 @@
 "group": "Outlets",
 "finish": "pvc",
 "basis": "standard",
-"mass_kg": 0.006,
+"mass_kg": 0.01,
 "box": [
-776.4,
-166.4,
-363.4,
-781.4,
-183.6,
-380.6
+776.5,
+166.6,
+363.6,
+781.6,
+183.4,
+380.4
 ]
 },
 {
@@ -16277,14 +18677,14 @@
 "group": "Outlets",
 "finish": "pvc",
 "basis": "standard",
-"mass_kg": 0.006,
+"mass_kg": 0.01,
 "box": [
-776.4,
-271.4,
-363.4,
-781.4,
-288.6,
-380.6
+776.5,
+271.6,
+363.6,
+781.6,
+288.4,
+380.4
 ]
 },
 {
@@ -16293,14 +18693,14 @@
 "group": "Outlets",
 "finish": "pvc",
 "basis": "standard",
-"mass_kg": 0.006,
+"mass_kg": 0.01,
 "box": [
-776.4,
-376.4,
-363.4,
-781.4,
-393.6,
-380.6
+776.5,
+376.6,
+363.6,
+781.6,
+393.4,
+380.4
 ]
 },
 {
@@ -16309,14 +18709,238 @@
 "group": "Outlets",
 "finish": "pvc",
 "basis": "standard",
-"mass_kg": 0.006,
+"mass_kg": 0.01,
 "box": [
-776.4,
-481.4,
-363.4,
-781.4,
-498.6,
-380.6
+776.5,
+481.6,
+363.6,
+781.6,
+498.4,
+380.4
+]
+},
+{
+"name": "Manifold end plug",
+"system": "MF-01",
+"group": "Outlets",
+"finish": "pp",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+746.3,
+45.4,
+362.3,
+765.7,
+59.0,
+381.7
+]
+},
+{
+"name": "Manifold end plug",
+"system": "MF-01",
+"group": "Outlets",
+"finish": "pp",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+746.3,
+501.0,
+362.3,
+765.7,
+514.6,
+381.7
+]
+},
+{
+"name": "Screw M6x45",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.011,
+"box": [
+776.5,
+222.2,
+352.7,
+779.8,
+232.8,
+363.3
+]
+},
+{
+"name": "Nut M6",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+731.8,
+221.8,
+352.3,
+737.0,
+233.2,
+363.7
+]
+},
+{
+"name": "Spacer 2.5 mm",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "pp",
+"basis": "custom",
+"mass_kg": 0.001,
+"box": [
+740.0,
+221.0,
+351.5,
+742.5,
+234.0,
+364.5
+]
+},
+{
+"name": "Screw M6x45",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.011,
+"box": [
+776.5,
+222.2,
+380.7,
+779.8,
+232.8,
+391.3
+]
+},
+{
+"name": "Nut M6",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+731.8,
+221.8,
+380.3,
+737.0,
+233.2,
+391.7
+]
+},
+{
+"name": "Spacer 2.5 mm",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "pp",
+"basis": "custom",
+"mass_kg": 0.001,
+"box": [
+740.0,
+221.0,
+379.5,
+742.5,
+234.0,
+392.5
+]
+},
+{
+"name": "Screw M6x45",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.011,
+"box": [
+776.5,
+432.2,
+352.7,
+779.8,
+442.8,
+363.3
+]
+},
+{
+"name": "Nut M6",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+731.8,
+431.8,
+352.3,
+737.0,
+443.2,
+363.7
+]
+},
+{
+"name": "Spacer 2.5 mm",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "pp",
+"basis": "custom",
+"mass_kg": 0.001,
+"box": [
+740.0,
+431.0,
+351.5,
+742.5,
+444.0,
+364.5
+]
+},
+{
+"name": "Screw M6x45",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.011,
+"box": [
+776.5,
+432.2,
+380.7,
+779.8,
+442.8,
+391.3
+]
+},
+{
+"name": "Nut M6",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+731.8,
+431.8,
+380.3,
+737.0,
+443.2,
+391.7
+]
+},
+{
+"name": "Spacer 2.5 mm",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "pp",
+"basis": "custom",
+"mass_kg": 0.001,
+"box": [
+740.0,
+431.0,
+379.5,
+742.5,
+444.0,
+392.5
 ]
 },
 {
@@ -16325,14 +18949,14 @@
 "group": "Outlets",
 "finish": "pvc",
 "basis": "custom",
-"mass_kg": 0.35,
+"mass_kg": 0.72,
 "box": [
-747.2,
-53.0,
-475.2,
-780.8,
-532.0,
-508.8
+742.3,
+45.0,
+471.5,
+776.7,
+515.0,
+512.2
 ]
 },
 {
@@ -16341,14 +18965,14 @@
 "group": "Outlets",
 "finish": "pvc",
 "basis": "standard",
-"mass_kg": 0.006,
+"mass_kg": 0.01,
 "box": [
-776.4,
-61.4,
-483.4,
-781.4,
-78.6,
-500.6
+776.5,
+61.6,
+483.6,
+781.6,
+78.4,
+500.4
 ]
 },
 {
@@ -16357,14 +18981,14 @@
 "group": "Outlets",
 "finish": "pvc",
 "basis": "standard",
-"mass_kg": 0.006,
+"mass_kg": 0.01,
 "box": [
-776.4,
-166.4,
-483.4,
-781.4,
-183.6,
-500.6
+776.5,
+166.6,
+483.6,
+781.6,
+183.4,
+500.4
 ]
 },
 {
@@ -16373,14 +18997,14 @@
 "group": "Outlets",
 "finish": "pvc",
 "basis": "standard",
-"mass_kg": 0.006,
+"mass_kg": 0.01,
 "box": [
-776.4,
-271.4,
-483.4,
-781.4,
-288.6,
-500.6
+776.5,
+271.6,
+483.6,
+781.6,
+288.4,
+500.4
 ]
 },
 {
@@ -16389,14 +19013,14 @@
 "group": "Outlets",
 "finish": "pvc",
 "basis": "standard",
-"mass_kg": 0.006,
+"mass_kg": 0.01,
 "box": [
-776.4,
-376.4,
-483.4,
-781.4,
-393.6,
-500.6
+776.5,
+376.6,
+483.6,
+781.6,
+393.4,
+500.4
 ]
 },
 {
@@ -16405,14 +19029,238 @@
 "group": "Outlets",
 "finish": "pvc",
 "basis": "standard",
-"mass_kg": 0.006,
+"mass_kg": 0.01,
 "box": [
-776.4,
-481.4,
-483.4,
-781.4,
-498.6,
-500.6
+776.5,
+481.6,
+483.6,
+781.6,
+498.4,
+500.4
+]
+},
+{
+"name": "Manifold end plug",
+"system": "MF-01",
+"group": "Outlets",
+"finish": "pp",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+746.3,
+45.4,
+482.3,
+765.7,
+59.0,
+501.7
+]
+},
+{
+"name": "Manifold end plug",
+"system": "MF-01",
+"group": "Outlets",
+"finish": "pp",
+"basis": "standard",
+"mass_kg": 0.005,
+"box": [
+746.3,
+501.0,
+482.3,
+765.7,
+514.6,
+501.7
+]
+},
+{
+"name": "Screw M6x45",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.011,
+"box": [
+776.5,
+222.2,
+472.7,
+779.8,
+232.8,
+483.3
+]
+},
+{
+"name": "Nut M6",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+731.8,
+221.8,
+472.3,
+737.0,
+233.2,
+483.7
+]
+},
+{
+"name": "Spacer 2.5 mm",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "pp",
+"basis": "custom",
+"mass_kg": 0.001,
+"box": [
+740.0,
+221.0,
+471.5,
+742.5,
+234.0,
+484.5
+]
+},
+{
+"name": "Screw M6x45",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.011,
+"box": [
+776.5,
+222.2,
+500.7,
+779.8,
+232.8,
+511.3
+]
+},
+{
+"name": "Nut M6",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+731.8,
+221.8,
+500.3,
+737.0,
+233.2,
+511.7
+]
+},
+{
+"name": "Spacer 2.5 mm",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "pp",
+"basis": "custom",
+"mass_kg": 0.001,
+"box": [
+740.0,
+221.0,
+499.5,
+742.5,
+234.0,
+512.5
+]
+},
+{
+"name": "Screw M6x45",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.011,
+"box": [
+776.5,
+432.2,
+472.7,
+779.8,
+442.8,
+483.3
+]
+},
+{
+"name": "Nut M6",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+731.8,
+431.8,
+472.3,
+737.0,
+443.2,
+483.7
+]
+},
+{
+"name": "Spacer 2.5 mm",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "pp",
+"basis": "custom",
+"mass_kg": 0.001,
+"box": [
+740.0,
+431.0,
+471.5,
+742.5,
+444.0,
+484.5
+]
+},
+{
+"name": "Screw M6x45",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.011,
+"box": [
+776.5,
+432.2,
+500.7,
+779.8,
+442.8,
+511.3
+]
+},
+{
+"name": "Nut M6",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+731.8,
+431.8,
+500.3,
+737.0,
+443.2,
+511.7
+]
+},
+{
+"name": "Spacer 2.5 mm",
+"system": "MF-01",
+"group": "Hardware",
+"finish": "pp",
+"basis": "custom",
+"mass_kg": 0.001,
+"box": [
+740.0,
+431.0,
+499.5,
+742.5,
+444.0,
+512.5
 ]
 },
 {
@@ -16421,14 +19269,14 @@
 "group": "Outlets",
 "finish": "pvc",
 "basis": "custom",
-"mass_kg": 0.05,
+"mass_kg": 0.03,
 "box": [
-755.0,
-218.0,
-384.0,
-773.0,
-236.0,
-480.0
+752.3,
+325.3,
+379.0,
+766.7,
+339.7,
+485.0
 ]
 },
 {
@@ -16439,12 +19287,12 @@
 "basis": "stand-in",
 "mass_kg": 0.02,
 "box": [
-749.0,
-212.2,
-383.0,
-779.0,
-241.8,
-393.0
+745.7,
+318.8,
+392.0,
+773.3,
+346.2,
+403.0
 ]
 },
 {
@@ -16455,12 +19303,12 @@
 "basis": "stand-in",
 "mass_kg": 0.02,
 "box": [
-749.0,
-212.2,
-471.0,
-779.0,
-241.8,
-481.0
+745.7,
+318.8,
+461.0,
+773.3,
+346.2,
+472.0
 ]
 },
 {
@@ -16471,12 +19319,12 @@
 "basis": "stand-in",
 "mass_kg": 0.11,
 "box": [
-750.3,
-427.5,
-504.6,
-775.7,
-452.5,
-546.6
+746.8,
+110.0,
+512.1,
+772.2,
+135.0,
+554.1
 ]
 },
 {
@@ -16487,12 +19335,12 @@
 "basis": "stand-in",
 "mass_kg": 0.02,
 "box": [
-755.0,
-432.0,
-545.6,
-771.0,
-448.0,
-562.6
+751.5,
+114.5,
+553.1,
+767.5,
+130.5,
+570.1
 ]
 },
 {
@@ -16503,12 +19351,12 @@
 "basis": "stand-in",
 "mass_kg": 0.004,
 "box": [
-760.7,
-437.0,
-561.6,
-765.3,
-456.7,
-578.6
+757.2,
+119.5,
+569.1,
+761.8,
+139.2,
+586.1
 ]
 },
 {
@@ -16522,7 +19370,7 @@
 781.6,
 53.8,
 355.8,
-850.4,
+845.1,
 86.2,
 388.2
 ]
@@ -16533,14 +19381,14 @@
 "group": "Valves",
 "finish": "dark",
 "basis": "stand-in",
-"mass_kg": 0.17,
+"mass_kg": 0.2,
 "box": [
-785.6,
-47.1,
+778.4,
+39.0,
 394.0,
-846.4,
-92.9,
-466.5
+848.3,
+101.0,
+448.6
 ]
 },
 {
@@ -16551,12 +19399,12 @@
 "basis": "stand-in",
 "mass_kg": 0.004,
 "box": [
-791.4,
-52.4,
-464.2,
-840.6,
-87.6,
-465.6
+784.8,
+45.4,
+446.4,
+842.0,
+94.6,
+447.8
 ]
 },
 {
@@ -16567,12 +19415,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-808.4,
+805.8,
 62.4,
-466.2,
-823.6,
+448.4,
+820.9,
 77.6,
-467.6
+450.0
 ]
 },
 {
@@ -16583,12 +19431,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-846.0,
+847.9,
 64.4,
-444.4,
-853.0,
+416.4,
+854.9,
 75.6,
-455.6
+427.6
 ]
 },
 {
@@ -16599,12 +19447,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-793.8,
-92.3,
-407.8,
-838.2,
-92.8,
-434.2
+791.2,
+100.3,
+405.3,
+835.5,
+100.8,
+427.7
 ]
 },
 {
@@ -16615,12 +19463,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-796.8,
-92.8,
-424.0,
-835.2,
-92.9,
-428.0
+794.1,
+100.8,
+418.5,
+832.6,
+100.9,
+422.5
 ]
 },
 {
@@ -16631,12 +19479,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-795.3,
-92.8,
-414.9,
-836.7,
-92.9,
-417.1
+792.7,
+100.8,
+410.9,
+834.0,
+100.9,
+413.1
 ]
 },
 {
@@ -16647,10 +19495,10 @@
 "basis": "standard",
 "mass_kg": 0.018,
 "box": [
-839.6,
+834.3,
 56.2,
 358.2,
-874.4,
+869.1,
 83.8,
 385.8
 ]
@@ -16663,10 +19511,10 @@
 "basis": "standard",
 "mass_kg": 0.002,
 "box": [
-869.6,
+864.3,
 59.8,
 361.8,
-876.8,
+871.5,
 80.2,
 382.2
 ]
@@ -16759,7 +19607,7 @@
 "basis": "standard",
 "mass_kg": 0.003,
 "box": [
-866.0,
+858.0,
 63.7,
 365.7,
 896.0,
@@ -16775,12 +19623,12 @@
 "basis": "replica",
 "mass_kg": 0.001,
 "box": [
-800.8,
-46.7,
-428.3,
-831.2,
-47.5,
-439.7
+798.2,
+38.7,
+418.8,
+828.5,
+39.5,
+429.2
 ]
 },
 {
@@ -16791,12 +19639,12 @@
 "basis": "replica",
 "mass_kg": 0,
 "box": [
-806.8,
-46.5,
-430.9,
-825.2,
-46.7,
-437.1
+805.0,
+38.5,
+421.2,
+821.7,
+38.7,
+426.8
 ]
 },
 {
@@ -16810,7 +19658,7 @@
 781.6,
 158.8,
 355.8,
-850.4,
+845.1,
 191.2,
 388.2
 ]
@@ -16821,14 +19669,14 @@
 "group": "Valves",
 "finish": "dark",
 "basis": "stand-in",
-"mass_kg": 0.17,
+"mass_kg": 0.2,
 "box": [
-785.6,
-152.1,
+778.4,
+144.0,
 394.0,
-846.4,
-197.9,
-466.5
+848.3,
+206.0,
+448.6
 ]
 },
 {
@@ -16839,12 +19687,12 @@
 "basis": "stand-in",
 "mass_kg": 0.004,
 "box": [
-791.4,
-157.4,
-464.2,
-840.6,
-192.6,
-465.6
+784.8,
+150.4,
+446.4,
+842.0,
+199.6,
+447.8
 ]
 },
 {
@@ -16855,12 +19703,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-808.4,
+805.8,
 167.4,
-466.2,
-823.6,
+448.4,
+820.9,
 182.6,
-467.6
+450.0
 ]
 },
 {
@@ -16871,12 +19719,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-846.0,
+847.9,
 169.4,
-444.4,
-853.0,
+416.4,
+854.9,
 180.6,
-455.6
+427.6
 ]
 },
 {
@@ -16887,12 +19735,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-793.8,
-197.3,
-407.8,
-838.2,
-197.8,
-434.2
+791.2,
+205.3,
+405.3,
+835.5,
+205.8,
+427.7
 ]
 },
 {
@@ -16903,12 +19751,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-796.8,
-197.8,
-424.0,
-835.2,
-197.9,
-428.0
+794.1,
+205.8,
+418.5,
+832.6,
+205.9,
+422.5
 ]
 },
 {
@@ -16919,12 +19767,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-795.3,
-197.8,
-414.9,
-836.7,
-197.9,
-417.1
+792.7,
+205.8,
+410.9,
+834.0,
+205.9,
+413.1
 ]
 },
 {
@@ -16935,10 +19783,10 @@
 "basis": "standard",
 "mass_kg": 0.018,
 "box": [
-839.6,
+834.3,
 161.2,
 358.2,
-874.4,
+869.1,
 188.8,
 385.8
 ]
@@ -16951,10 +19799,10 @@
 "basis": "standard",
 "mass_kg": 0.002,
 "box": [
-869.6,
+864.3,
 164.8,
 361.8,
-876.8,
+871.5,
 185.2,
 382.2
 ]
@@ -17047,7 +19895,7 @@
 "basis": "standard",
 "mass_kg": 0.003,
 "box": [
-866.0,
+858.0,
 168.7,
 365.7,
 896.0,
@@ -17063,12 +19911,12 @@
 "basis": "replica",
 "mass_kg": 0.001,
 "box": [
-800.8,
-151.7,
-428.3,
-831.2,
-152.5,
-439.7
+798.2,
+143.7,
+418.8,
+828.5,
+144.5,
+429.2
 ]
 },
 {
@@ -17079,12 +19927,12 @@
 "basis": "replica",
 "mass_kg": 0,
 "box": [
-806.8,
-151.5,
-430.9,
-825.2,
-151.7,
-437.1
+805.0,
+143.5,
+421.2,
+821.7,
+143.7,
+426.8
 ]
 },
 {
@@ -17098,7 +19946,7 @@
 781.6,
 263.8,
 355.8,
-850.4,
+845.1,
 296.2,
 388.2
 ]
@@ -17109,14 +19957,14 @@
 "group": "Valves",
 "finish": "dark",
 "basis": "stand-in",
-"mass_kg": 0.17,
+"mass_kg": 0.2,
 "box": [
-785.6,
-257.1,
+778.4,
+249.0,
 394.0,
-846.4,
-302.9,
-466.5
+848.3,
+311.0,
+448.6
 ]
 },
 {
@@ -17127,12 +19975,12 @@
 "basis": "stand-in",
 "mass_kg": 0.004,
 "box": [
-791.4,
-262.4,
-464.2,
-840.6,
-297.6,
-465.6
+784.8,
+255.4,
+446.4,
+842.0,
+304.6,
+447.8
 ]
 },
 {
@@ -17143,12 +19991,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-808.4,
+805.8,
 272.4,
-466.2,
-823.6,
+448.4,
+820.9,
 287.6,
-467.6
+450.0
 ]
 },
 {
@@ -17159,12 +20007,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-846.0,
+847.9,
 274.4,
-444.4,
-853.0,
+416.4,
+854.9,
 285.6,
-455.6
+427.6
 ]
 },
 {
@@ -17175,12 +20023,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-793.8,
-302.3,
-407.8,
-838.2,
-302.8,
-434.2
+791.2,
+310.3,
+405.3,
+835.5,
+310.8,
+427.7
 ]
 },
 {
@@ -17191,12 +20039,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-796.8,
-302.8,
-424.0,
-835.2,
-302.9,
-428.0
+794.1,
+310.8,
+418.5,
+832.6,
+310.9,
+422.5
 ]
 },
 {
@@ -17207,12 +20055,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-795.3,
-302.8,
-414.9,
-836.7,
-302.9,
-417.1
+792.7,
+310.8,
+410.9,
+834.0,
+310.9,
+413.1
 ]
 },
 {
@@ -17223,10 +20071,10 @@
 "basis": "standard",
 "mass_kg": 0.018,
 "box": [
-839.6,
+834.3,
 266.2,
 358.2,
-874.4,
+869.1,
 293.8,
 385.8
 ]
@@ -17239,10 +20087,10 @@
 "basis": "standard",
 "mass_kg": 0.002,
 "box": [
-869.6,
+864.3,
 269.8,
 361.8,
-876.8,
+871.5,
 290.2,
 382.2
 ]
@@ -17335,7 +20183,7 @@
 "basis": "standard",
 "mass_kg": 0.003,
 "box": [
-866.0,
+858.0,
 273.7,
 365.7,
 896.0,
@@ -17351,12 +20199,12 @@
 "basis": "replica",
 "mass_kg": 0.001,
 "box": [
-800.8,
-256.7,
-428.3,
-831.2,
-257.5,
-439.7
+798.2,
+248.7,
+418.8,
+828.5,
+249.5,
+429.2
 ]
 },
 {
@@ -17367,12 +20215,12 @@
 "basis": "replica",
 "mass_kg": 0,
 "box": [
-806.8,
-256.5,
-430.8,
-825.2,
-256.7,
-437.2
+805.0,
+248.5,
+421.1,
+821.7,
+248.7,
+426.9
 ]
 },
 {
@@ -17386,7 +20234,7 @@
 781.6,
 368.8,
 355.8,
-850.4,
+845.1,
 401.2,
 388.2
 ]
@@ -17397,14 +20245,14 @@
 "group": "Valves",
 "finish": "dark",
 "basis": "stand-in",
-"mass_kg": 0.17,
+"mass_kg": 0.2,
 "box": [
-785.6,
-362.1,
+778.4,
+354.0,
 394.0,
-846.4,
-407.9,
-466.5
+848.3,
+416.0,
+448.6
 ]
 },
 {
@@ -17415,12 +20263,12 @@
 "basis": "stand-in",
 "mass_kg": 0.004,
 "box": [
-791.4,
-367.4,
-464.2,
-840.6,
-402.6,
-465.6
+784.8,
+360.4,
+446.4,
+842.0,
+409.6,
+447.8
 ]
 },
 {
@@ -17431,12 +20279,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-808.4,
+805.8,
 377.4,
-466.2,
-823.6,
+448.4,
+820.9,
 392.6,
-467.6
+450.0
 ]
 },
 {
@@ -17447,12 +20295,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-846.0,
+847.9,
 379.4,
-444.4,
-853.0,
+416.4,
+854.9,
 390.6,
-455.6
+427.6
 ]
 },
 {
@@ -17463,12 +20311,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-793.8,
-407.3,
-407.8,
-838.2,
-407.8,
-434.2
+791.2,
+415.3,
+405.3,
+835.5,
+415.8,
+427.7
 ]
 },
 {
@@ -17479,12 +20327,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-796.8,
-407.8,
-424.0,
-835.2,
-407.9,
-428.0
+794.1,
+415.8,
+418.5,
+832.6,
+415.9,
+422.5
 ]
 },
 {
@@ -17495,12 +20343,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-795.3,
-407.8,
-414.9,
-836.7,
-407.9,
-417.1
+792.7,
+415.8,
+410.9,
+834.0,
+415.9,
+413.1
 ]
 },
 {
@@ -17511,10 +20359,10 @@
 "basis": "standard",
 "mass_kg": 0.018,
 "box": [
-839.6,
+834.3,
 371.2,
 358.2,
-874.4,
+869.1,
 398.8,
 385.8
 ]
@@ -17527,10 +20375,10 @@
 "basis": "standard",
 "mass_kg": 0.002,
 "box": [
-869.6,
+864.3,
 374.8,
 361.8,
-876.8,
+871.5,
 395.2,
 382.2
 ]
@@ -17623,7 +20471,7 @@
 "basis": "standard",
 "mass_kg": 0.003,
 "box": [
-866.0,
+858.0,
 378.7,
 365.7,
 896.0,
@@ -17639,12 +20487,12 @@
 "basis": "replica",
 "mass_kg": 0.001,
 "box": [
-800.8,
-361.7,
-428.3,
-831.2,
-362.5,
-439.7
+798.2,
+353.7,
+418.8,
+828.5,
+354.5,
+429.2
 ]
 },
 {
@@ -17655,12 +20503,12 @@
 "basis": "replica",
 "mass_kg": 0,
 "box": [
-806.7,
-361.5,
-430.9,
-825.3,
-361.7,
-437.1
+804.9,
+353.5,
+421.2,
+821.8,
+353.7,
+426.8
 ]
 },
 {
@@ -17674,7 +20522,7 @@
 781.6,
 473.8,
 355.8,
-850.4,
+845.1,
 506.2,
 388.2
 ]
@@ -17685,14 +20533,14 @@
 "group": "Valves",
 "finish": "dark",
 "basis": "stand-in",
-"mass_kg": 0.17,
+"mass_kg": 0.2,
 "box": [
-785.6,
-467.1,
+778.4,
+459.0,
 394.0,
-846.4,
-512.9,
-466.5
+848.3,
+521.0,
+448.6
 ]
 },
 {
@@ -17703,12 +20551,12 @@
 "basis": "stand-in",
 "mass_kg": 0.004,
 "box": [
-791.4,
-472.4,
-464.2,
-840.6,
-507.6,
-465.6
+784.8,
+465.4,
+446.4,
+842.0,
+514.6,
+447.8
 ]
 },
 {
@@ -17719,12 +20567,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-808.4,
+805.8,
 482.4,
-466.2,
-823.6,
+448.4,
+820.9,
 497.6,
-467.6
+450.0
 ]
 },
 {
@@ -17735,12 +20583,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-846.0,
+847.9,
 484.4,
-444.4,
-853.0,
+416.4,
+854.9,
 495.6,
-455.6
+427.6
 ]
 },
 {
@@ -17751,12 +20599,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-793.8,
-512.3,
-407.8,
-838.2,
-512.8,
-434.2
+791.2,
+520.3,
+405.3,
+835.5,
+520.8,
+427.7
 ]
 },
 {
@@ -17767,12 +20615,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-796.8,
-512.8,
-424.0,
-835.2,
-512.9,
-428.0
+794.1,
+520.8,
+418.5,
+832.6,
+520.9,
+422.5
 ]
 },
 {
@@ -17783,12 +20631,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-795.3,
-512.8,
-414.9,
-836.7,
-512.9,
-417.1
+792.7,
+520.8,
+410.9,
+834.0,
+520.9,
+413.1
 ]
 },
 {
@@ -17799,10 +20647,10 @@
 "basis": "standard",
 "mass_kg": 0.018,
 "box": [
-839.6,
+834.3,
 476.2,
 358.2,
-874.4,
+869.1,
 503.8,
 385.8
 ]
@@ -17815,10 +20663,10 @@
 "basis": "standard",
 "mass_kg": 0.002,
 "box": [
-869.6,
+864.3,
 479.8,
 361.8,
-876.8,
+871.5,
 500.2,
 382.2
 ]
@@ -17911,7 +20759,7 @@
 "basis": "standard",
 "mass_kg": 0.003,
 "box": [
-866.0,
+858.0,
 483.7,
 365.7,
 896.0,
@@ -17927,12 +20775,12 @@
 "basis": "replica",
 "mass_kg": 0.001,
 "box": [
-800.8,
-466.7,
-428.3,
-831.2,
-467.5,
-439.7
+798.2,
+458.7,
+418.8,
+828.5,
+459.5,
+429.2
 ]
 },
 {
@@ -17943,12 +20791,12 @@
 "basis": "replica",
 "mass_kg": 0,
 "box": [
-804.0,
-466.5,
-430.8,
-828.0,
-466.7,
-437.2
+802.4,
+458.5,
+421.1,
+824.3,
+458.7,
+426.9
 ]
 },
 {
@@ -17962,7 +20810,7 @@
 781.6,
 53.8,
 475.8,
-850.4,
+845.1,
 86.2,
 508.2
 ]
@@ -17973,14 +20821,14 @@
 "group": "Valves",
 "finish": "dark",
 "basis": "stand-in",
-"mass_kg": 0.17,
+"mass_kg": 0.2,
 "box": [
-785.6,
-47.1,
+778.4,
+39.0,
 514.0,
-846.4,
-92.9,
-586.5
+848.3,
+101.0,
+568.6
 ]
 },
 {
@@ -17991,12 +20839,12 @@
 "basis": "stand-in",
 "mass_kg": 0.004,
 "box": [
-791.4,
-52.4,
-584.2,
-840.6,
-87.6,
-585.6
+784.8,
+45.4,
+566.4,
+842.0,
+94.6,
+567.8
 ]
 },
 {
@@ -18007,12 +20855,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-808.4,
+805.8,
 62.4,
-586.2,
-823.6,
+568.4,
+820.9,
 77.6,
-587.6
+570.0
 ]
 },
 {
@@ -18023,12 +20871,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-846.0,
+847.9,
 64.4,
-564.4,
-853.0,
+536.4,
+854.9,
 75.6,
-575.6
+547.6
 ]
 },
 {
@@ -18039,12 +20887,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-793.8,
-92.3,
-527.8,
-838.2,
-92.8,
-554.2
+791.2,
+100.3,
+525.3,
+835.5,
+100.8,
+547.7
 ]
 },
 {
@@ -18055,12 +20903,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-796.8,
-92.8,
-544.0,
-835.2,
-92.9,
-548.0
+794.1,
+100.8,
+538.5,
+832.6,
+100.9,
+542.5
 ]
 },
 {
@@ -18071,12 +20919,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-795.3,
-92.8,
-534.9,
-836.7,
-92.9,
-537.1
+792.7,
+100.8,
+530.9,
+834.0,
+100.9,
+533.1
 ]
 },
 {
@@ -18087,10 +20935,10 @@
 "basis": "standard",
 "mass_kg": 0.018,
 "box": [
-839.6,
+834.3,
 56.2,
 478.2,
-874.4,
+869.1,
 83.8,
 505.8
 ]
@@ -18103,10 +20951,10 @@
 "basis": "standard",
 "mass_kg": 0.002,
 "box": [
-869.6,
+864.3,
 59.8,
 481.8,
-876.8,
+871.5,
 80.2,
 502.2
 ]
@@ -18199,7 +21047,7 @@
 "basis": "standard",
 "mass_kg": 0.003,
 "box": [
-866.0,
+858.0,
 63.7,
 485.7,
 896.0,
@@ -18215,12 +21063,12 @@
 "basis": "replica",
 "mass_kg": 0.001,
 "box": [
-800.8,
-46.7,
-548.3,
-831.2,
-47.5,
-559.7
+798.2,
+38.7,
+538.8,
+828.5,
+39.5,
+549.2
 ]
 },
 {
@@ -18231,12 +21079,12 @@
 "basis": "replica",
 "mass_kg": 0,
 "box": [
-806.8,
-46.5,
-550.8,
-825.2,
-46.7,
-557.2
+805.0,
+38.5,
+541.1,
+821.7,
+38.7,
+546.9
 ]
 },
 {
@@ -18250,7 +21098,7 @@
 781.6,
 158.8,
 475.8,
-850.4,
+845.1,
 191.2,
 508.2
 ]
@@ -18261,14 +21109,14 @@
 "group": "Valves",
 "finish": "dark",
 "basis": "stand-in",
-"mass_kg": 0.17,
+"mass_kg": 0.2,
 "box": [
-785.6,
-152.1,
+778.4,
+144.0,
 514.0,
-846.4,
-197.9,
-586.5
+848.3,
+206.0,
+568.6
 ]
 },
 {
@@ -18279,12 +21127,12 @@
 "basis": "stand-in",
 "mass_kg": 0.004,
 "box": [
-791.4,
-157.4,
-584.2,
-840.6,
-192.6,
-585.6
+784.8,
+150.4,
+566.4,
+842.0,
+199.6,
+567.8
 ]
 },
 {
@@ -18295,12 +21143,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-808.4,
+805.8,
 167.4,
-586.2,
-823.6,
+568.4,
+820.9,
 182.6,
-587.6
+570.0
 ]
 },
 {
@@ -18311,12 +21159,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-846.0,
+847.9,
 169.4,
-564.4,
-853.0,
+536.4,
+854.9,
 180.6,
-575.6
+547.6
 ]
 },
 {
@@ -18327,12 +21175,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-793.8,
-197.3,
-527.8,
-838.2,
-197.8,
-554.2
+791.2,
+205.3,
+525.3,
+835.5,
+205.8,
+547.7
 ]
 },
 {
@@ -18343,12 +21191,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-796.8,
-197.8,
-544.0,
-835.2,
-197.9,
-548.0
+794.1,
+205.8,
+538.5,
+832.6,
+205.9,
+542.5
 ]
 },
 {
@@ -18359,12 +21207,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-795.3,
-197.8,
-534.9,
-836.7,
-197.9,
-537.1
+792.7,
+205.8,
+530.9,
+834.0,
+205.9,
+533.1
 ]
 },
 {
@@ -18375,10 +21223,10 @@
 "basis": "standard",
 "mass_kg": 0.018,
 "box": [
-839.6,
+834.3,
 161.2,
 478.2,
-874.4,
+869.1,
 188.8,
 505.8
 ]
@@ -18391,10 +21239,10 @@
 "basis": "standard",
 "mass_kg": 0.002,
 "box": [
-869.6,
+864.3,
 164.8,
 481.8,
-876.8,
+871.5,
 185.2,
 502.2
 ]
@@ -18487,7 +21335,7 @@
 "basis": "standard",
 "mass_kg": 0.003,
 "box": [
-866.0,
+858.0,
 168.7,
 485.7,
 896.0,
@@ -18503,12 +21351,12 @@
 "basis": "replica",
 "mass_kg": 0.001,
 "box": [
-800.8,
-151.7,
-548.3,
-831.2,
-152.5,
-559.7
+798.2,
+143.7,
+538.8,
+828.5,
+144.5,
+549.2
 ]
 },
 {
@@ -18519,12 +21367,12 @@
 "basis": "replica",
 "mass_kg": 0,
 "box": [
-806.9,
-151.5,
-550.9,
-825.1,
-151.7,
-557.1
+805.0,
+143.5,
+541.2,
+821.7,
+143.7,
+546.8
 ]
 },
 {
@@ -18538,7 +21386,7 @@
 781.6,
 263.8,
 475.8,
-850.4,
+845.1,
 296.2,
 508.2
 ]
@@ -18549,14 +21397,14 @@
 "group": "Valves",
 "finish": "dark",
 "basis": "stand-in",
-"mass_kg": 0.17,
+"mass_kg": 0.2,
 "box": [
-785.6,
-257.1,
+778.4,
+249.0,
 514.0,
-846.4,
-302.9,
-586.5
+848.3,
+311.0,
+568.6
 ]
 },
 {
@@ -18567,12 +21415,12 @@
 "basis": "stand-in",
 "mass_kg": 0.004,
 "box": [
-791.4,
-262.4,
-584.2,
-840.6,
-297.6,
-585.6
+784.8,
+255.4,
+566.4,
+842.0,
+304.6,
+567.8
 ]
 },
 {
@@ -18583,12 +21431,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-808.4,
+805.8,
 272.4,
-586.2,
-823.6,
+568.4,
+820.9,
 287.6,
-587.6
+570.0
 ]
 },
 {
@@ -18599,12 +21447,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-846.0,
+847.9,
 274.4,
-564.4,
-853.0,
+536.4,
+854.9,
 285.6,
-575.6
+547.6
 ]
 },
 {
@@ -18615,12 +21463,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-793.8,
-302.3,
-527.8,
-838.2,
-302.8,
-554.2
+791.2,
+310.3,
+525.3,
+835.5,
+310.8,
+547.7
 ]
 },
 {
@@ -18631,12 +21479,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-796.8,
-302.8,
-544.0,
-835.2,
-302.9,
-548.0
+794.1,
+310.8,
+538.5,
+832.6,
+310.9,
+542.5
 ]
 },
 {
@@ -18647,12 +21495,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-795.3,
-302.8,
-534.9,
-836.7,
-302.9,
-537.1
+792.7,
+310.8,
+530.9,
+834.0,
+310.9,
+533.1
 ]
 },
 {
@@ -18663,10 +21511,10 @@
 "basis": "standard",
 "mass_kg": 0.018,
 "box": [
-839.6,
+834.3,
 266.2,
 478.2,
-874.4,
+869.1,
 293.8,
 505.8
 ]
@@ -18679,10 +21527,10 @@
 "basis": "standard",
 "mass_kg": 0.002,
 "box": [
-869.6,
+864.3,
 269.8,
 481.8,
-876.8,
+871.5,
 290.2,
 502.2
 ]
@@ -18775,7 +21623,7 @@
 "basis": "standard",
 "mass_kg": 0.003,
 "box": [
-866.0,
+858.0,
 273.7,
 485.7,
 896.0,
@@ -18791,12 +21639,12 @@
 "basis": "replica",
 "mass_kg": 0.001,
 "box": [
-800.8,
-256.7,
-548.3,
-831.2,
-257.5,
-559.7
+798.2,
+248.7,
+538.8,
+828.5,
+249.5,
+549.2
 ]
 },
 {
@@ -18807,12 +21655,12 @@
 "basis": "replica",
 "mass_kg": 0,
 "box": [
-806.8,
-256.5,
-550.8,
-825.2,
-256.7,
-557.2
+805.0,
+248.5,
+541.1,
+821.7,
+248.7,
+546.9
 ]
 },
 {
@@ -18826,7 +21674,7 @@
 781.6,
 368.8,
 475.8,
-850.4,
+845.1,
 401.2,
 508.2
 ]
@@ -18837,14 +21685,14 @@
 "group": "Valves",
 "finish": "dark",
 "basis": "stand-in",
-"mass_kg": 0.17,
+"mass_kg": 0.2,
 "box": [
-785.6,
-362.1,
+778.4,
+354.0,
 514.0,
-846.4,
-407.9,
-586.5
+848.3,
+416.0,
+568.6
 ]
 },
 {
@@ -18855,12 +21703,12 @@
 "basis": "stand-in",
 "mass_kg": 0.004,
 "box": [
-791.4,
-367.4,
-584.2,
-840.6,
-402.6,
-585.6
+784.8,
+360.4,
+566.4,
+842.0,
+409.6,
+567.8
 ]
 },
 {
@@ -18871,12 +21719,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-808.4,
+805.8,
 377.4,
-586.2,
-823.6,
+568.4,
+820.9,
 392.6,
-587.6
+570.0
 ]
 },
 {
@@ -18887,12 +21735,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-846.0,
+847.9,
 379.4,
-564.4,
-853.0,
+536.4,
+854.9,
 390.6,
-575.6
+547.6
 ]
 },
 {
@@ -18903,12 +21751,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-793.8,
-407.3,
-527.8,
-838.2,
-407.8,
-554.2
+791.2,
+415.3,
+525.3,
+835.5,
+415.8,
+547.7
 ]
 },
 {
@@ -18919,12 +21767,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-796.8,
-407.8,
-544.0,
-835.2,
-407.9,
-548.0
+794.1,
+415.8,
+538.5,
+832.6,
+415.9,
+542.5
 ]
 },
 {
@@ -18935,12 +21783,12 @@
 "basis": "stand-in",
 "mass_kg": 0,
 "box": [
-795.3,
-407.8,
-534.9,
-836.7,
-407.9,
-537.1
+792.7,
+415.8,
+530.9,
+834.0,
+415.9,
+533.1
 ]
 },
 {
@@ -18951,10 +21799,10 @@
 "basis": "standard",
 "mass_kg": 0.018,
 "box": [
-839.6,
+834.3,
 371.2,
 478.2,
-874.4,
+869.1,
 398.8,
 505.8
 ]
@@ -18967,10 +21815,10 @@
 "basis": "standard",
 "mass_kg": 0.002,
 "box": [
-869.6,
+864.3,
 374.8,
 481.8,
-876.8,
+871.5,
 395.2,
 502.2
 ]
@@ -19063,7 +21911,7 @@
 "basis": "standard",
 "mass_kg": 0.003,
 "box": [
-866.0,
+858.0,
 378.7,
 485.7,
 896.0,
@@ -19079,12 +21927,12 @@
 "basis": "replica",
 "mass_kg": 0.001,
 "box": [
-800.8,
-361.7,
-548.3,
-831.2,
-362.5,
-559.7
+798.2,
+353.7,
+538.8,
+828.5,
+354.5,
+549.2
 ]
 },
 {
@@ -19095,12 +21943,12 @@
 "basis": "replica",
 "mass_kg": 0,
 "box": [
-806.8,
-361.5,
-550.8,
-825.2,
-361.7,
-557.2
+805.0,
+353.5,
+541.1,
+821.7,
+353.7,
+546.9
 ]
 },
 {
@@ -19399,10 +22247,10 @@
 "basis": "stand-in",
 "mass_kg": 0.26,
 "box": [
-237.6,
+240.2,
 17.8,
 505.8,
-306.4,
+303.8,
 50.2,
 538.2
 ]
@@ -19413,14 +22261,14 @@
 "group": "Valves",
 "finish": "dark",
 "basis": "stand-in",
-"mass_kg": 0.17,
+"mass_kg": 0.2,
 "box": [
-241.6,
-11.1,
+237.0,
+3.0,
 544.0,
-302.4,
-56.9,
-616.5
+307.0,
+65.0,
+598.6
 ]
 },
 {
@@ -19431,12 +22279,12 @@
 "basis": "stand-in",
 "mass_kg": 0.004,
 "box": [
-247.4,
-16.4,
-614.2,
-296.6,
-51.6,
-615.6
+243.4,
+9.4,
+596.4,
+300.6,
+58.6,
+597.8
 ]
 },
 {
@@ -19449,10 +22297,10 @@
 "box": [
 264.4,
 26.4,
-616.2,
+598.4,
 279.6,
 41.6,
-617.6
+600.0
 ]
 },
 {
@@ -19463,12 +22311,12 @@
 "basis": "stand-in",
 "mass_kg": 0.002,
 "box": [
-235.0,
+230.5,
 28.4,
-594.4,
-242.0,
+566.4,
+237.5,
 39.6,
-605.6
+577.6
 ]
 },
 {
@@ -19480,11 +22328,11 @@
 "mass_kg": 0,
 "box": [
 249.8,
-11.2,
-557.8,
+3.2,
+555.3,
 294.2,
-11.7,
-584.2
+3.7,
+577.7
 ]
 },
 {
@@ -19496,11 +22344,11 @@
 "mass_kg": 0,
 "box": [
 252.8,
-11.1,
-574.0,
+3.1,
+568.5,
 291.2,
-11.3,
-578.0
+3.3,
+572.5
 ]
 },
 {
@@ -19512,11 +22360,11 @@
 "mass_kg": 0,
 "box": [
 251.3,
-11.1,
-564.9,
+3.1,
+560.9,
 292.7,
-11.3,
-567.1
+3.3,
+563.1
 ]
 },
 {
@@ -19528,11 +22376,11 @@
 "mass_kg": 0.001,
 "box": [
 256.8,
-10.7,
-591.3,
+2.7,
+578.4,
 287.2,
-11.5,
-602.7
+3.5,
+588.2
 ]
 },
 {
@@ -19543,12 +22391,12 @@
 "basis": "replica",
 "mass_kg": 0,
 "box": [
-258.7,
-10.5,
-593.8,
-285.3,
-10.7,
-600.2
+260.6,
+2.5,
+580.6,
+283.4,
+2.7,
+586.0
 ]
 },
 {
@@ -19573,12 +22421,12 @@
 "group": "Tubing",
 "finish": "tubeb",
 "basis": "standard",
-"mass_kg": 0.0093,
+"mass_kg": 0.0092,
 "box": [
 217.8,
 27.6,
 385.0,
-331.2,
+328.5,
 46.4,
 514.0
 ]
@@ -19591,10 +22439,10 @@
 "basis": "standard",
 "mass_kg": 0.022,
 "box": [
-295.6,
+292.9,
 20.2,
 500.0,
-333.6,
+331.0,
 47.8,
 535.8
 ]
@@ -19607,10 +22455,10 @@
 "basis": "standard",
 "mass_kg": 0.002,
 "box": [
-312.8,
+310.2,
 23.8,
 497.6,
-333.2,
+330.5,
 44.2,
 504.8
 ]
@@ -19623,10 +22471,10 @@
 "basis": "standard",
 "mass_kg": 0.018,
 "box": [
-213.6,
+216.2,
 20.2,
 508.2,
-248.4,
+251.1,
 47.8,
 535.8
 ]
@@ -19639,10 +22487,10 @@
 "basis": "standard",
 "mass_kg": 0.002,
 "box": [
-211.2,
+213.9,
 23.8,
 511.8,
-218.4,
+221.1,
 44.2,
 532.2
 ]
@@ -19653,12 +22501,12 @@
 "group": "Tubing",
 "finish": "tubeb",
 "basis": "standard",
-"mass_kg": 0.022,
+"mass_kg": 0.0221,
 "box": [
 173.8,
 26.9,
 513.8,
-228.5,
+231.0,
 57.1,
 902.0
 ]
@@ -19904,7 +22752,7 @@
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Screw M5x12",
 "system": "wand",
 "group": "Hardware",
 "finish": "ss",
@@ -19920,7 +22768,23 @@
 ]
 },
 {
-"name": "Screw M5x8",
+"name": "Nut M5",
+"system": "wand",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+170.0,
+35.4,
+824.4,
+174.7,
+44.6,
+833.6
+]
+},
+{
+"name": "Screw M5x12",
 "system": "wand",
 "group": "Hardware",
 "finish": "ss",
@@ -19933,6 +22797,22 @@
 164.0,
 44.8,
 859.8
+]
+},
+{
+"name": "Nut M5",
+"system": "wand",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+170.0,
+35.4,
+850.4,
+174.7,
+44.6,
+859.6
 ]
 },
 {
@@ -20517,7 +23397,7 @@
 "group": "Dosing pumps",
 "finish": "ss",
 "basis": "custom",
-"mass_kg": 0.0407,
+"mass_kg": 0.0402,
 "box": [
 214.8,
 63.8,
@@ -20528,12 +23408,44 @@
 ]
 },
 {
+"name": "Screw M5x12",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+225.2,
+72.2,
+785.0,
+234.8,
+81.8,
+787.8
+]
+},
+{
+"name": "Nut M5",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+225.4,
+72.4,
+774.8,
+234.6,
+81.6,
+779.5
+]
+},
+{
 "name": "DB-01 hanger",
 "system": "DB-01",
 "group": "Dosing pumps",
 "finish": "ss",
 "basis": "custom",
-"mass_kg": 0.0407,
+"mass_kg": 0.0402,
 "box": [
 674.8,
 63.8,
@@ -20544,12 +23456,76 @@
 ]
 },
 {
+"name": "Screw M5x12",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+685.2,
+72.2,
+785.0,
+694.8,
+81.8,
+787.8
+]
+},
+{
+"name": "Nut M5",
+"system": "DB-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+685.4,
+72.4,
+774.8,
+694.6,
+81.6,
+779.5
+]
+},
+{
+"name": "Screw M5x12",
+"system": "DB-02",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+790.2,
+145.2,
+785.0,
+799.8,
+154.8,
+787.8
+]
+},
+{
+"name": "Nut M5",
+"system": "DB-02",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+790.4,
+145.4,
+774.8,
+799.6,
+154.6,
+779.5
+]
+},
+{
 "name": "DB-02 hanger",
 "system": "DB-02",
 "group": "Dosing pumps",
 "finish": "ss",
 "basis": "custom",
-"mass_kg": 0.0525,
+"mass_kg": 0.052,
 "box": [
 784.8,
 134.8,
@@ -20560,12 +23536,44 @@
 ]
 },
 {
+"name": "Screw M5x12",
+"system": "DB-02",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+790.2,
+425.2,
+785.0,
+799.8,
+434.8,
+787.8
+]
+},
+{
+"name": "Nut M5",
+"system": "DB-02",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+790.4,
+425.4,
+774.8,
+799.6,
+434.6,
+779.5
+]
+},
+{
 "name": "DB-02 hanger",
 "system": "DB-02",
 "group": "Dosing pumps",
 "finish": "ss",
 "basis": "custom",
-"mass_kg": 0.0525,
+"mass_kg": 0.052,
 "box": [
 784.8,
 414.8,
@@ -21517,6 +24525,230 @@
 0.0,
 278.6,
 673.7
+]
+},
+{
+"name": "QS-1 main switch",
+"system": "EN-01",
+"group": "Control box",
+"finish": "pp",
+"basis": "stand-in",
+"mass_kg": 0.2,
+"box": [
+-4.5,
+376.8,
+445.8,
+62.0,
+453.2,
+522.2
+]
+},
+{
+"name": "QS-1 main switch",
+"system": "EN-01",
+"group": "Control box",
+"finish": "red",
+"basis": "stand-in",
+"mass_kg": 0.06,
+"box": [
+-25.0,
+386.1,
+455.1,
+-4.6,
+443.9,
+512.9
+]
+},
+{
+"name": "QS-1 main switch",
+"system": "EN-01",
+"group": "Control box",
+"finish": "brass",
+"basis": "stand-in",
+"mass_kg": 0.03,
+"box": [
+51.7,
+375.4,
+457.4,
+81.4,
+454.6,
+510.6
+]
+},
+{
+"name": "QS-1 main switch",
+"system": "EN-01",
+"group": "Control box",
+"finish": "zinc",
+"basis": "stand-in",
+"mass_kg": 0.03,
+"box": [
+63.1,
+392.8,
+475.0,
+70.9,
+437.2,
+493.0
+]
+},
+{
+"name": "QS-1 main switch",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ss",
+"basis": "stand-in",
+"mass_kg": 0.002,
+"box": [
+-6.7,
+441.1,
+448.1,
+8.5,
+450.9,
+457.9
+]
+},
+{
+"name": "QS-1 main switch",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ss",
+"basis": "stand-in",
+"mass_kg": 0.002,
+"box": [
+-6.7,
+441.1,
+510.1,
+8.5,
+450.9,
+519.9
+]
+},
+{
+"name": "QS-1 main switch",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ss",
+"basis": "stand-in",
+"mass_kg": 0.002,
+"box": [
+-6.7,
+379.1,
+448.1,
+8.5,
+388.9,
+457.9
+]
+},
+{
+"name": "QS-1 main switch",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ss",
+"basis": "stand-in",
+"mass_kg": 0.002,
+"box": [
+-6.7,
+379.1,
+510.1,
+8.5,
+388.9,
+519.9
+]
+},
+{
+"name": "QS-1 main switch",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "stand-in",
+"mass_kg": 0,
+"box": [
+-4.7,
+419.3,
+449.3,
+-4.5,
+436.7,
+455.7
+]
+},
+{
+"name": "QS-1 main switch",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "stand-in",
+"mass_kg": 0,
+"box": [
+-4.7,
+395.7,
+449.3,
+-4.5,
+408.3,
+455.7
+]
+},
+{
+"name": "Main switch label",
+"system": "EN-01",
+"group": "Labels",
+"finish": "ink",
+"basis": "custom",
+"mass_kg": 0,
+"box": [
+-0.2,
+378.9,
+434.7,
+0.0,
+451.1,
+442.3
+]
+},
+{
+"name": "H4 horn, 26 mm",
+"system": "EN-01",
+"group": "Control box",
+"finish": "dark",
+"basis": "stand-in",
+"mass_kg": 0.02,
+"box": [
+3.2,
+315.9,
+679.9,
+18.0,
+344.1,
+708.1
+]
+},
+{
+"name": "H4 horn, 26 mm",
+"system": "EN-01",
+"group": "Control box",
+"finish": "dark",
+"basis": "stand-in",
+"mass_kg": 0.004,
+"box": [
+3.4,
+312.6,
+687.6,
+6.0,
+347.4,
+700.4
+]
+},
+{
+"name": "H4 horn, 26 mm",
+"system": "EN-01",
+"group": "Control box",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+2.2,
+317.4,
+681.4,
+3.0,
+342.6,
+706.6
 ]
 },
 {
@@ -22544,54 +25776,6 @@
 ]
 },
 {
-"name": "F-1 fuse block",
-"system": "EN-01",
-"group": "Control box",
-"finish": "pp",
-"basis": "stand-in",
-"mass_kg": 0.12,
-"box": [
-67.0,
-251.0,
-877.0,
-125.0,
-274.6,
-967.0
-]
-},
-{
-"name": "F-1 fuse block face",
-"system": "EN-01",
-"group": "Control box",
-"finish": "dark",
-"basis": "stand-in",
-"mass_kg": 0.02,
-"box": [
-59.0,
-252.5,
-900.0,
-68.0,
-273.1,
-944.0
-]
-},
-{
-"name": "F-1 fuse block screws",
-"system": "EN-01",
-"group": "Control box",
-"finish": "zinc",
-"basis": "stand-in",
-"mass_kg": 0,
-"box": [
-66.4,
-253.2,
-884.2,
-67.2,
-272.8,
-959.8
-]
-},
-{
 "name": "U-1 surge module",
 "system": "EN-01",
 "group": "Control box",
@@ -22736,150 +25920,6 @@
 ]
 },
 {
-"name": "PF-1 buffer",
-"system": "EN-01",
-"group": "Control box",
-"finish": "greyl",
-"basis": "stand-in",
-"mass_kg": 0.12,
-"box": [
-65.0,
-361.0,
-877.0,
-125.0,
-420.6,
-967.0
-]
-},
-{
-"name": "PF-1 buffer face",
-"system": "EN-01",
-"group": "Control box",
-"finish": "dark",
-"basis": "stand-in",
-"mass_kg": 0.02,
-"box": [
-57.0,
-362.5,
-900.0,
-66.0,
-419.1,
-944.0
-]
-},
-{
-"name": "PF-1 buffer screws",
-"system": "EN-01",
-"group": "Control box",
-"finish": "zinc",
-"basis": "stand-in",
-"mass_kg": 0,
-"box": [
-64.4,
-363.5,
-884.2,
-65.2,
-418.5,
-959.8
-]
-},
-{
-"name": "K-1 relay",
-"system": "EN-01",
-"group": "Control box",
-"finish": "greyl",
-"basis": "stand-in",
-"mass_kg": 0.12,
-"box": [
-67.0,
-232.0,
-754.0,
-125.0,
-247.6,
-844.0
-]
-},
-{
-"name": "K-1 relay face",
-"system": "EN-01",
-"group": "Control box",
-"finish": "dark",
-"basis": "stand-in",
-"mass_kg": 0.02,
-"box": [
-59.0,
-233.5,
-777.0,
-68.0,
-246.1,
-821.0
-]
-},
-{
-"name": "K-1 relay screws",
-"system": "EN-01",
-"group": "Control box",
-"finish": "zinc",
-"basis": "stand-in",
-"mass_kg": 0,
-"box": [
-66.4,
-234.2,
-761.2,
-67.2,
-245.8,
-836.8
-]
-},
-{
-"name": "K-2 relay",
-"system": "EN-01",
-"group": "Control box",
-"finish": "greyl",
-"basis": "stand-in",
-"mass_kg": 0.12,
-"box": [
-67.0,
-249.0,
-754.0,
-125.0,
-264.6,
-844.0
-]
-},
-{
-"name": "K-2 relay face",
-"system": "EN-01",
-"group": "Control box",
-"finish": "dark",
-"basis": "stand-in",
-"mass_kg": 0.02,
-"box": [
-59.0,
-250.5,
-777.0,
-68.0,
-263.1,
-821.0
-]
-},
-{
-"name": "K-2 relay screws",
-"system": "EN-01",
-"group": "Control box",
-"finish": "zinc",
-"basis": "stand-in",
-"mass_kg": 0,
-"box": [
-66.4,
-251.2,
-761.2,
-67.2,
-262.8,
-836.8
-]
-},
-{
 "name": "K-3 changeover relay",
 "system": "EN-01",
 "group": "Control box",
@@ -22976,54 +26016,6 @@
 ]
 },
 {
-"name": "SW-1 Ethernet switch",
-"system": "EN-01",
-"group": "Control box",
-"finish": "dark",
-"basis": "stand-in",
-"mass_kg": 0.12,
-"box": [
-67.0,
-300.0,
-754.0,
-125.0,
-339.6,
-844.0
-]
-},
-{
-"name": "SW-1 Ethernet switch face",
-"system": "EN-01",
-"group": "Control box",
-"finish": "greyl",
-"basis": "stand-in",
-"mass_kg": 0.02,
-"box": [
-59.0,
-301.5,
-777.0,
-68.0,
-338.1,
-821.0
-]
-},
-{
-"name": "SW-1 Ethernet switch screws",
-"system": "EN-01",
-"group": "Control box",
-"finish": "zinc",
-"basis": "stand-in",
-"mass_kg": 0,
-"box": [
-66.4,
-302.2,
-761.2,
-67.2,
-337.8,
-836.8
-]
-},
-{
 "name": "TE-1 box temperature sensor",
 "system": "EN-01",
 "group": "Control box",
@@ -23032,10 +26024,10 @@
 "mass_kg": 0.12,
 "box": [
 80.0,
-341.0,
+232.0,
 754.0,
 125.0,
-358.6,
+249.6,
 844.0
 ]
 },
@@ -23048,10 +26040,10 @@
 "mass_kg": 0.02,
 "box": [
 72.0,
-342.5,
+233.5,
 777.0,
 81.0,
-357.1,
+248.1,
 821.0
 ]
 },
@@ -23064,11 +26056,523 @@
 "mass_kg": 0,
 "box": [
 79.4,
-343.7,
+234.7,
 761.2,
 80.2,
-356.3,
+247.3,
 836.8
+]
+},
+{
+"name": "K-1 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "greyl",
+"basis": "replica",
+"mass_kg": 0.19,
+"box": [
+67.0,
+300.1,
+770.0,
+125.0,
+344.7,
+828.0
+]
+},
+{
+"name": "K-1 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "zinc",
+"basis": "replica",
+"mass_kg": 0.01,
+"box": [
+96.0,
+302.8,
+771.7,
+97.6,
+342.0,
+826.3
+]
+},
+{
+"name": "K-1 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "dark",
+"basis": "replica",
+"mass_kg": 0.002,
+"box": [
+67.4,
+316.7,
+794.8,
+70.5,
+328.1,
+803.2
+]
+},
+{
+"name": "K-1 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+66.8,
+316.5,
+804.8,
+67.0,
+328.3,
+811.6
+]
+},
+{
+"name": "K-1 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+73.8,
+337.8,
+813.6,
+74.0,
+340.0,
+816.8
+]
+},
+{
+"name": "K-1 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+73.8,
+326.7,
+813.5,
+74.0,
+329.1,
+816.9
+]
+},
+{
+"name": "K-1 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+73.8,
+315.7,
+813.6,
+74.0,
+318.1,
+816.8
+]
+},
+{
+"name": "K-1 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+73.8,
+303.4,
+813.6,
+74.0,
+308.4,
+816.8
+]
+},
+{
+"name": "K-1 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+73.8,
+337.8,
+781.2,
+74.0,
+340.0,
+784.4
+]
+},
+{
+"name": "K-1 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+73.8,
+326.6,
+781.2,
+74.0,
+329.2,
+784.4
+]
+},
+{
+"name": "K-1 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+73.8,
+315.8,
+781.1,
+74.0,
+318.0,
+784.5
+]
+},
+{
+"name": "K-1 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+73.8,
+303.5,
+781.2,
+74.0,
+308.3,
+784.4
+]
+},
+{
+"name": "K-2 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "greyl",
+"basis": "replica",
+"mass_kg": 0.19,
+"box": [
+67.0,
+345.1,
+770.0,
+125.0,
+389.7,
+828.0
+]
+},
+{
+"name": "K-2 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "zinc",
+"basis": "replica",
+"mass_kg": 0.01,
+"box": [
+96.0,
+347.8,
+771.7,
+97.6,
+387.0,
+826.3
+]
+},
+{
+"name": "K-2 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "dark",
+"basis": "replica",
+"mass_kg": 0.002,
+"box": [
+67.4,
+361.7,
+794.8,
+70.5,
+373.1,
+803.2
+]
+},
+{
+"name": "K-2 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+66.8,
+361.6,
+804.7,
+67.0,
+373.2,
+811.7
+]
+},
+{
+"name": "K-2 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+73.8,
+382.8,
+813.6,
+74.0,
+385.0,
+816.8
+]
+},
+{
+"name": "K-2 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+73.8,
+371.7,
+813.5,
+74.0,
+374.1,
+816.9
+]
+},
+{
+"name": "K-2 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+73.8,
+360.7,
+813.6,
+74.0,
+363.1,
+816.8
+]
+},
+{
+"name": "K-2 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+73.8,
+348.4,
+813.6,
+74.0,
+353.4,
+816.8
+]
+},
+{
+"name": "K-2 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+73.8,
+382.8,
+781.2,
+74.0,
+385.0,
+784.4
+]
+},
+{
+"name": "K-2 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+73.8,
+371.6,
+781.2,
+74.0,
+374.2,
+784.4
+]
+},
+{
+"name": "K-2 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+73.8,
+360.8,
+781.1,
+74.0,
+363.0,
+784.5
+]
+},
+{
+"name": "K-2 contactor",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+73.8,
+348.5,
+781.2,
+74.0,
+353.3,
+784.4
+]
+},
+{
+"name": "OS-1 outlet check controller",
+"system": "EN-01",
+"group": "Control box",
+"finish": "dark",
+"basis": "replica",
+"mass_kg": 0.25,
+"box": [
+65.4,
+361.4,
+877.0,
+125.0,
+431.0,
+967.0
+]
+},
+{
+"name": "OS-1 terminal screws",
+"system": "EN-01",
+"group": "Control box",
+"finish": "zinc",
+"basis": "custom",
+"mass_kg": 0.01,
+"box": [
+81.2,
+365.5,
+879.9,
+92.6,
+427.0,
+964.1
+]
+},
+{
+"name": "OS-1 name",
+"system": "EN-01",
+"group": "Labels",
+"finish": "labelw",
+"basis": "custom",
+"mass_kg": 0,
+"box": [
+65.3,
+384.9,
+928.5,
+65.5,
+407.5,
+935.5
+]
+},
+{
+"name": "OS-1 name",
+"system": "EN-01",
+"group": "Labels",
+"finish": "labelw",
+"basis": "custom",
+"mass_kg": 0,
+"box": [
+65.3,
+370.8,
+921.7,
+65.5,
+421.6,
+926.3
+]
+},
+{
+"name": "OS-1 light",
+"system": "EN-01",
+"group": "Control box",
+"finish": "lens_g",
+"basis": "custom",
+"mass_kg": 0,
+"box": [
+65.1,
+405.6,
+909.9,
+65.5,
+407.8,
+912.1
+]
+},
+{
+"name": "OS-1 light",
+"system": "EN-01",
+"group": "Control box",
+"finish": "lens_g",
+"basis": "custom",
+"mass_kg": 0,
+"box": [
+65.1,
+398.6,
+909.9,
+65.5,
+400.8,
+912.1
+]
+},
+{
+"name": "OS-1 light",
+"system": "EN-01",
+"group": "Control box",
+"finish": "lens_g",
+"basis": "custom",
+"mass_kg": 0,
+"box": [
+65.1,
+391.6,
+909.9,
+65.5,
+393.8,
+912.1
+]
+},
+{
+"name": "OS-1 light",
+"system": "EN-01",
+"group": "Control box",
+"finish": "lens_g",
+"basis": "custom",
+"mass_kg": 0,
+"box": [
+65.1,
+384.6,
+909.9,
+65.5,
+386.8,
+912.1
 ]
 },
 {
@@ -23139,6 +26643,38 @@
 "name": "PS-02 converter Mean Well DDR-480B-24",
 "system": "EN-01",
 "group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+39.3,
+248.0,
+579.3,
+39.5,
+306.0,
+585.7
+]
+},
+{
+"name": "PS-02 converter Mean Well DDR-480B-24",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+39.3,
+263.8,
+471.3,
+39.5,
+290.2,
+477.7
+]
+},
+{
+"name": "PS-02 converter Mean Well DDR-480B-24",
+"system": "EN-01",
+"group": "Control box",
 "finish": "lens_g",
 "basis": "replica",
 "mass_kg": 0,
@@ -23165,6 +26701,246 @@
 125.2,
 212.4,
 568.7
+]
+},
+{
+"name": "F-1 fuse block, 12 blade fuses",
+"system": "EN-01",
+"group": "Control box",
+"finish": "pp",
+"basis": "stand-in",
+"mass_kg": 0.25,
+"box": [
+109.0,
+365.6,
+448.6,
+133.0,
+450.4,
+613.4
+]
+},
+{
+"name": "F-1 fuse block, 12 blade fuses",
+"system": "EN-01",
+"group": "Control box",
+"finish": "red",
+"basis": "stand-in",
+"mass_kg": 0.002,
+"box": [
+102.0,
+416.5,
+500.4,
+109.5,
+435.5,
+505.6
+]
+},
+{
+"name": "F-1 fuse block, 12 blade fuses",
+"system": "EN-01",
+"group": "Control box",
+"finish": "blue",
+"basis": "stand-in",
+"mass_kg": 0.002,
+"box": [
+102.0,
+380.5,
+500.4,
+109.5,
+399.5,
+505.6
+]
+},
+{
+"name": "F-1 fuse block, 12 blade fuses",
+"system": "EN-01",
+"group": "Control box",
+"finish": "yel",
+"basis": "stand-in",
+"mass_kg": 0.002,
+"box": [
+102.0,
+416.5,
+517.4,
+109.5,
+435.5,
+522.6
+]
+},
+{
+"name": "F-1 fuse block, 12 blade fuses",
+"system": "EN-01",
+"group": "Control box",
+"finish": "redm",
+"basis": "stand-in",
+"mass_kg": 0.002,
+"box": [
+102.0,
+380.5,
+517.4,
+109.5,
+399.5,
+522.6
+]
+},
+{
+"name": "F-1 fuse block, 12 blade fuses",
+"system": "EN-01",
+"group": "Control box",
+"finish": "blue",
+"basis": "stand-in",
+"mass_kg": 0.002,
+"box": [
+102.0,
+416.5,
+534.4,
+109.5,
+435.5,
+539.6
+]
+},
+{
+"name": "F-1 fuse block, 12 blade fuses",
+"system": "EN-01",
+"group": "Control box",
+"finish": "red",
+"basis": "stand-in",
+"mass_kg": 0.002,
+"box": [
+102.0,
+380.5,
+534.4,
+109.5,
+399.5,
+539.6
+]
+},
+{
+"name": "F-1 fuse block, 12 blade fuses",
+"system": "EN-01",
+"group": "Control box",
+"finish": "yel",
+"basis": "stand-in",
+"mass_kg": 0.002,
+"box": [
+102.0,
+416.5,
+551.4,
+109.5,
+435.5,
+556.6
+]
+},
+{
+"name": "F-1 fuse block, 12 blade fuses",
+"system": "EN-01",
+"group": "Control box",
+"finish": "greyl",
+"basis": "stand-in",
+"mass_kg": 0.002,
+"box": [
+102.0,
+380.5,
+551.4,
+109.5,
+399.5,
+556.6
+]
+},
+{
+"name": "F-1 fuse block, 12 blade fuses",
+"system": "EN-01",
+"group": "Control box",
+"finish": "blue",
+"basis": "stand-in",
+"mass_kg": 0.002,
+"box": [
+102.0,
+416.5,
+568.4,
+109.5,
+435.5,
+573.6
+]
+},
+{
+"name": "F-1 fuse block, 12 blade fuses",
+"system": "EN-01",
+"group": "Control box",
+"finish": "red",
+"basis": "stand-in",
+"mass_kg": 0.002,
+"box": [
+102.0,
+380.5,
+568.4,
+109.5,
+399.5,
+573.6
+]
+},
+{
+"name": "F-1 fuse block, 12 blade fuses",
+"system": "EN-01",
+"group": "Control box",
+"finish": "yel",
+"basis": "stand-in",
+"mass_kg": 0.002,
+"box": [
+102.0,
+416.5,
+585.4,
+109.5,
+435.5,
+590.6
+]
+},
+{
+"name": "F-1 fuse block, 12 blade fuses",
+"system": "EN-01",
+"group": "Control box",
+"finish": "greyl",
+"basis": "stand-in",
+"mass_kg": 0.002,
+"box": [
+102.0,
+380.5,
+585.4,
+109.5,
+399.5,
+590.6
+]
+},
+{
+"name": "F-1 fuse block, 12 blade fuses",
+"system": "EN-01",
+"group": "Control box",
+"finish": "zinc",
+"basis": "stand-in",
+"mass_kg": 0.03,
+"box": [
+107.2,
+380.0,
+461.0,
+113.2,
+436.0,
+610.3
+]
+},
+{
+"name": "F-1 fuse block, 12 blade fuses",
+"system": "EN-01",
+"group": "Control box",
+"finish": "pc",
+"basis": "stand-in",
+"mass_kg": 0.05,
+"box": [
+95.0,
+367.6,
+473.6,
+117.8,
+448.4,
+595.4
 ]
 },
 {
@@ -24104,10 +27880,10 @@
 "mass_kg": 0.03,
 "box": [
 104.6,
-437.6,
+407.6,
 376.0,
 139.4,
-472.4,
+442.4,
 413.0
 ]
 },
@@ -24120,10 +27896,10 @@
 "mass_kg": 0.008,
 "box": [
 104.7,
-437.7,
+407.7,
 405.8,
 139.3,
-472.3,
+442.3,
 410.8
 ]
 },
@@ -24136,10 +27912,10 @@
 "mass_kg": 0.03,
 "box": [
 108.1,
-391.1,
+371.1,
 376.0,
 135.9,
-418.9,
+398.9,
 413.0
 ]
 },
@@ -24152,10 +27928,10 @@
 "mass_kg": 0.008,
 "box": [
 108.2,
-391.2,
+371.2,
 405.8,
 135.8,
-418.8,
+398.8,
 410.8
 ]
 },
@@ -24168,10 +27944,10 @@
 "mass_kg": 0.0021,
 "box": [
 165.0,
-491.4,
+416.4,
 342.4,
 172.0,
-518.6,
+443.6,
 369.6
 ]
 },
@@ -24184,11 +27960,27 @@
 "mass_kg": 0.0017,
 "box": [
 165.0,
-466.3,
-344.3,
+393.3,
+320.3,
 172.0,
-489.7,
-367.7
+416.7,
+343.7
+]
+},
+{
+"name": "Plate grommet",
+"system": "plate",
+"group": "Hardware",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.0016,
+"box": [
+165.0,
+445.7,
+351.7,
+172.0,
+468.3,
+374.3
 ]
 },
 {
@@ -24272,6 +28064,22 @@
 ]
 },
 {
+"name": "Supply cable to main switch",
+"system": "EN-01",
+"group": "Cables",
+"finish": "cable",
+"basis": "custom",
+"mass_kg": 0.03,
+"box": [
+68.0,
+424.9,
+410.0,
+97.0,
+444.7,
+479.1
+]
+},
+{
 "name": "Supply cable to breaker",
 "system": "EN-01",
 "group": "Cables",
@@ -24279,12 +28087,12 @@
 "basis": "custom",
 "mass_kg": 0.05,
 "box": [
-86.8,
+68.0,
 358.0,
-410.0,
-117.2,
-444.3,
-650.5
+487.7,
+112.9,
+433.2,
+650.2
 ]
 },
 {
@@ -25056,12 +28864,140 @@
 ]
 },
 {
+"name": "Screw M5x10",
+"system": "care cabinet",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+162.4,
+491.2,
+405.2,
+165.2,
+500.8,
+414.8
+]
+},
+{
+"name": "Nut M5",
+"system": "care cabinet",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+170.0,
+491.4,
+405.4,
+174.7,
+500.6,
+414.6
+]
+},
+{
+"name": "Screw M5x10",
+"system": "care cabinet",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+162.4,
+491.2,
+799.2,
+165.2,
+500.8,
+808.8
+]
+},
+{
+"name": "Nut M5",
+"system": "care cabinet",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+170.0,
+491.4,
+799.4,
+174.7,
+500.6,
+808.6
+]
+},
+{
+"name": "Screw M5x10",
+"system": "care cabinet",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+162.4,
+521.2,
+405.2,
+165.2,
+530.8,
+414.8
+]
+},
+{
+"name": "Nut M5",
+"system": "care cabinet",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+170.0,
+521.4,
+405.4,
+174.7,
+530.6,
+414.6
+]
+},
+{
+"name": "Screw M5x10",
+"system": "care cabinet",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+162.4,
+521.2,
+799.2,
+165.2,
+530.8,
+808.8
+]
+},
+{
+"name": "Nut M5",
+"system": "care cabinet",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+170.0,
+521.4,
+799.4,
+174.7,
+530.6,
+808.6
+]
+},
+{
 "name": "Care cabinet",
 "system": "care cabinet",
 "group": "Care cabinet",
 "finish": "white",
 "basis": "custom",
-"mass_kg": 0.6528,
+"mass_kg": 0.6524,
 "box": [
 18.0,
 485.8,
@@ -25280,16 +29216,1184 @@
 ]
 },
 {
+"name": "Probe box AT-01A",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "greyl",
+"basis": "stand-in",
+"mass_kg": 0.14,
+"box": [
+23.6,
+462.2,
+212.0,
+87.4,
+490.4,
+352.0
+]
+},
+{
+"name": "Probe box AT-01A",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "greyl",
+"basis": "stand-in",
+"mass_kg": 0.06,
+"box": [
+23.6,
+447.6,
+212.0,
+87.4,
+462.4,
+352.0
+]
+},
+{
+"name": "Probe box AT-01A",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.003,
+"box": [
+24.8,
+461.9,
+212.8,
+86.2,
+462.7,
+351.2
+]
+},
+{
+"name": "Probe box AT-01A",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "zinc",
+"basis": "stand-in",
+"mass_kg": 0.004,
+"box": [
+28.4,
+448.6,
+216.4,
+82.6,
+450.2,
+347.6
+]
+},
+{
+"name": "Probe box AT-01A",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "labelw",
+"basis": "stand-in",
+"mass_kg": 0,
+"box": [
+33.8,
+447.6,
+253.8,
+77.2,
+448.1,
+310.2
+]
+},
+{
+"name": "Probe box AT-01A",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "ink",
+"basis": "stand-in",
+"mass_kg": 0,
+"box": [
+34.4,
+447.4,
+285.5,
+76.6,
+447.6,
+294.5
+]
+},
+{
+"name": "Probe box AT-01A",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "ink",
+"basis": "stand-in",
+"mass_kg": 0,
+"box": [
+34.0,
+447.4,
+273.4,
+77.0,
+447.6,
+278.6
+]
+},
+{
+"name": "Probe box AT-01A",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+32.2,
+470.2,
+349.0,
+43.8,
+481.8,
+356.3
+]
+},
+{
+"name": "Probe box AT-01A",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+66.2,
+470.2,
+349.0,
+77.8,
+481.8,
+356.3
+]
+},
+{
+"name": "Probe box cable",
+"system": "probe boxes",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.01,
+"box": [
+35.5,
+456.0,
+351.0,
+40.5,
+479.2,
+366.2
+]
+},
+{
+"name": "Probe box cable",
+"system": "probe boxes",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.01,
+"box": [
+69.5,
+456.0,
+351.0,
+74.5,
+479.2,
+366.2
+]
+},
+{
+"name": "Probe box AT-01B",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "greyl",
+"basis": "stand-in",
+"mass_kg": 0.14,
+"box": [
+99.6,
+462.2,
+212.0,
+163.4,
+490.4,
+352.0
+]
+},
+{
+"name": "Probe box AT-01B",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "greyl",
+"basis": "stand-in",
+"mass_kg": 0.06,
+"box": [
+99.6,
+447.6,
+212.0,
+163.4,
+462.4,
+352.0
+]
+},
+{
+"name": "Probe box AT-01B",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.003,
+"box": [
+100.8,
+461.9,
+212.8,
+162.2,
+462.7,
+351.2
+]
+},
+{
+"name": "Probe box AT-01B",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "zinc",
+"basis": "stand-in",
+"mass_kg": 0.004,
+"box": [
+104.4,
+448.6,
+216.4,
+158.6,
+450.2,
+347.6
+]
+},
+{
+"name": "Probe box AT-01B",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "labelw",
+"basis": "stand-in",
+"mass_kg": 0,
+"box": [
+109.8,
+447.6,
+253.8,
+153.2,
+448.1,
+310.2
+]
+},
+{
+"name": "Probe box AT-01B",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "ink",
+"basis": "stand-in",
+"mass_kg": 0,
+"box": [
+110.6,
+447.4,
+285.5,
+152.4,
+447.6,
+294.5
+]
+},
+{
+"name": "Probe box AT-01B",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "ink",
+"basis": "stand-in",
+"mass_kg": 0,
+"box": [
+110.0,
+447.4,
+273.4,
+153.0,
+447.6,
+278.6
+]
+},
+{
+"name": "Probe box AT-01B",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+108.2,
+470.2,
+349.0,
+119.8,
+481.8,
+356.3
+]
+},
+{
+"name": "Probe box AT-01B",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+142.2,
+470.2,
+349.0,
+153.8,
+481.8,
+356.3
+]
+},
+{
+"name": "Probe box cable",
+"system": "probe boxes",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.01,
+"box": [
+111.5,
+456.0,
+351.0,
+116.5,
+479.2,
+366.2
+]
+},
+{
+"name": "Probe box cable",
+"system": "probe boxes",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.01,
+"box": [
+145.5,
+456.0,
+351.0,
+150.5,
+479.2,
+366.2
+]
+},
+{
+"name": "Probe box AT-02",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "greyl",
+"basis": "stand-in",
+"mass_kg": 0.14,
+"box": [
+23.6,
+514.2,
+212.0,
+87.4,
+542.4,
+352.0
+]
+},
+{
+"name": "Probe box AT-02",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "greyl",
+"basis": "stand-in",
+"mass_kg": 0.06,
+"box": [
+23.6,
+499.6,
+212.0,
+87.4,
+514.4,
+352.0
+]
+},
+{
+"name": "Probe box AT-02",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.003,
+"box": [
+24.8,
+513.9,
+212.8,
+86.2,
+514.7,
+351.2
+]
+},
+{
+"name": "Probe box AT-02",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "zinc",
+"basis": "stand-in",
+"mass_kg": 0.004,
+"box": [
+28.4,
+500.6,
+216.4,
+82.6,
+502.2,
+347.6
+]
+},
+{
+"name": "Probe box AT-02",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "labelw",
+"basis": "stand-in",
+"mass_kg": 0,
+"box": [
+33.8,
+499.6,
+253.8,
+77.2,
+500.1,
+310.2
+]
+},
+{
+"name": "Probe box AT-02",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "ink",
+"basis": "stand-in",
+"mass_kg": 0,
+"box": [
+39.1,
+499.4,
+285.5,
+71.9,
+499.6,
+294.5
+]
+},
+{
+"name": "Probe box AT-02",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "ink",
+"basis": "stand-in",
+"mass_kg": 0,
+"box": [
+34.0,
+499.4,
+273.4,
+77.0,
+499.6,
+278.6
+]
+},
+{
+"name": "Probe box AT-02",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+32.2,
+522.2,
+349.0,
+43.8,
+533.8,
+356.3
+]
+},
+{
+"name": "Probe box AT-02",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+66.2,
+522.2,
+349.0,
+77.8,
+533.8,
+356.3
+]
+},
+{
+"name": "Probe box cable",
+"system": "probe boxes",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.01,
+"box": [
+35.2,
+456.0,
+351.0,
+49.4,
+531.0,
+366.2
+]
+},
+{
+"name": "Probe box cable",
+"system": "probe boxes",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.01,
+"box": [
+60.6,
+456.0,
+351.0,
+74.8,
+531.0,
+366.2
+]
+},
+{
+"name": "Probe box AT-03",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "greyl",
+"basis": "stand-in",
+"mass_kg": 0.14,
+"box": [
+99.6,
+514.2,
+212.0,
+163.4,
+542.4,
+352.0
+]
+},
+{
+"name": "Probe box AT-03",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "greyl",
+"basis": "stand-in",
+"mass_kg": 0.06,
+"box": [
+99.6,
+499.6,
+212.0,
+163.4,
+514.4,
+352.0
+]
+},
+{
+"name": "Probe box AT-03",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.003,
+"box": [
+100.8,
+513.9,
+212.8,
+162.2,
+514.7,
+351.2
+]
+},
+{
+"name": "Probe box AT-03",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "zinc",
+"basis": "stand-in",
+"mass_kg": 0.004,
+"box": [
+104.4,
+500.6,
+216.4,
+158.6,
+502.2,
+347.6
+]
+},
+{
+"name": "Probe box AT-03",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "labelw",
+"basis": "stand-in",
+"mass_kg": 0,
+"box": [
+109.8,
+499.6,
+253.8,
+153.2,
+500.1,
+310.2
+]
+},
+{
+"name": "Probe box AT-03",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "ink",
+"basis": "stand-in",
+"mass_kg": 0,
+"box": [
+115.1,
+499.4,
+285.5,
+147.9,
+499.6,
+294.5
+]
+},
+{
+"name": "Probe box AT-03",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "ink",
+"basis": "stand-in",
+"mass_kg": 0,
+"box": [
+110.0,
+499.4,
+273.4,
+153.0,
+499.6,
+278.6
+]
+},
+{
+"name": "Probe box AT-03",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+108.2,
+522.2,
+349.0,
+119.8,
+533.8,
+356.3
+]
+},
+{
+"name": "Probe box AT-03",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+142.2,
+522.2,
+349.0,
+153.8,
+533.8,
+356.3
+]
+},
+{
+"name": "Probe box cable",
+"system": "probe boxes",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.01,
+"box": [
+111.2,
+456.0,
+351.0,
+125.4,
+531.0,
+366.2
+]
+},
+{
+"name": "Probe box cable",
+"system": "probe boxes",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.01,
+"box": [
+136.6,
+456.0,
+351.0,
+150.8,
+531.0,
+366.2
+]
+},
+{
+"name": "Probe box AT-04",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "greyl",
+"basis": "stand-in",
+"mass_kg": 0.14,
+"box": [
+27.6,
+142.0,
+333.6,
+91.4,
+282.0,
+361.8
+]
+},
+{
+"name": "Probe box AT-04",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "greyl",
+"basis": "stand-in",
+"mass_kg": 0.06,
+"box": [
+27.6,
+142.0,
+361.6,
+91.4,
+282.0,
+376.4
+]
+},
+{
+"name": "Probe box AT-04",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.003,
+"box": [
+28.8,
+142.8,
+361.3,
+90.2,
+281.2,
+362.1
+]
+},
+{
+"name": "Probe box AT-04",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "zinc",
+"basis": "stand-in",
+"mass_kg": 0.004,
+"box": [
+32.4,
+146.4,
+373.8,
+86.6,
+277.6,
+375.4
+]
+},
+{
+"name": "Probe box AT-04",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "labelw",
+"basis": "stand-in",
+"mass_kg": 0,
+"box": [
+37.8,
+183.8,
+375.9,
+81.2,
+240.2,
+376.4
+]
+},
+{
+"name": "Probe box AT-04",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "ink",
+"basis": "stand-in",
+"mass_kg": 0,
+"box": [
+42.9,
+215.5,
+376.3,
+76.1,
+224.5,
+376.5
+]
+},
+{
+"name": "Probe box AT-04",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "ink",
+"basis": "stand-in",
+"mass_kg": 0,
+"box": [
+38.0,
+203.4,
+376.3,
+81.0,
+208.6,
+376.5
+]
+},
+{
+"name": "Probe box AT-04",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+36.2,
+279.0,
+342.2,
+47.8,
+286.3,
+353.8
+]
+},
+{
+"name": "Probe box AT-04",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "stand-in",
+"mass_kg": 0.001,
+"box": [
+70.2,
+279.0,
+342.2,
+81.8,
+286.3,
+353.8
+]
+},
+{
+"name": "Probe box cable",
+"system": "probe boxes",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.02,
+"box": [
+39.5,
+281.0,
+345.5,
+44.5,
+456.0,
+366.4
+]
+},
+{
+"name": "Probe box cable",
+"system": "probe boxes",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.02,
+"box": [
+73.5,
+281.0,
+345.5,
+78.5,
+456.0,
+366.4
+]
+},
+{
+"name": "W04 probe loom",
+"system": "probe boxes",
+"group": "Cables",
+"finish": "cable",
+"basis": "custom",
+"mass_kg": 0.0118,
+"box": [
+36.0,
+452.6,
+358.0,
+186.4,
+469.9,
+385.7
+]
+},
+{
+"name": "Probe box tray",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "white",
+"basis": "custom",
+"mass_kg": 0.0755,
+"box": [
+21.5,
+445.5,
+208.0,
+165.5,
+554.5,
+224.0
+]
+},
+{
+"name": "Probe box pad",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "custom",
+"mass_kg": 0.003,
+"box": [
+29.7,
+451.7,
+209.5,
+54.3,
+486.3,
+212.0
+]
+},
+{
+"name": "Probe box pad",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "custom",
+"mass_kg": 0.003,
+"box": [
+29.7,
+503.7,
+209.5,
+54.3,
+538.3,
+212.0
+]
+},
+{
+"name": "Probe box pad",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "custom",
+"mass_kg": 0.003,
+"box": [
+56.7,
+451.7,
+209.5,
+81.3,
+486.3,
+212.0
+]
+},
+{
+"name": "Probe box pad",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "custom",
+"mass_kg": 0.003,
+"box": [
+56.7,
+503.7,
+209.5,
+81.3,
+538.3,
+212.0
+]
+},
+{
+"name": "Probe box pad",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "custom",
+"mass_kg": 0.003,
+"box": [
+105.7,
+451.7,
+209.5,
+130.3,
+486.3,
+212.0
+]
+},
+{
+"name": "Probe box pad",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "custom",
+"mass_kg": 0.003,
+"box": [
+105.7,
+503.7,
+209.5,
+130.3,
+538.3,
+212.0
+]
+},
+{
+"name": "Probe box pad",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "custom",
+"mass_kg": 0.003,
+"box": [
+132.7,
+451.7,
+209.5,
+157.3,
+486.3,
+212.0
+]
+},
+{
+"name": "Probe box pad",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "custom",
+"mass_kg": 0.003,
+"box": [
+132.7,
+503.7,
+209.5,
+157.3,
+538.3,
+212.0
+]
+},
+{
+"name": "Probe box splash cover",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "white",
+"basis": "custom",
+"mass_kg": 0.1422,
+"box": [
+21.7,
+445.7,
+224.8,
+163.3,
+551.9,
+370.5
+]
+},
+{
+"name": "Probe box shelf",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "white",
+"basis": "custom",
+"mass_kg": 0.0761,
+"box": [
+25.6,
+149.6,
+295.6,
+166.9,
+274.4,
+334.2
+]
+},
+{
+"name": "Screw M5x12",
+"system": "probe boxes",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+162.3,
+171.2,
+305.2,
+165.1,
+180.8,
+314.8
+]
+},
+{
+"name": "Nut M5",
+"system": "probe boxes",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+170.0,
+171.4,
+305.4,
+174.7,
+180.6,
+314.6
+]
+},
+{
+"name": "Screw M5x12",
+"system": "probe boxes",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.003,
+"box": [
+162.3,
+243.2,
+305.2,
+165.1,
+252.8,
+314.8
+]
+},
+{
+"name": "Nut M5",
+"system": "probe boxes",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.001,
+"box": [
+170.0,
+243.4,
+305.4,
+174.7,
+252.6,
+314.6
+]
+},
+{
+"name": "Probe box strap",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "custom",
+"mass_kg": 0.004,
+"box": [
+25.5,
+158.0,
+333.9,
+93.7,
+170.0,
+378.7
+]
+},
+{
+"name": "Probe box strap",
+"system": "probe boxes",
+"group": "Sensors",
+"finish": "rubber",
+"basis": "custom",
+"mass_kg": 0.004,
+"box": [
+25.5,
+248.0,
+333.9,
+93.7,
+260.0,
+378.7
+]
+},
+{
 "name": "W01 loom",
 "system": "W01 loom",
 "group": "Cables",
 "finish": "cable",
 "basis": "custom",
-"mass_kg": 0.2915,
+"mass_kg": 0.3049,
 "box": [
 101.6,
-438.9,
-301.9,
+416.7,
+302.9,
 840.0,
 523.5,
 745.0
@@ -25301,13 +30405,13 @@
 "group": "Cables",
 "finish": "cable",
 "basis": "custom",
-"mass_kg": 0.125,
+"mass_kg": 0.1294,
 "box": [
-90.1,
+79.8,
 78.7,
-291.7,
+295.5,
 187.3,
-486.2,
+486.3,
 731.3
 ]
 },
@@ -25335,12 +30439,12 @@
 "basis": "standard",
 "mass_kg": 0.01,
 "box": [
-842.9,
-66.8,
-446.6,
-860.4,
-125.4,
-608.3
+843.0,
+66.9,
+418.6,
+863.4,
+125.9,
+608.5
 ]
 },
 {
@@ -25351,12 +30455,12 @@
 "basis": "standard",
 "mass_kg": 0.01,
 "box": [
-842.9,
-171.8,
-446.6,
-860.4,
-230.4,
-608.3
+843.0,
+171.9,
+418.6,
+863.4,
+230.9,
+608.5
 ]
 },
 {
@@ -25367,12 +30471,12 @@
 "basis": "standard",
 "mass_kg": 0.01,
 "box": [
-842.9,
-276.8,
-446.6,
-860.4,
-335.4,
-608.3
+843.0,
+276.9,
+418.6,
+863.4,
+335.9,
+608.5
 ]
 },
 {
@@ -25383,12 +30487,12 @@
 "basis": "standard",
 "mass_kg": 0.01,
 "box": [
-842.9,
-381.8,
-446.6,
-860.4,
-440.4,
-608.3
+843.0,
+381.9,
+418.6,
+863.4,
+440.9,
+608.5
 ]
 },
 {
@@ -25399,12 +30503,12 @@
 "basis": "standard",
 "mass_kg": 0.01,
 "box": [
-842.9,
-434.6,
-446.6,
-860.4,
-493.2,
-608.3
+843.0,
+434.1,
+418.6,
+863.4,
+493.1,
+608.5
 ]
 },
 {
@@ -25415,12 +30519,12 @@
 "basis": "standard",
 "mass_kg": 0.01,
 "box": [
-843.9,
+844.0,
 67.5,
-566.7,
-861.4,
+538.9,
+863.4,
 72.5,
-608.3
+608.4
 ]
 },
 {
@@ -25431,12 +30535,12 @@
 "basis": "standard",
 "mass_kg": 0.01,
 "box": [
-843.9,
+844.0,
 172.5,
-566.7,
-861.4,
+538.9,
+863.4,
 177.5,
-608.3
+608.4
 ]
 },
 {
@@ -25447,12 +30551,12 @@
 "basis": "standard",
 "mass_kg": 0.01,
 "box": [
-843.9,
+844.0,
 277.5,
-566.7,
-861.4,
+538.9,
+863.4,
 282.5,
-608.3
+608.4
 ]
 },
 {
@@ -25463,12 +30567,12 @@
 "basis": "standard",
 "mass_kg": 0.01,
 "box": [
-843.9,
+844.0,
 382.5,
-566.7,
-861.4,
+538.9,
+863.4,
 387.5,
-608.3
+608.4
 ]
 },
 {
@@ -25479,10 +30583,10 @@
 "basis": "standard",
 "mass_kg": 0.01,
 "box": [
-267.0,
+325.6,
 509.5,
 688.0,
-272.0,
+330.6,
 514.5,
 732.0
 ]
@@ -25527,12 +30631,12 @@
 "basis": "standard",
 "mass_kg": 0.01,
 "box": [
-183.7,
+183.6,
 287.0,
-689.2,
-202.5,
+661.1,
+206.5,
 298.0,
-725.0
+724.7
 ]
 },
 {
@@ -25560,8 +30664,8 @@
 "mass_kg": 0.01,
 "box": [
 180.6,
-31.0,
-596.9,
+31.4,
+569.0,
 235.0,
 86.3,
 690.2

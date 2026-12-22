@@ -1,0 +1,11 @@
+PASS  85 sheets, each with a shape file and a drawing 
+PASS  No shape file without a sheet 
+PASS  Sizes on the sheets match the shapes 
+PASS  All shapes are sound 
+PASS  Every custom line of the parts list has a sheet, apart from: ['Own controller board, 70 C parts, with o'] 
+PASS  Every sheet belongs to a line of the parts list 
+PASS  Every custom part in the 3D model has a sheet, or is cut from stock, a seal, a label or a weld 
+PASS  Numbers per machine match the 3D model 
+PASS  Numbers per machine match the parts list where one line is one part 
+Drawn frame tubes and sleeves without cross pieces: 20.7 kg
+0 failed

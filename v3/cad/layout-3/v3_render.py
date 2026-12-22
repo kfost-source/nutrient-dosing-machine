@@ -2,7 +2,7 @@
 import sys,os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from rlib import *; from rlib import _me
 import re
-H=os.path.dirname(os.path.abspath(__file__)); M=os.environ.get('V3OUT',os.path.join(os.path.dirname(os.path.abspath(__file__)),'mesh3')); view,out=sys.argv[1:3]; sm=int(sys.argv[3]) if len(sys.argv)>3 else 48; w=int(sys.argv[4]) if len(sys.argv)>4 else 1600; h=int(sys.argv[5]) if len(sys.argv)>5 else 1200
+H=os.path.dirname(os.path.abspath(__file__)); M=os.environ.get('V3OUT',os.path.join(H,'build','mesh')); view,out=sys.argv[1:3]; sm=int(sys.argv[3]) if len(sys.argv)>3 else 48; w=int(sys.argv[4]) if len(sys.argv)>4 else 1600; h=int(sys.argv[5]) if len(sys.argv)>5 else 1200
 OPENV=('front door','service door','deck','work top','outlet panel','rear skin','lights')
 VIEWS=dict(   # camera, target, lens, hidden systems, hidden names
  front=((2.05,-2.45,1.62),(.485,.27,.515),60,(),()),
@@ -36,13 +36,13 @@ for q in idx:
     if q['sys'] in hs or q['name'] in hn: continue
     if view in('valves','valve1') and q['m'][0][3]>.88 and q['m'][1][3]<.03: continue
     if view=='inside' and q['name'] in('Enclosure door','Enclosure door gasket','E-stop recess cup','Lamp label','Reset label','Door lock, 3 mm double bar') : continue
-    if view=='inside' and (q['name'].startswith(('HMI','E-stop','Lamp','Reset'))): continue
+    if view=='inside' and (q['name'].startswith(('HMI','E-stop','Lamp','Reset','QS-1','Main switch','H4'))): continue
     m=[r[:] for r in q['m']]
     if (view=='cap' and q['name'] in('TK-C lid','TK-C lid badge','TK-C lid letter')) or (view=='thread' and q['name'] in('BT-D cap','BT-D cap text')):   # lid lifted and tipped back to show the thread
         px,py,pz=(.643,.280,.045+.600+.318+.034) if view=='cap' else (.8135,.090,.045+.930+.036); lift,tl=((-.02,.09,.12),-58) if view=='cap' else ((-.042,.040,.044),-74)
         M_=Matrix.Translation((px+lift[0],py+lift[1],pz+lift[2]))@Matrix.Rotation(math.radians(tl),4,'X')@Matrix.Translation((-px,-py,-pz)); m=[list(r_) for r_ in (M_@Matrix(m))]
     if view=='tray' and (q['sys']=='tray' or q['name']=='Tray stop lug'):
-        sl=q['name'].startswith('Tray slide'); SL_[0]+=sl; f_=(0,.5,1)[(SL_[0]-1)%3] if sl else 1; m[1][3]-=.40*f_
+        sl=q['name']=='Tray slide, 550 mm'; SL_[0]+=sl; f_=(0,.5,1)[(SL_[0]-1)%3] if sl else 1; m[1][3]-=.40*f_
     if q['fin']=='screen' and q['name'].startswith('HMI'):
         me=bpy.data.meshes.new('scr'); zc=(370+455+34)/1000; yc=.280; x=-.00655; hw,y0,y1=.10848,zc-.0588,zc+.0768; me.from_pydata([(x,yc+hw,y0),(x,yc-hw,y0),(x,yc-hw,y1),(x,yc+hw,y1)],[],[(0,1,2,3)]); uv=me.uv_layers.new(); [setattr(uv.data[i],'uv',c) for i,c in enumerate(((0,0),(1,0),(1,1),(0,1)))]; o=bpy.data.objects.new('scr',me); bpy.context.scene.collection.objects.link(o)
         mt=bpy.data.materials.new('scr'); mt.use_nodes=True; nt=mt.node_tree; b=nt.nodes['Principled BSDF']; tx=nt.nodes.new('ShaderNodeTexImage'); tx.image=bpy.data.images.load(H+'/screen.png'); nt.links.new(tx.outputs[0],b.inputs['Emission Color']); b.inputs['Emission Strength'].default_value=1.0; b.inputs['Base Color'].default_value=(0,0,0,1); b.inputs['Roughness'].default_value=.12; o.data.materials.append(mt); continue

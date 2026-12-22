@@ -34,22 +34,25 @@ CK-C|MX-03|L-03|9.5|concentrate
 MX-03|OC-01|L-12|9.5|finished
 OC-01|SV-01|L-12|9.5|finished
 SV-01|MF-01|L-12|9.5|finished
-TK-A|DP-A|L-SA|4.8|stock A
-DP-A|MX-01|L-DA|4.8|stock A
-TK-B|DP-B|L-SB|4.8|stock B
-DP-B|MX-01|L-DB|4.8|stock B
-TK-C|DP-C|L-SC|4.8|stock C
-DP-C|MX-01|L-DC|4.8|stock C
-BT-D|DP-D|L-SD|3.2|acid
-DP-D|MX-01|L-DD|3.2|acid
+TK-A|HV-A|L-SA|3.2|stock A
+HV-A|DP-A|L-SA|3.2|stock A
+DP-A|MX-01|L-DA|3.2|stock A
+TK-B|HV-B|L-SB|3.2|stock B
+HV-B|DP-B|L-SB|3.2|stock B
+DP-B|MX-01|L-DB|3.2|stock B
+TK-C|HV-C|L-SC|3.2|stock C
+HV-C|DP-C|L-SC|3.2|stock C
+DP-C|MX-01|L-DC|3.2|stock C
+BT-D|DP-D|L-SD|1.6|acid
+DP-D|MX-01|L-DD|1.6|acid
 BT-D|DP-F|L-SF|1.6|acid
 DP-F|J-F|L-DF|1.6|acid
-BT-E|DP-E|L-SE|3.2|EC stock
-DP-E|MX-01|L-DE|3.2|EC stock
-BT-U|DP-U|L-SU|3.2|pH up
-DP-U|J-U|L-DU|3.2|pH up'''.split('\n')]
+BT-E|DP-E|L-SE|1.6|EC stock
+DP-E|MX-01|L-DE|1.6|EC stock
+BT-U|DP-U|L-SU|1.6|pH up
+DP-U|J-U|L-DU|1.6|pH up'''.split('\n')]
 for i in range(1,9): TUBES+=[['MF-01','ZV-%d'%i,'manifold','12.7','finished'],['ZV-%d'%i,'Outlet %d'%i,'O-%d'%i,'9.5','finished']]
-TUBES+=[['MF-01','ZV-9','manifold','12.7','finished'],['ZV-9','Drain hose','O-9','12.7','reject']]
+TUBES+=[['MF-01','ZV-9','manifold','12.7','finished'],['ZV-9','Drain hose','O-9','9.5','reject']]
 AIR=[('AP-01','TK-M'),('AP-02','TK-B'),('AP-02','TK-C'),('AP-03','TK-A')]
 SHUT={'SV-S','IV-01','FV-01','CV-01','RV-01','SV-01','WV-01'}|{'ZV-%d'%i for i in range(1,10)}      # all closed without power. ZV-1 to ZV-9, RV-01 and WV-01 are motor ball valves: they need a minute of power before they can close themselves, SV-01 does the fast stopping
 # branch, bus, fuse A, wire AWG, one-way length m, peak W, loads
@@ -84,9 +87,9 @@ drain|Q16|ZV-9|Drain
 air|Q17|AP-01|Air to the mixing tank
 stirBC|Q18|AP-02|Air to tanks B and C
 stirA|Q19|AP-03|Air to tank A
-red|Q20|H1|Red light
-amber|Q21|H2|Amber light
-green|Q22|H3|Green light
+red|Q20|H1|Red light, and red of BC-01
+amber|Q21|H2|Amber light, and amber of BC-01
+green|Q22|H3|Green light, and green of BC-01
 horn|Q23|H4|Horn
 heartbeat|Q24|WD-1|Pulse to the watchdog, solid state
 baseSel|Q25|K3|Changeover: acid pumps or pH up pump
@@ -111,14 +114,14 @@ reset|I7|S1|Reset button
 wandTrigger|I8|S3|Wand trigger, 24 V limited to 5 mA
 outletTrip|I9|OS-1|Outlet check has stopped delivery
 press_bar|U1|PT-01|Pressure switch, closes at 2.6 bar
-break_L|U2|LT-W|0 to 10 V
+break_L|B1|LT-W|Level strip on the water tank
 ampsC|U3|P-01|Motor current
 ampsW|U4|P-02|Motor current
 volts|U5|Input bus|Before the converter, through a divider
 panelC|U6|TT-P|Control box temperature
 scale_kg|B1|WT-01|Mixing tank scale
 acid_kg|B1|WT-02|Acid bottle scale
-stock_L[]|B1|LT-A, LT-B, LT-C|Level strips; the bottles are counted
+stock_L[]|B1|LT-A, LT-B, LT-C|Level strips over the whole height; the bottles are counted
 ph1|B2|AT-01A|Batch pH
 ph2|B2|AT-01B|Batch pH
 ec, temp|B2|AT-02|Batch EC and temperature

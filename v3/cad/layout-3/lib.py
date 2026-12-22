@@ -2,7 +2,7 @@
 import math,os,hashlib,json,time
 import FreeCAD as App, Part
 import math,os,hashlib,json,time
-V=App.Vector; CACHE=os.environ.get('V3CACHE',os.path.join(os.path.dirname(os.path.abspath(__file__)),'cache')); os.makedirs(CACHE,exist_ok=True)
+V=App.Vector; CACHE=os.environ.get('V3CACHE',os.path.join(os.path.dirname(os.path.abspath(__file__)),'build','cache')); os.makedirs(CACHE,exist_ok=True)
 AX=dict(x=V(1,0,0),y=V(0,1,0),z=V(0,0,1))
 def cached(f):
     "keep slow shapes on disk, keyed by function name, arguments and source"

@@ -1,0 +1,10 @@
+# Build drawings, Version 3, revision B, 22 December 2026
+- NDM-V3_build_drawings.pdf: a list of drawings and 85 sheets, A3, millimetres, third-angle views. svg/ holds the same sheets one by one
+- step/: the shape of every drawn part. Use these for cutting and machining. Positions of holes and cut-outs on the sheets are read from them
+- make_steps.py takes the shapes from the finished 3D model (cad/layout-3), with plain holes in place of real threads; plastic_parts.py holds the plastic and small parts; make_drawings.py draws the sheets; make_pdf.py binds them; check_drawings.py checks them against the parts list and the model (check_results.txt)
+- model_parts.json: how many of each custom part the 3D model holds
+- Sheet 160 of revision B also has eight holes for the driver boards
+- Revision B, against A: everything redrawn from the finished 3D model; new sheets 176 to 179; level strip 338 mm long; bottle neck 7.5 mm longer; new holes in sheets 112, 120, 130, 134, 141, 153 and 160
+For a first prototype. Nothing has been built from these sheets. Sizes to check on the real part first: "Measure before cutting" in ../README.md.
+Not drawn: the circuits of our own boards, door seals and gaskets, labels, and plain pieces cut from stock (on the cut list of sheet NDM3-100).
+Bolted joints: M5 in 5.5 mm holes, M6 in 6.6 mm, M8 in 9 mm. A welder and a machinist should review the sheets before work starts.

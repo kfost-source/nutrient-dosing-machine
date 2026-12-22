@@ -15,7 +15,7 @@ GROUPS=None
 def cad(M,light=False,out=None):
     "one FreeCAD file and one STEP file: every different shape once, linked at each place it is used. light: plain cylinders in place of threads"
     import Import
-    out=out or os.environ.get('CADOUT',os.path.join(os.path.dirname(os.path.abspath(__file__)),'cadout')); os.makedirs(out,exist_ok=True); t=time.time(); nm='NDM-V3_layout3'+('_light' if light else '_full'); d=App.newDocument('NDM_V3_layout3'); lib={}; grp={}
+    out=out or os.environ.get('CADOUT',os.path.join(M.HERE,'build','cad')); os.makedirs(out,exist_ok=True); t=time.time(); nm='NDM-V3_layout3'+('_light' if light else '_full'); d=App.newDocument('NDM_V3_layout3'); d.License=''; d.LicenseURL=''; lib={}; grp={}
     hold=d.addObject('App::Part','Shapes'); hold.Label='Shapes used below'; hold.Visibility=False; n=0; top=[]
     for q in M.P:
         if q['grp']=='Fluids': continue

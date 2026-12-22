@@ -100,17 +100,17 @@
 <rect x="40" y="584" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
 <text x="50" y="601" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q20</text>
 <text x="88" y="601" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">H1</text>
-<text x="174" y="601" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Red light</text>
+<text x="174" y="601" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Red light, and red of BC-01</text>
 <text x="552" y="601" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">red</text>
 <rect x="40" y="608" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
 <text x="50" y="625" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q21</text>
 <text x="88" y="625" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">H2</text>
-<text x="174" y="625" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Amber light</text>
+<text x="174" y="625" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Amber light, and amber of BC-01</text>
 <text x="552" y="625" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">amber</text>
 <rect x="40" y="632" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
 <text x="50" y="649" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q22</text>
 <text x="88" y="649" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">H3</text>
-<text x="174" y="649" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Green light</text>
+<text x="174" y="649" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Green light, and green of BC-01</text>
 <text x="552" y="649" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">green</text>
 <rect x="40" y="656" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
 <text x="50" y="673" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">Q23</text>
@@ -240,109 +240,109 @@
 <text x="710" y="729" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Pressure switch, closes at 2.6 bar</text>
 <text x="1092" y="729" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">press_bar</text>
 <rect x="580" y="736" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
-<text x="590" y="753" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">U2</text>
-<text x="628" y="753" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">LT-W</text>
-<text x="710" y="753" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">0 to 10 V</text>
-<text x="1092" y="753" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">break_L</text>
+<text x="590" y="753" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">U3</text>
+<text x="628" y="753" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">P-01</text>
+<text x="710" y="753" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Motor current</text>
+<text x="1092" y="753" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">ampsC</text>
 <rect x="580" y="760" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
-<text x="590" y="777" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">U3</text>
-<text x="628" y="777" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">P-01</text>
+<text x="590" y="777" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">U4</text>
+<text x="628" y="777" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">P-02</text>
 <text x="710" y="777" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Motor current</text>
-<text x="1092" y="777" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">ampsC</text>
+<text x="1092" y="777" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">ampsW</text>
 <rect x="580" y="784" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
-<text x="590" y="801" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">U4</text>
-<text x="628" y="801" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">P-02</text>
-<text x="710" y="801" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Motor current</text>
-<text x="1092" y="801" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">ampsW</text>
+<text x="590" y="801" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">U5</text>
+<text x="628" y="801" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">Input bus</text>
+<text x="710" y="801" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Before the converter, through a divider</text>
+<text x="1092" y="801" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">volts</text>
 <rect x="580" y="808" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
-<text x="590" y="825" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">U5</text>
-<text x="628" y="825" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">Input bus</text>
-<text x="710" y="825" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Before the converter, through a divider</text>
-<text x="1092" y="825" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">volts</text>
-<rect x="580" y="832" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
-<text x="590" y="849" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">U6</text>
-<text x="628" y="849" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">TT-P</text>
-<text x="710" y="849" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Control box temperature</text>
-<text x="1092" y="849" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">panelC</text>
+<text x="590" y="825" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">U6</text>
+<text x="628" y="825" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">TT-P</text>
+<text x="710" y="825" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Control box temperature</text>
+<text x="1092" y="825" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">panelC</text>
 <rect x="1120" y="100" width="520" height="28" rx="3" fill="#e6eef4" stroke="#33639c" stroke-width="1.2" stroke-dasharray=""/>
 <text x="1130" y="119" font-size="13" text-anchor="start" font-weight="700" fill="#1c2529">Data lines, RS-485</text>
 <rect x="1120" y="128" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
 <text x="1130" y="145" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B1</text>
-<text x="1168" y="145" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">WT-01</text>
-<text x="1308" y="145" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Mixing tank scale</text>
-<text x="1632" y="145" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">scale_kg</text>
+<text x="1168" y="145" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">LT-W</text>
+<text x="1308" y="145" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Level strip on the water tank</text>
+<text x="1632" y="145" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">break_L</text>
 <rect x="1120" y="152" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
 <text x="1130" y="169" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B1</text>
-<text x="1168" y="169" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">WT-02</text>
-<text x="1308" y="169" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Acid bottle scale</text>
-<text x="1632" y="169" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">acid_kg</text>
+<text x="1168" y="169" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">WT-01</text>
+<text x="1308" y="169" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Mixing tank scale</text>
+<text x="1632" y="169" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">scale_kg</text>
 <rect x="1120" y="176" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
 <text x="1130" y="193" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B1</text>
-<text x="1168" y="193" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">LT-A, LT-B, LT-C</text>
-<text x="1308" y="193" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Level strips; the bottles are counted</text>
-<text x="1632" y="193" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">stock_L[]</text>
+<text x="1168" y="193" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">WT-02</text>
+<text x="1308" y="193" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Acid bottle scale</text>
+<text x="1632" y="193" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">acid_kg</text>
 <rect x="1120" y="200" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
-<text x="1130" y="217" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B2</text>
-<text x="1168" y="217" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">AT-01A</text>
-<text x="1308" y="217" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Batch pH</text>
-<text x="1632" y="217" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">ph1</text>
+<text x="1130" y="217" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B1</text>
+<text x="1168" y="217" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">LT-A, LT-B, LT-C</text>
+<text x="1308" y="217" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Level strips over the whole height; the bottles are counted</text>
+<text x="1632" y="217" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">stock_L[]</text>
 <rect x="1120" y="224" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
 <text x="1130" y="241" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B2</text>
-<text x="1168" y="241" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">AT-01B</text>
+<text x="1168" y="241" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">AT-01A</text>
 <text x="1308" y="241" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Batch pH</text>
-<text x="1632" y="241" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">ph2</text>
+<text x="1632" y="241" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">ph1</text>
 <rect x="1120" y="248" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
 <text x="1130" y="265" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B2</text>
-<text x="1168" y="265" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">AT-02</text>
-<text x="1308" y="265" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Batch EC and temperature</text>
-<text x="1632" y="265" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">ec, temp</text>
+<text x="1168" y="265" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">AT-01B</text>
+<text x="1308" y="265" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Batch pH</text>
+<text x="1632" y="265" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">ph2</text>
 <rect x="1120" y="272" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
 <text x="1130" y="289" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B2</text>
-<text x="1168" y="289" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">OS-1</text>
-<text x="1308" y="289" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Outlet pH and EC, passed on</text>
-<text x="1632" y="289" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">outPh, outEc</text>
+<text x="1168" y="289" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">AT-02</text>
+<text x="1308" y="289" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Batch EC and temperature</text>
+<text x="1632" y="289" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">ec, temp</text>
 <rect x="1120" y="296" width="520" height="24" rx="0" fill="#fff" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
-<text x="1130" y="313" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B3</text>
-<text x="1168" y="313" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">X20</text>
-<text x="1308" y="313" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Crop-zone kits: level, EC, pH, flow, leak</text>
-<text x="1632" y="313" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">zone[]</text>
-<text x="1120" y="342" font-size="12" text-anchor="start" font-weight="400" fill="#5b676d">B1 scales and levels. B2 probes, each isolated. B3 crop-zone kits.</text>
-<text x="1120" y="358" font-size="12" text-anchor="start" font-weight="400" fill="#5b676d">Each line has a 120 ohm resistor at both ends and its own shielded pair.</text>
-<rect x="1290" y="492" width="180" height="90" rx="4" fill="#eef5fb" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
-<text x="1380.0" y="512" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">PLC-1</text>
-<text x="1380.0" y="528" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">controller, runs</text>
-<text x="1380.0" y="542" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">ndm3_core.h</text>
-<text x="1380.0" y="556" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">works with no screen</text>
-<rect x="1120" y="382" width="150" height="74" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
-<text x="1195.0" y="402" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">HMI-1</text>
-<text x="1195.0" y="418" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">touchscreen: may ask,</text>
-<text x="1195.0" y="432" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">never bypass</text>
-<rect x="1490" y="382" width="150" height="74" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
-<text x="1565.0" y="402" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">SB-1</text>
-<text x="1565.0" y="418" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">stepper and light board</text>
-<text x="1565.0" y="432" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">S1 to S8</text>
-<rect x="1120" y="622" width="150" height="74" rx="4" fill="#fdeeee" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
-<text x="1195.0" y="642" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">OS-1</text>
-<text x="1195.0" y="658" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">outlet check: gets only</text>
-<text x="1195.0" y="672" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">the strength limit</text>
-<rect x="1490" y="622" width="150" height="74" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
-<text x="1565.0" y="642" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">X20</text>
-<text x="1565.0" y="658" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">to six crop-zone kits</text>
-<polyline points="1270,419 1330,419 1330,490" fill="none" stroke="#33639c" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray=""/>
-<polygon points="1330,490 1333.5,482.1 1326.5,482.1" fill="#33639c"/>
-<text x="1278" y="412" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">Ethernet</text>
-<polyline points="1430,490 1430,419 1488,419" fill="none" stroke="#33639c" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray=""/>
-<polygon points="1488,419 1480.1,415.5 1480.1,422.5" fill="#33639c"/>
-<text x="1436" y="412" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">RS-485</text>
-<polyline points="1330,584 1330,659 1272,659" fill="none" stroke="#33639c" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray=""/>
-<polygon points="1272,659 1279.9,662.5 1279.9,655.5" fill="#33639c"/>
-<text x="1276" y="678" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">RS-485, I9</text>
-<polyline points="1430,584 1430,659 1488,659" fill="none" stroke="#33639c" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray=""/>
-<polygon points="1488,659 1480.1,655.5 1480.1,662.5" fill="#33639c"/>
-<text x="1440" y="678" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">B3</text>
-<text x="1120" y="727" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">A broken wire is safe: the leak loop, the high switch and the emergency stop</text>
-<text x="1120" y="743" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">are closed circuits, 4 to 20 mA and data lines are checked for silence,</text>
-<text x="1120" y="759" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">and a probe out of range stops delivery.</text>
-<text x="1120" y="783" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">The three flow meters need inputs that count pulses by interrupt.</text>
-<text x="1120" y="799" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Q24 must be solid state, because it switches four times a second.</text>
-<text x="1640" y="1164" font-size="12" text-anchor="end" font-weight="400" fill="#5b676d">Nutrient Dosing Machine Version 3, sheet 3 of 4, 22 December 2026. Design drawing, not built or certified.</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiOWY0NmM3OC1lNDg4LTQ3OTctOWM2OC1lODdlMmQ0OGVhYjIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPpHPY/9yiCfXr7WiJqpX68AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphODNhNjExZi0xZjM3LTRmOTItYmIwNS02MmU0NGIyMDdkM2ZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoQ44xLiRt3CqM4XY9TP4+awAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggdcx17Kqhp/qvL2pSCxNI2p9XDLT978v3CDHRmTClt3ykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPMdGhEhtJ+7Jm0iLHF4n1MAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPlBwg7AlbluxmnSHcxD4yWZxzpXe0CimAVWb3/AnNZIZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GZsPZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmI5ZjQ2Yzc4LWU0ODgtNDc5Ny05YzY4LWU4N2UyZDQ4ZWFiMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjFlNDFhNmY5LTA4YTgtNDI3Mi1iNGRhLWRhMWYwNTExMDM1OXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB1zHXsqqGn+q8valILE0jan1cMtP3vy/cIMdGZMKW3fKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggKovC7GjphQaWvnxatMmK0GxGZRUsB99rFgnN+cjO1zGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggu/qlo5aC0XES7ljkTmru7TTpMNLPCdwr3IcVDuEKPJB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEo1pCooDFk6/qRBYlBsCg3EomWd/jizRENNdPxaqDGuznT62/84MpWyAeGDAf21IAfPPe5J2DQom2AifBZpKNg=</c2pa:manifest></metadata></svg>
+<text x="1130" y="313" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B2</text>
+<text x="1168" y="313" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">OS-1</text>
+<text x="1308" y="313" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Outlet pH and EC, passed on</text>
+<text x="1632" y="313" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">outPh, outEc</text>
+<rect x="1120" y="320" width="520" height="24" rx="0" fill="#f8fafb" stroke="#c9d2d7" stroke-width="0.8" stroke-dasharray=""/>
+<text x="1130" y="337" font-size="12.5" text-anchor="start" font-weight="700" fill="#33639c">B3</text>
+<text x="1168" y="337" font-size="12.5" text-anchor="start" font-weight="700" fill="#1c2529">X20</text>
+<text x="1308" y="337" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Crop-zone kits: level, EC, pH, flow, leak</text>
+<text x="1632" y="337" font-size="10.5" text-anchor="end" font-weight="400" fill="#5b676d">zone[]</text>
+<text x="1120" y="366" font-size="12" text-anchor="start" font-weight="400" fill="#5b676d">B1 scales and levels. B2 probes, each isolated. B3 crop-zone kits.</text>
+<text x="1120" y="382" font-size="12" text-anchor="start" font-weight="400" fill="#5b676d">Each line has a 120 ohm resistor at both ends and its own shielded pair.</text>
+<rect x="1290" y="516" width="180" height="90" rx="4" fill="#eef5fb" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1380.0" y="536" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">PLC-1</text>
+<text x="1380.0" y="552" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">controller, runs</text>
+<text x="1380.0" y="566" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">ndm3_core.h</text>
+<text x="1380.0" y="580" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">works with no screen</text>
+<rect x="1120" y="406" width="150" height="74" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1195.0" y="426" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">HMI-1</text>
+<text x="1195.0" y="442" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">touchscreen: may ask,</text>
+<text x="1195.0" y="456" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">never bypass</text>
+<rect x="1490" y="406" width="150" height="74" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1565.0" y="426" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">SB-1</text>
+<text x="1565.0" y="442" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">stepper and light board</text>
+<text x="1565.0" y="456" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">S1 to S8</text>
+<rect x="1120" y="646" width="150" height="74" rx="4" fill="#fdeeee" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1195.0" y="666" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">OS-1</text>
+<text x="1195.0" y="682" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">outlet check: gets only</text>
+<text x="1195.0" y="696" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">the strength limit</text>
+<rect x="1490" y="646" width="150" height="74" rx="4" fill="#fff" stroke="#1c2529" stroke-width="1.6" stroke-dasharray=""/>
+<text x="1565.0" y="666" font-size="13" text-anchor="middle" font-weight="700" fill="#1c2529">X20</text>
+<text x="1565.0" y="682" font-size="11" text-anchor="middle" font-weight="400" fill="#5b676d">to six crop-zone kits</text>
+<polyline points="1270,443 1330,443 1330,514" fill="none" stroke="#33639c" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1330,514 1333.5,506.1 1326.5,506.1" fill="#33639c"/>
+<text x="1278" y="436" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">Ethernet</text>
+<polyline points="1430,514 1430,443 1488,443" fill="none" stroke="#33639c" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1488,443 1480.1,439.5 1480.1,446.5" fill="#33639c"/>
+<text x="1436" y="436" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">RS-485</text>
+<polyline points="1330,608 1330,683 1272,683" fill="none" stroke="#33639c" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1272,683 1279.9,686.5 1279.9,679.5" fill="#33639c"/>
+<text x="1276" y="702" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">RS-485, I9</text>
+<polyline points="1430,608 1430,683 1488,683" fill="none" stroke="#33639c" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray=""/>
+<polygon points="1488,683 1480.1,679.5 1480.1,686.5" fill="#33639c"/>
+<text x="1440" y="702" font-size="11" text-anchor="start" font-weight="400" fill="#5b676d">B3</text>
+<text x="1120" y="751" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">A broken wire is safe: the leak loop, the high switch and the emergency stop</text>
+<text x="1120" y="767" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">are closed circuits, 4 to 20 mA and data lines are checked for silence,</text>
+<text x="1120" y="783" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">and a probe out of range stops delivery.</text>
+<text x="1120" y="807" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">The three flow meters need inputs that count pulses by interrupt.</text>
+<text x="1120" y="823" font-size="12" text-anchor="start" font-weight="400" fill="#1c2529">Q24 must be solid state, because it switches four times a second.</text>
+<text x="1640" y="1164" font-size="12" text-anchor="end" font-weight="400" fill="#5b676d">Nutrient Dosing Machine Version 3, sheet 3 of 4, 22 December 2026. Design drawing, not built or certified.</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowNzcyOGIzYi1iNzU0LTQ3NDAtOTc3OS00ZGExOTMzMDA2NGUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaF2/B5SVU6zw4mtGSt/hLhEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4ZDNiZjZmMC03YTM3LTRhMDEtYTk1My1jMTU1ZjY3ODJmNThscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoebKdSkrSTJqODlqt5QkZbgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggLpbbG+5SqWklAVROv/tIn5DVyoZtBCfjeH46nWIjTiqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLTH+8wxa6BBpbyczivEuV4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINoOYSV5txBnF+ch0HmOalsGB1cLz0DTpGwpmY/ewxsWZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GZt6Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjA3NzI4YjNiLWI3NTQtNDc0MC05Nzc5LTRkYTE5MzMwMDY0ZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjA0YzllYTA1LWE0ZTItNDRlZS1iMDM5LTA1NmM0YTliNTUxZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAultsb7lKpaSUBVE6/+0ifkNXKhm0EJ+N4fjqdYiNOKqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggi6Y1JGWhNSEycakvXMpin+UqtMbNbKJ3PhCYXRCOmBiiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggG+L1g2GDEF1cU/PGqmreT1hL+YhEJit2Iz3KpdLrHdZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQODXGhf0vDOfmNb5imIP3WImzvPG7WpmUXaaCcLZ3K5oNzNA69XFH/xb+bhgIaGIYS3ZpcPEMJX/59/tA1Yw3qg=</c2pa:manifest></metadata></svg>

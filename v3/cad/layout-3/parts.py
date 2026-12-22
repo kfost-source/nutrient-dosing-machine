@@ -105,7 +105,7 @@ def val_bonnet():
     return b.cut([cyl(2.7,30,(21.2*x,21.2*y,5)) for x in(-1,1) for y in(-1,1)])
 @cached
 def val_coil():
-    c=fuse(cyl(20.55,42.5,(0,0,39)),rb(-26.15,0,-17.5,17.5,47,81.5,2,0,'x')); c=c.removeSplitter(); c=fil(c,1.4,lambda e:e.CenterOfMass.x<-10 and not par('z')(e) and e.Length>8 or at('z',81.5)(e) or at('z',39)(e))
+    c=fuse(cyl(20.55,42.5,(0,0,39)),rb(-26.15,0,-17.5,17.5,47,81.5,2,0,'x')); c=c.removeSplitter(); c=fil(c,1.4,lambda e:at('z',81.5)(e)); c=fil(c,1.4,lambda e:e.CenterOfMass.x<-10 and not par('z')(e) and e.Length>8 and e.CenterOfMass.z<80 or at('z',39)(e))
     return c
 @cached
 def val_top(): return fuse(ngon(17.5,6,4.2),T(thread(12.7,1.27,7.1,0,1),0,0,0)).cut(box(-8,8,-.7,.7,5.4,9))
@@ -169,7 +169,7 @@ def ft110():
 @cached
 def ph_body():
     t=rev([(0,-14.5),(11.6,-14.5),(11.2,-44,1),(8.4,-44,1),(8.4,-26),(0,-26)]); t=t.cut([rb(-3.4,3.4,-20,20,-50,-32,3,0,'y'),rb(-20,20,-3.4,3.4,-50,-32,3,0,'x')]); th=T(npt('3/4',20),0,0,5.5,R('x',180))
-    b=rev([(0,5),(14.2,5),(15,8,1.2),(15,60,40),(13.2,95.5,1.2),(0,95.5)]); b=b.cut([rb(12.6,20,-7,7,18,80,5,0,'x')]).cut([rb(-20,-12.6,-7,7,18,80,5,0,'x')])
+    b=rev([(0,5),(14.2,5),(15,8,1.2),(15,60,40),(13.2,95.5,1.2),(0,95.5)]); b=b.cut([rb(12.6,20,-7,7,18,80,5,0,'x')]).cut([rb(-20,-12.6,-7,7,18,80,5,0,'x')]); b=fil(b,.6,lambda e:e.Length>30 and abs(abs(e.CenterOfMass.y)-7)<.3 and 25<e.CenterOfMass.z<75)
     return fuse(t,th,b,T(npt('3/4',20),0,0,95.3))
 @cached
 def ph_body_c(): return fuse(cyl(13.4,20,(0,0,-14.5)),cyl(11.6,30,(0,0,-44.5)),cyl(15,90.5,(0,0,5)),cyl(13.4,20,(0,0,95.3)))

@@ -9,7 +9,7 @@ based on it, under these licences:
 | **Software**: `controls/` and every script and program (`*.py`, `*.h`, `*.cpp`, `*.ino`, `*.html`) | [MIT](LICENSES/MIT.txt) | keep the notice |
 | **Documents and pictures**: the other files in `docs/`, `renders/`, and the README files | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) | give credit |
 
-The same split applies in [`v3/`](v3/): the 3D files, diagrams, lists and result data are design, every script and program is software, and
+The same split applies in [`v3/`](v3/): the 3D files, drawings, diagrams, lists and result data are design, every script and program is software, and
 the README files and pictures are documents.
 
 None of these requires you to publish your own changes.

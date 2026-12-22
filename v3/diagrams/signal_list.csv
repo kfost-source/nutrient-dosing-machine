@@ -18,9 +18,9 @@ Q16,out,ZV-9,Drain,drain
 Q17,out,AP-01,Air to the mixing tank,air
 Q18,out,AP-02,Air to tanks B and C,stirBC
 Q19,out,AP-03,Air to tank A,stirA
-Q20,out,H1,Red light,red
-Q21,out,H2,Amber light,amber
-Q22,out,H3,Green light,green
+Q20,out,H1,"Red light, and red of BC-01",red
+Q21,out,H2,"Amber light, and amber of BC-01",amber
+Q22,out,H3,"Green light, and green of BC-01",green
 Q23,out,H4,Horn,horn
 Q24,out,WD-1,"Pulse to the watchdog, solid state",heartbeat
 Q25,out,K3,Changeover: acid pumps or pH up pump,baseSel
@@ -45,14 +45,14 @@ I7,in,S1,Reset button,reset
 I8,in,S3,"Wand trigger, 24 V limited to 5 mA",wandTrigger
 I9,in,OS-1,Outlet check has stopped delivery,outletTrip
 U1,in,PT-01,"Pressure switch, closes at 2.6 bar",press_bar
-U2,in,LT-W,0 to 10 V,break_L
+B1,in,LT-W,Level strip on the water tank,break_L
 U3,in,P-01,Motor current,ampsC
 U4,in,P-02,Motor current,ampsW
 U5,in,Input bus,"Before the converter, through a divider",volts
 U6,in,TT-P,Control box temperature,panelC
 B1,in,WT-01,Mixing tank scale,scale_kg
 B1,in,WT-02,Acid bottle scale,acid_kg
-B1,in,"LT-A, LT-B, LT-C",Level strips; the bottles are counted,stock_L[]
+B1,in,"LT-A, LT-B, LT-C",Level strips over the whole height; the bottles are counted,stock_L[]
 B2,in,AT-01A,Batch pH,ph1
 B2,in,AT-01B,Batch pH,ph2
 B2,in,AT-02,Batch EC and temperature,"ec, temp"

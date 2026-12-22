@@ -1,0 +1,45 @@
+"""Writes one STEP file per custom part. Frame, sheet-metal, tray and bottle shapes come straight from the 3D model (cad/layout-3). Plastic parts come from plastic_parts.py, and the model uses the same files (cad/layout-3/shapes).
+Needs the model's finished shapes in a folder (index.json and .brep files), given as the first argument. Run with FreeCAD's Python."""
+import FreeCAD as App, Part, json, sys, os
+H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H); import plastic_parts as pp
+from plastic_parts import cyl,box
+V=App.Vector; SH=sys.argv[1]; I=json.load(open(SH+'/index.json')); OUT=H+'/step/'; os.makedirs(OUT,exist_ok=True)
+def get(n,k=0):
+    q=[x for x in I if x['name']==n][k]; s=Part.Shape(); s.read(SH+'/'+q['k']+'.brep'); p=q['pl']; s.Placement=App.Placement(V(*p[:3]),App.Rotation(*p[3:])); return s
+def alln(n): return [get(n,k) for k in range(len([x for x in I if x['name']==n]))]
+# ---------------------------------------------------------------- what the sheets show differently from the model, in the model's own coordinates
+def sleeves():
+    "plain holes in place of the real threads"
+    o=[]
+    for q in alln('Caster sleeve, tapped M8'): b=q.optimalBoundingBox(False,False); o.append(cyl(7,40,((b.XMin+b.XMax)/2,(b.YMin+b.YMax)/2,168)).cut(cyl(3.4,42,((b.XMin+b.XMax)/2,(b.YMin+b.YMax)/2,167))))
+    return o
+PJ=json.load(open(H+'/../cad/layout-3/layout3_parts.json'))
+def at(n): return [[(q['box'][i]+q['box'][i+3])/2 for i in range(3)] for q in PJ if q['name']==n]
+def pan():
+    "with its welded studs, as plain pins at the model's places"
+    s=get('Drip tray pan'); return s.fuse([cyl(2.5,31,(x,30.2,z),'y',-1) for x,y,z in at('Tray front stud M5, welded')]+[cyl(2,8.2,(208.1 if x<500 else 871.9,y,z),'x',-1 if x<500 else 1) for x,y,z in at('Tray slide stud M4, welded')])
+def dry(n,x): return get(n).cut(cyl(6.25,8,(x,107,745) if n[4]=='1' else (800,x,740),'x' if n[4]=='1' else 'y'))   # hole for the cable gland, not in the model
+def tank(): return get('TK-W break tank').fuse(get('Break tank rim')).removeSplitter()
+FR=['Base rail front','Base rail rear','Inner base rail front','Inner base rail rear','Base cross 20','Base cross 170','Base cross 380','Base cross 620','Base cross 885','Shelf rail front','Shelf rail rear','Cradle rail front','Cradle rail rear','Top rail front','Top rail rear','Top cross 170','Top cross 885','Post front 170','Post front 885','Post rear 170','Post rear 885']
+frame=lambda: Part.makeCompound([s for n in FR+['Scale beam','Cradle cross tube'] for s in alln(n)]+sleeves())
+def ga():
+    o=[s for n in FR for s in alln(n)]+[get(n) for n in('Rear skin','Top deck','Outlet panel','Enclosure mounting plate','Front door frame','Service door frame','Drip tray front','Tray handle','Push handle outlet end','Push handle screen end','Care cabinet door','Acid cover, key locked')]
+    for n in('Care cabinet','Enclosure','Enclosure door','E-stop recess cup'): b=get(n).optimalBoundingBox(False,False); o.append(Part.makeBox(b.XLength,b.YLength,b.ZLength,V(b.XMin,b.YMin,b.ZMin)))   # plain blocks, so the sheet stays readable
+    o.append(get('Ballast plate, 5 mm steel'))
+    for q in alln('Caster adapter plate, 10 mm steel'): b=q.optimalBoundingBox(False,False); o.append(Part.makeBox(b.XLength,b.YLength,b.ZLength,V(b.XMin,b.YMin,b.ZMin)))
+    return Part.makeCompound(o)
+N=lambda n,k=0:(lambda: get(n,k)); P=lambda n:(lambda: pp.S[n])
+JOB={2:ga,100:frame,101:N('Post front 170'),102:N('Post front 885'),103:N('Post rear 170'),104:N('Post rear 885'),105:N('Shelf rail front'),106:N('Shelf rail rear'),107:N('Cradle rail front'),108:N('Cradle rail rear'),109:N('Top rail front'),110:N('Top rail rear'),111:N('Top cross 170'),112:N('Base rail front'),113:N('Scale beam'),114:P('CA-AP'),115:P('CA-SL'),116:N('Cradle cross tube'),117:N('Ballast plate, 5 mm steel'),
+ 120:N('Tank shelf'),121:N('Tank cradle plate'),122:N('Cartridge shelf'),123:N('WT-01 weighing plate'),124:N('Acid scale plate'),130:N('Enclosure mounting plate'),131:N('Rear skin'),132:N('Top deck'),133:N('Outlet panel'),134:N('Bay divider'),135:N('Front door frame'),136:N('Front door window'),137:N('Service door frame'),138:N('Service door window'),139:N('Acid cover, key locked'),
+ 140:pan,141:N('Drip tray front'),142:N('Tray handle'),143:N('Tray front spacer'),144:N('Tray end stop'),145:N('Tray stop lug'),146:N('Handle flange'),147:N('Handle backing plate'),148:N('Divider bracket'),
+ 150:N('Push handle outlet end'),151:N('Push handle screen end'),152:N('Work top mat'),153:N('Care cabinet'),154:N('Care cabinet door'),155:N('Sun hood, slides out over the screen'),157:N('Care cabinet shelf'),
+ 160:lambda: dry('DB-01 dry box',202),161:lambda: dry('DB-02 dry box',527),162:N('Calibration cup pH 4'),163:N('DB-01 hanger'),164:N('DB-02 hanger'),165:N('P-02 rack'),166:N('AP-01 bracket'),167:N('AP-02 and AP-03 bracket'),168:N('PS-01 tray'),169:N('PS-02 side bracket'),
+ 170:N('TK-A keyed filler plate'),171:N('TK-B keyed filler plate'),172:N('TK-C keyed filler plate'),173:N('Fill collar A'),174:N('Wall standoff'),175:N('E-stop recess cup'),176:N('Probe box tray'),177:N('Probe box splash cover'),178:N('Probe box shelf'),179:N('MX-01 hanger plate'),
+ 201:P('MX-01'),202:P('MF-01L'),203:P('FC-01'),204:P('OC-01'),205:tank,206:P('RB-01'),207:P('WD-02'),208:P('MF-01U'),211:P('BT-01'),212:N('BT-E cup'),213:N('BT-D pH down jug, 4.4 L'),301:P('LT-01'),302:P('LS-01'),303:P('LD-01'),
+ 156:lambda: pp.rb(0,360,0,560,0,2.5,6).cut([cyl(4.3,5,(x,y,-1)) for x in(15,345) for y in(15,545)])}
+if __name__=='__main__':
+    want=[int(a) for a in sys.argv[2:]] or sorted(JOB)
+    for no in want:
+        s=JOB[no]().copy(); b=s.optimalBoundingBox(False,False); s.translate(V(-round(b.XMin,1),-round(b.YMin,1),-round(b.ZMin,1))); s.exportStep(OUT+'NDM3-%d.step'%no); print(no,len(s.Solids),s.isValid(),[round(x,1) for x in(b.XLength,b.YLength,b.ZLength)],flush=True)
+    if len(want)>5:
+        import collections; json.dump(dict(sorted(collections.Counter(q['name'] for q in PJ if q['basis'].startswith('custom')).items())),open(H+'/model_parts.json','w'),indent=0)

@@ -2,6 +2,33 @@
 
 No version has been built, tested on hardware or certified.
 
+## 3.0.0, 22 December 2026
+
+First full release of the Version 3 design, with build drawings.
+
+Added
+- 85 build drawings as one PDF, with every sheet as SVG and every drawn part as STEP, in `v3/drawings/`
+- a part number or a drawing for every line of the parts list
+- a list of 16 things to measure on real parts before cutting, in [`v3/README.md`](v3/README.md#measure-before-cutting)
+- calculations for the shelves, the push test, and the joints and handles at the real weight
+- a script that compares sizes, weights, part counts and cost between all files
+
+Changed
+- the 3D model has stiffer shelves, a steel plate low in the base, places for the probe boxes, and a new control box layout, with 13 new
+  pictures
+- calculated mass is now 161.5 kg empty and 220.9 kg full, and the machine tips only past 20.0 degrees
+- estimated cost is now about $6,690 each at 1,000 units and $17,330 for one prototype, up from $6,540 and $16,100, because the finished
+  model showed parts that were missing from the list
+- parts list, requirements, diagrams and hazard study now match the model
+
+Known limits
+- nothing has been built or run on hardware, and the controller program has only run in simulation
+- strength figures are hand calculations
+- no seller has quoted
+- the sizes of the motor valves and the holes for the driver boards are assumed: measure the real parts first
+- the circuits of our own boards are not designed
+- the wiring needs review by a qualified person
+
 ## 3.0.0-beta.2, 22 December 2026
 
 Added
@@ -29,11 +56,6 @@ Added
 - hazard study with 117 simulated part faults, 115 of which end safely
 - a kit for each crop, with 13 simulated cases
 - `PR-02.md`, the original machine's front page
-
-Still to come before 3.0.0
-- part numbers for the last 19 parts
-- build drawings
-- the second round of changes to the realistic 3D model, with final pictures
 
 ## 1.0.0, 22 December 2026
 

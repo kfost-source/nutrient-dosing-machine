@@ -3,7 +3,7 @@ MODE full = finished look; open = doors and skins off, parts new in Version 3 in
 import bpy,json,sys,math,os
 from mathutils import Vector
 from bpy_extras.object_utils import world_to_camera_view
-mode,out=sys.argv[1:3]; sm=int(sys.argv[3]) if len(sys.argv)>3 else 48; M=os.environ.get('V3OUT',os.path.join(os.path.dirname(os.path.abspath(__file__)),'mesh'))
+mode,out=sys.argv[1:3]; sm=int(sys.argv[3]) if len(sys.argv)>3 else 48; M=os.environ.get('V3OUT','mesh')
 bpy.ops.wm.read_factory_settings(use_empty=True); sc=bpy.context.scene
 C=dict(ss=((.62,.63,.64),.3,1),al=((.82,.83,.84),.45,0),dark=((.025,.028,.035),.45,0),pe_black=((.012,.012,.013),.42,0),pe_nat=((.72,.80,.76),.4,0),pc=((.9,.95,1),.03,0),rubber=((.03,.03,.03),.8,0),pp=((.02,.02,.022),.5,0),ppw=((.85,.85,.83),.45,0),nylon=((.03,.03,.035),.5,0),pvc=((.22,.24,.26),.5,0),abs=((.05,.05,.05),.5,0),absl=((.6,.62,.64),.5,0),blue=((.015,.12,.55),.35,0),red=((.6,.015,.015),.35,0),yel=((.8,.5,.01),.4,0),green=((.01,.32,.09),.4,0),orange=((.85,.22,.01),.4,0),tube=((.75,.8,.85),.15,0),tubeb=((.03,.22,.7),.3,0),bpt=((.75,.62,.4),.4,0),sil=((.8,.8,.78),.35,0),acr=((.85,.95,1),.05,0),motor=((.06,.06,.07),.35,.6),brass=((.7,.45,.12),.3,1),hdpe=((.86,.86,.84),.45,0),cable=((.015,.015,.015),.6,0),new=((.05,.42,.45),.4,0),screen=((.02,.1,.2),.1,0),amber=((.9,.4,.02),.3,0),grey=((.66,.68,.69),.5,0),liq=((.5,.75,.6),.1,0),liqs=((.4,.3,.1),.1,0),water=((.35,.65,.9),.05,0))
 mats={}
