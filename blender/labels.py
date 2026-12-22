@@ -34,7 +34,7 @@ for n,z in enumerate(Z,1):
     i,d=L(n,68,24); w,h=i.size; c=GR if z!='Spare' else GY; d.rectangle((0,0,h-10,h),fill=c); T(d,((h-10)/2,h/2),str(n),215,W,1,'mm'); T(d,(h+22,55),z,86 if len(z)<11 else 76,INK,1); T(d,(h+22,170),'ZV-0%d   1/2 in'%n,58,GY); sv(i,'zone_%d'%n)
 i,d=L('d',68,24); w,h=i.size; d.rectangle((0,0,h-10,h),fill=RD); T(d,((h-10)/2,h/2),'D',215,W,1,'mm'); T(d,(h+22,55),'Drain',86,INK,1); T(d,(h+22,170),'DV-01   1/2 in',58,GY); sv(i,'zone_drain')
 i,d=L('zh',440,24,s=8); w,h=i.size; d.rectangle((0,0,w,h),fill=INK); T(d,(50,h/2),'CROP ZONE OUTLETS',96,W,1,'lm'); T(d,(w-50,h/2),'strong nutrient solution, not drinking water',74,(210,214,216),0,'rm'); sv(i,'zone_header')
-i,d=L('np',190,70); w,h=i.size; d.rounded_rectangle((8,8,w-8,h-8),30,outline=INK,width=8); T(d,(60,50),'PR-02',190,INK,1); T(d,(60,255),'NUTRIENT DOSING MACHINE',112,GR,1); T(d,(60,420),'24 VDC   10 A max   control + pumps',72); T(d,(60,520),'Design: Kurt J. Foster    Open hardware, MIT license',66); T(d,(60,620),'PROTOTYPE DESIGN. Not certified.   S/N 0000',66,RD,1); 
+i,d=L('np',190,70); w,h=i.size; d.rounded_rectangle((8,8,w-8,h-8),30,outline=INK,width=8); T(d,(60,50),'PR-02',190,INK,1); T(d,(60,255),'NUTRIENT DOSING MACHINE',112,GR,1); T(d,(60,420),'24 VDC   10 A max   control + pumps',72); T(d,(60,520),'Open hardware, MIT license',66); T(d,(60,620),'PROTOTYPE DESIGN. Not certified.   S/N 0000',66,RD,1); 
 for q in range(3): d.ellipse((w-440+q*120,70,w-340+q*120,170),fill=(GR,BL,OR)[q]); T(d,(w-390+q*120,120),'ABC'[q],72,W,1,'mm')
 sv(i,'nameplate'); 
 i2,d=L('rp',150,90); w,h=i2.size; d.rounded_rectangle((8,8,w-8,h-8),30,outline=INK,width=8)

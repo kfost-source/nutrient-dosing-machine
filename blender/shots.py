@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'/root/pr02/blender'); from studio import *
+import sys; sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__))); from studio import *
 # name: (camera, target, lens, hidden prefixes/groups, extra)
 V=dict(
  front34=((2.55,-2.75,1.62),(.50,.25,.485),56,()),

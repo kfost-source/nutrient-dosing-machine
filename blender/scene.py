@@ -1,6 +1,7 @@
 import bpy,json,struct,os,math,sys
 import numpy as np
-R='/root/pr02'
+import os as _o
+R=_o.path.dirname(_o.path.dirname(_o.path.abspath(__file__)))
 def reset():
     bpy.ops.wm.read_factory_settings(use_empty=True)
     try: bpy.ops.preferences.addon_enable(module='cycles')

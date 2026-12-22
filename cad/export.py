@@ -7,7 +7,7 @@ for r,row in enumerate(csv.DictReader(open(HERE+'/params.csv')),2):
     ss.set('A%d'%r,row['name']); ss.set('B%d'%r,'='+row['value']); ss.set('C%d'%r,row['unit']); ss.set('D%d'%r,row['note']); ss.setAlias('B%d'%r,row['name'] if len(row['name'])>2 else row['name']+'_') 
 COLR=dict(ss=(.75,.75,.77),powder_white=(.93,.93,.9),powder_dark=(.12,.12,.13),powder_grey=(.8,.82,.82),pe_black=(.05,.05,.05),pe_natural=(.85,.9,.85),pp_black=(.08,.08,.08),blue_clear=(.1,.35,.9),lldpe_clear=(.8,.9,.95),lldpe_blue=(.1,.35,.85),bpt=(.85,.7,.45),red=(.8,.05,.05),yellow=(.95,.75,.05),liquid=(.6,.75,.5),wire_red=(.8,.1,.1),wire_green=(.1,.6,.2),wire=(.2,.35,.8),cable=(.1,.1,.1),abs_dark=(.12,.12,.13),abs_blue=(.1,.3,.75),brass=(.8,.65,.3),pvc_grey=(.35,.38,.42),label=(.95,.95,.9),screen=(.1,.3,.6),zinc=(.7,.72,.75))
 # fastener holes: clearance 5.5 mm in sheet parts, 7.0 mm (M5 rivet nut) in frame tube, 9.0 mm for the M8 caster bolts. Cut here so that the solids match the drawings.
-log=open('/tmp/drill.log','w')
+log=open(HERE+'/drill.log','w')
 def drill():
     n=0; F=[(p,p['shape'].BoundBox) for p in PARTS if p['grp']=='Fasteners' or 'bolt' in p['name'] and p['grp']=='Casters']
     T=[p for p in PARTS if p['grp'] in('Skins','Frame') or p['name'].endswith('dry box')]
@@ -33,6 +33,6 @@ for p in PARTS:
     c=next((v for k,v in COLR.items() if p['fin'].startswith(k)),(.8,.8,.8))
     if hasattr(o,'ViewObject') and o.ViewObject: o.ViewObject.ShapeColor=c
     grp[p['grp']].addObject(o)
-doc.recompute(); doc.saveAs(HERE+'/PR-02_assembly.FCStd')
+doc.CreatedBy=''; doc.LastModifiedBy=''; doc.recompute(); doc.saveAs(HERE+'/PR-02_assembly.FCStd')
 Import.export([grp[k] for k in grp if k not in('Panel wiring','Fluids')],HERE+'/PR-02_assembly.step')
 

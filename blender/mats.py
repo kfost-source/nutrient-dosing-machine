@@ -1,5 +1,6 @@
 import bpy
-T='/root/pr02/blender/tex/'
+import os as _o
+T=_o.path.join(_o.path.dirname(_o.path.abspath(__file__)),'tex','')
 _M={}
 def nt(name):
     m=bpy.data.materials.new(name); m.use_nodes=True; n=m.node_tree; return m,n,n.nodes['Principled BSDF']

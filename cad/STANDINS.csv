@@ -1,0 +1,58 @@
+Part name in the model,Tag,Shape it replaces,Replaced by (function in cad/standins.py),Stand-in shape,Outer size difference
+TK-A stock tank,TK-A,PR-01 CAD file (tank maker's shape),tank_2g5,177.8 x 374.7 x 355.6 mm cone tank with neck and outlet,within 0.3 mm
+TK-B stock tank,TK-B,PR-01 CAD file (tank maker's shape),tank_2g5,177.8 x 374.7 x 355.6 mm cone tank with neck and outlet,within 0.3 mm
+TK-C stock tank,TK-C,PR-01 CAD file (tank maker's shape),tank_2g5,177.8 x 374.7 x 355.6 mm cone tank with neck and outlet,within 0.3 mm
+TK-M mixing tank,TK-M,PR-01 CAD file (tank maker's shape),tank_6g,"304.8 x 381 x 203 mm rounded box with neck, 238.2 mm high",within 0.3 mm
+Enclosure door,EN-01,Schneider NSYCRN64150,door,395 x 595 mm folded door with lock openings,within 0.3 mm
+Door lock 03,EN-01,Schneider NSYCRN64150,lock,"45 x 40 mm quarter-turn lock, no maker's name",within 0.3 mm
+Door lock 05,EN-01,Schneider NSYCRN64150,lock,"45 x 40 mm quarter-turn lock, no maker's name",within 0.3 mm
+Gland plate,EN-01,Schneider NSYCRN64150,gland_plate,90 x 244 mm plate with 6 screw holes and 5 gland holes,within 0.3 mm
+Back panel,EN-02,PR-01 CAD file,back_panel,"349 x 570 mm plate, 4 corner mounting holes, rail holes",within 0.3 mm
+ES-01 guard,ES-01,PR-01 CAD file (guard maker's shape),estop_guard,83.4 mm square flange with recessed cup,within 0.3 mm
+DIN rail 105,,PR-01 CAD file,din_rail,"35 x 7.5 mm rail, 305 mm long",within 0.3 mm
+DIN rail 106,,PR-01 CAD file,din_rail,"35 x 7.5 mm rail, 305 mm long",within 0.3 mm
+DIN rail 107,,PR-01 CAD file,din_rail,"35 x 7.5 mm rail, 305 mm long",within 0.3 mm
+CB-1 breaker,CB-1,Eaton FAZ-C10-1-NA-SP,breaker,17.7 x 105 x 69.3 mm stepped body with rail hooks,within 0.3 mm
+CB-1 lever,CB-1,Eaton FAZ-C10-1-NA-SP,breaker_lever,plain lever,within 0.3 mm
+F-1 fuse block,F-1,PR-01 CAD file (fuse block maker's shape),fuse_block,17.7 x 84 x 69.3 mm stepped body with rail hooks,within 0.3 mm
+K-1 relay socket,K-1,AutomationDirect 781-1C,relay_socket,20 x 72.7 x 28.4 mm body with rail hooks,within 0.3 mm
+K-1 relay cap,K-1,AutomationDirect 781-1C-24D,relay_top,plain cap,within 0.3 mm
+K-1 relay body,K-1,AutomationDirect 781-1C-24D,relay_body,plain block with 6 pins,within 0.3 mm
+TB 870-537 1,TB,WAGO 870-537,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB 870-537 2,TB,WAGO 870-537,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB 2002-3208 1,TB,WAGO 2002-3208,terminal,stepped terminal body with rail hooks,up to 0.6 mm
+TB 2002-3208 2,TB,WAGO 2002-3208,terminal,stepped terminal body with rail hooks,up to 0.6 mm
+TB 2002-3208 3,TB,WAGO 2002-3208,terminal,stepped terminal body with rail hooks,up to 0.6 mm
+TB 2002-3208 4,TB,WAGO 2002-3208,terminal,stepped terminal body with rail hooks,up to 0.6 mm
+TB 2002-3208 5,TB,WAGO 2002-3208,terminal,stepped terminal body with rail hooks,up to 0.6 mm
+TB 2002-3208 6,TB,WAGO 2002-3208,terminal,stepped terminal body with rail hooks,up to 0.6 mm
+TB 2002-3208 7,TB,WAGO 2002-3208,terminal,stepped terminal body with rail hooks,up to 0.6 mm
+TB 2002-3208 8,TB,WAGO 2002-3208,terminal,stepped terminal body with rail hooks,up to 0.6 mm
+TB 2002-3208 9,TB,WAGO 2002-3208,terminal,stepped terminal body with rail hooks,up to 0.6 mm
+TB 2002-3208 10,TB,WAGO 2002-3208,terminal,stepped terminal body with rail hooks,up to 0.6 mm
+TB 2002-3208 11,TB,WAGO 2002-3208,terminal,stepped terminal body with rail hooks,up to 0.6 mm
+TB 2002-3208 12,TB,WAGO 2002-3208,terminal,stepped terminal body with rail hooks,up to 0.6 mm
+TB 2002-3208 13,TB,WAGO 2002-3208,terminal,stepped terminal body with rail hooks,up to 0.6 mm
+TB 2002-3208 14,TB,WAGO 2002-3208,terminal,stepped terminal body with rail hooks,up to 0.6 mm
+TB 2002-3208 15,TB,WAGO 2002-3208,terminal,stepped terminal body with rail hooks,up to 0.6 mm
+TB 2002-3208 16,TB,WAGO 2002-3208,terminal,stepped terminal body with rail hooks,up to 0.6 mm
+TB AAP12 1,TB,Weidmuller AAP12,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB AAP12 2,TB,Weidmuller AAP12,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB AAP12 3,TB,Weidmuller AAP12,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB AAP12 4,TB,Weidmuller AAP12,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB AAP12 5,TB,Weidmuller AAP12,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB AAP12 6,TB,Weidmuller AAP12,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB 281-532 1,TB,WAGO 281-532,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB 281-532 2,TB,WAGO 281-532,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB 281-532 3,TB,WAGO 281-532,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB 281-532 4,TB,WAGO 281-532,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB 281-532 5,TB,WAGO 281-532,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB 281-532 6,TB,WAGO 281-532,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB 281-532 7,TB,WAGO 281-532,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB 281-532 8,TB,WAGO 281-532,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB 281-532 9,TB,WAGO 281-532,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB 281-532 10,TB,WAGO 281-532,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB 281-532 11,TB,WAGO 281-532,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB 281-532 12,TB,WAGO 281-532,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB 281-532 13,TB,WAGO 281-532,terminal,stepped terminal body with rail hooks,within 0.3 mm
+TB 281-532 14,TB,WAGO 281-532,terminal,stepped terminal body with rail hooks,within 0.3 mm

@@ -1,27 +1,27 @@
 {
- "dry_kg": 105.5,
- "full_kg": 153.8,
+ "dry_kg": 105.3,
+ "full_kg": 154.1,
  "cg_dry": [
-  448,
+  447,
   272,
-  524
+  523
  ],
  "cg_full": [
   476,
   278,
-  550
+  552
  ],
  "tip_dry": {
-  "+X": 36.7,
+  "+X": 36.8,
   "-X": 32.8,
   "+Y": 21.6,
-  "-Y": 20.0
+  "-Y": 20.1
  },
  "tip_full": {
-  "+X": 33.5,
-  "-X": 33.6,
-  "+Y": 20.2,
-  "-Y": 19.7
+  "+X": 33.4,
+  "-X": 33.5,
+  "+Y": 20.1,
+  "-Y": 19.6
  },
  "envelope": [
   -8.0,
@@ -36,7 +36,7 @@
   609.0,
   1000.5
  ],
- "caster_need_kg": 51.3,
+ "caster_need_kg": 51.4,
  "caster_rated_kg": 100,
  "tray_L": 28.6,
  "tray_need_L": 25.0,
@@ -56,24 +56,24 @@
    "SF": 7.4
   },
   "base rail 2 g jolt": {
-   "MPa": 55.5,
+   "MPa": 55.6,
    "SF": 3.7
   },
   "threshold impact, per front caster": {
-   "force_N": 3076,
+   "force_N": 3081,
    "plate_bolt_shear_MPa": 21.0,
-   "rail_bending_MPa": 85.5,
+   "rail_bending_MPa": 85.7,
    "SF": 2.4,
    "speed_m_s": 0.8,
-   "speed_for_SF3": 0.72
+   "speed_for_SF3": 0.71
   },
   "handle, lifting half the full mass": {
-   "force_N": 754,
-   "MPa": 65.5,
+   "force_N": 756,
+   "MPa": 65.6,
    "SF": 3.1
   },
   "lift eyes": {
-   "load_each_two_carry_N": 754,
+   "load_each_two_carry_N": 756,
    "rated_N_DIN580_M10_axial": 2256,
    "margin": 3.0,
    "note": "rated deck to post insert still needs a pull test"

@@ -10,6 +10,9 @@ if nm=='machine':
 else:
     loc,tgt,lens,fs=getattr(scenes,nm)(); s=setup(3840,2160,24,.04); s.camera=cam(loc,tgt,lens)
 s.render.filepath='//render_'+nm+'.png'
-bpy.ops.file.pack_all(); f=os.path.abspath(out)+'/PR-02_'+nm+'.blend'; bpy.ops.wm.save_as_mainfile(filepath=f,compress=True)
+bpy.ops.file.pack_all(); [bpy.data.orphans_purge(do_recursive=True) for _ in range(3)]
+for i in bpy.data.images:
+    if i.source=='FILE': i.filepath='//tex/'+os.path.basename(i.filepath); i.filepath_raw=i.filepath; [setattr(q,'filepath',i.filepath) for q in i.packed_files]
+f=os.path.abspath(out)+'/PR-02_'+nm+'.blend'; bpy.ops.wm.save_as_mainfile(filepath=f,compress=True)
 bpy.ops.wm.open_mainfile(filepath=f); im=[i for i in bpy.data.images if i.source=='FILE']
-open('/tmp/blend_'+nm+'.txt','w').write('%s objects %d meshes, images %d packed %d, cameras %d\n'%(nm,len(bpy.data.objects),len(bpy.data.meshes),sum(bool(i.packed_file) for i in im),len(bpy.data.cameras)))
+print('%s objects %d meshes, images %d packed %d, cameras %d\n'%(nm,len(bpy.data.objects),len(bpy.data.meshes),sum(bool(i.packed_file) for i in im),len(bpy.data.cameras)))

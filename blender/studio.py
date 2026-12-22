@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'/root/pr02/blender'); from scene import *; import mats
+import sys; sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__))); from scene import *; import mats
 from mathutils import Vector
 def machine(skip=lambda p:False):
     ob=load(skip,mats.mat)

@@ -1,5 +1,5 @@
 """Exploded view, doorway with scale figure, greenhouse. usage: python3 scenes.py names WxHxSPP outdir threshold"""
-import sys; sys.path.insert(0,'/root/pr02/blender'); from studio import *
+import sys; sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__))); from studio import *
 import random,bmesh
 def link(o): bpy.context.scene.collection.objects.link(o); return o
 def simple(name,col,rough=.5,metal=0,bumpy=None,**k):

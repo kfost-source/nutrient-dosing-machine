@@ -1,6 +1,7 @@
 import sys,os,csv,json,math,time,traceback
-sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)) if '__file__' in globals() else '/root/pr02/cad')
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from helpers import *
+import standins as SI
 P={r['name']:float(r['value']) for r in csv.DictReader(open(HERE+'/params.csv'))}
 PARTS=[];WARN=[]
 RHO=dict(ss_brushed=7930,ss_sheet=7930,steel_grey=7850,powder_white=2700,powder_green=2700,powder_dark=2700,al_clear=2700,pe_black=950,pe_natural=950,pc_clear=1200,acrylic=1190,
@@ -120,9 +121,9 @@ for x in(182,918):
     for y in(95,W-95): 
         tor=Part.makeTorus(15,4,V(x,y,955),V(1,0,0)); A('Lift eye %d %d'%(x,y),fuse(tor,cyl((x,y,933),6,10),fcyl((x,y,933),12,5)),'ss_brushed','Handles','LE-01','DIN 580 M10 A4 lifting eye',mate='fastener')
 # ============ STOCK TANKS ============
-G='Stock tanks'; t0=lib('A_SP002_5_RT__051'); b=t0.BoundBox; COL=dict(A='powder_green',B='powder_blue',C='powder_orange'); RHO.update(powder_blue=2700,powder_orange=2700)
+G='Stock tanks'; t0=SI.tank_2g5(); b=t0.BoundBox; COL=dict(A='powder_green',B='powder_blue',C='powder_orange'); RHO.update(powder_blue=2700,powder_orange=2700)
 tk0=mv(t0,-b.Center.x,-b.Center.y,-b.ZMin); 
-lo=Part.Wire(Part.makePolygon([V(-14,-13,14),V(14,-13,14),V(14,13,14),V(-14,13,14),V(-14,-13,14)])); hi=Part.Wire(Part.makePolygon([V(-80,-146,128),V(80,-146,128),V(80,182,128),V(-80,182,128),V(-80,-146,128)]))
+lo=Part.Wire(Part.makePolygon([V(-13,-13,44),V(13,-13,44),V(13,13,44),V(-13,13,44),V(-13,-13,44)])); hi=Part.Wire(Part.makePolygon([V(-80,-146,128),V(80,-146,128),V(80,182,128),V(-80,182,128),V(-80,-146,128)]))
 inner=fuse(Part.makeLoft([lo,hi],True,True),rbox(-80,80,-146,182,128,272,6,(0,0,1)),cyl((0,0,270),68,60)).common(tk0)   # cavity kept clear of the molded grip
 shell=tk0.cut(inner)
 cr=box(195,755,0,W,703,706)
@@ -130,7 +131,7 @@ for x in XT:
     s=mv(tk0,x,YC,ZT); sec=s.common(box(x-95,x+95,0,W,703,706)); bb=sec.BoundBox; cr=cr.cut(rbox(bb.XMin-.3,bb.XMax+.3,bb.YMin-.3,bb.YMax+.3,700,710,12,(0,0,1))).cut(s)
 A('Tank cradle plate',cr,'powder_white',F,'FR-05','PR02-FR-05 3 mm 5052','B',mate='frame')
 for i,(n,x) in enumerate(zip('ABC',XT)):
-    A('TK-%s stock tank'%n,mv(shell,x,YC,ZT),'pe_black',G,'TK-'+n,'A-SP002.5-RT, 2.5 gal','A',mass=1.6,mate='tank')
+    A('TK-%s stock tank'%n,mv(shell,x,YC,ZT),'pe_black',G,'TK-'+n,'A-SP002.5-RT, 2.5 gal','S',mass=1.6,mate='tank')
     li=mv(inner,x,YC,ZT).common(box(x-95,x+95,0,W,ZT,ZT+255)); A('Nutrient %s'%n,li,'liquid_stock','Fluids','TK-'+n,mate='fluid')
     rg=ring((x,YC,zt+3),92,85.8,3)
     for k in range(i+1): rg=rg.fuse(cyl((x+(k-i/2)*24,YC-92,zt+3),6,3))
@@ -192,8 +193,8 @@ bayplate=box(760,905,0,W,703,706)
 for y in YB: bayplate=bayplate.cut(cyl((XB,y,700),13,10))
 A('Cartridge shelf',bayplate,'powder_white',F,'FR-06','PR02-FR-06','B',mate='frame')
 # ============ MIXING TANK ============
-G='Mixing tank'; m0=lib('A_SP0006_2P__050'); b=m0.BoundBox; m1=mv(m0,-b.Center.x,-b.Center.y,-b.ZMin); m1=rot(m1,(0,0,0),'z',180); MX,MY=582.4,280.5
-min_=rbox(-148.9,148.9,-187,187,3.5,200,24); ms=mv(m1.cut(min_),MX,MY,ZM); A('TK-M mixing tank',ms,'pe_natural',G,'TK-M','A-SP0006-2P, 6 gal','A',mass=2.3,mate='tank')
+G='Mixing tank'; m0=SI.tank_6g(); b=m0.BoundBox; m1=mv(m0,-b.Center.x,-b.Center.y,-b.ZMin); m1=rot(m1,(0,0,0),'z',180); MX,MY=582.4,280.5
+min_=rbox(-148.9,148.9,-187,187,3.5,200,24); ms=mv(m1.cut(min_),MX,MY,ZM); A('TK-M mixing tank',ms,'pe_natural',G,'TK-M','A-SP0006-2P, 6 gal','S',mass=2.3,mate='tank')
 A('Solution in mixing tank',mv(min_,MX,MY,ZM).common(box(300,800,0,600,ZM,ZM+172)),'liquid_mix','Fluids','TK-M',mate='fluid')
 A('Tank outlet bulkhead',fuse(hexa((418,330,340),34,8,'x'),cyl((405,330,340),9.5,45,'x'),hexa((435,330,340),34,7,'x')).cut(cyl((400,330,340),6.35,60,'x')),'pp_black',G,'BH-01','1/2 in PP bulkhead',mate='tankfit')
 A('LT-M level transmitter',fuse(hexa((420,235,325),24,10,'x'),cyl((382,235,325),12,38,'x'),cyl((374,235,325),5,8,'x'),cyl((430,235,325),7,8,'x')),'ss_brushed','Instruments','LT-M','0-50 mbar, 0-10 V hydrostatic transmitter (part unresolved)',mate='tankfit')
@@ -278,7 +279,7 @@ valve('IV-01',(340,512,470),'x','IV-01','AutomationDirect NS201YH16CPCG4'); A('N
 ftm('FT-01 inlet flow meter',(403,512,470),'x','FT-01')
 A('Fit FT-01',fuse(hexa((430,512,470),20,6,'x'),cyl((430,512,470),9.8,16,'x')),'pp_white','Fittings','PF',mate='tubefit')
 def canister(n,z,tag,pn):
-    c=cyl((470,507,z),25.4,254,'x'); c=c.makeFillet(14,[e for e in c.Edges if isinstance(e.Curve,Part.Circle)]); A(n,fuse(c,cyl((456,507,z),8,14,'x'),cyl((724,507,z),8,14,'x')),'pp_white',G,tag,pn,'A',mass=.45,mate='tubefit')
+    c=cyl((470,507,z),25.4,254,'x'); c=c.makeFillet(14,[e for e in c.Edges if isinstance(e.Curve,Part.Circle)]); A(n,fuse(c,cyl((456,507,z),8,14,'x'),cyl((724,507,z),8,14,'x')),'pp_white',G,tag,pn,'B',mass=.45,mate='tubefit')
     for x in(520,660): A('%s clip %d'%(tag,x),ring((x,507,z),28,25.5,12,'x').fuse(box(x,x+12,534.8,560,z-8,z+8)),'pp_black',G,tag,mate='frame')
 canister('WF-01 sediment and carbon filter',400,'WF-01','inline 2 x 10 in, sediment/carbon'); canister('WF-02 polishing filter',340,'WF-02','inline 2 x 10 in (LiquaGen body)')
 T('Inlet line 1',[(444,512,470),(743,512,470),(751,511,462),(751,508,408),(743,507,400),(733,507,400)],9.5,6.35,'lldpe_blue','Tubing','L-07',mate='hose',r=19)
@@ -309,17 +310,17 @@ T('PS-01 DC lead',[(102,185,209),(102,160,209),(102,150,250),(97,185,262),(97,18
 G='Enclosure'; dz=139.0;dy=70.2; MVE=(0,dy,dz); EN='Schneider NSYCRN64150'
 eb=rbox(10,150,80,480,ZE,ZE+600,6).cut(box(0,148.5,81.5,478.5,ZE+1.5,ZE+598.5)); lip=box(10,22,80,480,ZE,ZE+600).cut(box(9,23,92,468,ZE+12,ZE+588)).cut(box(9,20,80,480,ZE,ZE+1.5)); eb=eb.cut(box(5,21.5,70,490,ZE-5,ZE+605)).fuse(box(21.5,23,81,479,ZE+1,ZE+599).cut(box(20,24,95,465,ZE+15,ZE+585)))
 eb=eb.cut(box(45,146,160,410,ZE-2,ZE+3)).cut(rbox(145,152,385,465,835,875,6,(1,0,0))); A('Enclosure body',eb,'powder_grey',G,'EN-01',EN,'B',mass=6.8,mate='frame'); RHO['powder_grey']=2700
-dr=lib('nsycrn64150_02__193',MVE)
+dr=mv(SI.door(),*MVE)
 HC=(280,775); hx0=HC[0]-124;hx1=HC[0]+124;hz0=HC[1]-90;hz1=HC[1]+90   # HMI cut-out
 dr=dr.cut(box(-5,30,hx0,hx1,hz0,hz1)); 
 EY,EZ=372,600; PLT=[(150,600,'led_green','PWR'),(205,600,'led_amber','WARN'),(260,600,'led_red','ALARM')]
 for y,z,*_ in PLT: dr=dr.cut(cyl((-5,y,z),11.2,40,'x'))
 dr=dr.cut(cyl((-5,280,530),10.3,40,'x')).cut(cyl((-5,EY,EZ),42,40,'x')).cut(cyl((-5,190,530),11.2,40,'x'))
-A('Enclosure door',dr,'powder_grey',G,'EN-01',EN,'A',mass=4.2,mate='frame')
-for n in('03__194','05__196'): A('Door lock %s'%n[:2],lib('nsycrn64150_'+n,MVE),'pp_black',G,'EN-01',EN,'A',mate='frame')
-gp=lib('nsycrn64150_07__198',MVE)
+A('Enclosure door',dr,'powder_grey',G,'EN-01',EN,'S',mass=4.2,mate='frame')
+for n,z_ in(('03',662.5),('05',295.5)): A('Door lock %s'%n,mv(SI.lock(z_),*MVE),'pp_black',G,'EN-01',EN,'S',mate='frame')
+gp=mv(SI.gland_plate(),*MVE)
 for y_ in(185,230,275,320,365): gp=gp.cut(cyl((97,y_,310),10.5,20))
-A('Gland plate',gp,'steel_grey',G,'EN-01',EN,'A',mate='frame'); A('Back panel',lib('Panel_for_Enclosure__231',MVE),'zinc',G,'EN-02','PR02-EN-02 2.5 mm galvanized','A',mass=3.9,mate='frame')
+A('Gland plate',gp,'steel_grey',G,'EN-01',EN,'S',mate='frame'); A('Back panel',mv(SI.back_panel(),*MVE),'zinc',G,'EN-02','PR02-EN-02 2.5 mm galvanized','S',mass=3.9,mate='frame')
 for y in(110,450):
     for z in(360,880): A('Enclosure standoff %d %d'%(y,z),fuse(cyl((150,y,z),9,17,'x'),hexa((143.5,y,z),13,6.5,'x')),'ss_brushed',G,'EN-01','M8 standoff',mate='fastener')
 A('Cable transit',fuse(rbox(145,172,385.4,464.6,835.4,874.6,5,(1,0,0)),rbox(170.05,174,379,471,829,881,6,(1,0,0)),rbox(144.4,148.45,379,471,829,881,6,(1,0,0))).cut(box(140,180,391,459,843,867)).fuse(comp([box(146,172,391.5+i*22.5,413.5+i*22.5,843,867) for i in range(3)])),'nylon_black',G,'CT-01','split cable transit frame (part unresolved)',mate='tubefit')
@@ -330,7 +331,7 @@ A('HMI screen',box(-5.9,-5.65,yc-108.4,yc+108.4,zc-67.7,zc+67.7),'screen:hmi_ala
 A('HMI connectors',fuse([box(35.7,42,yc-90+i*30,yc-72+i*30,zc-80,zc-70) for i in range(6)]),'green_plastic',G,'HMI-1',mate='label')
 # E-stop
 gy=EY-119.6-0; gz=EZ-662.5
-A('ES-01 guard',lib('Control_Panel_E_Stop_Recessed_Guard__092',(0,gy,gz)),'yellow_plastic',G,'ES-01','recessed guard, kept from PR-01','A',mate='frame')
+A('ES-01 guard',mv(SI.estop_guard(),0,gy,gz),'yellow_plastic',G,'ES-01','recessed guard, kept from PR-01','S',mate='frame')
 A('ES-01 mushroom',fuse(fcyl((-8,EY,EZ),20,12,'x',3),cone((4,EY,EZ),14,11,10,'x')),'red_plastic',G,'ES-01','Siemens 3SU1000-1HB20-0AA0','B',mate='frame'); A('ES-01 contact block',fuse(cyl((14,EY,EZ),11,26,'x'),box(40,62,EY-15,EY+15,EZ-20,EZ+20)),'abs_dark',G,'ES-01','2 x 3SU1400 NC',mate='frame')
 for y,z,f,l in PLT: A('Lamp %s'%l,fuse(fcyl((-1,y,z),14.5,5,'x',1),),'ss_brushed',G,'PL-'+l,'22 mm LED pilot',mate='frame'); A('Lens %s'%l,fcyl((-1,y,z),11,6,'x',2.5,-1),f,G,'PL-'+l,mate='frame'); A('Lamp body %s'%l,cyl((4,y,z),10.8,42,'x'),'abs_dark',G,'PL-'+l,mate='frame'); LABEL('Lamp label %s'%l,'lamp_'+l,(-.05,.25,y-22,y+22,z-34,z-20))
 A('Reset button',fuse(fcyl((-4,190,530),14.5,8,'x',1.5),fcyl((-8,190,530),10.5,5,'x',1),cyl((4,190,530),10.8,42,'x')),'abs_blue',G,'PB-01','Siemens 3SU1 illuminated reset, blue',mate='frame'); LABEL('Reset label','reset',(-.05,.25,168,212,496,510))
@@ -338,7 +339,7 @@ LABEL('Nameplate','nameplate',(-.05,.25,250,440,400,470)); LABEL('Hazard label',
 A('BZ-01 sounder',fcyl((-4,280,530),17,7,'x',1.5).fuse(cyl((3,280,530),10,20,'x')).cut(comp([cyl((-6,280+9*math.cos(i*1.047),530+9*math.sin(i*1.047)),1.6,5,'x') for i in range(6)])),'abs_dark',G,'BZ-01','IP65 panel sounder',mate='frame')
 # ---- inside ----
 G='Control panel'
-for n,z in(('105',0),('106',0),('107',0)): A('DIN rail %s'%n,lib('Din_rail_12_x1_38___'+n,MVE),'zinc',G,'','35 x 7.5 DIN rail','A',mate='frame')
+for n,z in(('105',652.6),('106',476.5),('107',312.7)): A('DIN rail %s'%n,mv(SI.din_rail(z),*MVE),'zinc',G,'','35 x 7.5 DIN rail','S',mate='frame')
 RZ=[652.6+dz,476.5+dz,312.7+dz]; XR=126.2
 def din(n,y,w,z,h,d,fin,tag,pn,g='B',mass=.2,extra=None):
     """DIN device: front steps back to look like a real module"""
@@ -347,21 +348,19 @@ def din(n,y,w,z,h,d,fin,tag,pn,g='B',mass=.2,extra=None):
     for sg in(-1,1): A(n+' terminals %d'%sg,comp([cyl((x0+11.2,y+w/2+(i-(k-1)/2)*6.2,z+sg*(h/2-6)),2.1,2,'x') for i in range(k)]),'zinc',G,tag,mate='label',mass=.005)
     LABEL(n+' face','face_'+extra,(x0-.2,x0+.05,y+2,y+w-2,z-h/4+1.5,z+h/4-1.5),G) if extra else None
 # rail 1: power
-A('CB-1 breaker',lib('Circuit_Breaker_FAZ_C10_1_NA_SP__086',MVE),'abs_light',G,'CB-1','Eaton FAZ-C10-1-NA-SP (kept)','A',mass=.12,mate='frame'); A('CB-1 lever',lib('Circuit_Breaker_Switch_for_FAZ_C10_1_NA___087',MVE),'abs_dark',G,'CB-1',g='A',mate='frame'); A('F-1 fuse block',lib('DIN_Rail_Mount_Fuse_Block__108',(0,dy-.6,dz)),'abs_light',G,'F-1','class CC fuse block (kept), 10 A','A',mass=.09,mate='frame')
-for n,f in(('skt','abs_dark'),('24d_Temp_1','abs_light'),('24d_Temp_2','blue_clear')): 
-    fn=[x for x in os.listdir(HERE+'/pr01_parts') if x.startswith('781_1c_'+n)][0][:-5]; A('K-1 relay '+n,lib(fn,MVE),f,G,'K-1','AutomationDirect 781-1C-24D (kept)','A',mass=.03,mate='frame')
+A('CB-1 breaker',mv(SI.breaker(),*MVE),'abs_light',G,'CB-1','Eaton FAZ-C10-1-NA-SP (kept)','S',mass=.12,mate='frame'); A('CB-1 lever',mv(SI.breaker_lever(),*MVE),'abs_dark',G,'CB-1',g='S',mate='frame'); A('F-1 fuse block',mv(SI.fuse_block(),0,dy-.6,dz),'abs_light',G,'F-1','class CC fuse block (kept), 10 A','S',mass=.09,mate='frame')
+for n,q,f in(('socket',SI.relay_socket,'abs_dark'),('cap',SI.relay_top,'abs_light'),('body',SI.relay_body,'blue_clear')): A('K-1 relay '+n,mv(q(),*MVE),f,G,'K-1','AutomationDirect 781-1C-24D (kept)','S',mass=.03,mate='frame')
 din('SR-1 safety relay',276,22.5,RZ[0],99,114*.55,'abs_light','SR-1','24 VDC safety relay, 2 NO (part unresolved)',extra='sr') ; din('U-1 surge and reverse protection',255,18,RZ[0],90,58,'abs_dark','U-1','24 VDC surge and reverse-polarity module (part unresolved)',extra='spd'); din('WD-1 watchdog relay',233,18,RZ[0],90,60,'abs_light','WD-1','retriggerable off-delay relay (part unresolved)',extra='wd'); din('SW-1 Ethernet switch',190,40,RZ[0],100,62,'al_clear','SW-1','5-port DIN Ethernet switch (part unresolved)',extra='sw'); din('PF-1 power-fail buffer',125,60,RZ[0],100,62,'al_clear','PF-1','24 VDC buffer module (part unresolved)',extra='buf')
 # rail 2: controller
 din('PLC-1 Arduino Opta',326,70,RZ[1],90,60,'abs_light','PLC-1','Arduino Opta RS485 AFX00001',extra='opta',mass=.25)
 for i,(q,l) in enumerate((('AFX00006 Ext D1608S','d1608'),('AFX00006 Ext D1608S','d1608'),('AFX00007 Ext A0602','a0602'))): din('PLC-1.%d expansion'%(i+1),256-70*i,70,RZ[1],90,60,'abs_light','PLC-1.%d'%(i+1),'Arduino '+q,extra=l,mass=.2)
-# rail 3: terminals, from PR-01 library
-import glob
+# rail 3: terminals
 y=112; TBs=[]
-def term(pat,k,w,fin,pn):
+def term(dim,k,w,fin,pn):
     global y
     for i in range(k):
-        f=sorted(glob.glob(HERE+'/pr01_parts/'+pat))[0]; s=Part.Shape(); s.importBrep(f); b=s.BoundBox; s=mv(s,0,y-b.YMin,RZ[2]-b.Center.z); A('TB %s %d'%(pn.split()[1],i+1),s,fin,G,'TB','%s'%pn,'A',mass=.012,mate='frame'); TBs.append((y+w/2,fin)); y+=w
-term('WAGO_870*',2,5.5,'green_plastic','WAGO 870-537'); term('WAGO_2002*',16,6.3,'abs_light','WAGO 2002-3208'); term('Weid*',6,5.2,'abs_blue','Weidmuller AAP12'); term('WAGO_281*',14,6.7,'abs_light','WAGO 281-532')
+        s=SI.terminal(*dim); b=s.BoundBox; s=mv(s,0,y-b.YMin,RZ[2]-b.Center.z); A('TB %s %d'%(pn.split()[1],i+1),s,fin,G,'TB','%s'%pn,'S',mass=.012,mate='frame'); TBs.append((y+w/2,fin)); y+=w
+term((5.0,86.6,91,133),2,5.5,'green_plastic','WAGO 870-537'); term((5.2,57.3,93.2,133.4),16,6.3,'abs_light','WAGO 2002-3208'); term((5.1,80.2,88.4,133.4),6,5.2,'abs_blue','Weidmuller AAP12'); term((6.6,63.8,99.4,132.8),14,6.7,'abs_light','WAGO 281-532')
 # wire duct
 DU=[(680,722),(514,558),(345,385)]
 for i,(z0,z1) in enumerate(DU):

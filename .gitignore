@@ -5,11 +5,8 @@ __pycache__/
 ~$*
 controls/sim/sim
 controls/sim/live
-# May contain supplier CAD that is not ours to share. See cad/MODEL_FILES.md
-*.FCStd
-*.step
-*.stp
-*.blend
+cad/run.log
+cad/mesh/
+# Supplier CAD is not ours to share. See cad/README.md
 *.brep
 pr01_parts/
-cad/mesh/

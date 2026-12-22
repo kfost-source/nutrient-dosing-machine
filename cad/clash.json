@@ -1,32 +1,8 @@
 {
 "parts": 577,
-"pairs_tested": 940,
+"pairs_tested": 937,
 "hull_fallback": [],
 "hits": [
-[
-2478.8,
-"TK-A stock tank",
-"Outlet elbow A",
-"tank",
-"tankfit",
-"designed fit"
-],
-[
-2478.8,
-"TK-B stock tank",
-"Outlet elbow B",
-"tank",
-"tankfit",
-"designed fit"
-],
-[
-2478.8,
-"TK-C stock tank",
-"Outlet elbow C",
-"tank",
-"tankfit",
-"designed fit"
-],
 [
 1781.9,
 "Recirc leg 2",
@@ -36,7 +12,7 @@
 "designed fit"
 ],
 [
-1444.3,
+1384.2,
 "TK-M mixing tank",
 "Return elbow",
 "tank",
@@ -76,7 +52,7 @@
 "designed fit"
 ],
 [
-642.1,
+602.0,
 "TK-M mixing tank",
 "Return grommet",
 "tank",
@@ -132,14 +108,6 @@
 "designed fit"
 ],
 [
-447.9,
-"TK-M mixing tank",
-"Fill air-gap funnel",
-"tank",
-"tankfit",
-"designed fit"
-],
-[
 445.5,
 "Discharge riser 1",
 "T-01",
@@ -153,6 +121,14 @@
 "Discharge riser 2",
 "tubefit",
 "tube",
+"designed fit"
+],
+[
+427.9,
+"TK-M mixing tank",
+"Fill air-gap funnel",
+"tank",
+"tankfit",
 "designed fit"
 ],
 [
@@ -244,7 +220,7 @@
 "designed fit"
 ],
 [
-271.6,
+252.4,
 "MX-01 injection manifold",
 "CV-A injection check valve",
 "tubefit",
@@ -252,7 +228,7 @@
 "designed fit"
 ],
 [
-271.6,
+252.4,
 "MX-01 injection manifold",
 "CV-B injection check valve",
 "tubefit",
@@ -260,7 +236,7 @@
 "designed fit"
 ],
 [
-271.6,
+252.4,
 "MX-01 injection manifold",
 "CV-C injection check valve",
 "tubefit",
@@ -268,7 +244,7 @@
 "designed fit"
 ],
 [
-271.6,
+252.4,
 "MX-01 injection manifold",
 "CV-D injection check valve",
 "tubefit",
@@ -276,7 +252,7 @@
 "designed fit"
 ],
 [
-271.6,
+252.4,
 "MX-01 injection manifold",
 "CV-S injection check valve",
 "tubefit",
@@ -284,7 +260,7 @@
 "designed fit"
 ],
 [
-271.6,
+252.4,
 "MX-01 injection manifold",
 "CV-E injection check valve",
 "tubefit",
@@ -292,19 +268,11 @@
 "designed fit"
 ],
 [
-271.6,
+252.4,
 "MX-01 injection manifold",
 "CV-U injection check valve",
 "tubefit",
 "tubefit",
-"designed fit"
-],
-[
-250.3,
-"TK-M mixing tank",
-"LSHH-M high-level switch",
-"tank",
-"tankfit",
 "designed fit"
 ],
 [
@@ -505,6 +473,14 @@
 "W06 FT-01",
 "loom",
 "cable",
+"designed fit"
+],
+[
+150.5,
+"TK-M mixing tank",
+"LSHH-M high-level switch",
+"tank",
+"tankfit",
 "designed fit"
 ],
 [
@@ -1212,70 +1188,6 @@
 "designed fit"
 ],
 [
-37.0,
-"DIN rail 107",
-"TB 870-537 1",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-37.0,
-"DIN rail 107",
-"TB 870-537 2",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-36.1,
-"DIN rail 107",
-"TB AAP12 1",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-36.1,
-"DIN rail 107",
-"TB AAP12 2",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-36.1,
-"DIN rail 107",
-"TB AAP12 3",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-36.1,
-"DIN rail 107",
-"TB AAP12 4",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-36.1,
-"DIN rail 107",
-"TB AAP12 5",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-36.1,
-"DIN rail 107",
-"TB AAP12 6",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
 31.7,
 "LT-A level transmitter",
 "W10 LT-A",
@@ -1666,134 +1578,6 @@
 "tubefit",
 "cable",
 "designed fit"
-],
-[
-25.8,
-"DIN rail 107",
-"TB 2002-3208 1",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-25.8,
-"DIN rail 107",
-"TB 2002-3208 2",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-25.8,
-"DIN rail 107",
-"TB 2002-3208 3",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-25.8,
-"DIN rail 107",
-"TB 2002-3208 4",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-25.8,
-"DIN rail 107",
-"TB 2002-3208 5",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-25.8,
-"DIN rail 107",
-"TB 2002-3208 6",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-25.8,
-"DIN rail 107",
-"TB 2002-3208 7",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-25.8,
-"DIN rail 107",
-"TB 2002-3208 8",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-25.8,
-"DIN rail 107",
-"TB 2002-3208 9",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-25.8,
-"DIN rail 107",
-"TB 2002-3208 10",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-25.8,
-"DIN rail 107",
-"TB 2002-3208 11",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-25.8,
-"DIN rail 107",
-"TB 2002-3208 12",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-25.8,
-"DIN rail 107",
-"TB 2002-3208 13",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-25.8,
-"DIN rail 107",
-"TB 2002-3208 14",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-25.8,
-"DIN rail 107",
-"TB 2002-3208 15",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-25.8,
-"DIN rail 107",
-"TB 2002-3208 16",
-"frame",
-"frame",
-"vendor DIN snap"
 ],
 [
 20.1,
@@ -2274,118 +2058,6 @@
 "tubefit",
 "cable",
 "designed fit"
-],
-[
-5.3,
-"DIN rail 107",
-"TB 281-532 1",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-5.3,
-"DIN rail 107",
-"TB 281-532 2",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-5.3,
-"DIN rail 107",
-"TB 281-532 3",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-5.3,
-"DIN rail 107",
-"TB 281-532 4",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-5.3,
-"DIN rail 107",
-"TB 281-532 5",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-5.3,
-"DIN rail 107",
-"TB 281-532 6",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-5.3,
-"DIN rail 107",
-"TB 281-532 7",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-5.3,
-"DIN rail 107",
-"TB 281-532 8",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-5.3,
-"DIN rail 107",
-"TB 281-532 9",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-5.3,
-"DIN rail 107",
-"TB 281-532 10",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-5.3,
-"DIN rail 107",
-"TB 281-532 11",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-5.3,
-"DIN rail 107",
-"TB 281-532 12",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-5.3,
-"DIN rail 107",
-"TB 281-532 13",
-"frame",
-"frame",
-"vendor DIN snap"
-],
-[
-5.3,
-"DIN rail 107",
-"TB 281-532 14",
-"frame",
-"frame",
-"vendor DIN snap"
 ]
 ]
 }

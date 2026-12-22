@@ -56,12 +56,5 @@ def tube(pts,od,id_=0,r=None):
     if id_: s=s.cut(sw(id_/2))
     return s,rm,w.Length
 def obb(s): return s.optimalBoundingBox(False,False)
-def lib(name,mv=(0,0,0)):
-    s=Part.Shape(); s.importBrep(os.path.join(HERE,'pr01_parts',name+'.brep')); s.translate(V(*mv)); return s
-def scaled_inner(s,wall):
-    """hollow a vendor solid by removing a copy of itself scaled about its centre so the wall is about `wall` thick"""
-    b=s.BoundBox; m=App.Matrix(); c=b.Center
-    m.move(c.negative()); k=[1-2*wall/x for x in (b.XLength,b.YLength,b.ZLength)]; m.scale(V(*k)); m.move(c)
-    return s.transformGeometry(m)
 def rot(s,c,ax,deg): s=s.copy(); s.rotate(V(*c),AX[ax],deg); return s
 def mv(s,*d): s=s.copy(); s.translate(V(*d)); return s
