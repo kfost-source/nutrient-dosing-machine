@@ -1,0 +1,22 @@
+{
+ "board": {},
+ "meta": {
+  "filename": "SP-1_input_guard.kicad_pro",
+  "version": 3
+ },
+ "schematic": {
+  "legacy_lib_dir": "",
+  "legacy_lib_list": []
+ },
+ "sheets": [
+  [
+   "3576cfe8-4a28-573d-8062-92939e06229d",
+   "Root"
+  ],
+  [
+   "d1fca8f2-f436-52e2-82f6-364634549a77",
+   "Input guard"
+  ]
+ ],
+ "text_variables": {}
+}

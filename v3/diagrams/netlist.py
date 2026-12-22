@@ -57,9 +57,9 @@ AIR=[('AP-01','TK-M'),('AP-02','TK-B'),('AP-02','TK-C'),('AP-03','TK-A')]
 SHUT={'SV-S','IV-01','FV-01','CV-01','RV-01','SV-01','WV-01'}|{'ZV-%d'%i for i in range(1,10)}      # all closed without power. ZV-1 to ZV-9, RV-01 and WV-01 are motor ball valves: they need a minute of power before they can close themselves, SV-01 does the fast stopping
 # branch, bus, fuse A, wire AWG, one-way length m, peak W, loads
 BR=[('F1','always on',4,18,2,24,'Controller, pump and light board, probes, screen, beacon, horn, lights'),
-('F2','always on',1,20,2,3,'Outlet check processor OS-1 with AT-03 and AT-04'),
+('F2','always on',1,20,2,4,'Safety board OS-1 with AT-03, AT-04, K4 and K5'),
 ('F3','always on',4,18,20,64,'Crop-zone kits: socket X20, cable to six kits'),
-('F4','always on',1,20,2,4,'Safety relay SR-1 and watchdog WD-1'),
+('F4','always on',1,20,2,4,'Safety relay SR-1; in the prototype also WD-1'),
 ('F5','after K1 and K2',5,16,2,65,'Batch pump P-01 through its speed driver'),
 ('F6','after K1 and K2',5,16,2,65,'Water pump P-02 through its speed driver'),
 ('F7','after K1 and K2',3,18,2,29,'Stock pumps DP-A, DP-B, DP-C, DP-E: one at a time'),
@@ -68,8 +68,8 @@ BR=[('F1','always on',4,18,2,24,'Controller, pump and light board, probes, scree
 ('F10','after K1, K2 and K4',2,18,3,20,'SV-01, and through K3 the pH up pump DP-U or fine acid pump DP-F'),
 ('F11','after K1 and K2',2,18,2,15,'Acid pump DP-D, through the other pole of K3')]
 # code name in ndm3_core.h, terminal, tag, what it does
-OUT=[l.split('|') for l in '''source|Q1|SV-S|Water shutoff at the house tap
-inlet|Q2|IV-01|Water shutoff at the machine
+OUT=[l.split('|') for l in '''source|Q1|SV-S|Water shutoff at the house tap, through K5
+inlet|Q2|IV-01|Water shutoff at the machine, through K5
 fillValve|Q3|FV-01|Water into the mixing tank, in series with LSHH-M
 concValve|Q4|CV-01|Concentrate to the mixer
 recirc|Q5|RV-01|Mixing loop
@@ -93,8 +93,8 @@ green|Q22|H3|Green light, and green of BC-01
 horn|Q23|H4|Horn
 heartbeat|Q24|WD-1|Pulse to the watchdog, solid state
 baseSel|Q25|K3|Changeover: acid pumps or pH up pump
-pumpC|A1|P-01|Batch pump speed, 0 to 10 V
-pumpW|A2|P-02|Water pump speed, 0 to 10 V
+pumpC|A1|P-01|Batch pump speed driver
+pumpW|A2|P-02|Water pump speed driver
 dose[P_A]|S1|DP-A|Stock A
 dose[P_B]|S2|DP-B|Stock B
 dose[P_C]|S3|DP-C|Stock C
@@ -115,15 +115,25 @@ wandTrigger|I8|S3|Wand trigger, 24 V limited to 5 mA
 outletTrip|I9|OS-1|Outlet check has stopped delivery
 press_bar|U1|PT-01|Pressure switch, closes at 2.6 bar
 break_L|B1|LT-W|Level strip on the water tank
-ampsC|U3|P-01|Motor current
-ampsW|U4|P-02|Motor current
+ampsC|U3|P-01|Motor current, read by SB-1
+ampsW|U4|P-02|Motor current, read by SB-1
 volts|U5|Input bus|Before the converter, through a divider
 panelC|U6|TT-P|Control box temperature
-scale_kg|B1|WT-01|Mixing tank scale
-acid_kg|B1|WT-02|Acid bottle scale
-stock_L[]|B1|LT-A, LT-B, LT-C|Level strips over the whole height; the bottles are counted
+scale_kg|B1|WT-01|Mixing tank scale, through WB-1
+acid_kg|B1|WT-02|Acid bottle scale, through WB-1
+stock_L[]|B1|LT-A, LT-B, LT-C|Level strips, whole height; bottles counted
 ph1|B2|AT-01A|Batch pH
 ph2|B2|AT-01B|Batch pH
 ec, temp|B2|AT-02|Batch EC and temperature
 outPh, outEc|B2|OS-1|Outlet pH and EC, passed on
 zone[]|B3|X20|Crop-zone kits: level, EC, pH, flow, leak'''.split('\n')]
+# what the safety board OS-1 reads and switches by itself. Terminal, tag, what, which part of its program (or hardware)
+SAFE=[l.split('|') for l in '''X1|AT-03|Outlet pH, its own data line|OutletStop
+X2|AT-04|Outlet EC, its own data line|OutletStop
+X3|K4|Power for SV-01, DP-U and DP-F|OutletStop
+X4|FT-01|House water meter, read a second time|WaterStop
+X5|LS-T|Drip tray, read a second time|WaterStop
+X6|K5|House water, in series with Q1 and Q2|WaterStop
+X7|WD-1|Two watchdogs, one in each stop channel|hardware'''.split('\n')]
+SERIES={'SV-S':['F8','Q1','K5'],'IV-01':['F8','Q2','K5'],'FV-01':['F8','Q3','LSHH-M'],'SV-01':['K4','F10','Q6']}      # what a valve's power passes, one after the other
+B1_NODES=['SB-1','WB-1','LT-W','LT-A','LT-B','LT-C']      # own boards on data line B1, all with the same plug. A1, A2, S1 to S8, U3 and U4 are terminals of SB-1, not of the controller

@@ -1,0 +1,34 @@
+{
+ "board": {},
+ "meta": {
+  "filename": "SB-1_pump_board.kicad_pro",
+  "version": 3
+ },
+ "schematic": {
+  "legacy_lib_dir": "",
+  "legacy_lib_list": []
+ },
+ "sheets": [
+  [
+   "9f24351b-9d58-59a1-baaa-b580e1e1b21a",
+   "Root"
+  ],
+  [
+   "c76c227b-fb57-539a-9f18-a890cb2300dc",
+   "Power, processor and data line"
+  ],
+  [
+   "8d0229bd-011b-56ad-a25a-dd8f624f1282",
+   "Dosing pumps"
+  ],
+  [
+   "2b8fd8ab-9730-5c63-939d-4348b610afa7",
+   "Dosing pumps for acid and pH up"
+  ],
+  [
+   "ccb111c0-dad2-5f9f-afb4-7e0e181dfe41",
+   "Batch pump, water pump and lights"
+  ]
+ ],
+ "text_variables": {}
+}

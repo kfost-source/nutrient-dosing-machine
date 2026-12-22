@@ -80,6 +80,10 @@ struct Cal { float gain, off; uint32_t t; bool ok; };
 // Independent outlet stop. Meant for its own small processor with its own power switch; it shares only the commanded strength.
 struct OutletStop { float bad = 0, high = 0; bool tripped = false;   // acid, too strong or a dead probe: 1.5 s. Too alkaline: 20 s, because plain water leads every delivery
   void tick(float dt, bool running, float ph, float ec, float ecLimit) { bool f = !(ph >= 5.0f && ph <= 9.5f) || !(ec >= -.05f && ec <= ecLimit); bad = running && f ? bad + dt : 0; high = running && ph > 7.6f ? high + dt : 0; if (bad >= 1.5f || high >= 20) tripped = true; } };
+// Independent water stop. Runs on the same small processor as OutletStop, with its own input on the inlet meter and on the tray sensor, and its own relay K5 in the power of both house water valves.
+// The largest real refill is 72 L in one go, with a tap that gives only 4 L/min. A wet, cut or unread tray sensor closes the water after 2 s.
+struct WaterStop { float runL = 0, runT = 0, idle = 0, wet = 0; bool tripped = false;
+  void tick(float dt, bool inletOn, float flowLpm, bool trayDry) { bool f = flowLpm > .3f; idle = f || inletOn ? 0 : idle + dt; if (idle > 60) runL = runT = 0; runL += fmaxf(0, flowLpm) * dt / 60; if (inletOn) runT += dt; wet = trayDry ? 0 : wet + dt; if (runL > 90 || runT > 1800 || wet > 2) tripped = true; } };
 class Controller {
  public:
   Config cfg; State st = IDLE; int zone = -1; Outputs out; uint8_t active[AL_COUNT], alarmZone[AL_COUNT]; LogEntry log[64]; uint16_t nlog = 0; uint32_t now = 0, batches = 0, dumped = 0;

@@ -19,7 +19,7 @@ PASS  No terminal without code: set()
 PASS  No terminal used twice
 PASS  Switched outputs with 20% spare fit: 25 used of 36 on the prototype
 PASS  F1: load 1.0 A, fuse 4 A, wire 18 AWG: drop 0.08 V (0.4%)
-PASS  F2: load 0.1 A, fuse 1 A, wire 20 AWG: drop 0.02 V (0.1%)
+PASS  F2: load 0.2 A, fuse 1 A, wire 20 AWG: drop 0.02 V (0.1%)
 PASS  F3: load 2.7 A, fuse 4 A, wire 18 AWG: drop 2.24 V (9.3%)
 PASS  F4: load 0.2 A, fuse 1 A, wire 20 AWG: drop 0.02 V (0.1%)
 PASS  F5: load 2.7 A, fuse 5 A, wire 16 AWG: drop 0.14 V (0.6%)
@@ -31,4 +31,9 @@ PASS  F10: load 0.8 A, fuse 2 A, wire 18 AWG: drop 0.11 V (0.4%)
 PASS  F11: load 0.6 A, fuse 2 A, wire 18 AWG: drop 0.05 V (0.2%)
 PASS  Kits, safety relay and outlet processor stay powered after an emergency stop
 PASS  Every pump and valve loses power after an emergency stop
+PASS  House water passes the water stop K5 at both shutoffs
+PASS  Filling the mixing tank passes the high switch, and every delivery the outlet relay
+PASS  The water stop has its own look at the meter and the tray
+PASS  The outlet check has its own probes and relay
+PASS  Everything on data line B1 has a board to answer for it: SB-1, WB-1, LT-W, LT-A, LT-B, LT-C
 0 failed

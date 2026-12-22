@@ -33,4 +33,8 @@ for f,bus,a,w,L,W,l in BR:
     I=W/24; d=2*L*R[w]*I; ok('%s: load %.1f A, fuse %g A, wire %d AWG'%(f,I,a,w),I*1.25<=a<=AMP[w] and d/24<.10,'drop %.2f V (%.1f%%)'%(d,100*d/24))
 two=lambda f:[b for b in BR if b[0]==f][0][1]; ok('Kits, safety relay and outlet processor stay powered after an emergency stop',all(two(f)=='always on' for f in('F2','F3','F4')))
 ok('Every pump and valve loses power after an emergency stop',all(b[1]!='always on' for b in BR if re.search(r'P-0|DP-|AP-|SV-|IV-',b[6])))
+ok('House water passes the water stop K5 at both shutoffs',all('K5' in SERIES[v] for v in('SV-S','IV-01')))
+ok('Filling the mixing tank passes the high switch, and every delivery the outlet relay','LSHH-M' in SERIES['FV-01'] and 'K4' in SERIES['SV-01'])
+sf={r[1] for r in SAFE}; ok('The water stop has its own look at the meter and the tray',{'FT-01','LS-T','K5'}<=sf); ok('The outlet check has its own probes and relay',{'AT-03','AT-04','K4'}<=sf and not any(r[2] in('AT-03','AT-04') for r in INP))
+ok('Everything on data line B1 has a board to answer for it',{q.strip() for r in INP if r[1]=='B1' for q in r[2].split(',')}<=set(B1_NODES)|{'WT-01','WT-02'},', '.join(B1_NODES))
 print('%d failed'%bad); sys.exit(bad>0)

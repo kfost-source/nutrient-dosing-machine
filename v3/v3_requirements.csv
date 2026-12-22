@@ -7,7 +7,7 @@ P1-05,"First brief: sends a slightly concentrated formula to a downstream tank, 
 P1-06,First brief: feeds a family of four off-grid (scope later set by the owner to fresh produce only),Not met,"Vegetables 99%, fruit 25% of the guideline from 40 m2; none of the fruit at half yield"
 P1-07,First brief: adjusts the recipe to what each tank asks for,Met on paper,"Zone level, pH, EC, temperature drive each batch, delivery strength and pH up"
 P1-08,"First brief: three black tanks A, B, C plus pH up, pH down and EC adjustment",Met on paper,All fitted. Version 2 had left pH up and the EC bottle out
-P1-09,"First brief: feedback, fault resistance, screen alerts",Needs a physical test,Reworked code passes 85 of 85 simulated cases; never run on a real board
+P1-09,"First brief: feedback, fault resistance, screen alerts",Needs a physical test,Reworked code passes 88 of 88 simulated cases; never run on a real board
 P1-10,"First brief: quality for 1,000 paying customers",Still to be designed,Production package starts after detailed design
 P1-11,First brief: open source,Met on paper,Licenses already chosen; supplier shapes must be replaced before CAD is published
 P1-12,First brief: Growing Pod sales with decentralized payment,Met on paper,Concept and threat model done in Version 1; no software
@@ -49,14 +49,14 @@ ENV-05,Wetted parts take pH 2.0 to 8.5,Needs a physical test,90-day soak test
 ENV-06,55 dBA or less (target),Needs a physical test,
 ENV-07,Stops below 3 C or when too hot,Needs a physical test,No new batch below 3 C water or above 50 C in the control box; simulated
 ELE-01,"24 VDC bus, battery or solar, optional listed adapter",Met on paper,
-ELE-02,"Works from 21 to 30 V, survives 33 V and reversal",Met on paper,"One 16.8 to 33.6 V converter feeds a steady 24 V rail; reversed-battery protection drawn, part to be chosen"
+ELE-02,"Works from 21 to 30 V, survives 33 V and reversal",Met on paper,"One 16.8 to 33.6 V converter feeds a steady 24 V rail. Input guard SP-1 (own board, circuit drawn) blocks a reversed supply and cuts off under 19.8 V and over 31.8 V; it survives 33 V but does not run on it"
 ELE-03,Average 50 W or less (target),Met on paper,"36 W on a peak day, 43 with growth"
 ELE-04,30% spare supply capacity,Met on paper,"Needs 338 W including converter loss, once the refill valves are counted; adapter 360 W, converter 480 W"
 ELE-05,"Outputs good for 205,000 cycles",Met on paper,"Solid-state outputs throughout. Crop valves claim 80,000 moves; the busiest, the drain, makes about 26,000 in ten years"
 ELE-06,Every branch protected on the positive side,Met on paper,Version 1 layout
 ELE-07,Peak 240 W or less (target),Met on paper,"237 W, worst simultaneous load with the water tank refilling"
-ELE-08,"Survives 50 V, charge controller for solar",Still to be designed,
-ELE-09,Safe behavior below 21 V,Still to be designed,
+ELE-08,"Survives 50 V, charge controller for solar",Still to be designed,"Input guard SP-1 stands 50 V all the time by calculation, circuit drawn. The charge controller for solar panels is not chosen"
+ELE-09,Safe behavior below 21 V,Needs a physical test,No new batch below 22 V (simulated). Input guard SP-1 cuts everything off at 19.8 V and comes back at 20.8 V; every valve closes without power
 DOS-01,Doses within 2%,Needs a physical test,"1.63% calculated, 1.95 with growth"
 DOS-02,"Same for 99% of doses, all conditions",Needs a physical test,Pump and scale rig
 DOS-03,Acid and base to 0.1 mL,Needs a physical test,
@@ -85,13 +85,13 @@ DOS-25,Rejected batch diluted to pH 5.0 before drain,Needs a physical test,In th
 DOS-26,Zone pH inside the crop range over 7 days (target),Not met,"Much closer. By calculation every crop settles within 0.4 of its goal for waters from 0 to 125 mg/L, 0.12 on average. Cucumber ends at 5.8 at most against a range of 5.0 to 5.5. Plant uptake over 7 days is not included"
 CTL-01,Runs with no screen or network,Met on paper,"Version 3 code, simulated"
 CTL-02,"Screen can request, never bypass",Met on paper,
-CTL-03,Free archived tools and a second controller,Still to be designed,Same code on the Opta and on the production board
+CTL-03,Free archived tools and a second controller,Still to be designed,"Same code on the bought controller and on own board PLC-1. Its circuit is drawn in KiCad, free and open; the program that ties the code to either board is not written"
 CTL-04,"Dose limits by rate, batch and day",Met on paper,
 CTL-05,Crops survive 24 h alone,Met on paper,Simulated: every crop gets a full peak day of water with the machine off
 CTL-06,Harm limits per crop and stage,Met on paper,Limits table carried over
-CTL-07,Two years of logs,Still to be designed,
-CTL-08,"No default password, signed updates",Still to be designed,"No factory code, salted hash, tested on the simulated machine. Signed updates not designed"
-CTL-09,Hardware watchdog within 1 s,Needs a physical test,Simulated with a 0.9 s hardware watchdog; Version 1's 2 s relay must be replaced
+CTL-07,Two years of logs,Still to be designed,PLC-1 has two 16 MB memory chips; two years of logs need about 5 MB. The program that writes them is not written
+CTL-08,"No default password, signed updates",Still to be designed,"No factory code, salted hash, tested on the simulated machine. The processor on PLC-1 can refuse unsigned programs; the update path is not written"
+CTL-09,Hardware watchdog within 1 s,Needs a physical test,"Two watchdogs of different kinds on safety board OS-1, one in each emergency stop channel: they let go after 0.62 to 0.91 s in a circuit simulation of 512 part tolerances. The prototype uses a bought watchdog relay"
 CTL-10,Checksums on recipes,Met on paper,Check number on recipes and limits; a change by itself holds the batch; simulated
 CTL-11,Daily totals survive power loss,Needs a physical test,Simulated: daily totals and the pump corrections survive a power loss
 HMI-01,"7 in, 800 cd/m2, gloves, by the E-stop",Still to be designed,Panel found at 800 cd/m2 typical that works with thick gloves; its guaranteed minimum is still to be asked
@@ -103,7 +103,7 @@ SAF-02,Hard-wired E-stop,Met on paper,Version 1 two-channel chain
 SAF-03,No automatic restart,Met on paper,Simulated: waits for a person after a power loss
 SAF-04,Hard-wired high-level switch,Met on paper,
 SAF-05,"Acid and base apart, vented, contained",Met on paper,Version 1 cups and vented caps
-SAF-06,Lockable disconnect and input protection,Met on paper,Lockable switch QS-1 and input protection SP-1 drawn; parts to be chosen
+SAF-06,Lockable disconnect and input protection,Met on paper,"Lockable switch QS-1 and input guard SP-1, both with part numbers; the circuit of SP-1 is drawn"
 SAF-07,All off within 1 s on power or controller loss,Needs a physical test,Simulated: controller freeze and power loss switch everything off within 1 s; the red lamp hangs on the watchdog
 SAF-08,Child cannot reach acid or start dosing,Needs a physical test,"Screen code tested; key lock chosen for the acid cabinet, on the 3D list; crop drums open only with a special key"
 SAF-09,"Two shutoffs in series, one at the source",Met on paper,"Two shutoffs in series, one at the source; simulated for a stuck and a welded inlet"
@@ -112,11 +112,11 @@ SAF-11,1 N acid or other reagent classed not corrosive,Needs a physical test,"pH
 SAF-12,Bonding 0.1 ohm,Needs a physical test,
 SAF-13,Broken sensor wire is safe,Needs a physical test,"Leak loop, high switch and stop are closed circuits; probes out of range stop delivery"
 SAF-14,Nothing over 35 VDC inside,Met on paper,
-SAF-15,Water volume limited in hardware,Still to be designed,
+SAF-15,Water volume limited in hardware,Needs a physical test,"Safety board OS-1 cuts both house valves with relay K5: wet tray, 90 L without a pause, or 30 minutes. Its own processor, meter input and tray input. Simulated: a program gone wild leaves 0.3 L in the tray"
 SAF-16,Cleaning mode locked out,Met on paper,Cleaning water can only go to the drain; a power cut still ends in rinsing; simulated
 SAF-17,"Outputs compared with commands, 2 s",Needs a physical test,"Valves, relay K4 and the house shutoff are tested after every delivery; blend and tank level are compared with the commands. Simulated"
-SAF-18,Hardware limit on dose time,Still to be designed,
-SAF-19,"Acid and base pumps never powered together, in hardware",Needs a physical test,"Changeover relay K3 gives power to the acid pumps or the pH up pump, never both; drawn and simulated"
+SAF-18,Hardware limit on dose time,Needs a physical test,"A timer made of parts on board SB-1 stops the pumps for A, B, C, D and E after 160 to 217 s; the longest real dose is 96 s. The two fine pumps run for a whole delivery and are guarded by the outlet check"
+SAF-19,"Acid and base pumps never powered together, in hardware",Needs a physical test,"Changeover relay K3 gives power to the acid pumps or the pH up pump, never both. On SB-1 one chip lets only one of the seven pump drivers work at a time. Drawn, checked in the netlist and simulated"
 SAF-20,"Flow faults stop in 5 s, 2 L or less",Needs a physical test,"Simulated: hose off stops after 1.0 L plus 3%, a stuck zone valve sends 2.3 L to the wrong crop, a burst supply hose is shut after 8 s"
 SAF-21,Safety parts proof-tested every 30 days,Needs a physical test,"Monthly guided test of the high switch, tray sensor and stop button; no new batch a week after it is overdue. Simulated"
 SAF-22,Fuse within 300 mm of the battery,Met on paper,
@@ -134,7 +134,7 @@ ZON-04,Aeration settles pH in 12 h,Needs a physical test,Calculated: within 0.02
 ZON-05,"35 VDC or less, IP67 in the tank",Met on paper,"24 V; submersible pump and probes IP68, kit box IP67"
 ZON-06,Six kits 60 W or less (target),Met on paper,"About 26 W average for six kits on a peak day, by running pumps, air and probes only when needed"
 GRO-01,"95% of vegetables, 20% of fruit guideline (target)",Met on paper,"99% and 25%, at planning yields"
-CST-01,"3,225 USD at 1,000 units (target)",Not met,"About 6,690 part by part: 3,480 from public prices less an assumed 28% discount, 2,540 estimated parts, 660 assembly. The finished 3D model showed parts that were missing from the list, about 200. Crop-zone kits are extra: about 2,400 for six at volume"
+CST-01,"3,225 USD at 1,000 units (target)",Not met,"About 6,810 part by part: 3,490 from public prices less an assumed 28% discount, 2,660 estimated parts, 660 assembly. The boards of our own are now counted part by part, and the screen is a bought one, about 70 dearer than designing a screen board. Crop-zone kits are extra: about 2,460 for six at volume"
 CST-02,"1,500 USD a year (target)",Met on paper,"1,495; 1,640 with 13 cold weeks, which misses"
 MFG-01,5.5 h assembly and test (target),Not met,8.9 h
 MFG-02,Control plan for critical features,Still to be designed,

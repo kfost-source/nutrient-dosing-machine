@@ -48,10 +48,10 @@
   "basis": "e"
  },
  {
-  "item": "node board, IP67 box, driver, fuse",
-  "prototype_usd": 70,
-  "volume_usd": 30,
-  "basis": "e"
+  "item": "own board NB-K (circuit in electronics/), IP67 box",
+  "prototype_usd": 100,
+  "volume_usd": 44,
+  "basis": "e; board 36 at volume, once six are made together"
  },
  {
   "item": "fill head, overflow, trap, screen (moulded or printed)",

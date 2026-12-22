@@ -1,0 +1,19 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T14:12:00+0000",
+    "kicad_version": "9.0.3",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/75397e0d-04e8-56ef-88bb-7fa97977429f",
+            "violations": []
+        },
+        {
+            "path": "/Scales/",
+            "uuid_path": "/75397e0d-04e8-56ef-88bb-7fa97977429f/02ffb959-3b0c-572b-84af-0ba0d6d4863b",
+            "violations": []
+        }
+    ],
+    "source": "WB-1_scale_board.kicad_sch"
+}

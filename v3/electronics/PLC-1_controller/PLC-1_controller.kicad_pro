@@ -1,0 +1,42 @@
+{
+ "board": {},
+ "meta": {
+  "filename": "PLC-1_controller.kicad_pro",
+  "version": 3
+ },
+ "schematic": {
+  "legacy_lib_dir": "",
+  "legacy_lib_list": []
+ },
+ "sheets": [
+  [
+   "dd8645db-7f40-5499-aa5b-7bcbfbbc0427",
+   "Root"
+  ],
+  [
+   "9a875a09-0dbf-50f2-a482-e3a214d8d69b",
+   "Power"
+  ],
+  [
+   "156a3439-e384-54fa-ad8f-580de66cbe65",
+   "Processor and memory"
+  ],
+  [
+   "2324c848-3bd5-57eb-819c-fd02eb00e095",
+   "Switched 24 V outputs"
+  ],
+  [
+   "5653d5b7-0b45-52f0-8be8-c3d0919b6b7b",
+   "Terminals of the outputs and check of the outputs"
+  ],
+  [
+   "a1abd036-78a7-51c3-ad82-afeebb13ba7e",
+   "Inputs"
+  ],
+  [
+   "aece9c9c-9639-545c-800f-ef7704843fb2",
+   "Data lines"
+  ]
+ ],
+ "text_variables": {}
+}

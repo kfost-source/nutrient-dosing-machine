@@ -1,0 +1,26 @@
+{
+ "board": {},
+ "meta": {
+  "filename": "NB-K_kit_board.kicad_pro",
+  "version": 3
+ },
+ "schematic": {
+  "legacy_lib_dir": "",
+  "legacy_lib_list": []
+ },
+ "sheets": [
+  [
+   "411ba6ff-7e82-5ad3-a90f-3b33177cc7b8",
+   "Root"
+  ],
+  [
+   "03047511-718d-590a-a0f5-b03bba023918",
+   "Power, processor and outputs"
+  ],
+  [
+   "e4126215-f157-54bd-a368-dc5c2781d416",
+   "Sensors and data lines"
+  ]
+ ],
+ "text_variables": {}
+}

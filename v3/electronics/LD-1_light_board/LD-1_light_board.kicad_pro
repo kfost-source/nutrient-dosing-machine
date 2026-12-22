@@ -1,0 +1,22 @@
+{
+ "board": {},
+ "meta": {
+  "filename": "LD-1_light_board.kicad_pro",
+  "version": 3
+ },
+ "schematic": {
+  "legacy_lib_dir": "",
+  "legacy_lib_list": []
+ },
+ "sheets": [
+  [
+   "c1c292dc-8f7a-5096-ad27-c753c5012650",
+   "Root"
+  ],
+  [
+   "d6844f88-5df7-505f-87d4-45e5e114b81a",
+   "Lights"
+  ]
+ ],
+ "text_variables": {}
+}

@@ -1,0 +1,22 @@
+{
+ "board": {},
+ "meta": {
+  "filename": "LT_level_strip.kicad_pro",
+  "version": 3
+ },
+ "schematic": {
+  "legacy_lib_dir": "",
+  "legacy_lib_list": []
+ },
+ "sheets": [
+  [
+   "96140ec4-e54d-59fd-89d9-fe70216efeb8",
+   "Root"
+  ],
+  [
+   "bbd25a6c-a1fd-5dc5-a5f3-ce2fd3649ec7",
+   "Level strip"
+  ]
+ ],
+ "text_variables": {}
+}

@@ -85,7 +85,7 @@ s=S(2,'Power and safety wiring','One regulated 24 V rail feeds everything. The e
 def blk(x,y,w,h,v,n='',f='#fff'): s.box(x,y,w,h,f); s.tag(x+w/2,y+20,v); [s.t(x+w/2,y+36+14*i,q,11,'middle',c=C['mu']) for i,q in enumerate(n.split('/')) if q]
 P=C['pw']
 blk(40,120,150,70,'BAT-1','24 V LiFePO4 battery,/22 to 29.2 V, or solar'); blk(40,215,150,70,'PS-01','listed adapter, 360 W,/instead of a battery')
-s.l([(190,155),(230,155)],P,4,0); s.l([(190,250),(210,250),(210,155)],P,4,0,d='7 5'); blk(230,130,90,56,'F0','30 A, within/300 mm of BAT-1'.replace('300 mm of BAT-1','300 mm')); s.l([(320,155),(340,155)],P,4); blk(340,130,92,56,'QS-1','lockable/switch'); s.l([(432,155),(446,155)],P,4,0); blk(446,130,70,56,'CB-1','breaker/20 A'); s.l([(516,155),(530,155)],P,4,0); blk(530,130,130,56,'SP-1','surge and reversed-/battery protection'); s.l([(660,155),(690,155)],P,4); blk(690,120,170,76,'PS-02','24 V converter, 480 W/16.8 to 33.6 V in/24 V out, always steady','#fff6e5')
+s.l([(190,155),(230,155)],P,4,0); s.l([(190,250),(210,250),(210,155)],P,4,0,d='7 5'); blk(230,130,90,56,'F0','30 A, within/300 mm of BAT-1'.replace('300 mm of BAT-1','300 mm')); s.l([(320,155),(340,155)],P,4); blk(340,130,92,56,'QS-1','lockable/switch'); s.l([(432,155),(446,155)],P,4,0); blk(446,130,70,56,'CB-1','breaker/20 A'); s.l([(516,155),(530,155)],P,4,0); blk(530,130,130,56,'SP-1','cuts off if reversed,/under 20 or over 32 V'); s.l([(660,155),(690,155)],P,4); blk(690,120,170,76,'PS-02','24 V converter, 480 W/16.8 to 33.6 V in/24 V out, always steady','#fff6e5')
 s.l([(665,155),(665,222)],C['sig'],1.8); s.t(673,238,'battery voltage to U5',11,'middle',c=C['sig'])
 s.l([(860,155),(930,155)],P,5,0); s.t(880,142,'24 V',12,b=1,c=P); s.l([(930,155),(930,440)],P,6,0); s.t(918,140,'Bus 1, always on',13,'end',1) if 0 else None
 def row(y,b,x0,c=P):
@@ -105,7 +105,7 @@ blk(60,380,200,76,'S0','emergency stop, two separate/closed contacts'); s.l([(26
 blk(350,375,230,120,'SR-1','safety relay with two channels/drives K1 and K2/starts only after S1 is pressed/and both contacts are seen open','#fdeeee')
 s.l([(580,520),(630,520)],P,2.5,0) if 0 else None; s.l([(465,495),(465,593),(664,593)],C['ink'],2,d='5 4'); s.l([(465,523),(664,523)],C['ink'],2,d='5 4')
 blk(60,490,200,62,'S1','reset button, watched for/a stuck contact'); s.l([(260,515),(380,515),(380,497)],C['ink'],2)
-blk(60,590,200,93,'WD-1','watchdog: opens both/channels if the controller\'s/pulse stops for 0.9 s,/and lights the red lamp H1'.replace("\\'","'")); s.l([(260,636),(420,636),(420,497)],C['ink'],2); 
+blk(60,590,200,93,'WD-1','two watchdogs, one for each/channel: they open if the/pulse stops for 0.9 s, and/then light the red lamp H1'); s.l([(260,636),(420,636),(420,497)],C['ink'],2); 
 blk(60,715,200,62,'Controller','pulse from output Q24'); s.l([(160,715),(160,684)],C['sig'],2)
 s.box(60,815,520,120,'#fff'); s.t(74,836,'High switch LSHH-M in the mixing tank',13,b=1); s.t(74,856,'Its closed contact is in series with valve FV-01, so an overfull tank stops',12); s.t(74,872,'its own filling. A second contact tells the controller (I4).',12); s.tags|={'LSHH-M','FV-01'}
 for x,v in((100,'F8'),(230,'Q3'),(360,'LSHH-M'),(500,'FV-01')): s.box(x-32,890,64,28,'#f7f9fa'); s.t(x,909,v,12,'middle',1)
@@ -114,7 +114,13 @@ s.box(60,950,520,126,'#fff'); s.t(74,971,'Changeover relay K3: acid and pH up ca
 blk(470,1010,0,0,'') if 0 else None
 s.box(610,900,130,60,'#fdeeee') if 0 else None
 blk(480,700,100,0,'') if 0 else None
-blk(330,680,250,97,'OS-1','outlet check, its own small processor/reads AT-03 and AT-04, opens K4 below/pH 5.0 or above the limit for 1.5 s','#fdeeee'); s.l([(580,740),(640,740),(640,1043),(664,1043)],C['ink'],2,d='5 4')
+blk(330,680,250,97,'OS-1','safety board, own processor and fuse/K4 opens below pH 5.0 or above the/strength limit for 1.5 s/K5 opens on a wet tray or too much water','#fdeeee'); s.l([(580,740),(640,740),(640,1043),(664,1043)],C['ink'],2,d='5 4')
+s.box(950,400,690,224,'#fbfcfd','#9aa6ac',1.4,8); s.t(966,424,'Water stop K5: a limit on house water that the controller cannot pass',13,b=1)
+s.t(966,444,'Opens when the tray is wet or its cable is cut, after 90 L with no pause, or after 30 minutes. A normal refill is 17 L in 2 minutes,',11.4); s.t(966,460,'at most 72 L in 18 minutes with a very slow tap. OS-1 reads the meter FT-01 and the tray sensor LS-T itself.',11.4)
+for y0,q,v in((474,'Q1','SV-S'),(508,'Q2','IV-01')):
+    for x,n in((1010,'F8'),(1140,q),(1270,'K5'),(1400,v)): s.box(x-32,y0,64,26,'#f7f9fa'); s.t(x,y0+18,n,12,'middle',1); s.tags.add(n)
+    for a in(1042,1172,1302): s.l([(a,y0+13),(a+66,y0+13)],P,2.5)
+s.t(966,560,'Dosing pumps, on board SB-1',13,b=1); s.t(966,580,'One chip chooses one of the seven drivers, so two pumps can never run together. A timer made of parts, not program,',11.4); s.t(966,596,'stops DP-A, DP-B, DP-C, DP-D and DP-E after about 190 s. The longest real dose is 96 s. DP-U and DP-F run slowly for',11.4); s.t(966,612,'the whole delivery, 3 mL/min at most, so the outlet check guards them instead.',11.4)
 s.t(40,1120,'Every 24 V branch is fused on the positive side. All coils and motors have a diode or clamp. Returns are not switched. Wire sizes and voltage drops are in wire_list.csv.',12,c=C['mu']); s.t(40,1138,'The frame, tray and deck are bonded to one earth point. All parts inside stay below 35 V DC. A qualified person must review this before anyone builds it.',12,c=C['mu'])
 T2=s.save('sheet2_power_safety.svg')
 # ------------------------------------------------ sheet 3: signals
@@ -125,15 +131,15 @@ def table(x,y,w,ttl,rows,cols=(48,86)):
         yy=y+28+i*24; s.box(x,yy,w,24,'#fff' if i%2 else '#f8fafb','#c9d2d7',.8,0); s.t(x+10,yy+17,r[1],12.5,b=1,c=C['sig']); s.t(x+cols[0],yy+17,r[2],12.5,b=1); s.t(x+cols[0]+cols[1],yy+17,r[3],12); s.t(x+w-8,yy+17,r[0],10.5,'end',c=C['mu']); [s.tags.add(q.strip()) for q in r[2].split(',')]
     return y+28+len(rows)*24
 Q=[r for r in OUT if r[1][0]=='Q']; R=[r for r in OUT if r[1][0]!='Q']
-y=table(40,100,520,'Switched 24 V outputs, 25 of 36',Q); s.t(40,y+22,'Prototype: controller with four output modules. Production: one own board.',12,c=C['mu'])
-y=table(580,100,520,'Speed, pump and data outputs',R,(48,70)); y=table(580,y+24,520,'Digital inputs, 24 V',[r for r in INP if r[1][0]=='I'],(48,70)); y=table(580,y+24,520,'Analog inputs',[r for r in INP if r[1][0]=='U'],(48,82))
+y=table(40,100,520,'Switched 24 V outputs, 25 of 36',Q); s.t(40,y+22,'Prototype: bought controller with four output modules. Production: own board PLC-1.',12,c=C['mu']); y=table(40,y+44,520,'Safety board OS-1, reads and switches by itself',[[a[3],a[0],a[1],a[2]] for a in SAFE]); s.t(40,y+20,'Prototype: a second bought controller, and a bought watchdog relay with two contacts for WD-1.',12,c=C['mu'])
+y=table(580,100,520,'Pumps and lights on board SB-1, and a self-test',R,(48,70)); y=table(580,y+24,520,'Digital inputs, 24 V',[r for r in INP if r[1][0]=='I'],(48,70)); y=table(580,y+24,520,'Analog inputs',[r for r in INP if r[1][0]=='U'],(48,82))
 y=table(1120,100,520,'Data lines, RS-485',[r for r in INP if r[1][0]=='B'],(48,140))
-s.t(1120,y+22,'B1 scales and levels. B2 probes, each isolated. B3 crop-zone kits.',12,c=C['mu']); s.t(1120,y+38,'Each line has a 120 ohm resistor at both ends and its own shielded pair.',12,c=C['mu'])
+s.t(1120,y+22,'B1 boards SB-1, WB-1 and four level strips. B2 probes, isolated. B3 crop-zone kits.',12,c=C['mu']); s.t(1120,y+38,'Each line has a 120 ohm resistor at both ends and its own shielded pair.',12,c=C['mu'])
 y+=62
 def b3(x,y,w,h,v,n,f='#fff'): s.box(x,y,w,h,f); s.tag(x+w/2,y+20,v); [s.t(x+w/2,y+36+14*i,q,11,'middle',c=C['mu']) for i,q in enumerate(n.split('/')) if q]
-b3(1290,y+110,180,90,'PLC-1','controller, runs/ndm3_core.h/works with no screen','#eef5fb'); b3(1120,y,150,74,'HMI-1','touchscreen: may ask,/never bypass'); b3(1490,y,150,74,'SB-1','stepper and light board/S1 to S8'); b3(1120,y+240,150,74,'OS-1','outlet check: gets only/the strength limit','#fdeeee'); b3(1490,y+240,150,74,'X20','to six crop-zone kits')
-for p,n,tx,ty in(([(1270,y+37),(1330,y+37),(1330,y+108)],'Ethernet',1278,y+30),([(1430,y+108),(1430,y+37),(1488,y+37)],'RS-485',1436,y+30),([(1330,y+202),(1330,y+277),(1272,y+277)],'RS-485, I9',1276,y+296),([(1430,y+202),(1430,y+277),(1488,y+277)],'B3',1440,y+296)): s.l(p,C['sig'],2.4); s.t(tx,ty,n,11,c=C['mu'])
-s.t(1120,y+345,'A broken wire is safe: the leak loop, the high switch and the emergency stop',12); s.t(1120,y+361,'are closed circuits, 4 to 20 mA and data lines are checked for silence,',12); s.t(1120,y+377,'and a probe out of range stops delivery.',12); s.t(1120,y+401,'The three flow meters need inputs that count pulses by interrupt.',12); s.t(1120,y+417,'Q24 must be solid state, because it switches four times a second.',12)
+b3(1290,y+110,180,90,'PLC-1','controller, runs/ndm3_core.h/works with no screen','#eef5fb'); b3(1120,y,150,74,'HMI-1','touchscreen: may ask,/never bypass'); b3(1490,y,150,74,'SB-1','pump and light board/A1, A2, S1 to S8'); b3(1120,y+240,150,74,'OS-1','safety board: gets only/the limit and the pulse','#fdeeee'); b3(1490,y+240,150,74,'X20','to six crop-zone kits')
+for p,n,tx,ty in(([(1270,y+37),(1330,y+37),(1330,y+108)],'Ethernet',1278,y+30),([(1430,y+108),(1430,y+37),(1488,y+37)],'B1',1436,y+30),([(1330,y+202),(1330,y+277),(1272,y+277)],'link by light, I9',1276,y+296),([(1430,y+202),(1430,y+277),(1488,y+277)],'B3',1440,y+296)): s.l(p,C['sig'],2.4); s.t(tx,ty,n,11,c=C['mu'])
+s.t(1120,y+345,'A broken wire is safe: the leak loop, the high switch and the emergency stop',12); s.t(1120,y+361,'are closed circuits, 4 to 20 mA and data lines are checked for silence,',12); s.t(1120,y+377,'and a probe out of range stops delivery.',12); s.t(1120,y+401,'The three flow meters need inputs that count pulses by interrupt.',12); s.t(1120,y+417,'Q24 must be solid state, because it switches four times a second.',12); s.t(1120,y+441,'The circuit of every own board is in electronics/. Its program is not written yet.',12)
 T3=s.save('sheet3_signals.svg')
 # ------------------------------------------------ sheet 4: crop-zone kit
 s=S(4,'Crop-zone kit, plumbing and wiring','One of these stands at each crop. Tanks: 55 gal drum for lettuce and pepper, two joined for tomato and strawberry, 30 gal drum for herbs and cucumber.')
@@ -155,8 +161,8 @@ s.l([(1385,450),(1385,480),(990,480),(990,520+6*62)],C['sig'],2.5,0)
 for i,(a,b,c) in enumerate(rows): yy=520+i*62; s.l([(990,yy),(1040,yy)],C['sig'],2.5); s.box(1040,yy-20,600,40,'#f7f9fa'); s.tag(1052,yy+5,a,a='start'); s.t(1120,yy+5,b,12.5); s.t(1628,yy+5,c,12,'end',c=C['mu'])
 s.t(960,985,'The kits stop their pumps and air while the machine is delivering to them.',12); s.t(960,1002,'After an emergency stop the kits keep watering, because they can only move solution',12); s.t(960,1019,'that is already in the crop tank.',12); s.t(960,1043,'The machine checks each delivery twice: with FT-K while it flows, and with LT-K afterwards.',12)
 T4=s.save('sheet4_crop_kit.svg')
-want={x for t in TUBES for x in t[:2]}-{'House tap','Air gap','Overflow hose','Wand','Drain hose'}-{'Outlet %d'%i for i in range(1,9)}; print('sheet 1 lacks:',sorted((want|{r[2] for r in INP if r[2] in('FT-01','FT-02','FT-03','PT-01','WT-01','WT-02','LS-T','LT-W','AT-01A','AT-01B','AT-02')}|{'AT-03','AT-04','AP-01','AP-02','AP-03'})-T1)); print('sheet 2 lacks:',sorted({b[0] for b in BR}-T2)); print('sheet 3 lacks:',sorted({q.strip() for r in OUT+INP for q in r[2].split(',')}-T3))
+want={x for t in TUBES for x in t[:2]}-{'House tap','Air gap','Overflow hose','Wand','Drain hose'}-{'Outlet %d'%i for i in range(1,9)}; print('sheet 1 lacks:',sorted((want|{r[2] for r in INP if r[2] in('FT-01','FT-02','FT-03','PT-01','WT-01','WT-02','LS-T','LT-W','AT-01A','AT-01B','AT-02')}|{'AT-03','AT-04','AP-01','AP-02','AP-03'})-T1)); print('sheet 2 lacks:',sorted({b[0] for b in BR}-T2)); print('sheet 3 lacks:',sorted({q.strip() for r in OUT+INP+[['',a[0],a[1]] for a in SAFE] for q in r[2].split(',')}-T3))
 import csv
 csv.writer(open(H+'/tube_list.csv','w',newline='')).writerows([['from','to','line','inside_diameter_mm','carries']]+TUBES+[[a,b,'air','4','air'] for a,b in AIR])
 R={16:.0132,18:.021,20:.0333}; csv.writer(open(H+'/wire_list.csv','w',newline='')).writerows([['branch','bus','fuse_A','wire_AWG','one_way_length_m','peak_W','voltage_drop_V','loads']]+[[f,b,a,w,L,W,round(2*L*R[w]*W/24,2),l] for f,b,a,w,L,W,l in BR])
-csv.writer(open(H+'/signal_list.csv','w',newline='')).writerows([['terminal','direction','tag','what','name_in_code']]+[[r[1],'out',r[2],r[3],r[0]] for r in OUT]+[[r[1],'in',r[2],r[3],r[0]] for r in INP])
+csv.writer(open(H+'/signal_list.csv','w',newline='')).writerows([['terminal','direction','tag','what','name_in_code']]+[[r[1],'out',r[2],r[3],r[0]] for r in OUT]+[[r[1],'in',r[2],r[3],r[0]] for r in INP]+[[r[0]+' on OS-1','out' if r[1][0]=='K' or r[1]=='WD-1' else 'in',r[1],r[2],r[3]] for r in SAFE])

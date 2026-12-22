@@ -2,6 +2,37 @@
 
 No version has been built, tested on hardware or certified.
 
+## 3.1.0, 22 December 2026
+
+The circuits of our own boards, and a correction to 3.0.0.
+
+Corrected
+- the plan in 3.0.0 had nothing that told the dosing pump motors when to step. A new pump board, SB-1, now does
+- the level sensors in 3.0.0 couldn't reach the controller, because their chip can only talk over a few centimeters. Each level strip now has
+  its own small processor and sends its reading over the data line
+
+Added
+- schematics for eight boards of our own, as KiCad 9 projects and a 27-page PDF, in [`v3/electronics/`](v3/electronics/), with a rule check
+- an independent limit on house water, a second watchdog, a hardware timer on the five large dosing pumps, and an input guard against wrong
+  battery voltage
+- three new simulated cases, 88 in all, and six new part faults: 121 of 123 end safely in simulation
+
+Changed
+- **don't drill the eight driver board holes on sheet 160 yet**, because SB-1 replaces the two boards they were for. Sheets 160, 301, 302 and
+  303 are now revision C
+- estimated cost is now about $6,810 each at 1,000 units and $17,390 for one prototype, and six crop kits are about $2,460 at volume
+- parts list, requirements, diagrams, hazard study and controller program match the new boards. The 3D model and pictures are unchanged, so
+  they don't show the new boards yet
+
+Known limits
+- the circuits are schematics only: nothing has been laid out, built or programmed, and an electronics engineer should review them first
+- the output chip ITS716G and its second source BTS716G are on back order until mid 2027
+- nothing has been built or run on hardware, and the controller program has only run in simulation
+- strength figures are hand calculations
+- no seller has quoted
+- the sizes of the motor valves are assumed: measure the real parts first
+- the wiring needs review by a qualified person
+
 ## 3.0.0, 22 December 2026
 
 First full release of the Version 3 design, with build drawings.

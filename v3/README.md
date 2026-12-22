@@ -15,23 +15,29 @@ study that is not published here.
 - **Size:** 997.1 x 609.5 x 1,079.5 mm.
 - **Weight:** 161.5 kg empty, 220.9 kg full, calculated from the 3D model.
 - **Stability:** tips only past 20.0 degrees at worst. The empty machine takes about 312 N sideways at the top; the goal is 250 N.
-- **Cost:** about $6,690 each at 1,000 units and $17,330 for one prototype. These are estimates: see [Cost](#cost).
+- **Cost:** about $6,810 each at 1,000 units and $17,390 for one prototype. These are estimates: see [Cost](#cost).
 - **Drawings:** 85 build drawings, for a first prototype.
+- **Circuits:** schematics for the eight circuit boards of our own.
 
 ## Before you build
 
-- **The circuits of our own boards are not designed.** That covers the production controller board, the light board and the level strips. The
-  prototype uses bought controllers instead of the controller board.
+- **The circuits of our own boards are schematics only.** No board has been laid out, built or programmed. An electronics engineer should
+  review them first. Even one prototype needs five of the eight boards, and its crop kits need a sixth.
+- **Don't drill the eight driver board holes on sheet 160 yet.** Our own pump board, SB-1, replaces the two bought boards they were for, and
+  its layout will give the new holes.
+- **The output chip ITS716G is on back order until mid 2027,** and so is its second source, BTS716G. The production controller and the crop
+  kit board use it.
 - **The wiring needs review by a qualified person.** Fuse and wire sizes are first choices from calculated loads.
 - **A welder and a machinist should review the drawings** before work starts.
-- **Some sizes are assumed,** above all the motor valves and the holes for the driver boards. Measure the real parts first.
+- **Some sizes are assumed,** above all the motor valves. Measure the real parts first.
 - **The program has never run on a real board.** The link between the program and a real board's inputs and outputs is not written.
+- **The house supply must give at least 5 L/min.** At 4 L/min, ten of the simulated cases fail.
 - **Strength is calculated by hand,** with simple beams and joints. Lifting one end of the full machine by a handle stays just under our own
   safety margin (2.8 against 3), so empty it first.
 - **The mixing recipe needs jar tests,** and the acid step needs a test with real water.
-- Of 144 requirements, 64 are met on paper, 46 need a physical test, 26 still have to be designed, 6 are not met and 2 were waived: see
+- Of 144 requirements, 64 are met on paper, 49 need a physical test, 23 still have to be designed, 6 are not met and 2 were waived: see
   [`v3_requirements.csv`](v3_requirements.csv).
-- Two of the 117 simulated part faults do not end safely: a wand leak that needs two faults at once, and one delivery under way when the
+- Two of the 123 simulated part faults do not end safely: a wand leak that needs two faults at once, and one delivery under way when the
   house water suddenly changes.
 
 ## Files
@@ -44,8 +50,9 @@ study that is not published here.
 | [`v3_parts.csv`](v3_parts.csv) | the choice made for each part of the machine, and what is open |
 | [`v3_requirements.csv`](v3_requirements.csv) | 144 requirements with the status of each |
 | [`v3_stock_packs.csv`](v3_stock_packs.csv) | grams of each salt in a stock pack |
+| [`electronics/`](electronics/) | [schematics of our own eight boards in one PDF](electronics/NDM-V3_circuits.pdf), 27 pages, with the KiCad 9 projects, the reasons for each board, checks, parts and cost |
 | [`diagrams/`](diagrams/) | [plumbing, power, controller wiring and crop kit](diagrams/NDM-V3_plumbing_and_wiring.pdf), with lists and a rule check |
-| [`controls/`](controls/) | controller program, simulated machine, 85 test cases and touchscreen |
+| [`controls/`](controls/) | controller program, simulated machine, 88 test lines and touchscreen |
 | [`hazard/`](hazard/) | part-by-part hazard study |
 | [`zone-kit/`](zone-kit/) | the kit that stands at each crop: sizes, cost, program, 13 test cases, 3D model |
 | [`calcs/`](calcs/) | calculations for cost, pressure and flow, pH, shelves, joints, handles and casters, with their results |
@@ -61,8 +68,8 @@ published sizes, and the rest are stand-ins: [`part-sources.csv`](cad/layout-3/p
 
 ## Cost
 
-About $6,690 each at 1,000 units and $17,330 for one prototype. No seller has quoted. The first figure assumes a 28% volume discount on the
-parts that have a public price; without it the figure is about $8,240. The kits at the crops are extra, about $2,380 for six at volume.
+About $6,810 each at 1,000 units and $17,390 for one prototype. No seller has quoted. The first figure assumes a 28% volume discount on the
+parts that have a public price; without it the figure is about $8,170. The kits at the crops are extra, about $2,460 for six at volume.
 
 ## Measure before cutting
 
@@ -83,7 +90,7 @@ These sizes are assumed or come from a sister part. Buy the part and measure it 
 13. Control box: corner hole pattern, door cutouts and the size of the two contactors (45 mm wide, 59 mm deep). Sheet 156.
 14. Air pumps, door latches, hinges and key lock: drill from the real parts. Sheets 135, 137, 139, 154, 166 and 167.
 15. Probe boxes: lid, screws and cable exits. Sheets 176 to 178.
-16. Driver boards inside the stock pump box (prototype only): hole pattern of the speed driver, 84.5 x 62 mm, and of the stepper board. Sheet 160.
+16. Pump board SB-1 inside the stock pump box: wait for its layout before drilling the eight board holes of sheet 160. It replaces the two bought driver boards.
 
 ## Not included in the parts list
 
@@ -108,7 +115,7 @@ g++ -std=c++11 -O2 -I. -I../controls/core -I../controls/sim zone_kit_sim.cpp -o 
 ```
 
 The hazard run takes a few minutes: see [`hazard/README.md`](hazard/README.md). `python3 diagrams/check.py` runs the wiring and plumbing
-rules, and `python3 tools/check_numbers.py` compares the numbers in all the files.
+rules, `python3 electronics/check_boards.py` checks the circuits, and `python3 tools/check_numbers.py` compares the numbers in all the files.
 
 The touchscreen on the simulated machine also needs Python 3:
 
@@ -119,4 +126,5 @@ python3 server.py --sim
 
 Then open http://localhost:8080.
 
-The CAD and drawing scripts need FreeCAD 26.3, and the picture scripts need Blender's `bpy` 5.3. The pH calculations need `phreeqpython`.
+The CAD and drawing scripts need FreeCAD 26.3, and the picture scripts need Blender's `bpy` 5.3. The pH calculations need `phreeqpython`. The
+schematics open in KiCad 9.

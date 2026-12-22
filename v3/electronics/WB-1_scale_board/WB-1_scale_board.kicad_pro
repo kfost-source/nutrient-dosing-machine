@@ -1,0 +1,22 @@
+{
+ "board": {},
+ "meta": {
+  "filename": "WB-1_scale_board.kicad_pro",
+  "version": 3
+ },
+ "schematic": {
+  "legacy_lib_dir": "",
+  "legacy_lib_list": []
+ },
+ "sheets": [
+  [
+   "75397e0d-04e8-56ef-88bb-7fa97977429f",
+   "Root"
+  ],
+  [
+   "02ffb959-3b0c-572b-84af-0ba0d6d4863b",
+   "Scales"
+  ]
+ ],
+ "text_variables": {}
+}

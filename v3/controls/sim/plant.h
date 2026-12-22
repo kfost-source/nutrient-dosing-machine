@@ -7,6 +7,7 @@
 #include <string>
 #include <functional>
 #include <vector>
+#include <atomic>
 using namespace ndm3;
 struct Faults { int deadPump = -1, wornPump = -1, zvOpen = -1, zvClosed = -1, zoneLost = -1, hoseOff = -1, tankLeak = -1, meterDead = -1, slowSplit = -1, dipBad = -1, wandInto = -2; float weak = 1, panelC = 35; bool fineOn = false, fineDead = false;   // weak: stock strength; fineOn: that pump will not stop. wandInto: -2 where it should go, -1 the floor, 0..2 another tank
   bool lowA = false, svOpen = false, inOpen = false, inWelded = false, fvOpen = false, leak = false, dryC = false, noWater = false, waterPump = false, estop = false, freeze = false, wandLeak = false, cvOpen = false, scaleBind = false, acidEmpty = false, acidSpill = false, trigger = false;
@@ -16,21 +17,23 @@ struct Water { float v = 0, alk = 0, ct = 0, p = 0, salt = 0, ec0 = 0, x = 0, cl
   float ph() const { float lo = 1, hi = 12; for (int i = 0; i < 22; i++) { float x = .5f * (lo + hi), h = powf(10, -x), a = h * h + 4.8e-7f * h + 4.8e-7f * 4.68e-11f, hco3 = 4.8e-7f * h / a, co3 = 4.8e-7f * 4.68e-11f / a, d = h * h / 7.08e-3f + h + 1.8e-7f, hp = 1.8e-7f / d, h3 = h * h / 7.08e-3f / d;
       float f = ct * (hco3 + 2 * co3) + p * (hp - h3) + 1000 * (1e-14f / h - h) - alk; if (f > 0) hi = x; else lo = x; } return .5f * (lo + hi); }
   float ec(float ph) const { return ec0 + salt + 350 * powf(10, -ph); } };
+static std::atomic<int> waterStopWrong{0};   // times the independent water stop tripped with a dry tray in a normal case
 struct Plant {
   std::function<void(Inputs&)> tamper; std::function<void(Outputs&)> drive, stick;   // for the part-by-part study: a lying sensor, an output driver stuck while it has power, a part stuck mechanically
   Faults f; Water t, src, out; float brk = 3.4f, stock[NT] = {8, 8, 8, 4.2f, .9f, 0, .9f}, zl[NZ], zec[NZ], got[NZ] = {0}, use[NZ], tank[NZ], tray = 0, floorL = 0, over = 0, drainL = 0, drainPhMin = 14, wrongL = 0, spillConc = 0, wandFloor = 0, inTotal = 0; double maxLevel = 0;
   Water zw[NZ]; float zoneCl = 0, abT = 0, trapped = 0, baseDead = 0, strongL = 0, stockX[3] = {1, 1, 1}, acidX = 1, baseX = 1, fineTot = 0, lineAcid = 0, ecMl = 0; bool fineBad = false, fineBase = false; float aerated(int z) const { Water w = zw[z]; float lo = 3, hi = 10; for (int i = 0; i < 22; i++) { float x = .5f * (lo + hi); w.ct = .014f * (1 + 4.8e-7f / powf(10, -x)); if (w.ph() > x) lo = x; else hi = x; } return .5f * (lo + hi); }   // pH in the crop tank once air has settled it
-  bool k4Weld = false, baseInBatch = false, acidBase = false, abViol = false, concAlone = false, mcr = true, hbLast = false, wandGood = true, twoLights = false, badLight = false; float hbAge = 0, zoneEcRatio = 0, zonePhMin = 14, badAcidL = 0; int wandTank = -1; Outputs o; OutletStop oc; float ecLimit = 9; Controller* ctl = 0;
+  bool k4Weld = false, baseInBatch = false, acidBase = false, abViol = false, concAlone = false, mcr = true, hbLast = false, wandGood = true, twoLights = false, badLight = false; float hbAge = 0, zoneEcRatio = 0, zonePhMin = 14, badAcidL = 0; int wandTank = -1; Outputs o; OutletStop oc; WaterStop ws; bool trayBlind = false; float ecLimit = 9; Controller* ctl = 0;
   float ecm = .3f, phm = 7, oph = 7, oec = .3f, tph = 7, soph = 7, fw = 0, fc = 0, fin = 0, press = 0, ampsC = 0, ampsW = 0, outV = 0; int k = 0;
   void source(float alk) { src.alk = alk; src.ct = alk * 1.06f + .05f; src.ec0 = .05f + .13f * alk; }
   void step(const Outputs& cmd, float dt, float demand) { o = cmd; k++; if (drive) drive(o); if (f.alk >= 0) source(f.alk);
     if (cmd.heartbeat != hbLast) { hbLast = cmd.heartbeat; hbAge = 0; } else hbAge += dt; mcr = !f.estop && !f.freeze && hbAge < .9f; if (!mcr) { bool hb = o.heartbeat; memset(&o, 0, sizeof o); o.heartbeat = hb; }     // emergency stop or the hardware watchdog removes all pump and valve power
     int nl = 0; for (int i = 0; i < NT; i++) nl += o.light[i]; if (nl > 1) twoLights = true; if (ctl && ctl->st == WAND && ctl->wandTank >= 0 && mcr && !(nl == 1 && o.light[ctl->wandTank])) badLight = true;
     if (oc.tripped || (o.testStop && !k4Weld)) { o.series = false; o.dose[P_BASE] = o.dose[P_FINE] = false; }                                                                   // the outlet stop has its own switch in the series valve's power
+    if (ws.tripped) o.source = o.inlet = false;                                                                                     // relay K5 of the water stop, in the power of both house water valves
     if (stick) stick(o);
     if (o.baseSel) o.dose[P_ACID] = o.dose[P_FINE] = false; else o.dose[P_BASE] = false;                                            // changeover relay in the pump power
     bool hi = t.v > 21; if (hi) o.fillValve = false; bool fill = o.fillValve || f.fvOpen;                                   // high switch wired in series with the filling valve
-    fin = o.source && (o.inlet || f.inOpen || f.inWelded) && !f.noWater ? 8 : 0; brk += fin * dt / 60; inTotal += fin * dt / 60; if (brk > 3.7f) { over += brk - 3.7f; brk = 3.7f; }
+    fin = o.source && (o.inlet || f.inOpen || f.inWelded) && !f.noWater ? 8 : 0; brk += fin * dt / 60; inTotal += fin * dt / 60; if (brk > 3.7f) { over += brk - 3.7f; if (overToTray) tray += brk - 3.7f; brk = 3.7f; }
     int zs[2] = {-1, -1}, nz = 0; bool cmdZone = false; for (int i = 0; i < NZ + 3; i++) { bool on = i == NZ ? o.drain : i == NZ + 1 ? o.recirc : i == NZ + 2 ? o.wand : o.zone[i]; if (on) { vq[i] += dt; vp[i] = fminf(1, vp[i] + dt / 7); } else { if (vq[i] >= 60) vp[i] = fmaxf(0, vp[i] - dt / 7); if (vp[i] <= 0) vq[i] = 0; }   // motor ball valve: with less than a minute of power it stays where it is
       if (i < NZ) { cmdZone |= o.zone[i]; if (((vp[i] > .2f && i != f.zvClosed) || i == f.zvOpen) && nz < 2) zs[nz++] = i; } } bool dr = vp[NZ] > .2f, rv = vp[NZ + 1] > .2f, wv = vp[NZ + 2] > .2f, path = (o.series || f.svOpen) && (nz || dr);
     bool wr = f.waterPump ? false : o.pumpW > .02f; float tw = wr && brk > .05f ? o.pumpW * 11.3f : 0; int routes = fill + path + (wv && f.trigger); if (!routes) tw = 0; ampsW = o.pumpW > .02f ? (brk > .05f && !f.waterPump ? 2.4f : .5f) : 0; fw += (tw - fw) * fminf(1, dt / .3f); if (fw < .02f) fw = 0; float siphon = f.wandLeak && !f.trigger && brk > .1f ? .5f : 0; float fwAll = fw + siphon; meterW = routes ? fw * (routes - fill) / routes : 0;                           /* FT-03 sits after the tee to the filling valve */
@@ -50,8 +53,10 @@ struct Plant {
     baseQ = fineQ = 0; if (f.leak) tray += .2f * dt / 60; if (t.v > maxLevel) maxLevel = t.v;
     if (k % 5 == 0) { tph = t.ph(); if (path) soph = out.ph(); } ecm += (t.ec(tph) - ecm) * fminf(1, dt / 8); phm += (tph - phm) * fminf(1, dt / 8); oph += (soph - oph) * fminf(1, dt / .8f); oec += (out.ec(soph) - oec) * fminf(1, dt / .8f);
     oc.tick(dt, path && cmdZone, ctl ? ctl->phOut(oph + f.outPhOff) : oph, oec, ecLimit);
+    { bool was = ws.tripped; ws.tick(dt, o.inlet, fin, trayBlind || tray <= .05f); if (ws.tripped && !was && tray <= .05f && !wsExpect) waterStopWrong++; }
     for (int i = 0; i < NZ; i++) { owed[i] += use[i] * demand * dt; bool still = i > 1 && ctl && ((ctl->st == DELIVER && ctl->zone == i) || ctl->chkZone == i); if (!still) { float d = fminf(owed[i], .1f * dt); if (d > zl[i]) d = zl[i]; zl[i] -= d; owed[i] -= d; } }
     /* drip pumps wait while their tank is being filled */ }
+  bool wsExpect = false, overToTray = false;   // the overflow hose of the water tank ends over the drip tray
   float vp[NZ + 3] = {0}, vq[NZ + 3] = {0};   // position and seconds of power of each motor ball valve: crops, drain, mixing loop, wand
   float meterW = 0, fineQ = 0; bool baseEver = false; float baseQ = 0, owed[NZ] = {0};
   void wandAdd(float d) { int to = f.wandInto == -2 ? wandTank : f.wandInto; if (to >= 0) stock[to] += to == wandTank ? d * 2 / 1.9f : d; else if (wandTank == -1 && f.wandInto == -2) tray += 0, rinseL += d; else wandFloor += d; }
@@ -69,6 +74,6 @@ static void setup(Controller& c, Plant& p, int n, float alk = 1.5f) {
 struct Res { Controller c; Plant p; uint32_t t = 0; std::vector<int> trace; float baseMl = 0; };
 static bool raised(const Controller& c, int a) { for (int i = 0; i < c.nlog && i < 64; i++) if (c.log[i].alarm == a) return true; return false; }
 // one 100 ms step of controller and machine together
-static void step(Res& r, float demand, bool reset = false) { r.t += 100; r.p.ctl = &r.c; Inputs in = r.p.sense(); in.reset = reset; if (reset) r.p.oc = OutletStop(); r.c.outletTrip = r.p.oc.tripped; r.p.ecLimit = r.c.ecLimit; r.p.wandTank = r.c.wandTank; if (!r.p.f.freeze) r.c.tick(r.t, in); if (r.trace.empty() || r.trace.back() != r.c.st) r.trace.push_back(r.c.st); r.p.step(r.c.out, .1f, demand); }
+static void step(Res& r, float demand, bool reset = false) { r.t += 100; r.p.ctl = &r.c; Inputs in = r.p.sense(); in.reset = reset; if (reset) { r.p.oc = OutletStop(); r.p.ws = WaterStop(); } r.c.outletTrip = r.p.oc.tripped; r.p.ecLimit = r.c.ecLimit; r.p.wandTank = r.c.wandTank; if (!r.p.f.freeze) r.c.tick(r.t, in); if (r.trace.empty() || r.trace.back() != r.c.st) r.trace.push_back(r.c.st); r.p.step(r.c.out, .1f, demand); }
 static float sun(double h) { h = fmod(h, 24); return h < 14 ? (float)(2.7 * sin(M_PI * h / 14)) : 0; }
 template <class Fn> static void run(Res& r, double hours, Fn inject) { while (r.t < hours * 3.6e6) { inject(r, r.t / 3.6e6); step(r, sun(r.t / 3.6e6)); } }

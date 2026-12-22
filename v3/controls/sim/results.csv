@@ -84,3 +84,6 @@ R-01,"40 random double-fault runs, set 1",PASS,"runs with acid and base together
 R-01,"40 random double-fault runs, set 2",PASS,"runs with acid and base together, A and B together, overflow, or an unsafe delivery: 0"
 R-01,"40 random double-fault runs, set 3",PASS,"runs with acid and base together, A and B together, overflow, or an unsafe delivery: 0"
 R-01,"40 random double-fault runs, set 4",PASS,"runs with acid and base together, A and B together, overflow, or an unsafe delivery: 0"
+W-01,"Program runs wild and holds both house valves open",PASS,"relay K5 closed both valves when 0.31 L stood in the tray, which holds 28.6 L"
+W-02,"Program runs wild, water on, and the tray sensor is dead too",PASS,"relay K5 closed both valves after 90 L; two faults at once"
+W-03,"The water stop leaves every normal run alone",PASS,"0 wrong stops in all the cases above"

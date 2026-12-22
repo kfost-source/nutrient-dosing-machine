@@ -10,14 +10,19 @@ People,Fingers caught by the sliding hood or tray,Slow hand movement only,Design
 People,Stored fertilizer burns with fuel or is mixed dry,"Packs per tank, instructions",Design,4,1,"Say on every pack: keep from fuel, heat and children; never mix A with B dry",
 Electric,Short circuit in the battery cable,30 A fuse within 300 mm of the battery; lockable switch,Wiring check,4,1,Choose the fuse and holder,
 Electric,Mains fault through the adapter,Listed adapter outside the wet area; everything inside is below 35 V,Design,5,1,Plug it into an outlet with ground-fault protection,
+Electric,"Battery, charger or solar controller gives too much or too little voltage","Input guard SP-1 cuts off under 19.8 V and over 31.8 V, and stands 50 V all the time",Circuit drawn and calculated,3,1,"Build it and try it at 18, 33 and 50 V",
 Electric,Converter fails and gives too much voltage,Converter's own over-voltage cutoff,Data sheet still to be read,3,1,Confirm the cutoff level; add a clamp at 33 V if it is higher than the valves allow,
 Electric,Water gets into the control box,"Sealed box, cable glands at the bottom, box above the wet parts",Design,3,2,Spray test; drip loops on all cables,
 Electric,Wire works loose or breaks,"Leak loop, high switch and stop button are closed circuits; silent data lines raise an alarm",Simulated in part,2,3,Pull test on every crimp in production,
-Electric,Controller freezes,"Watchdog cuts pumps and valves in 0.9 s; the red lamp now hangs on the watchdog, not on the controller",Simulated,2,2,Test on the real board,
+Electric,Controller freezes,"Two watchdogs of different kinds, one in each stop channel, cut pumps and valves in 0.9 s; a resting watchdog lights the red lamp",Simulated; circuit simulated for 512 part tolerances,2,2,Test on the real board,
+Electric,"One watchdog, relay or supply on the safety board fails",The other channel still stops the machine; the two watchdogs share only the pulse,Netlist check,3,1,Stop the pulse of one watchdog at a time in the monthly test,
+Electric,A program error in the controller,"What it must never do is held by parts outside it: high switch, outlet check, water stop, pump timer, one pump at a time, changeover relay K3",Netlist check and simulated in part,3,2,The programs of the boards are not written yet,
 Water,House hose bursts between the tap and the machine,Inlet closes when no flow arrives for 8 s; both shutoffs closed when idle,Simulated without a real hose,3,2,Up to about 3 L can escape at a strong tap; use a burst-rated hose,
+Water,House valves stay open by a program error,"Water stop on the safety board cuts both house valves with relay K5: wet tray, 90 L without a pause, or 30 minutes","Simulated: shut with 0.3 L in the tray; with a dead tray sensor too, after 90 L",3,1,Add K5 to the monthly test of the tray sensor,
 Water,Machine leaks for days unseen,Tray holds about 26 L on a slope; its sensor cuts all water,Simulated,3,1,Monthly safety test covers the sensor,
 Water,Crop drum leaks or overflows,"Float valve, overflow to a drain, floor sensor",Simulated,3,2,"Lead the overflow to a real drain, never the floor",
 Water,Water freezes in the machine,No new batch below 3 C; can be drained,Simulated,3,2,Write the winter shutdown steps,
+Chemistry,A dosing pump is left running by a program error,A timer made of parts stops the five big pumps after 160 to 217 s; only one of seven can have power,Netlist check and calculation,2,1,A stock pump could still give about twice its longest dose; the batch check then refuses the batch,
 Chemistry,A pack goes into the wrong tank,EC check after each stock stops the batch,Simulated,2,2,"Three different filler shapes; then empty and rinse that tank, because solids form",
 Chemistry,Tank A goes cloudy above 20 mg/L alkalinity,No air in tank A then; the screen asks for hand stirring,PHREEQC,2,2,"Best: fill tank A with rain or purified water, about 9 L a week",
 Chemistry,Tank A is not fully dissolved,Doses are weighed and the batch EC is checked; up to 15% weak or strong still passes for that one tank,Simulated,2,3,Stir until clear; jar test,
@@ -147,3 +152,9 @@ Machine part,K4 outlet relay: welded closed,Controller program and hardware stop
 Machine part,OC-01 outlet cell: blocked,Controller program and hardware stops,9 simulated runs,,,Ends safely,The blend was wrong; Fine acid pump needs a look
 Machine part,Water supply: turns harder,Controller program and hardware stops,9 simulated runs,,,Accepted: only the delivery under way is affected; its crop tank holds more than twice as much,Your water has changed; Delivery stopped by the outlet check; The blend was wrong
 Machine part,Water supply: turns to rain water,Controller program and hardware stops,9 simulated runs,,,Ends safely,Your water has changed; Delivery stopped by the outlet check
+Machine part,"WB-1 scale board: dead, both scales read zero",Controller program and hardware stops,9 simulated runs,,,Ends safely,Scale reading is wrong; Acid amount not confirmed; Water tank level looks stuck; Dosing pump did not deliver; Fine acid pump needs a look
+Machine part,"WB-1 scale board: frozen, both scales keep their last value",Controller program and hardware stops,9 simulated runs,,,Ends safely,Scale reading is wrong; Pump running dry; EC reading is not believable
+Machine part,"SB-1 pump board: dead: no pump runs, no current reading",Controller program and hardware stops,9 simulated runs,,,Ends safely,Pump running dry; Dosing pump did not deliver; Dilution water stopped
+Machine part,"Data line B1: cut: scales, levels and pumps gone",Controller program and hardware stops,9 simulated runs,,,Ends safely,Stock is low
+Machine part,"OS-1 safety board: dead: K4 and K5 open, no outlet reading",Controller program and hardware stops,9 simulated runs,,,Ends safely,No water supply; Valve stuck closed
+Machine part,"PLC-1 controller: program runs wild, holds both house valves open",Controller program and hardware stops,9 simulated runs,,,Ends safely,Valve stuck open; Leak detected

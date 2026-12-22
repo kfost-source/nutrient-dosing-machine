@@ -14,5 +14,5 @@ cable 30 m, 18 AWG: 1.54 V drop at 21 V
 overflow bore 25 mm, 25 mm of water over the centre: 12 L/min against 11.3 most
 overflow bore 32 mm, 25 mm of water over the centre: 20 L/min against 11.3 most
 overflow bore 38 mm, 25 mm of water over the centre: 29 L/min against 11.3 most
-kit with one drum: about $909 once, $378 at volume
-six kits (6 large drums, 2 small): about $5694 once, $2378 at volume
+kit with one drum: about $939 once, $392 at volume
+six kits (6 large drums, 2 small): about $5874 once, $2462 at volume

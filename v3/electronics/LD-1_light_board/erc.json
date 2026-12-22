@@ -1,0 +1,19 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T14:12:02+0000",
+    "kicad_version": "9.0.3",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/c1c292dc-8f7a-5096-ad27-c753c5012650",
+            "violations": []
+        },
+        {
+            "path": "/Lights/",
+            "uuid_path": "/c1c292dc-8f7a-5096-ad27-c753c5012650/d6844f88-5df7-505f-87d4-45e5e114b81a",
+            "violations": []
+        }
+    ],
+    "source": "LD-1_light_board.kicad_sch"
+}

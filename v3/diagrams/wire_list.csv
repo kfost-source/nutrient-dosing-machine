@@ -1,8 +1,8 @@
 branch,bus,fuse_A,wire_AWG,one_way_length_m,peak_W,voltage_drop_V,loads
 F1,always on,4,18,2,24,0.08,"Controller, pump and light board, probes, screen, beacon, horn, lights"
-F2,always on,1,20,2,3,0.02,Outlet check processor OS-1 with AT-03 and AT-04
+F2,always on,1,20,2,4,0.02,"Safety board OS-1 with AT-03, AT-04, K4 and K5"
 F3,always on,4,18,20,64,2.24,"Crop-zone kits: socket X20, cable to six kits"
-F4,always on,1,20,2,4,0.02,Safety relay SR-1 and watchdog WD-1
+F4,always on,1,20,2,4,0.02,Safety relay SR-1; in the prototype also WD-1
 F5,after K1 and K2,5,16,2,65,0.14,Batch pump P-01 through its speed driver
 F6,after K1 and K2,5,16,2,65,0.14,Water pump P-02 through its speed driver
 F7,after K1 and K2,3,18,2,29,0.1,"Stock pumps DP-A, DP-B, DP-C, DP-E: one at a time"

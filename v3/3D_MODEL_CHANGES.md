@@ -1,5 +1,5 @@
 # What has to change in the 3D model, 22 December 2026
-The working list behind the realistic model in cad/layout-3. Everything on it is in the model, except item 16, which is in the crop kit. Sizes are against layout 2 (cad/v3_layout.py). Tags match diagrams/sheet1_plumbing.
+The working list behind the realistic model in cad/layout-3. Items 1 to 41 are in the model, except item 16, which is in the crop kit. Items 42 to 45 are open. Sizes are against layout 2 (cad/v3_layout.py). Tags match diagrams/sheet1_plumbing.
 Must change
 1. Drip tray: pan 90 -> 100 mm deep, still slides out. Raise the tank shelf and everything above it 10 mm. Height 1,060.5 -> about 1,070.5 mm. Holds 25.8 L on a 2 degree slope with 10 mm of rim left. Slides: see item 22.
 2. Casters: 250 kg, 125 mm, soft tread, 150 mm high, on 8 mm rubber pads if the height allows. Move each one 15 mm further out sideways (centers y 27.5 and 532.5). Wheel contacts must stay 428 mm apart or more with all wheels turned inward, so that 250 N at the top does not tip the empty machine. The machine gets wider only while a wheel points outward.
@@ -51,3 +51,9 @@ Next small round, control box only, from comparing the model with the parts list
 39. K1 and K2: replace the two 16 mm relays at y 232 and 249 with two contactors, 45 mm wide, 58 mm high, 59 mm deep (Carlo Gavazzi CGMS-9D-24S-01). On the same rail there is room from y 300 to 390 once the network switch SW-1 is gone.
 40. Take out SW-1 (controller and screen are joined by one cable) and the buffer module PF-1 (not in the wiring; all valves close without power and the totals are stored). Move the temperature sensor TE-1 to y 232.
 41. In PF-1's place show OS-1, the outlet check processor of the prototype: a second controller like PLC-1, 70 mm wide. Not placed yet for the prototype: the board with seven stepper drivers and the two-pump speed driver. They fit between the pump motors inside dry box DB-01 (gaps about 125 mm wide, 116 mm high); show them as two boxes of 100 x 100 x 30 mm.
+
+From the circuits of our own boards, 22 December 2026. OPEN, and best done after the board layouts, because the sizes below are guesses.
+42. Dry box DB-01: one board SB-1, about 110 x 100 x 30 mm, takes the place of both driver boards of item 41. The eight 3.2 mm holes of sheet 160 change with it.
+43. Control box: input guard SP-1, about 100 x 70 x 25 mm, in place of the bought reverse guard, close to the breaker CB-1.
+44. Scale board WB-1, about 70 x 45 x 20 mm, in a splash-proof box near the scale.
+45. Production only, not to be drawn for the prototype: controller PLC-1 (about 300 x 88 mm on the rail) and safety board OS-1 (about 150 x 88 mm) in place of the two bought controllers, their modules and the watchdog relay; screen of 7 in instead of 10.1.

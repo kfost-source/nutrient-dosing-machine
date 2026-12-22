@@ -1,0 +1,58 @@
+{
+ "SP-1": {
+  "vol": 30.36,
+  "one": 130,
+  "qty": 1,
+  "parts": 29,
+  "public": 12.29
+ },
+ "PLC-1": {
+  "vol": 122.29,
+  "one": 400,
+  "qty": 1,
+  "parts": 292,
+  "public": 17.5
+ },
+ "OS-1": {
+  "vol": 47.62,
+  "one": 235,
+  "qty": 1,
+  "parts": 128,
+  "public": 4.49
+ },
+ "SB-1": {
+  "vol": 67.33,
+  "one": 255,
+  "qty": 1,
+  "parts": 186,
+  "public": 18.09
+ },
+ "WB-1": {
+  "vol": 18.88,
+  "one": 110,
+  "qty": 1,
+  "parts": 53,
+  "public": 2.5
+ },
+ "LT": {
+  "vol": 19.01,
+  "one": 60,
+  "qty": 4,
+  "parts": 34,
+  "public": 3.2
+ },
+ "LD-1": {
+  "vol": 13.96,
+  "one": 100,
+  "qty": 1,
+  "parts": 64,
+  "public": 0.0
+ },
+ "NB-K": {
+  "vol": 36.03,
+  "one": 135,
+  "qty": 1,
+  "parts": 110,
+  "public": 4.42
+ }
+}
