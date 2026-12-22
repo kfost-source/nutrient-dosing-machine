@@ -21,7 +21,7 @@ Still to come before 3.0.0
 
 ## 1.0.0, 22 December 2026
 
-The original machine, PR-02. Its files stay in the main folders, and the tag
-[v1.0.0](https://github.com/kfost-source/nutrient-dosing-machine/tree/v1.0.0) keeps it as it was.
+The original machine, PR-02. Its files stay in the main folders. [This is the repository as it was](https://github.com/kfost-source/nutrient-dosing-machine/tree/60a69491a74221d244316ca855be12d0e9bd1692)
+before Version 3 was added.
 
 Version 2 was a design study. It is not published here, and its best parts went into Version 3.

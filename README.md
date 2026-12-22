@@ -6,8 +6,8 @@ A cart that fits through a door and acts as the central brain of a hydroponic ga
 adjusts pH and strength, and feeds up to eight crop zones, each with its own recipe. It is sized for about 40 m² of vegetables, herbs and
 fruit.
 
-**Current version: 3.0.0-beta.1**, in [`v3/`](v3/). The original machine (PR-02) is
-[v1.0.0](https://github.com/kfost-source/nutrient-dosing-machine/tree/v1.0.0). [What changed](CHANGELOG.md).
+**Current version: 3.0.0-beta.1**, in [`v3/`](v3/). The original machine (PR-02) is version
+1.0.0: [see it as it was](https://github.com/kfost-source/nutrient-dosing-machine/tree/60a69491a74221d244316ca855be12d0e9bd1692). [What changed](CHANGELOG.md).
 
 > **Status: a design in progress, not a product. No version has been built.** Every result here is calculated or simulated. The controller
 > program has never run on a real board. Nothing is certified.
