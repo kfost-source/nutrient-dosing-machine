@@ -1,0 +1,4 @@
+LT_level_strip, revision A. Prototype, not tested. Have a qualified person review it before ordering.
+2 copper layers, outline about 76 x 338 mm, all parts on the top side.
+Material: polyimide film circuit, two copper layers of 18 to 35 um with at least 0.1 mm of film between them, cover film on both sides, adhesive tape on the bottom under the 30 mm wide strip, FR-4 stiffener 0.8 mm on the bottom under the 46 x 34 mm head. J3 is not fitted.
+Finish: lead-free tin or gold, fit for soldering. Smallest track and gap: see the job file in the zip.

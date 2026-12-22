@@ -13,7 +13,7 @@ for p in D.L:
     if not s.isValid(): inv.append(p['no'])
 t(not off,'Sizes on the sheets match the shapes %s'%(off or '')); t(not inv,'All shapes are sound %s'%(inv or ''))
 # custom lines of the parts list -> sheets
-B={'TK-W':[205],'wand':[207],'MX-01':[201],'MF-01':[202,208],'LT-A, LT-B, LT-C, LT-W':[301],'LS-T':[302],'FC-01':[203],'OC-01':[204],'BT-E, BT-U, spare':[211],'BT-D':[213],'EN-02':[156,155,174],'LD-1':[303],'FR, SK':list(range(100,113))+[120,121,122,123,124,130,131,132,133,134,135,136,137,138,148],'FR-02':[113,116],'FR-03':[117],'TR-01':[140,141,142,143,144,145],'CA-02':[114,115],'HD-01, LE-01':[146,147,150,151],'DB-01, DB-02':[160,161,180]}
+B={'TK-W':[205],'wand':[207],'MX-01':[201],'MF-01':[202,208],'LT-A, LT-B, LT-C':[301],'LT-W':[304],'LS-T':[302],'FC-01':[203],'OC-01':[204],'BT-E, BT-U, spare':[211],'BT-D':[213],'EN-02':[156,155,174],'LD-1':[303],'LR-1':[305],'FR, SK':list(range(100,113))+[120,121,122,123,124,130,131,132,133,134,135,136,137,138,148],'FR-02':[113,116],'FR-03':[117],'TR-01':[140,141,142,143,144,145],'CA-02':[114,115],'HD-01, LE-01':[146,147,150,151],'DB-01, DB-02':[160,161,180]}
 W={'Rinse ball':[206],'Cups under':[212],'Work top':[152,153,154,157,162],'Acid cover':[139],'Brackets, hangers':[163,164,165,166,167,168,169,175,179],'Tray, splash cover':[176,177,178],'Keyed filler':[170,171,172,173]}
 OWN='own board, circuit in electronics/'     # own circuit boards: the schematic is in electronics/, a sheet here shows only an outline
 used=set([2]); lack=[]; op=[]
@@ -35,7 +35,7 @@ for n,k in M.items():
     elif not any(f in n for f in FREE): un.append(n)
 t(not un,'Every custom part in the 3D model has a sheet, or is cut from stock, a seal, a label or a weld %s'%(un or ''))
 Q={p['no']:p['qty'] for p in D.L}; w=[(n,k,Q[n]) for n,k in q.items() if Q[n]!=k]; t(not w,'Numbers per machine match the 3D model %s'%(w or ''))
-G={'LT-A, LT-B, LT-C, LT-W':301,'BT-E, BT-U, spare':211,'BT-D':213,'TK-W':205,'MX-01':201,'FC-01':203,'OC-01':204,'LD-1':303,'LS-T':302,'wand':207}; Z={'Cups under':212,'Rinse ball':206,'Acid cover':139}; ba=[]
+G={'LT-A, LT-B, LT-C':301,'LT-W':304,'LR-1':305,'BT-E, BT-U, spare':211,'BT-D':213,'TK-W':205,'MX-01':201,'FC-01':203,'OC-01':204,'LD-1':303,'LS-T':302,'wand':207}; Z={'Cups under':212,'Rinse ball':206,'Acid cover':139}; ba=[]
 for r in csv.DictReader(open(H+'/../v3_bom.csv')):
     n=(G.get(r['tag']) or next((v for a,v in Z.items() if r['part'].startswith(a)),None)) if r['candidate']=='custom drawing' or r['candidate'].startswith(OWN) else None
     if n and Q[n]!=int(r['quantity']): ba.append((n,Q[n],r['quantity']))

@@ -34,4 +34,83 @@ PASS  SB-1: dosing pump driver, one at a time: 0.95 W, about 85 C inside the chi
 PASS  SB-1: P-01 or P-02 driver at 4.5 A, all the time: 1.9 W, about 106 C inside the chip with 55 C air (limit 150 C)
 PASS  SB-1: 3.3 V converter: 0.35 W, about 70 C inside the chip with 55 C air (limit 150 C)
 PASS  SB-1: light driver, one light: 0.25 W, about 69 C inside the chip with 55 C air (limit 150 C)
-36 checks, 0 failed
+PASS  SP-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
+PASS  SP-1: every connection of the schematic is there, and no other
+PASS  SP-1: size: 100 x 62 mm, 2 copper layers
+PASS  SP-1: screw holes: 4 of 3.2 mm
+PASS  SP-1: all parts are on the top side: 29 parts
+PASS  SP-1: battery plus to the first switch, 20 A: loses 1 mV and 17 mW, copper at most 7 C warmer, at most 0.00 A in one via
+PASS  SP-1: between the switches, 20 A: loses 2 mV and 35 mW, copper at most 18 C warmer, at most 0.00 A in one via
+PASS  SP-1: second switch to the shunt, 20 A: loses 1 mV and 18 mW, copper at most 9 C warmer, at most 0.00 A in one via
+PASS  SP-1: shunt to the choke, 20 A: loses 1 mV and 25 mW, copper at most 12 C warmer, at most 0.00 A in one via
+PASS  SP-1: choke to the output, 20 A: loses 2 mV and 44 mW, copper at most 15 C warmer, at most 0.00 A in one via
+PASS  SP-1: 0 V, output to battery, 20 A: loses 6 mV and 128 mW, copper at most 4 C warmer, at most 0.49 A in one via
+PASS  SP-1: each switch at 20 A: 1.2 W, about 103 C inside the chip with 55 C air (limit 150 C)
+PASS  SP-1: shunt at 20 A: 0.8 W, about 91 C inside the chip with 55 C air (limit 150 C)
+PASS  WB-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
+PASS  WB-1: every connection of the schematic is there, and no other
+PASS  WB-1: size: 75 x 50 mm, 4 copper layers
+PASS  WB-1: screw holes: 4 of 3.2 mm
+PASS  WB-1: all parts are on the top side: 53 parts
+PASS  WB-1: supply capacitor close to each STM32 type chip: farthest 1.9 mm
+PASS  WB-1: supply capacitor close to each ADS1232 type chip: farthest 3.7 mm
+PASS  WB-1: supply capacitor close to each 74HC type chip: farthest 2.2 mm
+PASS  WB-1: 24 V to the 3.3 V supply, 0.05 A: loses 1 mV and 0 mW, copper at most 0 C warmer, at most 0.00 A in one via
+PASS  WB-1: 5 V to scale 1, 0.03 A: loses 0 mV and 0 mW, copper at most 0 C warmer, at most 0.00 A in one via
+PASS  WB-1: 5 V to scale 2, 0.03 A: loses 2 mV and 0 mW, copper at most 0 C warmer, at most 0.03 A in one via
+PASS  WB-1: 5 V supply: 0.25 W, about 70 C inside the chip with 55 C air (limit 150 C)
+PASS  LT: KiCad layout rules check: 0 errors, 0 notes on printed outlines
+PASS  LT: every connection of the schematic is there, and no other
+PASS  LT: size: 76 x 338 mm, 2 copper layers
+PASS  LT: screw holes: none, it is glued or potted
+PASS  LT: all parts are on the top side: 31 parts
+PASS  LT: supply capacitor close to each STM32 type chip: farthest 2.5 mm
+PASS  LT: supply capacitor close to each FDC1004 type chip: farthest 1.9 mm
+PASS  LT: supply capacitor close to each THVD type chip: farthest 2.2 mm
+PASS  LT: load of the mesh on the sensing chip: 236 pF with a 0.1 mm film, limit 400 pF; a solid sheet would be 1016 pF
+PASS  LT: 24 V in to 24 V on, 0.2 A: loses 2 mV and 0 mW, copper at most 0 C warmer, at most 0.00 A in one via
+PASS  LT: 0 V on to 0 V in, 0.2 A: loses 1 mV and 0 mW, copper at most 0 C warmer, at most 0.13 A in one via
+PASS  LT-W: KiCad layout rules check: 0 errors, 0 notes on printed outlines
+PASS  LT-W: every connection of the schematic is there, and no other
+PASS  LT-W: size: 76 x 160 mm, 2 copper layers
+PASS  LT-W: screw holes: none, it is glued or potted
+PASS  LT-W: all parts are on the top side: 31 parts
+PASS  LT-W: supply capacitor close to each STM32 type chip: farthest 2.5 mm
+PASS  LT-W: supply capacitor close to each FDC1004 type chip: farthest 1.9 mm
+PASS  LT-W: supply capacitor close to each THVD type chip: farthest 2.2 mm
+PASS  LT-W: load of the mesh on the sensing chip: 112 pF with a 0.1 mm film, limit 400 pF; a solid sheet would be 480 pF
+PASS  LT-W: 24 V in to 24 V on, 0.2 A: loses 2 mV and 0 mW, copper at most 0 C warmer, at most 0.00 A in one via
+PASS  LT-W: 0 V on to 0 V in, 0.2 A: loses 1 mV and 0 mW, copper at most 0 C warmer, at most 0.13 A in one via
+PASS  LD-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
+PASS  LD-1: every connection of the schematic is there, and no other
+PASS  LD-1: size: 520 x 12 mm, 2 copper layers
+PASS  LD-1: screw holes: 4 of 3.2 mm
+PASS  LD-1: all parts are on the top side: 29 parts
+PASS  LD-1: 24 V to the last plug, 0.18 A: loses 47 mV and 8 mW, copper at most 0 C warmer, at most 0.00 A in one via
+PASS  LD-1: each resistor: 0.12 W, about 79 C inside the chip with 55 C air (limit 150 C)
+PASS  LR-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
+PASS  LR-1: every connection of the schematic is there, and no other
+PASS  LR-1: size: 32 x 6 mm, 2 copper layers
+PASS  LR-1: screw holes: none, it is glued or potted
+PASS  LR-1: all parts are on the top side: 8 parts
+PASS  NB-K: KiCad layout rules check: 0 errors, 0 notes on printed outlines
+PASS  NB-K: every connection of the schematic is there, and no other
+PASS  NB-K: size: 112 x 80 mm, 4 copper layers
+PASS  NB-K: screw holes: 4 of 3.2 mm
+PASS  NB-K: all parts are on the top side: 110 parts
+PASS  NB-K: supply capacitor close to each STM32 type chip: farthest 1.9 mm
+PASS  NB-K: supply capacitor close to each ITS724 type chip: farthest 1.8 mm
+PASS  NB-K: supply capacitor close to each TPS54360 type chip: farthest 1.9 mm
+PASS  NB-K: supply capacitor close to each 74HC type chip: farthest 2.2 mm
+PASS  NB-K: the probe side has its own 0 V area on every layer
+PASS  NB-K: 24 V on to the next kits, 3 A: loses 8 mV and 24 mW, copper at most 8 C warmer, at most 0.00 A in one via
+PASS  NB-K: 0 V back from the next kits, 3 A: loses 1 mV and 2 mW, copper at most 0 C warmer, at most 0.04 A in one via
+PASS  NB-K: 24 V to the fuse, 1.5 A: loses 8 mV and 13 mW, copper at most 6 C warmer, at most 0.82 A in one via
+PASS  NB-K: 24 V to the pump switch, 1.2 A: loses 67 mV and 81 mW, copper at most 9 C warmer, at most 0.71 A in one via
+PASS  NB-K: watering pump, 0.75 A: loses 8 mV and 6 mW, copper at most 3 C warmer, at most 0.00 A in one via
+PASS  NB-K: watering pump return, 0.75 A: loses 7 mV and 5 mW, copper at most 3 C warmer, at most 0.75 A in one via
+PASS  NB-K: 3.3 V to the processor, 0.3 A: loses 10 mV and 3 mW, copper at most 1 C warmer, at most 0.30 A in one via
+PASS  NB-K: output chip: 0.35 W, about 71 C inside the chip with 55 C air (limit 150 C)
+PASS  NB-K: 3.3 V converter: 0.35 W, about 70 C inside the chip with 55 C air (limit 150 C)
+PASS  NB-K: 5 V supply: 0.4 W, about 79 C inside the chip with 55 C air (limit 150 C)
+115 checks, 0 failed

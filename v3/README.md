@@ -15,18 +15,21 @@ study that is not published here.
 - **Size:** 997.1 x 609.5 x 1,079.5 mm.
 - **Weight:** 161.5 kg empty, 220.9 kg full, calculated from the 3D model.
 - **Stability:** tips only past 20.0 degrees at worst. The empty machine takes about 312 N sideways at the top; the goal is 250 N.
-- **Cost:** about $6,840 each at 1,000 units and $17,490 for one prototype. These are estimates: see [Cost](#cost).
-- **Drawings:** 86 build drawings, for a first prototype.
-- **Circuits:** schematics for the eight circuit boards of our own, and the finished layout of the pump board, SB-1.
+- **Cost:** about $6,850 each at 1,000 units and $17,640 for one prototype. These are estimates: see [Cost](#cost).
+- **Drawings:** 88 build drawings, for a first prototype.
+- **Circuits:** schematics for the ten circuit boards of our own, and finished layouts for eight of them.
 
 ## Before you build
 
-- **None of our own circuit boards has been made, tried or programmed.** The pump board, SB-1, has a layout. An electronics engineer should
-  review it before anyone orders it. The other seven boards are schematics only. Even one prototype needs five of the eight boards, and its
-  crop kits need a sixth.
-- **Use sheets 160, 161 and 180 at revision D for the pump boxes.** The bigger box is now an open tray with a screwed lid that carries the
-  three stock pumps, because no board fitted through the old openings. The eight driver board holes of the older sheet 160 are gone. The 3D
-  model and the pictures still show the old closed box.
+- **None of our own circuit boards has been made, tried or programmed.** Every board of the prototype (seven designs) and of the crop kit
+  (one) has a layout. An electronics engineer should review them before anyone orders them. The two boards for production only, PLC-1 and
+  OS-1, are still schematics.
+- **Don't use the crop kit board of version 3.1.0 or 3.2.0.** Its pump plug also fitted a socket that is always live, so the watering pump
+  could have run without a stop. In this version the plugs differ in size.
+- **The 3D model and the pictures are behind the drawings.** They still show the old closed pump box, the old level strips and the old refill
+  lights. Sheets 160, 161, 180, 301 and 303 to 305 show the new parts.
+- **Sheets 132 and 173 still need a change for the refill lights.** Each light needs a 4.5 mm wire hole in the top deck, and the filler collars
+  need a new notch. Don't cut the deck or the collars yet.
 - **The wiring needs review by a qualified person.** Fuse and wire sizes are first choices from calculated loads.
 - **A welder and a machinist should review the drawings** before work starts.
 - **Some sizes are assumed,** above all the motor valves. Measure the real parts first.
@@ -37,26 +40,26 @@ study that is not published here.
 - **The mixing recipe needs jar tests,** and the acid step needs a test with real water.
 - Of 144 requirements, 64 are met on paper, 49 need a physical test, 23 still have to be designed, 6 are not met and 2 were waived: see
   [`v3_requirements.csv`](v3_requirements.csv).
-- Two of the 131 simulated part faults do not end safely: a wand leak that needs two faults at once, and one delivery under way when the
+- Two of the 133 simulated part faults do not end safely: a wand leak that needs two faults at once, and one delivery under way when the
   house water suddenly changes.
 
 ## Files
 
 | File or folder | Contents |
 |---|---|
-| [`drawings/`](drawings/) | [86 build drawings in one PDF](drawings/NDM-V3_build_drawings.pdf), each sheet as SVG, each part as STEP, and the scripts that make and check them |
+| [`drawings/`](drawings/) | [88 build drawings in one PDF](drawings/NDM-V3_build_drawings.pdf), each sheet as SVG, each part as STEP, and the scripts that make and check them |
 | [`cad/layout-3/`](cad/layout-3/) | **the current 3D model:** the full model for FreeCAD, a lighter one as STEP, the scripts, and the check results |
 | [`v3_bom.csv`](v3_bom.csv) | every part with candidate, price and how sure the price is |
 | [`v3_parts.csv`](v3_parts.csv) | the choice made for each part of the machine, and what is open |
 | [`v3_requirements.csv`](v3_requirements.csv) | 144 requirements with the status of each |
 | [`v3_stock_packs.csv`](v3_stock_packs.csv) | grams of each salt in a stock pack |
-| [`electronics/`](electronics/) | [schematics of our own eight boards in one PDF](electronics/NDM-V3_circuits.pdf), 27 pages, with the KiCad 9 projects, the reasons for each board, checks, parts and cost. The pump board also has [its layout](electronics/SB-1_pump_board/SB-1_pump_board_layout.pdf), [a picture](electronics/SB-1_pump_board/SB-1_pump_board.png) and the files a board maker asks for |
+| [`electronics/`](electronics/) | [schematics of our own ten boards in one PDF](electronics/NDM-V3_circuits.pdf), 31 pages, with the KiCad 9 projects, the reasons for each board, checks, parts and cost. Each board with a layout also has a PDF of its layers, a picture, a 3D shape and the files a board maker asks for |
 | [`diagrams/`](diagrams/) | [plumbing, power, controller wiring and crop kit](diagrams/NDM-V3_plumbing_and_wiring.pdf), with lists and a rule check |
 | [`controls/`](controls/) | controller program, simulated machine, 88 test lines and touchscreen |
 | [`hazard/`](hazard/) | part-by-part hazard study |
 | [`zone-kit/`](zone-kit/) | the kit that stands at each crop: sizes, cost, program, 13 test cases, 3D model |
 | [`calcs/`](calcs/) | calculations for cost, pressure and flow, pH, shelves, joints, handles and casters, with their results |
-| [`pictures/layout-3/`](pictures/layout-3/) | 13 computer renders of the current model, which still shows the old closed pump box. The two files in `pictures/` show the earlier layout 2 |
+| [`pictures/layout-3/`](pictures/layout-3/) | 13 computer renders of the current model, which is behind the drawings: see [Before you build](#before-you-build). The two files in `pictures/` show the earlier layout 2 |
 | [`tools/`](tools/) | `check_numbers.py` compares sizes, weights, part counts and cost between all of these files |
 | [`3D_MODEL_CHANGES.md`](3D_MODEL_CHANGES.md) | the working list behind the 3D model |
 | [`cad/`](cad/) | the earlier, simpler layout 2, kept for its scripts and the frame strength check |
@@ -68,8 +71,8 @@ published sizes, and the rest are stand-ins: [`part-sources.csv`](cad/layout-3/p
 
 ## Cost
 
-About $6,840 each at 1,000 units and $17,490 for one prototype. No seller has quoted. The first figure assumes a 28% volume discount on the
-parts that have a public price; without it the figure is about $8,200. The kits at the crops are extra, about $2,460 for six at volume.
+About $6,850 each at 1,000 units and $17,640 for one prototype. No seller has quoted. The first figure assumes a 28% volume discount on the
+parts that have a public price; without it the figure is about $8,210. The kits at the crops are extra, about $2,490 for six at volume.
 
 ## Measure before cutting
 

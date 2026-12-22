@@ -687,14 +687,15 @@ WB-1_scale_board,C18,100nF C0G,"any, 100nF C0G X7R 1206",Capacitor_SMD:C_1206_32
 WB-1_scale_board,C19,10nF C0G,"any, 10nF C0G X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 WB-1_scale_board,C20,10nF C0G,"any, 10nF C0G X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 WB-1_scale_board,D5,PESD5V0S2BT,Nexperia PESD5V0S2BT,Package_TO_SOT_SMD:SOT-23,0.08,e
-LT_level_strip,J1,"24 V, 0 V, B1","Phoenix MC 1,5/4-G-3,5 (1844236)","Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal",1.2,e
+LT_level_strip,J1,"24 V, 0 V, B1",JST SM04B-GHS-TB,Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal,0.2,e
+LT_level_strip,J2,"24 V, 0 V, B1 to the next strip",JST SM04B-GHS-TB,Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal,0.2,e
 LT_level_strip,D1,SMAJ33A,SMAJ33A,Diode_SMD:D_SMA,0.08,e
 LT_level_strip,U1,LM2936-3.3,TI LM2936MP-3.3,Package_TO_SOT_SMD:SOT-223-3_TabPin2,0.8,e
 LT_level_strip,C1,100nF 50V,"any, 100nF 50V X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 LT_level_strip,C2,47uF 10V,"any, 47uF 10V X7R 1210",Capacitor_SMD:C_1210_3225Metric,0.1,e
 LT_level_strip,C3,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 LT_level_strip,U2,STM32C011F6P6,ST STM32C011F6P6,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,0.91,S
-LT_level_strip,J2,programming,"any, 1x5 pin header 1.27 mm",Connector_PinHeader_1.27mm:PinHeader_1x05_P1.27mm_Vertical,0.15,e
+LT_level_strip,J3,programming,"any, 1x5 pin header 1.27 mm",Connector_PinHeader_1.27mm:PinHeader_1x05_P1.27mm_Vertical,0.15,e
 LT_level_strip,C4,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 LT_level_strip,C5,4.7uF,"any, 4.7uF X7R 0805",Capacitor_SMD:C_0805_2012Metric,0.04,e
 LT_level_strip,C6,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
@@ -713,14 +714,41 @@ LT_level_strip,R6,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 LT_level_strip,R7,120,"any, 120 1% 1206",Resistor_SMD:R_1206_3216Metric,0.005,e
 LT_level_strip,JP3,end of line,copper only,Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,0,e
 LT_level_strip,U4,FDC1004,TI FDC1004DGSR,Package_SO:VSSOP-10_3x3mm_P0.5mm,2.29,S
-LT_level_strip,E1,level plate,copper only,,0,e
-LT_level_strip,E2,liquid plate,copper only,,0,e
-LT_level_strip,E3,air plate,copper only,,0,e
-LT_level_strip,E4,shield,copper only,,0,e
 LT_level_strip,R8,4.7k,"any, 4.7k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 LT_level_strip,R9,4.7k,"any, 4.7k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 LT_level_strip,C8,1uF,"any, 1uF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 LT_level_strip,C9,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
+LT-W_level_strip_short,J1,"24 V, 0 V, B1",JST SM04B-GHS-TB,Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal,0.2,e
+LT-W_level_strip_short,J2,"24 V, 0 V, B1 to the next strip",JST SM04B-GHS-TB,Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal,0.2,e
+LT-W_level_strip_short,D1,SMAJ33A,SMAJ33A,Diode_SMD:D_SMA,0.08,e
+LT-W_level_strip_short,U1,LM2936-3.3,TI LM2936MP-3.3,Package_TO_SOT_SMD:SOT-223-3_TabPin2,0.8,e
+LT-W_level_strip_short,C1,100nF 50V,"any, 100nF 50V X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
+LT-W_level_strip_short,C2,47uF 10V,"any, 47uF 10V X7R 1210",Capacitor_SMD:C_1210_3225Metric,0.1,e
+LT-W_level_strip_short,C3,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
+LT-W_level_strip_short,U2,STM32C011F6P6,ST STM32C011F6P6,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,0.91,S
+LT-W_level_strip_short,J3,programming,"any, 1x5 pin header 1.27 mm",Connector_PinHeader_1.27mm:PinHeader_1x05_P1.27mm_Vertical,0.15,e
+LT-W_level_strip_short,C4,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
+LT-W_level_strip_short,C5,4.7uF,"any, 4.7uF X7R 0805",Capacitor_SMD:C_0805_2012Metric,0.04,e
+LT-W_level_strip_short,C6,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
+LT-W_level_strip_short,R1,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
+LT-W_level_strip_short,R2,1k,"any, 1k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
+LT-W_level_strip_short,D2,green,"any, green LED 0603",LED_SMD:LED_0603_1608Metric,0.02,e
+LT-W_level_strip_short,R3,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
+LT-W_level_strip_short,JP1,address,copper only,Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,0,e
+LT-W_level_strip_short,R4,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
+LT-W_level_strip_short,JP2,address,copper only,Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,0,e
+LT-W_level_strip_short,U3,THVD1450,TI THVD1450DR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,0.6,e
+LT-W_level_strip_short,D3,SM712,Semtech SM712.TCT,Package_TO_SOT_SMD:SOT-23,0.15,e
+LT-W_level_strip_short,C7,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
+LT-W_level_strip_short,R5,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
+LT-W_level_strip_short,R6,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
+LT-W_level_strip_short,R7,120,"any, 120 1% 1206",Resistor_SMD:R_1206_3216Metric,0.005,e
+LT-W_level_strip_short,JP3,end of line,copper only,Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,0,e
+LT-W_level_strip_short,U4,FDC1004,TI FDC1004DGSR,Package_SO:VSSOP-10_3x3mm_P0.5mm,2.29,S
+LT-W_level_strip_short,R8,4.7k,"any, 4.7k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
+LT-W_level_strip_short,R9,4.7k,"any, 4.7k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
+LT-W_level_strip_short,C8,1uF,"any, 1uF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
+LT-W_level_strip_short,C9,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 LD-1_light_board,J1,LD-1,"Phoenix MC 1,5/9-G-3,5 (1844281)","Connector_Phoenix_MC:PhoenixContact_MC_1,5_9-G-3.5_1x09_P3.50mm_Horizontal",2.6999999999999997,e
 LD-1_light_board,D1,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
 LD-1_light_board,D2,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
@@ -736,55 +764,28 @@ LD-1_light_board,D10,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_283
 LD-1_light_board,D11,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
 LD-1_light_board,D12,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
 LD-1_light_board,R2,300 0.25W,"any, 300 ohm 1206",Resistor_SMD:R_1206_3216Metric,0.005,e
-LD-1_light_board,D13,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D14,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D15,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D16,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D17,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D18,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
 LD-1_light_board,R3,300 0.25W,"any, 300 ohm 1206",Resistor_SMD:R_1206_3216Metric,0.005,e
-LD-1_light_board,D19,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D20,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D21,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D22,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D23,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D24,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
+LD-1_light_board,J2,"refill light 1, tank A",JST BM02B-GHS-TBT,Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical,0.2,e
 LD-1_light_board,R4,300 0.25W,"any, 300 ohm 1206",Resistor_SMD:R_1206_3216Metric,0.005,e
-LD-1_light_board,D25,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D26,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D27,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D28,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D29,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D30,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
+LD-1_light_board,J3,"refill light 2, tank B",JST BM02B-GHS-TBT,Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical,0.2,e
 LD-1_light_board,R5,300 0.25W,"any, 300 ohm 1206",Resistor_SMD:R_1206_3216Metric,0.005,e
-LD-1_light_board,D31,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D32,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D33,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D34,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D35,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D36,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
+LD-1_light_board,J4,"refill light 3, tank C",JST BM02B-GHS-TBT,Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical,0.2,e
 LD-1_light_board,R6,300 0.25W,"any, 300 ohm 1206",Resistor_SMD:R_1206_3216Metric,0.005,e
-LD-1_light_board,D37,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D38,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D39,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D40,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D41,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D42,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
+LD-1_light_board,J5,"refill light 4, acid",JST BM02B-GHS-TBT,Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical,0.2,e
 LD-1_light_board,R7,300 0.25W,"any, 300 ohm 1206",Resistor_SMD:R_1206_3216Metric,0.005,e
-LD-1_light_board,D43,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D44,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D45,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D46,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D47,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D48,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
+LD-1_light_board,J6,"refill light 5, EC stock",JST BM02B-GHS-TBT,Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical,0.2,e
 LD-1_light_board,R8,300 0.25W,"any, 300 ohm 1206",Resistor_SMD:R_1206_3216Metric,0.005,e
-LD-1_light_board,D49,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D50,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D51,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D52,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D53,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
-LD-1_light_board,D54,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
+LD-1_light_board,J7,"refill light 6, spare bottle",JST BM02B-GHS-TBT,Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical,0.2,e
 LD-1_light_board,R9,300 0.25W,"any, 300 ohm 1206",Resistor_SMD:R_1206_3216Metric,0.005,e
+LD-1_light_board,J8,"refill light 7, pH up",JST BM02B-GHS-TBT,Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical,0.2,e
+LR-1_refill_light,D1,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
+LR-1_refill_light,D2,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
+LR-1_refill_light,D3,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
+LR-1_refill_light,D4,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
+LR-1_refill_light,D5,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
+LR-1_refill_light,D6,white,"Cree JB2835AWT-W or like, 2835",LED_SMD:LED_PLCC_2835,0.06,e
+LR-1_refill_light,TP1,+,copper only,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm,0,e
+LR-1_refill_light,TP2,-,copper only,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm,0,e
 NB-K_kit_board,J1,"24 V, 0 V, B3","Phoenix MC 1,5/4-G-3,5 (1844236)","Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal",1.2,e
 NB-K_kit_board,J2,"24 V, 0 V, B3","Phoenix MC 1,5/4-G-3,5 (1844236)","Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal",1.2,e
 NB-K_kit_board,F1,2A,"Littelfuse 0154002.DR or like, 2 A",Fuse:Fuseholder_Littelfuse_Nano2_154x,0.7,e
@@ -826,7 +827,7 @@ NB-K_kit_board,R12,100k,"any, 100k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005
 NB-K_kit_board,R13,8.2k,"any, 8.2k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 NB-K_kit_board,C13,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 NB-K_kit_board,U3,ITS724G,"Infineon ITS724GFUMA1 or BTS724GXUMA1, ITS716G fits too",Package_SO:Infineon_PG-DSO-20-32,2.33,S
-NB-K_kit_board,J4,"IP-K watering pump, AP-K air pump","Phoenix MC 1,5/4-G-3,5 (1844236)","Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal",1.2,e
+NB-K_kit_board,J4,"IP-K watering pump, AP-K air pump","Phoenix MSTBVA 2,5/4-G-5,08 (1755752)","Connector_Phoenix_MSTB:PhoenixContact_MSTBVA_2,5_4-G-5,08_1x04_P5.08mm_Vertical",1.2,e
 NB-K_kit_board,D6,SS14,SS14,Diode_SMD:D_SMA,0.03,e
 NB-K_kit_board,D7,S1M,S1M,Diode_SMD:D_SMA,0.02,e
 NB-K_kit_board,U4,INA180A2,TI INA180A2IDBVR,Package_TO_SOT_SMD:SOT-23-5,0.3,e
@@ -882,8 +883,8 @@ NB-K_kit_board,C25,4.7uF 50V,"any, 4.7uF 50V X7R 1210",Capacitor_SMD:C_1210_3225
 NB-K_kit_board,C26,10uF 25V,"any, 10uF 25V X7R 1210",Capacitor_SMD:C_1210_3225Metric,0.1,e
 NB-K_kit_board,C27,100nF 50V,"any, 100nF 50V X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 NB-K_kit_board,C28,47uF 10V,"any, 47uF 10V X7R 1210",Capacitor_SMD:C_1210_3225Metric,0.1,e
-NB-K_kit_board,J8,AT-Kp,"Phoenix MC 1,5/4-G-3,5 (1844236)","Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal",1.2,e
-NB-K_kit_board,J9,AT-Ke,"Phoenix MC 1,5/4-G-3,5 (1844236)","Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal",1.2,e
+NB-K_kit_board,J8,AT-Kp,"Phoenix MC 1,5/5-G-3,5 (1844249)","Connector_Phoenix_MC:PhoenixContact_MC_1,5_5-G-3.5_1x05_P3.50mm_Horizontal",1.5,e
+NB-K_kit_board,J9,AT-Ke,"Phoenix MC 1,5/5-G-3,5 (1844249)","Connector_Phoenix_MC:PhoenixContact_MC_1,5_5-G-3.5_1x05_P3.50mm_Horizontal",1.5,e
 NB-K_kit_board,U9,THVD1450,TI THVD1450DR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,0.6,e
 NB-K_kit_board,D10,SM712,Semtech SM712.TCT,Package_TO_SOT_SMD:SOT-23,0.15,e
 NB-K_kit_board,C29,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e

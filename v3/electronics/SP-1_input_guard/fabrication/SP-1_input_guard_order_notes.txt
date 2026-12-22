@@ -1,0 +1,4 @@
+SP-1_input_guard, revision A. Prototype, not tested. Have a qualified person review it before ordering.
+2 copper layers, outline about 100 x 62 mm, all parts on the top side.
+Material: FR-4, 1.6 mm thick, copper 70 um (2 oz) on both layers. This is needed for the 25 A.
+Finish: lead-free tin or gold, fit for soldering. Smallest track and gap: see the job file in the zip.

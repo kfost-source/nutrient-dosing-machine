@@ -1,7 +1,7 @@
 id,requirement,v3_status,v3_position
 P1-01,First brief: realistic Blender and FreeCAD model of the custom product,Met on paper,"Realistic FreeCAD model (layout 3) with 1,924 solids, real threads and labels, and Blender pictures of it"
 P1-02,"First brief: keep the control panel and its components, replace the EZLogix PLC",Met on paper,"Schneider enclosure, breaker (now 20 A), fuses, relay, terminals, E-stop location kept; EZLogix gone"
-P1-03,First brief: parts as exact replicas,Not met,"Version 3 has a realistic 3D model, 86 build drawings and a parts list where every line has a part number or a drawing. Bought parts without a published size are stand-ins, listed in cad/layout-3/part-sources.csv"
+P1-03,First brief: parts as exact replicas,Not met,"Version 3 has a realistic 3D model, 88 build drawings and a parts list where every line has a part number or a drawing. Bought parts without a published size are stand-ins, listed in cad/layout-3/part-sources.csv"
 P1-04,"First brief: fits through a door, handles, wheels",Met on paper,"609.5 mm wide against 610, two handles, four 125 mm casters"
 P1-05,"First brief: sends a slightly concentrated formula to a downstream tank, many crops at once",Met on paper,Mixes at 3x; sends 1.0x to between 1.1x and 1.5x by crop; 6 zones plus 2 spare
 P1-06,First brief: feeds a family of four off-grid (scope later set by the owner to fresh produce only),Not met,"Vegetables 99%, fruit 25% of the guideline from 40 m2; none of the fruit at half yield"
@@ -134,7 +134,7 @@ ZON-04,Aeration settles pH in 12 h,Needs a physical test,Calculated: within 0.02
 ZON-05,"35 VDC or less, IP67 in the tank",Met on paper,"24 V; submersible pump and probes IP68, kit box IP67"
 ZON-06,Six kits 60 W or less (target),Met on paper,"About 26 W average for six kits on a peak day, by running pumps, air and probes only when needed"
 GRO-01,"95% of vegetables, 20% of fruit guideline (target)",Met on paper,"99% and 25%, at planning yields"
-CST-01,"3,225 USD at 1,000 units (target)",Not met,"About 6,840 part by part: 3,490 from public prices less an assumed 28% discount, 2,690 estimated parts, 660 assembly. The boards of our own are now counted part by part, and the screen is a bought one, about 70 dearer than designing a screen board. Crop-zone kits are extra: about 2,460 for six at volume"
+CST-01,"3,225 USD at 1,000 units (target)",Not met,"About 6,850 part by part: 3,490 from public prices less an assumed 28% discount, 2,700 estimated parts, 660 assembly. The boards of our own are now counted part by part, and the screen is a bought one, about 70 dearer than designing a screen board. Crop-zone kits are extra: about 2,490 for six at volume"
 CST-02,"1,500 USD a year (target)",Met on paper,"1,495; 1,640 with 13 cold weeks, which misses"
 MFG-01,5.5 h assembly and test (target),Not met,8.9 h
 MFG-02,Control plan for critical features,Still to be designed,

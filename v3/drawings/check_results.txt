@@ -1,8 +1,8 @@
-PASS  86 sheets, each with a shape file and a drawing 
+PASS  88 sheets, each with a shape file and a drawing 
 PASS  No shape file without a sheet 
 PASS  Sizes on the sheets match the shapes 
 PASS  All shapes are sound 
-PASS  Every custom line of the parts list has a sheet, and every own circuit board (WB-1, LT-A, LT-B, LT-C, LT-W, PLC-1, OS-1, SB-1, SP-1, LD-1) has a circuit in electronics/ 
+PASS  Every custom line of the parts list has a sheet, and every own circuit board (WB-1, LT-W, LT-A, LT-B, LT-C, PLC-1, OS-1, SB-1, SP-1, LD-1, LR-1) has a circuit in electronics/ 
 PASS  Every sheet belongs to a line of the parts list 
 PASS  Every custom part in the 3D model has a sheet, or is cut from stock, a seal, a label or a weld 
 PASS  Numbers per machine match the 3D model 

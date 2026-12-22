@@ -1,5 +1,5 @@
 # Build drawings, Version 3, revisions B, C and D, 22 December 2026
-- NDM-V3_build_drawings.pdf: a list of drawings and 86 sheets, A3, millimetres, third-angle views. svg/ holds the same sheets one by one
+- NDM-V3_build_drawings.pdf: a list of drawings and 88 sheets, A3, millimetres, third-angle views. svg/ holds the same sheets one by one
 - step/: the shape of every drawn part. Use these for cutting and machining. Positions of holes and cut-outs on the sheets are read from them
 - make_steps.py takes the shapes from the finished 3D model (cad/layout-3), with plain holes in place of real threads; plastic_parts.py holds the plastic and small parts; make_drawings.py draws the sheets; make_pdf.py binds them; check_drawings.py checks them against the parts list and the model (check_results.txt)
 - model_parts.json: how many of each custom part the 3D model holds
@@ -7,5 +7,6 @@
 For a first prototype. Nothing has been built from these sheets. Sizes to check on the real part first: "Measure before cutting" in ../README.md.
 - Revision C, sheets 160, 301, 302 and 303 only: notes changed, because the circuits of our own boards now exist (../electronics)
 - Revision D, sheets 160, 161 and 180: the stock pump box is now an open tray (160) with a screwed lid (180, new) that carries the pumps and comes out toward the front, because no circuit board fitted through the pump openings. Four holes for board SB-1, bigger cable holes in both boxes. The 3D model does not show this yet
-Not drawn here: our own circuit boards (../electronics), door seals and gaskets, labels, and plain pieces cut from stock (on the cut list of sheet NDM3-100).
+- After the layouts of the other boards: sheets 301 and 303 at D, new sheets 304 and 305 at A. The level strip has its electronics on a side head, the water tank has a short strip of its own, and the refill lights are seven small boards. The 3D model does not show this yet
+Not drawn here: the inside of our own circuit boards (../electronics), door seals and gaskets, labels, and plain pieces cut from stock (on the cut list of sheet NDM3-100).
 Bolted joints: M5 in 5.5 mm holes, M6 in 6.6 mm, M8 in 9 mm. A welder and a machinist should review the sheets before work starts.

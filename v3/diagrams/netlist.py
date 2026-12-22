@@ -102,7 +102,7 @@ dose[P_ACID]|S4|DP-D|Acid into the batch
 dose[P_EC]|S5|DP-E|EC stock
 dose[P_BASE], baseMlMin|S6|DP-U|pH up into the dilution water
 dose[P_FINE], fineMlMin|S7|DP-F|Fine acid into the dilution water
-light[], inside|S8|LD-1|Seven filler lights and one inside
+light[], inside|S8|LD-1|Inside light, and seven refill lights LR-1 through it
 testStop|B2|OS-1|Self-test of the outlet stop, by data line'''.split('\n')]
 INP=[l.split('|') for l in '''flowIn_Lpm|I1|FT-01|Pulses, interrupt input
 flowConc_Lpm|I2|FT-02|Pulses, interrupt input
@@ -136,4 +136,4 @@ X5|LS-T|Drip tray, read a second time|WaterStop
 X6|K5|House water, in series with Q1 and Q2|WaterStop
 X7|WD-1|Two watchdogs, one in each stop channel|hardware'''.split('\n')]
 SERIES={'SV-S':['F8','Q1','K5'],'IV-01':['F8','Q2','K5'],'FV-01':['F8','Q3','LSHH-M'],'SV-01':['K4','F10','Q6']}      # what a valve's power passes, one after the other
-B1_NODES=['SB-1','WB-1','LT-W','LT-A','LT-B','LT-C']      # own boards on data line B1, all with the same plug. A1, A2, S1 to S8, U3 and U4 are terminals of SB-1, not of the controller
+B1_NODES=['SB-1','WB-1','LT-W','LT-A','LT-B','LT-C']      # own boards on data line B1, all with the same order of wires; the level strips have small plugs and pass the line on from strip to strip. A1, A2, S1 to S8, U3 and U4 are terminals of SB-1, not of the controller

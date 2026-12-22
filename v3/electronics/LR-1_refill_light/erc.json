@@ -1,0 +1,19 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T17:49:39+0000",
+    "kicad_version": "9.0.3",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/e0277e25-7b40-50ee-94d3-b7148379b155",
+            "violations": []
+        },
+        {
+            "path": "/Light/",
+            "uuid_path": "/e0277e25-7b40-50ee-94d3-b7148379b155/6fccada0-45a0-5027-b64d-6bf13399561b",
+            "violations": []
+        }
+    ],
+    "source": "LR-1_refill_light.kicad_sch"
+}

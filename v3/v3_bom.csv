@@ -25,10 +25,11 @@ Dosing and sensors,"DP-D, DP-E","Acid and EC pumps, 60 mL/min, stepper",Kamoer K
 Dosing and sensors,"DP-F, DP-U","Fine acid and pH up pumps, 0.1 to 3 mL/min, stepper","Boxer 9QX, stepper, 0.5 mm tube, 3 rollers",2,95,68.4,e,both,188 turns a minute at most; tube must stand 1 N acid
 Dosing and sensors,WT-01,"Mixing tank scale, 50 kg single point, 0.02%",Zemic L6D-C3-50kg,1,75.61,54.44,S,both,"IP65. The maker allows a 250 x 350 mm plate; ours is 305 x 381, but the tank always stands in the middle, so the corner limit is not used: prove it with a corner test. One seller with two left. Second source for a 400 x 400 plate: Tedea 01042-050K-C3, about 102, about 40 mm high, so the tank would move up"
 Dosing and sensors,WT-02,"Acid bottle scale, 10 kg single point",Laumas ALLUE 10 kg,1,122,87.84,S,both,"Two prices on the same page, 122 and 446"
-Dosing and sensors,WB-1,Scale board: reads both scales,"own board, circuit in electronics/WB-1_scale_board",1,110,18.88,e,both,"Replaces a bought amplifier at 225. Its 5 V and its signal share one reference, so drift cancels"
+Dosing and sensors,WB-1,Scale board: reads both scales,"own board, circuit in electronics/WB-1_scale_board",1,110,20.46,e,both,"Replaces a bought amplifier at 225. Its 5 V and its signal share one reference, so drift cancels"
 Dosing and sensors,"AT-01A, AT-01B, AT-03","pH probes, RS-485",Seeed S-pH-01A,3,139,100.08,S,both,"115 each from 10 units is a real price. Isolation not confirmed. Second source: DFRobot SEN0708 at 129, 119 from 10"
 Dosing and sensors,"AT-02, AT-04","EC and temperature probes, RS-485",Seeed 314990634,2,139,100.08,S,both,"129 each from 10 units is a real price. DFRobot has one at 149 but it stops at 2 mS/cm, too low"
-Dosing and sensors,"LT-A, LT-B, LT-C, LT-W","Level strip outside the wall, with its own small processor on data line B1","own board, circuit in electronics/LT_level_strip",4,60,19.01,e,both,Outline on sheet 301. The chip alone (the old plan) can talk only a few centimeters. Must be tried on the real black tank wall first
+Dosing and sensors,LT-W,"Level strip of the water tank, 160 mm long","own board, circuit in electronics/LT-W_level_strip_short",1,100,15.65,e,both,Outline on sheet 304. Same circuit as the long strip
+Dosing and sensors,"LT-A, LT-B, LT-C","Level strip outside the wall, with its own small processor on data line B1","own board, circuit in electronics/LT_level_strip",3,55,19.5,e,both,Outline on sheet 301. The chip alone (the old plan) can talk only a few centimeters. Must be tried on the real black tank wall first
 Dosing and sensors,PT-01,"Pressure switch, set to 38 psi (2.6 bar), stainless",Dwyer A6-653221,1,39.69,28.58,S,both,The program only asks whether a line is shut. Sensors with a reading cost 217 to 293. Second source: Dwyer CXA at 24
 Dosing and sensors,LSHH-M,"High switch, polypropylene",Madison M8700,1,30,21.6,S,both,NSF component
 Dosing and sensors,LS-T,Tray leak sensor,DFRobot SEN0454,1,18.12,13.05,S,prototype,Prototype only; 154 in stock
@@ -67,7 +68,7 @@ Electrical,F0,"Main fuse 30 A with holder, near the battery",like part,1,12,5,e,
 Electrical,,Mains cord for the wall adapter,like part,1,8,3,e,both,
 Electrical,"H1, H2, H3","Lamps, 22 mm, 24 V, IP65: red, amber, green","VCC PCL2224V, red is PCL2224V100B",3,11.42,6.2,S,both,"6.20 each from 1,005 is a real price. Look up the codes for amber and green"
 Electrical,H4,"Horn, 82 dB at 30 cm",PUI AI-2604-TF-LW120-24V,1,5.65,2.65,S,both,"2.65 from 1,000. Canadian prices, assumed rate 0.72. No water rating: mount it inside behind the vent"
-Electrical,SP-1,"Input guard board: reversed, too low, too high, too much current","own board, circuit in electronics/SP-1_input_guard",1,130,30.36,e,both,"Replaces a bought reverse guard, a surge diode and a choke (11 at volume), which could not cut off at low or high voltage. A supply over 32 V is cut off, up to 50 V and more"
+Electrical,SP-1,"Input guard board: reversed, too low, too high, too much current","own board, circuit in electronics/SP-1_input_guard",1,130,31.39,e,both,"Replaces a bought reverse guard, a surge diode and a choke (11 at volume), which could not cut off at low or high voltage. A supply over 32 V is cut off, up to 50 V and more"
 Electrical,QS-1,"Main switch that locks off, 48 V, 300 A",Blue Sea 6004,1,36,25.92,S,both,Special order at the seller seen; 6005 with a removable key is in stock at 32.56
 Electrical,F1 to F11,"Fuse block, 12 circuits, blade fuses",Blue Sea 5026,1,49.95,35.96,S,both,
 Electrical,,Eleven blade fuses,ATO type,11,0.5,0.36,e,both,
@@ -76,7 +77,8 @@ Electrical,,Isolated data line,Waveshare RS485 HUB 2P,1,9.99,7.19,S,prototype,Pr
 Electrical,,"Wire, looms, duct",mixed,1,240,172.8,e,both,
 Electrical,,"Cable glands M12 to M25, four packs of five",AutomationDirect BM-ENX series,4,4.5,3.24,S,both,IP68
 Electrical,TT-P,Temperature sensor in the control box,like part,1,8,1.5,e,both,
-Electrical,LD-1,"Light board: seven guide lights, one inside light","own board, circuit in electronics/LD-1_light_board",1,100,13.96,e,both,Outline on sheet 303
+Electrical,LD-1,"Light board: inside light, and the plugs of the refill lights","own board, circuit in electronics/LD-1_light_board",1,100,12.04,e,both,Outline on sheet 303
+Electrical,LR-1,"Refill light beside each filler, potted","own board, circuit in electronics/LR-1_refill_light",7,15,1.79,e,both,Outline on sheet 305
 Frame and body,"FR, SK","316 frame, stronger tubes, skins and doors",custom drawing,1,1400,619,e,both,Volume: Version 2 estimate 515 plus 104 for the stronger tubes
 Frame and body,TR-01,"Drip tray 100 mm deep, drain valve",custom drawing,1,140,75,e,both,
 Frame and body,TR-02,"Two tray slides, 22 in, 100 lb a pair, weather resistant, with a lever to lift the tray out","Accuride CH3832E, 22 in pair",1,30.12,21.69,S,both,The pan is 664 mm wide to make room. Replaces the plastic strips: a full tray no longer droops

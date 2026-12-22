@@ -41,7 +41,14 @@ bo=rev([(0,0),(37,0),(44,7),(44,152),(38,170),(24.5,189),(22.35,192),(22.35,227.
 S['CA-AP']=rb(0,110,0,106,0,10,8).cut([cyl(3.4,12,(x,y,-1)) for x in(15,95) for y in(13.5,73.5)]+[cyl(4.25,12,(x,y,-1)) for x in(33,77) for y in(33.5,93.5)]+[Part.makeCone(8.8,4.25,4.55,V(x,y,-.01),V(0,0,1)) for x in(33,77) for y in(33.5,93.5)])   # caster plate, threads left plain
 S['CA-SL']=cyl(7,40).cut(cyl(3.4,42,(0,0,-1)))
 # Level strip (flat), leak probe, light board
-S['LT-01']=rb(0,30,0,338,0,.5,3).fuse(rb(6,24,318,336,.5,3.8,2)); S['LS-01']=rb(0,46,0,26,0,14,3).cut([cyl(2.1,16,(x,13,-1)) for x in(6,40)]+[cyl(2.55,16,(x,13,-1)) for x in(16,30)]+[rb(12,34,8,18,6,15,2)])
-b=rb(0,520,0,12,0,1.6,2).cut([cyl(1.7,4,(x,6,-1)) for x in(6,176,344,514)]); S['LD-01']=b
+
+def strip(L):
+    "film 0.5 mm with its tape; side head 46 x 34 mm at the top, stiffened by 0.8 mm on the wall side; the block on it is the room for its parts"
+    p=[(0,0),(30,0),(30,L-38),(34,L-34),(76,L-34),(76,L),(0,L)]; o=Part.Face(Part.makePolygon([V(x,y,0) for x,y in p+p[:1]])).extrude(V(0,0,.5))
+    return o.fuse([rb(34,76,L-34,L,-.8,.01,1),rb(35.5,75.5,L-33,L-1,.49,4.8,1)]).removeSplitter()
+S['LT-01']=strip(338); S['LT-W']=strip(160)
+S['LR-01']=rb(0,32,0,6,0,1.6,1).fuse(rb(.3,31.7,.3,5.7,1.59,3.5,.8)).cut([cyl(.5,2,(2.1,y,-1)) for y in(1.45,4.55)]).removeSplitter()   # refill light: board, clear resin, two wire holes
+S['LS-01']=rb(0,46,0,26,0,14,3).cut([cyl(2.1,16,(x,13,-1)) for x in(6,40)]+[cyl(2.55,16,(x,13,-1)) for x in(16,30)]+[rb(12,34,8,18,6,15,2)])
+b=rb(0,520,0,12,0,1.6,2).cut([cyl(1.6,4,(x,6,-1)) for x in(6,176,344,514)]); S['LD-01']=b
 if __name__=='__main__':
     for k,s in S.items(): print(k,s.isValid(),len(s.Solids),'%.1f cm3'%(s.Volume/1e3),[round(x,1) for x in(s.BoundBox.XLength,s.BoundBox.YLength,s.BoundBox.ZLength)])

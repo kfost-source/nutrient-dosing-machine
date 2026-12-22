@@ -1,0 +1,4 @@
+Quantity,Value,Buy as,Land pattern,Places
+6,white,"Cree JB2835AWT-W or like, 2835",LED_PLCC_2835,D1 D2 D3 D4 D5 D6
+1,+,copper only,TestPoint_THTPad_D2.0mm_Drill1.0mm,TP1
+1,-,copper only,TestPoint_THTPad_D2.0mm_Drill1.0mm,TP2

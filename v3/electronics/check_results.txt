@@ -4,7 +4,9 @@ PASS  OS-1_safety_board: KiCad electrical rules check: 0 errors or warnings
 PASS  SB-1_pump_board: KiCad electrical rules check: 0 errors or warnings
 PASS  WB-1_scale_board: KiCad electrical rules check: 0 errors or warnings
 PASS  LT_level_strip: KiCad electrical rules check: 0 errors or warnings
+PASS  LT-W_level_strip_short: KiCad electrical rules check: 0 errors or warnings
 PASS  LD-1_light_board: KiCad electrical rules check: 0 errors or warnings
+PASS  LR-1_refill_light: KiCad electrical rules check: 0 errors or warnings
 PASS  NB-K_kit_board: KiCad electrical rules check: 0 errors or warnings
 PASS  SP-1: no wire that goes to one place only: 16 nets, 29 parts
 PASS  SP-1: every part has a part number or a value to buy by
@@ -31,16 +33,26 @@ PASS  WB-1: every part has a part number or a value to buy by
 PASS  WB-1: every part has a land pattern
 PASS  WB-1: every capacitor on a 24 V line stands 50 V or more
 PASS  WB-1: every chip supply has a capacitor: 2 chips
-PASS  LT: no wire that goes to one place only: 31 nets, 34 parts
+PASS  LT: no wire that goes to one place only: 31 nets, 31 parts
 PASS  LT: every part has a part number or a value to buy by
 PASS  LT: every part has a land pattern
 PASS  LT: every capacitor on a 24 V line stands 50 V or more
 PASS  LT: every chip supply has a capacitor: 2 chips
-PASS  LD-1: no wire that goes to one place only: 63 nets, 64 parts
+PASS  LT-W: no wire that goes to one place only: 31 nets, 31 parts
+PASS  LT-W: every part has a part number or a value to buy by
+PASS  LT-W: every part has a land pattern
+PASS  LT-W: every capacitor on a 24 V line stands 50 V or more
+PASS  LT-W: every chip supply has a capacitor: 2 chips
+PASS  LD-1: no wire that goes to one place only: 28 nets, 29 parts
 PASS  LD-1: every part has a part number or a value to buy by
 PASS  LD-1: every part has a land pattern
 PASS  LD-1: every capacitor on a 24 V line stands 50 V or more
 PASS  LD-1: every chip supply has a capacitor: 0 chips
+PASS  LR-1: no wire that goes to one place only: 7 nets, 8 parts
+PASS  LR-1: every part has a part number or a value to buy by
+PASS  LR-1: every part has a land pattern
+PASS  LR-1: every capacitor on a 24 V line stands 50 V or more
+PASS  LR-1: every chip supply has a capacitor: 0 chips
 PASS  NB-K: no wire that goes to one place only: 87 nets, 110 parts
 PASS  NB-K: every part has a part number or a value to buy by
 PASS  NB-K: every part has a land pattern
@@ -78,6 +90,7 @@ PASS  SB-1: a plug for power, data or lights fits no pump socket and no other pl
 PASS  Lights: SB-1 and LD-1 plugs match
 PASS  PLC-1 switches exactly the outputs Q1 to Q25 of the wiring diagrams, Q24 is the watchdog pulse: 24 outputs and the pulse
 PASS  PLC-1 has every input of the wiring diagrams; pump currents come from SB-1: 14 inputs
+PASS  NB-K: power, pumps, probes, level and flow plugs all differ, so the pump cannot be put on a socket that is always live: 5 kinds of plug
 PASS  SP-1: works from 21 to 30 V, cuts off outside that and before 33.6 V: off below 19.8 V, on again above 20.8 V, off above 31.8 V (at most 33.0)
 PASS  SP-1: current limit above the 13 A peak and below fuse F0: 25 A, 20 to 30 A over its tolerance; FETs lose 0.8 W at 13 A
 PASS  SP-1: stands 50 V all the time, and its surge clamp stays under the 100 V of the chips: clamp starts at 56.7 V, 82.4 V at full surge
@@ -95,7 +108,10 @@ PASS  SB-1: motor current DP-U under the 1.5 A of the driver: 0.40 A
 PASS  SB-1: motor current DP-F under the 1.5 A of the driver: 0.40 A
 PASS  SB-1: motor current DP-D under the 1.5 A of the driver: 0.71 A
 PASS  All voltage readings stay under 3.3 V when a supply reads 33 V
-PASS  LD-1: LED current: 17 mA
+PASS  LT and LT-W: the short strip has the same circuit as the long one: 31 parts
+PASS  LD-1 and LR-1: LED current, the same in all lights: 17 mA
+PASS  LD-1: each of the seven refill plugs has 24 V and its own switched return from SB-1: ['LD_1', 'LD_2', 'LD_3', 'LD_4', 'LD_5', 'LD_6', 'LD_7']
+PASS  LR-1: six LEDs in one row, the right way round
 PASS  LS-T: dry, wet, cut and shorted read differently: dry 2.7 V, wet below 1.6 V, cut 3.3 V, shorted 0 V
 PASS  Wand trigger: 5 mA at most with both wires shorted, and still a clear signal: 5.1 mA, 2.9 V
-100 checks, 0 failed
+116 checks, 0 failed

@@ -33,7 +33,7 @@ S4,out,DP-D,Acid into the batch,dose[P_ACID]
 S5,out,DP-E,EC stock,dose[P_EC]
 S6,out,DP-U,pH up into the dilution water,"dose[P_BASE], baseMlMin"
 S7,out,DP-F,Fine acid into the dilution water,"dose[P_FINE], fineMlMin"
-S8,out,LD-1,Seven filler lights and one inside,"light[], inside"
+S8,out,LD-1,"Inside light, and seven refill lights LR-1 through it","light[], inside"
 B2,out,OS-1,"Self-test of the outlet stop, by data line",testStop
 I1,in,FT-01,"Pulses, interrupt input",flowIn_Lpm
 I2,in,FT-02,"Pulses, interrupt input",flowConc_Lpm

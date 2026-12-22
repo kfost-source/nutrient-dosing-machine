@@ -1987,16 +1987,16 @@
  "NDM3-301": {
   "scale": 0.3333333333333333,
   "size": [
-   30.0,
+   76.0,
    338.0,
-   3.8
+   5.6
   ],
   "rows": [],
-  "name": "Level strip",
-  "qty": 4,
+  "name": "Level strip, stock tanks",
+  "qty": 3,
   "material": "Flexible circuit, polyimide, 0.5 mm with tape",
   "finish": "Covered copper",
-  "mass_kg": 0.01
+  "mass_kg": 0.02
  },
  "NDM3-302": {
   "scale": 2,
@@ -2037,7 +2037,7 @@
     "A",
     "Top",
     4,
-    3.4
+    3.2
    ]
   ],
   "name": "Light board",
@@ -2045,5 +2045,40 @@
   "material": "FR-4 circuit board 1.6 mm",
   "finish": "White solder mask, clear coat",
   "mass_kg": 0.018
+ },
+ "NDM3-304": {
+  "scale": 0.5,
+  "size": [
+   76.0,
+   160.0,
+   5.6
+  ],
+  "rows": [],
+  "name": "Level strip, water tank",
+  "qty": 1,
+  "material": "Flexible circuit, polyimide, 0.5 mm with tape",
+  "finish": "Covered copper",
+  "mass_kg": 0.016
+ },
+ "NDM3-305": {
+  "scale": 2,
+  "size": [
+   32.0,
+   6.0,
+   3.5
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    2,
+    1.0
+   ]
+  ],
+  "name": "Refill light",
+  "qty": 7,
+  "material": "FR-4 circuit board 1.6 mm, clear resin",
+  "finish": "White solder mask, potted in clear epoxy or polyurethane",
+  "mass_kg": 0.001
  }
 }

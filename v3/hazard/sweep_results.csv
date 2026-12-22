@@ -130,3 +130,5 @@ part,fault,result,first_alarm,hours_to_alarm,batches_made_in_9_runs,lowest_outle
 "SB-1 pump plugs","DP-D acid and DP-F fine acid exchanged",SAFE,"Acid amount not confirmed; Fine acid pump needs a look",0.35,18,5.20,""
 "SB-1 pump plugs","DP-F fine acid and DP-U pH up exchanged",SAFE,"Delivery stopped by the outlet check; Fine acid pump needs a look",0.78,121,4.99,""
 "SB-1 pump plugs","DP-E EC and DP-D acid exchanged",SAFE,"Acid amount not confirmed",0.35,18,5.20,""
+"WB-1 scale plugs","WT-01 and WT-02 exchanged",SAFE,"Scale reading is wrong; Acid is leaving the bottle; Acid amount not confirmed; Your water has changed; Batch too strong; Pump running dry",0.14,13,5.20,""
+"LT level strips","LT-A and LT-B exchanged",SAFE,"",-1.00,159,5.20,""

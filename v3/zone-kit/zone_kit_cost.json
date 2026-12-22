@@ -50,8 +50,8 @@
  {
   "item": "own board NB-K (circuit in electronics/), IP67 box",
   "prototype_usd": 100,
-  "volume_usd": 44,
-  "basis": "e; board 36 at volume, once six are made together"
+  "volume_usd": 48,
+  "basis": "e; board 40 at volume, once six are made together"
  },
  {
   "item": "fill head, overflow, trap, screen (moulded or printed)",

@@ -1,0 +1,24 @@
+Quantity,Value,Buy as,Land pattern,Places
+3,1uF 100V,"any, 1uF 100V X7R 1206",C_1206_3216Metric,C2 C3 C5
+2,470uF 63V,Panasonic EEV-FK1J471M,CP_Elec_18x17.5,C6 C7
+1,10nF,"any, 10nF X7R 0603",C_0603_1608Metric,C4
+1,33nF 100V,"any, 33nF 100V X7R 0805",C_0805_2012Metric,C1
+1,1N4148W,1N4148W,D_SOD-123,D3
+1,SMCJ51CA,SMCJ51CA,D_SMC,D1
+1,green,"any, green LED 0603",LED_0603_1608Metric,D2
+1,red,"any, red LED 0603",LED_0603_1608Metric,D4
+1,battery voltage to U5,"Phoenix MC 1,5/2-G-3,5 (1844210)","PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal",J5
+1,"from CB-1, +",M4 screw and lug on a plated hole,MountingHole_4.3mm_M4_Pad_Via,J1
+1,"from battery, 0 V",M4 screw and lug on a plated hole,MountingHole_4.3mm_M4_Pad_Via,J2
+1,"to PS-02, +",M4 screw and lug on a plated hole,MountingHole_4.3mm_M4_Pad_Via,J3
+1,"to PS-02, 0 V",M4 screw and lug on a plated hole,MountingHole_4.3mm_M4_Pad_Via,J4
+1,4.7uH 24A,Vishay IHLP6767GZER4R7M01,L_Vishay_IHLP-6767,L1
+2,CSD19536KTT,"TI CSD19536KTT, 100 V, 2 mohm",TO-263-2,Q1 Q2
+2,10k,"any, 10k 1% 0603",R_0603_1608Metric,R7 R9
+2,22k,"any, 22k 1% 0603",R_0603_1608Metric,R5 R8
+1,0.002 3W,"any, 2 mohm 1% 3 W 2512",R_2512_6332Metric,R6
+1,1.62M,"any, 1.62M 1% 0603",R_0603_1608Metric,R1
+1,15.8k,"any, 15.8k 1% 0603",R_0603_1608Metric,R2
+1,26.1k,"any, 26.1k 1% 0603",R_0603_1608Metric,R3
+1,510k,"any, 510k 1% 0603",R_0603_1608Metric,R4
+1,LTC4368-2,Analog Devices LTC4368IMS-2#PBF,MSOP-10_3x3mm_P0.5mm,U1

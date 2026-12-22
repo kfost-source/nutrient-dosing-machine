@@ -1,0 +1,1745 @@
+(kicad_pcb
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(general
+		(thickness 1.6)
+		(legacy_teardrops no)
+	)
+	(paper "A4")
+	(layers
+		(0 "F.Cu" signal)
+		(2 "B.Cu" signal)
+		(9 "F.Adhes" user "F.Adhesive")
+		(11 "B.Adhes" user "B.Adhesive")
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(21 "Eco1.User" user "User.Eco1")
+		(23 "Eco2.User" user "User.Eco2")
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+		(33 "B.Fab" user)
+		(39 "User.1" user)
+		(41 "User.2" user)
+		(43 "User.3" user)
+		(45 "User.4" user)
+	)
+	(setup
+		(pad_to_mask_clearance 0)
+		(allow_soldermask_bridges_in_footprints no)
+		(tenting front back)
+		(pcbplotparams
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
+			(disableapertmacros no)
+			(usegerberextensions no)
+			(usegerberattributes yes)
+			(usegerberadvancedattributes yes)
+			(creategerberjobfile yes)
+			(dashed_line_dash_ratio 12.000000)
+			(dashed_line_gap_ratio 3.000000)
+			(svgprecision 4)
+			(plotframeref no)
+			(mode 1)
+			(useauxorigin no)
+			(hpglpennumber 1)
+			(hpglpenspeed 20)
+			(hpglpendiameter 15.000000)
+			(pdf_front_fp_property_popups yes)
+			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
+			(dxfpolygonmode yes)
+			(dxfimperialunits yes)
+			(dxfusepcbnewfont yes)
+			(psnegative no)
+			(psa4output no)
+			(plot_black_and_white yes)
+			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
+			(subtractmaskfromsilk no)
+			(outputformat 1)
+			(mirror no)
+			(drillshape 1)
+			(scaleselection 1)
+			(outputdirectory "")
+		)
+	)
+	(net 0 "")
+	(net 1 "/Light/+24V_LD")
+	(net 2 "/Light/K0")
+	(net 3 "/Light/K1")
+	(net 4 "/Light/K2")
+	(net 5 "/Light/K3")
+	(net 6 "/Light/K4")
+	(net 7 "/Light/K5")
+	(footprint "LED_SMD:LED_PLCC_2835"
+		(layer "F.Cu")
+		(uuid "0107d3f9-22f6-48a1-9d52-613de37166bb")
+		(at 36.1 33 180)
+		(descr "https://www.luckylight.cn/media/component/data-sheet/R2835BC-B2M-M10.pdf")
+		(tags "LED")
+		(property "Reference" "D1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "a444a386-8f11-4e74-ba7a-7b5f0af1bc56")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(property "Value" "white"
+			(at 0 2.475 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25f30f97-d02c-463a-8555-65d33790333f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4c45fbca-56b6-4c12-91fe-e3453b47b596")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2958f02-4a34-4834-9c91-0c068a2efa88")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Cree JB2835AWT-W or like, 2835"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9c4550d-db9a-4892-a3c9-811b939fc5cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/6fccada0-45a0-5027-b64d-6bf13399561b/96faae7e-8437-5231-983d-7dd8ea4d661a")
+		(attr smd)
+		(fp_line
+			(start 1.4 1.6)
+			(end -2.2 1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "df495a95-9dd6-44aa-90b7-6c196437c259")
+		)
+		(fp_line
+			(start 1.4 -1.6)
+			(end -2.2 -1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "070f9d3b-9ff5-42c9-a08b-495bd315d7f5")
+		)
+		(fp_line
+			(start -2.2 -1.6)
+			(end -2.2 1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7e69f6fc-340b-4a0d-b915-68e057b19dba")
+		)
+		(fp_line
+			(start 2.25 1.65)
+			(end -2.25 1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "1be5f724-26b8-4ca4-8138-ef267c5d9fe2")
+		)
+		(fp_line
+			(start 2.25 -1.65)
+			(end 2.25 1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "cf4eff5b-85f7-4164-b454-1d6d1297045e")
+		)
+		(fp_line
+			(start -2.25 1.65)
+			(end -2.25 -1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "19a88c2a-fb72-444f-8add-8d1a23df77bf")
+		)
+		(fp_line
+			(start -2.25 -1.65)
+			(end 2.25 -1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "90b060b0-0a13-4b3d-af4d-925ee2dc2c05")
+		)
+		(fp_line
+			(start 1.75 1.4)
+			(end -1.75 1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d9a82df0-16f4-4a74-94a0-359d10a67eb2")
+		)
+		(fp_line
+			(start 1.75 -1.4)
+			(end 1.75 1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ccb7a8e7-cdb3-4be9-9abe-c0810e646f5d")
+		)
+		(fp_line
+			(start -1.05 -1.4)
+			(end 1.75 -1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "acce6d37-8820-4177-8178-16c450724585")
+		)
+		(fp_line
+			(start -1.05 -1.4)
+			(end -1.75 -0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "86ef564c-208b-43b6-a5c7-070ddcd2cb19")
+		)
+		(fp_line
+			(start -1.75 1.4)
+			(end -1.75 -0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6cbe3eeb-5b74-4bad-b349-dd78eaada026")
+		)
+		(pad "1" smd rect
+			(at -0.9 0 180)
+			(size 2.2 2.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 2 "/Light/K0")
+			(uuid "ca35de14-d973-4006-86e8-93b070fe8185")
+		)
+		(pad "2" smd rect
+			(at 1.375 0 180)
+			(size 1.25 2.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 1 "/Light/+24V_LD")
+			(uuid "5a45cccf-db19-4774-a6b3-0ee473d3ecf7")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/LED_SMD.3dshapes/LED_PLCC_2835.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "LED_SMD:LED_PLCC_2835"
+		(layer "F.Cu")
+		(uuid "1e0cc3c7-7b78-4bbc-8b7a-6298e8befe26")
+		(at 59.1 33 180)
+		(descr "https://www.luckylight.cn/media/component/data-sheet/R2835BC-B2M-M10.pdf")
+		(tags "LED")
+		(property "Reference" "D6"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "738312d8-13e1-4e7b-8ace-255fa3d98307")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(property "Value" "white"
+			(at 0 2.475 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ac2cce3-6d16-4082-a124-a267ba88a805")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "693108a3-d9ef-4db2-a10e-52ec41553047")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ebcbec8a-ba8b-45f8-b303-7ba35d4f797c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Cree JB2835AWT-W or like, 2835"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23966bd2-1b2f-4def-9c32-ba0e6d39f2ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/6fccada0-45a0-5027-b64d-6bf13399561b/4cf5717a-b29a-5a9d-87f3-8f81650a7687")
+		(attr smd)
+		(fp_line
+			(start 1.4 1.6)
+			(end -2.2 1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "70387e05-f632-4aa5-b350-f24e8323c15c")
+		)
+		(fp_line
+			(start 1.4 -1.6)
+			(end -2.2 -1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d300f86f-e911-4a37-a87c-f7e13532b5e3")
+		)
+		(fp_line
+			(start -2.2 -1.6)
+			(end -2.2 1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7266fa7b-a5c3-40ea-88f2-c520e1afb5e0")
+		)
+		(fp_line
+			(start 2.25 1.65)
+			(end -2.25 1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6df0325f-e089-45b4-bfd5-24472a2e69a4")
+		)
+		(fp_line
+			(start 2.25 -1.65)
+			(end 2.25 1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "d2a23e50-bf3e-45c2-ae47-f832132fd91c")
+		)
+		(fp_line
+			(start -2.25 1.65)
+			(end -2.25 -1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e0b1cc11-b1e1-44b3-9e54-4d7ce357f6ba")
+		)
+		(fp_line
+			(start -2.25 -1.65)
+			(end 2.25 -1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8fd112a2-a94a-40ab-89b2-03e26b8846e9")
+		)
+		(fp_line
+			(start 1.75 1.4)
+			(end -1.75 1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f9236e34-cf52-4956-82f5-5d9235456f46")
+		)
+		(fp_line
+			(start 1.75 -1.4)
+			(end 1.75 1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "86b60990-273c-4085-9cbc-ee94125b43ae")
+		)
+		(fp_line
+			(start -1.05 -1.4)
+			(end 1.75 -1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "381ea583-ef49-4046-aea1-2f186b33d98e")
+		)
+		(fp_line
+			(start -1.05 -1.4)
+			(end -1.75 -0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0c19febc-7381-4bf6-8ced-dcbe193a5e69")
+		)
+		(fp_line
+			(start -1.75 1.4)
+			(end -1.75 -0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "afc8a932-386b-4860-a44d-b3597a98dca1")
+		)
+		(pad "1" smd rect
+			(at -0.9 0 180)
+			(size 2.2 2.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 7 "/Light/K5")
+			(uuid "becf2f41-bfd7-4072-97d2-a301ff703d65")
+		)
+		(pad "2" smd rect
+			(at 1.375 0 180)
+			(size 1.25 2.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 6 "/Light/K4")
+			(uuid "d9d30b55-d18e-4ad5-b8bf-ee2e8193c86b")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/LED_SMD.3dshapes/LED_PLCC_2835.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "LED_SMD:LED_PLCC_2835"
+		(layer "F.Cu")
+		(uuid "3b6db73e-750f-47b2-b9d4-6043317362a2")
+		(at 40.7 33 180)
+		(descr "https://www.luckylight.cn/media/component/data-sheet/R2835BC-B2M-M10.pdf")
+		(tags "LED")
+		(property "Reference" "D2"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "1aabf8e2-1abf-4bcb-b0b9-d3f9c64e67ca")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(property "Value" "white"
+			(at 0 2.475 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93ef1221-0fe8-4705-9dea-0e8d155229ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d361b055-2978-4a6f-861a-1563e7f2f7dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "079c0bb7-86ca-4eef-90ae-5cc6f42a5596")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Cree JB2835AWT-W or like, 2835"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5cbc310-fe43-4ddd-bd4e-214b389a298f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/6fccada0-45a0-5027-b64d-6bf13399561b/b33561e1-b2e0-5fa7-aeeb-54bd6580b4fc")
+		(attr smd)
+		(fp_line
+			(start 1.4 1.6)
+			(end -2.2 1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0c1bb870-88d6-4776-a4ce-b42b5b771f97")
+		)
+		(fp_line
+			(start 1.4 -1.6)
+			(end -2.2 -1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "69ec924e-324a-4fc3-9235-aa40653022f5")
+		)
+		(fp_line
+			(start -2.2 -1.6)
+			(end -2.2 1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6b1cb493-4162-42db-8a31-3fac23b312de")
+		)
+		(fp_line
+			(start 2.25 1.65)
+			(end -2.25 1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "43973496-b6ea-4365-9daa-9f6c4bff5d73")
+		)
+		(fp_line
+			(start 2.25 -1.65)
+			(end 2.25 1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "946c7e4d-7f37-4bf7-a1ab-5ba92acc2f7f")
+		)
+		(fp_line
+			(start -2.25 1.65)
+			(end -2.25 -1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "1f784aa4-29e4-4177-aa6f-817b0de0951d")
+		)
+		(fp_line
+			(start -2.25 -1.65)
+			(end 2.25 -1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "1db43f8d-f50a-40dc-b4a4-117f64f42d3c")
+		)
+		(fp_line
+			(start 1.75 1.4)
+			(end -1.75 1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e08f92db-8fbf-4e6b-92b6-520a7cdb49ad")
+		)
+		(fp_line
+			(start 1.75 -1.4)
+			(end 1.75 1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4a2d84ed-565c-4643-8b09-b1c89ca8fe00")
+		)
+		(fp_line
+			(start -1.05 -1.4)
+			(end 1.75 -1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "388b1392-3c6a-4e0d-953f-ae428f3fd4ec")
+		)
+		(fp_line
+			(start -1.05 -1.4)
+			(end -1.75 -0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "452ebf32-63a8-40b5-a313-1e6c85aa80d7")
+		)
+		(fp_line
+			(start -1.75 1.4)
+			(end -1.75 -0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "92535232-04ba-4a71-8a47-7b0ea6f1b614")
+		)
+		(pad "1" smd rect
+			(at -0.9 0 180)
+			(size 2.2 2.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "/Light/K1")
+			(uuid "b64d9413-bfc7-4a88-b741-1ac169ebb07f")
+		)
+		(pad "2" smd rect
+			(at 1.375 0 180)
+			(size 1.25 2.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 2 "/Light/K0")
+			(uuid "e4f4939e-f7dc-4810-9065-4dbd831180e6")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/LED_SMD.3dshapes/LED_PLCC_2835.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+		(layer "F.Cu")
+		(uuid "65604c2b-a7a5-4848-8b76-95198e241958")
+		(at 32.1 34.55)
+		(descr "THT pad as test Point, diameter 2.0mm, hole diameter 1.0mm")
+		(tags "test point THT pad")
+		(property "Reference" "TP2"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "7cbff304-b0b4-404d-9a32-d67310cc8b58")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(property "Value" "-"
+			(at 0 2.05 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96ccb6ec-84ad-4ac7-bc52-99603bf2ced4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82e9925e-ce21-4881-9f9a-4dfefa2258f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b2746967-0ae3-4592-829e-d62774bbe390")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "copper only"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96e1c134-f754-4c68-9a88-cdde93f59f34")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/6fccada0-45a0-5027-b64d-6bf13399561b/a9f8d771-143d-533c-be60-a75156b4263c")
+		(attr exclude_from_pos_files)
+		(fp_circle
+			(center 0 0)
+			(end 0 1.2)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "3ef388e0-607a-43d0-aa9f-262855b8e67b")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1.5 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "9fc7d820-5765-43e2-80b4-32cd436ace52")
+		)
+		(pad "1" thru_hole circle
+			(at 0 0)
+			(size 2 2)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 7 "/Light/K5")
+			(uuid "9348c7de-bb6f-4c86-8021-bdb5400c96b0")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+		(layer "F.Cu")
+		(uuid "a743d83a-88ac-4336-9465-1152a2ebfd43")
+		(at 32.1 31.45)
+		(descr "THT pad as test Point, diameter 2.0mm, hole diameter 1.0mm")
+		(tags "test point THT pad")
+		(property "Reference" "TP1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "63e8d66c-a5ec-42e3-8a99-ca2ed7bc1119")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(property "Value" "+"
+			(at 0 2.05 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27852ede-e95d-4db6-bcc7-b1dc6d4490c6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e45b82bc-c58a-44bc-942c-fed3f0544a3d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a1357c1-34dd-4a3a-be47-97c0096e1d63")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "copper only"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de2d60ff-31bf-4b1d-895e-54a5e74c7168")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/6fccada0-45a0-5027-b64d-6bf13399561b/f4e02538-676b-5f83-a7d7-bed3399afb36")
+		(attr exclude_from_pos_files)
+		(fp_circle
+			(center 0 0)
+			(end 0 1.2)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "a5c8b18d-abc9-4272-a279-87456e7e292f")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1.5 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "faf4fdce-fe4e-4b28-b5d6-34e8453d7ba1")
+		)
+		(pad "1" thru_hole circle
+			(at 0 0)
+			(size 2 2)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 1 "/Light/+24V_LD")
+			(uuid "1964630b-759f-46e0-b6d3-e91cc3d9c5b1")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "LED_SMD:LED_PLCC_2835"
+		(layer "F.Cu")
+		(uuid "b7354fbe-7bd8-4395-8e8b-a095878ddaf6")
+		(at 54.5 33 180)
+		(descr "https://www.luckylight.cn/media/component/data-sheet/R2835BC-B2M-M10.pdf")
+		(tags "LED")
+		(property "Reference" "D5"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "1e8728ff-6e94-460a-8d0a-8c683a54a187")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(property "Value" "white"
+			(at 0 2.475 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "34908296-3548-430f-b0e6-567b2d0920ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46079a74-7bdb-469e-bf86-425b54cf5df8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93ec5810-635e-416f-a48f-c0fb0434720e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Cree JB2835AWT-W or like, 2835"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c56d581c-d6e5-45ef-9bef-a28e9a6eee46")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/6fccada0-45a0-5027-b64d-6bf13399561b/eaa46bd7-db7f-50ce-a469-37fa83964b99")
+		(attr smd)
+		(fp_line
+			(start 1.4 1.6)
+			(end -2.2 1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "14eaf637-b721-4f48-b84b-2d2baaf1b591")
+		)
+		(fp_line
+			(start 1.4 -1.6)
+			(end -2.2 -1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0382c12a-9bbf-45f8-9bfd-ed2230c83791")
+		)
+		(fp_line
+			(start -2.2 -1.6)
+			(end -2.2 1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4b2e7ae4-5514-4b1b-b7ff-4ce777a06af4")
+		)
+		(fp_line
+			(start 2.25 1.65)
+			(end -2.25 1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8b5ff513-abde-4d5f-a6ee-f2ca0b37c36e")
+		)
+		(fp_line
+			(start 2.25 -1.65)
+			(end 2.25 1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "cdab0846-743a-43ac-88c7-ea5189397af6")
+		)
+		(fp_line
+			(start -2.25 1.65)
+			(end -2.25 -1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "1379f947-14ba-4698-bbd3-26b703b23778")
+		)
+		(fp_line
+			(start -2.25 -1.65)
+			(end 2.25 -1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "476ed9ba-4b64-400d-a77e-e20522e23eff")
+		)
+		(fp_line
+			(start 1.75 1.4)
+			(end -1.75 1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c2e4d938-5f8a-4f9f-8f0d-bef835fb042a")
+		)
+		(fp_line
+			(start 1.75 -1.4)
+			(end 1.75 1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "30286359-9ed8-4329-9bce-d2fe9a5922ec")
+		)
+		(fp_line
+			(start -1.05 -1.4)
+			(end 1.75 -1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7b37166e-6c9d-4b17-b39c-43ca6c812148")
+		)
+		(fp_line
+			(start -1.05 -1.4)
+			(end -1.75 -0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e93c9556-c846-4c47-b890-725209d3f0ac")
+		)
+		(fp_line
+			(start -1.75 1.4)
+			(end -1.75 -0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ace61b77-8ea2-4010-abf6-71502a83c933")
+		)
+		(pad "1" smd rect
+			(at -0.9 0 180)
+			(size 2.2 2.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 6 "/Light/K4")
+			(uuid "fbb0ce80-23a9-413e-aafb-ed869ae02b2b")
+		)
+		(pad "2" smd rect
+			(at 1.375 0 180)
+			(size 1.25 2.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 5 "/Light/K3")
+			(uuid "68930b1c-4f54-4b36-abf8-a3d4ce7fda29")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/LED_SMD.3dshapes/LED_PLCC_2835.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "LED_SMD:LED_PLCC_2835"
+		(layer "F.Cu")
+		(uuid "c98a8805-a7ad-4112-9b20-8aeb230df0b1")
+		(at 49.9 33 180)
+		(descr "https://www.luckylight.cn/media/component/data-sheet/R2835BC-B2M-M10.pdf")
+		(tags "LED")
+		(property "Reference" "D4"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "c5aee10d-8fd2-44c0-8916-e2b790098b97")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(property "Value" "white"
+			(at 0 2.475 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07e61929-228c-42e3-b81f-75504b57e873")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af771c15-02ad-4842-be5f-b40ead0085fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "adc1615c-0eab-4c3d-bc3f-b6b9e896459f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Cree JB2835AWT-W or like, 2835"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2d17ec9-f3d6-4afe-a58d-5c4d38b43c19")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/6fccada0-45a0-5027-b64d-6bf13399561b/06f1cbba-79ed-58fa-97d9-c53c37cb329f")
+		(attr smd)
+		(fp_line
+			(start 1.4 1.6)
+			(end -2.2 1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e5d60c0f-5211-4137-bd32-6ea341e7bc09")
+		)
+		(fp_line
+			(start 1.4 -1.6)
+			(end -2.2 -1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "178dd0f7-c330-412c-a374-026c75acd768")
+		)
+		(fp_line
+			(start -2.2 -1.6)
+			(end -2.2 1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0c4ff581-ab14-48b6-933f-7a6f1eb0783f")
+		)
+		(fp_line
+			(start 2.25 1.65)
+			(end -2.25 1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "410e9366-27d3-4bee-9c2c-7d9ae4ba919f")
+		)
+		(fp_line
+			(start 2.25 -1.65)
+			(end 2.25 1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "669c6625-c125-4a0e-9edb-7267a371981f")
+		)
+		(fp_line
+			(start -2.25 1.65)
+			(end -2.25 -1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c7444fd5-ce96-4536-94c5-f20668f41be3")
+		)
+		(fp_line
+			(start -2.25 -1.65)
+			(end 2.25 -1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a7bd5f46-2e69-407a-bc10-16d8cce829e8")
+		)
+		(fp_line
+			(start 1.75 1.4)
+			(end -1.75 1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5c36ed43-8c45-46b9-a969-32dd0d466931")
+		)
+		(fp_line
+			(start 1.75 -1.4)
+			(end 1.75 1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6a3f06c6-7a0f-4c74-86b0-2a4ec7f6c507")
+		)
+		(fp_line
+			(start -1.05 -1.4)
+			(end 1.75 -1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "08f12edd-2533-4d49-aa92-697391e8dfb5")
+		)
+		(fp_line
+			(start -1.05 -1.4)
+			(end -1.75 -0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "73c01e58-be68-4cfa-8e37-1817a22b4368")
+		)
+		(fp_line
+			(start -1.75 1.4)
+			(end -1.75 -0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "626ecd8e-0334-46ef-9b25-d059e367d0dd")
+		)
+		(pad "1" smd rect
+			(at -0.9 0 180)
+			(size 2.2 2.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 5 "/Light/K3")
+			(uuid "fe04371c-bbbf-48d7-b50c-24ccabfb91b3")
+		)
+		(pad "2" smd rect
+			(at 1.375 0 180)
+			(size 1.25 2.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 4 "/Light/K2")
+			(uuid "1c353ff4-a3b5-4315-9d90-b2ee4631e6cb")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/LED_SMD.3dshapes/LED_PLCC_2835.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "LED_SMD:LED_PLCC_2835"
+		(layer "F.Cu")
+		(uuid "dd4a008e-8681-460c-9fd1-33d7e39743e6")
+		(at 45.3 33 180)
+		(descr "https://www.luckylight.cn/media/component/data-sheet/R2835BC-B2M-M10.pdf")
+		(tags "LED")
+		(property "Reference" "D3"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "5caa3292-df31-435f-a160-73322d6bb2e6")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(property "Value" "white"
+			(at 0 2.475 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "591f68be-a53c-4b15-a02a-5ee8ebec5a64")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6fdc589f-df0a-4077-a539-b3f5fec21b12")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1a20622-f7c4-480d-95a5-c9a6edfff736")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Cree JB2835AWT-W or like, 2835"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9ea59a60-6566-41c7-a310-cef580b0338b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/6fccada0-45a0-5027-b64d-6bf13399561b/c047393c-0265-5318-ae49-e20b92f36855")
+		(attr smd)
+		(fp_line
+			(start 1.4 1.6)
+			(end -2.2 1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5cb5eb5c-2980-479d-9e8a-9d22bd9239e4")
+		)
+		(fp_line
+			(start 1.4 -1.6)
+			(end -2.2 -1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a018a0c9-3a49-4ed7-be53-395e380efa04")
+		)
+		(fp_line
+			(start -2.2 -1.6)
+			(end -2.2 1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "02c7f108-945b-405a-969a-8378745a2f60")
+		)
+		(fp_line
+			(start 2.25 1.65)
+			(end -2.25 1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a67dc870-09a2-49c6-a54f-7cb5e3cfe45c")
+		)
+		(fp_line
+			(start 2.25 -1.65)
+			(end 2.25 1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "fc65e506-a4a4-445f-9088-f49b54f0124b")
+		)
+		(fp_line
+			(start -2.25 1.65)
+			(end -2.25 -1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "1f7e72f1-b798-417f-b580-5e1090768f64")
+		)
+		(fp_line
+			(start -2.25 -1.65)
+			(end 2.25 -1.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "85c6e2d0-0b41-4bf7-88d3-11d812cca563")
+		)
+		(fp_line
+			(start 1.75 1.4)
+			(end -1.75 1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5ddc6dd1-e335-4a63-bb39-901c467ece5b")
+		)
+		(fp_line
+			(start 1.75 -1.4)
+			(end 1.75 1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4a2deeda-6171-45eb-b349-63d071045b18")
+		)
+		(fp_line
+			(start -1.05 -1.4)
+			(end 1.75 -1.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8d4eea8e-0fe4-4e2d-87f6-87b72dc1699d")
+		)
+		(fp_line
+			(start -1.05 -1.4)
+			(end -1.75 -0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b98b09bf-e4ed-40c2-8cdb-0594a64b065f")
+		)
+		(fp_line
+			(start -1.75 1.4)
+			(end -1.75 -0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "edf2539d-49a3-4c53-b556-e80a202522bd")
+		)
+		(pad "1" smd rect
+			(at -0.9 0 180)
+			(size 2.2 2.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 4 "/Light/K2")
+			(uuid "d45cb524-83fc-47d1-8953-83feaef11365")
+		)
+		(pad "2" smd rect
+			(at 1.375 0 180)
+			(size 1.25 2.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "/Light/K1")
+			(uuid "4f99e065-457c-4f63-8fb0-cbe08b18f6d2")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/LED_SMD.3dshapes/LED_PLCC_2835.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(gr_arc
+		(start 62 35)
+		(mid 61.707106 35.707106)
+		(end 61 36)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "058f1eec-5854-438c-8012-0b2638b0b043")
+	)
+	(gr_arc
+		(start 31 36)
+		(mid 30.292893 35.707106)
+		(end 30 35)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0cbbbb02-43f0-46d1-b506-bbf0971cb950")
+	)
+	(gr_arc
+		(start 30 31)
+		(mid 30.292893 30.292893)
+		(end 31 30)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "2fb69391-1e1b-4cf9-9354-b7e0fff6b6da")
+	)
+	(gr_line
+		(start 62 31)
+		(end 62 35)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "6721a660-ccea-49b2-bef6-db819700575e")
+	)
+	(gr_line
+		(start 61 36)
+		(end 31 36)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "822d2872-a3c3-4ca0-944e-a809babdeffb")
+	)
+	(gr_line
+		(start 30 35)
+		(end 30 31)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "a905143d-0b83-4bf5-8fb7-64341840cd98")
+	)
+	(gr_arc
+		(start 61 30)
+		(mid 61.707106 30.292893)
+		(end 62 31)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "bb0c72b4-46f4-4d74-8b6b-2b62392a019f")
+	)
+	(gr_line
+		(start 31 30)
+		(end 61 30)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f47c8c03-d06c-4670-9ce1-ae37b0bc4d35")
+	)
+	(segment
+		(start 33 31.8)
+		(end 34 31.8)
+		(width 0.2)
+		(layer "F.Cu")
+		(net 1)
+		(uuid "0c2cb190-e6d6-4c63-9bfd-47e17649faf6")
+	)
+	(segment
+		(start 34 31.8)
+		(end 34.1 31.9)
+		(width 0.2)
+		(layer "F.Cu")
+		(net 1)
+		(uuid "4e78fc7e-9ef7-44ca-a07c-75dfa9fba499")
+	)
+	(segment
+		(start 38 33.4)
+		(end 38.7 33.4)
+		(width 0.2)
+		(layer "F.Cu")
+		(net 2)
+		(uuid "cb209611-56b7-452d-9924-568e3ea5d4fc")
+	)
+	(segment
+		(start 43.3 33.1)
+		(end 42.6 33.1)
+		(width 0.2)
+		(layer "F.Cu")
+		(net 3)
+		(uuid "d8c879a9-591e-49d3-9ab9-20c852a8808c")
+	)
+	(segment
+		(start 47.2 33.4)
+		(end 47.9 33.4)
+		(width 0.2)
+		(layer "F.Cu")
+		(net 4)
+		(uuid "ad26295c-58a1-4150-9782-a9f7f47f67be")
+	)
+	(segment
+		(start 52.5 33.1)
+		(end 51.8 33.1)
+		(width 0.2)
+		(layer "F.Cu")
+		(net 5)
+		(uuid "31d790ec-1dc8-4d11-b50b-1377a894e28d")
+	)
+	(segment
+		(start 56.4 33.4)
+		(end 57.1 33.4)
+		(width 0.2)
+		(layer "F.Cu")
+		(net 6)
+		(uuid "06740c25-eb77-4bf1-abc4-8e64ddd0b5a8")
+	)
+	(segment
+		(start 58.4 34.5)
+		(end 58.9 34)
+		(width 0.2)
+		(layer "F.Cu")
+		(net 7)
+		(uuid "a1549a5f-1427-49dd-8158-8d2b2c07700e")
+	)
+	(segment
+		(start 33 34.5)
+		(end 58.4 34.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net 7)
+		(uuid "d0bb353e-922a-417e-b151-19b018149657")
+	)
+	(embedded_fonts no)
+)

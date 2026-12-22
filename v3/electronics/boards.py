@@ -18,7 +18,7 @@ class B(Board):
     def JMP(s,v,a,b): return s.add('JP','Jumper:SolderJumper_2_Open',v,{'1':a,'2':b},'copper only','Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm','',True)
     def J(s,name,nets,kind='MC'):
         n=len(nets); oc={2:1844210,3:1844223,4:1844236,5:1844249,6:1844252,7:1844265,8:1844278,9:1844281,10:1844294,11:1844304,12:1844317,13:1844320,14:1844333,15:1844346,16:1844359}
-        ov={4:1843622,5:1843635,6:1843648,9:1843677}; m,f={'MST':(f'Phoenix MSTBVA 2,5/{n}-G-5,08 ({ {4:1755752,5:1755765}.get(n)})',f'Connector_Phoenix_MSTB:PhoenixContact_MSTBVA_2,5_{n}-G-5,08_1x{n:02d}_P5.08mm_Vertical'),'MCV':(f'Phoenix MCV 1,5/{n}-G-3,5 ({ov.get(n)})',f'Connector_Phoenix_MC:PhoenixContact_MCV_1,5_{n}-G-3.5_1x{n:02d}_P3.50mm_Vertical'),'MC':(f'Phoenix MC 1,5/{n}-G-3,5 ({oc.get(n)})',f'Connector_Phoenix_MC:PhoenixContact_MC_1,5_{n}-G-3.5_1x{n:02d}_P3.50mm_Horizontal'),'HDR':(f'any, 1x{n} pin header 1.27 mm',f'Connector_PinHeader_1.27mm:PinHeader_1x{n:02d}_P1.27mm_Vertical'),'GH':(f'JST BM{n:02d}B-GHS-TBT',f'Connector_JST:JST_GH_BM{n:02d}B-GHS-TBT_1x{n:02d}-1MP_P1.25mm_Vertical'),'LUG':('M4 screw and lug on a plated hole','MountingHole:MountingHole_4.3mm_M4_Pad_Via')}[kind]
+        ov={4:1843622,5:1843635,6:1843648,9:1843677}; m,f={'MST':(f'Phoenix MSTBVA 2,5/{n}-G-5,08 ({ {4:1755752,5:1755765}.get(n)})',f'Connector_Phoenix_MSTB:PhoenixContact_MSTBVA_2,5_{n}-G-5,08_1x{n:02d}_P5.08mm_Vertical'),'MCV':(f'Phoenix MCV 1,5/{n}-G-3,5 ({ov.get(n)})',f'Connector_Phoenix_MC:PhoenixContact_MCV_1,5_{n}-G-3.5_1x{n:02d}_P3.50mm_Vertical'),'MC':(f'Phoenix MC 1,5/{n}-G-3,5 ({oc.get(n)})',f'Connector_Phoenix_MC:PhoenixContact_MC_1,5_{n}-G-3.5_1x{n:02d}_P3.50mm_Horizontal'),'HDR':(f'any, 1x{n} pin header 1.27 mm',f'Connector_PinHeader_1.27mm:PinHeader_1x{n:02d}_P1.27mm_Vertical'),'GHS':(f'JST SM{n:02d}B-GHS-TB',f'Connector_JST:JST_GH_SM{n:02d}B-GHS-TB_1x{n:02d}-1MP_P1.25mm_Horizontal'),'GH':(f'JST BM{n:02d}B-GHS-TBT',f'Connector_JST:JST_GH_BM{n:02d}B-GHS-TBT_1x{n:02d}-1MP_P1.25mm_Vertical'),'LUG':('M4 screw and lug on a plated hole','MountingHole:MountingHole_4.3mm_M4_Pad_Via')}[kind]
         return s.add('J',f'Connector_Generic:Conn_01x{n:02d}',name,{str(i+1):v for i,v in enumerate(nets)},m,f)
     def flag(s,*nets):
         for v in nets: s.add('#FLG','power:PWR_FLAG','power comes in here',{'1':v})
@@ -93,11 +93,11 @@ def sb1():
     for p,r,k in(('P-01','+24V_F5','P01'),('P-02','+24V_F6','P02')):
         b.block(f'Speed driver {p}','20 kHz pulses. The two plugs differ in size from all others and in poles from each other, so none fits a wrong place. The chip measures the motor current itself: 4.5 A reads as about 0.9 V, to be set by a test.'); b.add('U','Power_Management:BTN8982TA','BTN8982TA',{'IN':'PWM_'+k,'INH':'INH_'+k,'SR':k+'_SR','IS':k+'_IS','1':'GND','7':r,'4':k+'_OUT','8':k+'_OUT'},'Infineon BTN8982TAAUMA1','Package_TO_SOT_SMD:TO-263-7_TabPin8')
         b.J(f'{p} and fuse {r[-2:]}',[r,'GND',k+'_OUT','GND']+['GND']*(k=='P02'),kind='MST'); b.R('10k','INH_'+k,'GND',note='off after a reset'); b.R('10k','PWM_'+k,'GND'); b.R('510',k+'_SR','GND'); b.R('3.9k',k+'_IS','GND'); b.R('1k',k+'_IS','IS_'+k); b.C('100nF','IS_'+k); b.CE('220uF 50V',r,'Panasonic EEE-FK1H221P','Capacitor_SMD:CP_Elec_10x10.5'); b.CE('220uF 50V',r,'Panasonic EEE-FK1H221P','Capacitor_SMD:CP_Elec_10x10.5'); b.C('100nF 50V',r); b.TVS('SMCJ33A',r); b.sense(r,'V_F'+r[-1]); b.D('SS54',k+'_OUT','GND','Diode_SMD:D_SMC','Device:D_Schottky'); b.flag(r)
-    b.block('Filler lights','One light at a time is the program\'s rule. LD-1 gets 24 V and eight switched returns.'); b.add('U','Transistor_Array:ULN2803A','ULN2803A',{**{f'I{i}':f'L{i}' for i in range(1,9)},**{f'O{i}':f'LD_{i}' for i in range(1,9)},'COM':'+24V_LD','GND':'GND'},'TI ULN2803ADWR','Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm'); b.J('LD-1',['+24V_LD']+[f'LD_{i}' for i in range(1,9)],kind='MCV'); b.PF('0.5A 33V','+24V_F1','+24V_LD','Littelfuse 1812L050/33 or like')
+    b.block('Filler lights','One light at a time is the program\'s rule. LD-1 gets 24 V and eight switched returns, and passes seven of them on to the refill lights.'); b.add('U','Transistor_Array:ULN2803A','ULN2803A',{**{f'I{i}':f'L{i}' for i in range(1,9)},**{f'O{i}':f'LD_{i}' for i in range(1,9)},'COM':'+24V_LD','GND':'GND'},'TI ULN2803ADWR','Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm'); b.J('LD-1',['+24V_LD']+[f'LD_{i}' for i in range(1,9)],kind='MCV'); b.PF('0.5A 33V','+24V_F1','+24V_LD','Littelfuse 1812L050/33 or like')
     return b
 # ================================================================ sensor boards on data line B1
-def node(b,title,extra,rs='Data line B1'):
-    b.block('Cable','24 V, 0 V and data line B1 in one cable'); b.J('24 V, 0 V, B1',['+24V_F1','GND','B1_A','B1_B']); b.TVS('SMAJ33A','+24V_F1',fp='Diode_SMD:D_SMA'); b.flag('+24V_F1','GND'); b.ldo('+24V_F1','+3V3','3.3')
+def node(b,title,extra,rs='Data line B1',plug='MC',two=False):
+    b.block('Cable','24 V, 0 V and data line B1 in one cable'); b.J('24 V, 0 V, B1',['+24V_F1','GND','B1_A','B1_B'],kind=plug); two and b.J('24 V, 0 V, B1 to the next strip',['+24V_F1','GND','B1_A','B1_B'],kind=plug); b.TVS('SMAJ33A','+24V_F1',fp='Diode_SMD:D_SMA'); b.flag('+24V_F1','GND'); b.ldo('+24V_F1','+3V3','3.3')
     b.block('Processor',title); b.c031({'PA2':'B1_TX','PA3':'B1_RX','PA1':'B1_DE','PC14':'ADR0','PC15':'ADR1','PB6':'LED_RUN',**extra},c011=True); b.R('1k','LED_RUN','LEDR'); b.LED('green','GND','LEDR')
     for a in('ADR0','ADR1'): b.R('10k',a,'+3V3'); b.JMP('address',a,'GND')
     b.rs485(rs,'B1_TX','B1_RX','B1_DE','B1_A','B1_B')
@@ -110,23 +110,29 @@ def wb1():
     for t,n in(('T','WT-01'),('A','WT-02')):
         b.block('Input '+n); b.J(f'{n}: 5 V, 0 V, +, -, shield',['+5VA','GND',t+'_IP',t+'_IN','GND']); b.R('1k',t+'_IP',t+'_P'); b.R('1k',t+'_IN',t+'_N'); b.C('100nF C0G',t+'_P',t+'_N','1206'); b.C('10nF C0G',t+'_P'); b.C('10nF C0G',t+'_N'); b.add('D','Diode:SM712_SOT23','PESD5V0S2BT',{'1':t+'_IP',"2":t+'_IN','3':'GND'},'Nexperia PESD5V0S2BT','Package_TO_SOT_SMD:SOT-23')
     return b
-def lt():
-    b=B('LT_level_strip','LT Level strip, four per machine'); b.intro='Used in the prototype and in production, on stock tanks A, B, C and the water tank.\nCopper plates on the strip feel the liquid through the tank wall. The chip on the first plan speaks a line made for a few centimeters,\nso each strip now has its own small processor and answers on data line B1 like every other sensor.'
-    b.sheet('1_strip','Level strip'); node(b,'Turns the four plate readings into a level. Its program is not written yet.',{'PA9/PA11':'I2C_SCL','PA10/PA12':'I2C_SDA'})
-    b.block('Sensing','E1 runs over the whole height. E2 at the bottom always sees liquid and E3 at the top never does: they correct for wall, temperature and age.\nE4 is a shield behind the plates, driven by the chip. It must be tried on the real black tank wall first.'); b.add('U','ndm3:FDC1004DGS','FDC1004',{'SHLD1':'SHIELD','CIN1':'E_LEVEL','CIN2':'E_LIQUID','CIN3':'E_AIR','CIN4':'NC','SHLD2':'NC','GND':'GND','VDD':'+3V3','SCL':'I2C_SCL','SDA':'I2C_SDA'},'TI FDC1004DGSR','Package_SO:VSSOP-10_3x3mm_P0.5mm')
+def lt(short=False):
+    b=B('LT-W_level_strip_short','LT-W Level strip for the water tank, short') if short else B('LT_level_strip','LT Level strip, three per machine'); b.intro=('Used in the prototype and in production, on the water tank. The same circuit as LT with shorter plates.' if short else 'Used in the prototype and in production, on stock tanks A, B and C.')+'\nCopper plates on the strip feel the liquid through the tank wall. The chip on the first plan speaks a line made for a few centimeters,\nso each strip now has its own small processor and answers on data line B1 like every other sensor.'
+    b.sheet('1_strip','Level strip'); node(b,'Turns the four plate readings into a level. Its program is not written yet.',{'PA9/PA11':'I2C_SCL','PA10/PA12':'I2C_SDA'},plug='GHS',two=True)
+    b.block('Sensing','E1 runs over the whole height. E2 at the bottom always sees liquid and E3 at the top never does: they correct for wall, temperature and age.\nE4 is a mesh behind the plates, driven by the chip; it may load the chip with 400 pF at most, so it is a thin mesh and the plates are narrow. It must be tried on the real black tank wall first.'); b.add('U','ndm3:FDC1004DGS','FDC1004',{'SHLD1':'SHIELD','CIN1':'E_LEVEL','CIN2':'E_LIQUID','CIN3':'E_AIR','CIN4':'NC','SHLD2':'NC','GND':'GND','VDD':'+3V3','SCL':'I2C_SCL','SDA':'I2C_SDA'},'TI FDC1004DGSR','Package_SO:VSSOP-10_3x3mm_P0.5mm')
     for n,e in(('level plate','E_LEVEL'),('liquid plate','E_LIQUID'),('air plate','E_AIR'),('shield','SHIELD')): b.add('E','ndm3:PAD_ELECTRODE',n,{'1':e},'copper only','')
     b.R('4.7k','I2C_SCL','+3V3'); b.R('4.7k','I2C_SDA','+3V3'); b.C('1uF','+3V3'); b.C('100nF','+3V3')
     return b
+REFILL=['tank A','tank B','tank C','acid','EC stock','spare bottle','pH up']
+def six(b,p,name):
+    for j in range(6): q=f'{name}{j}'; b.add('D','Device:LED','white',{'A':p,'K':q},'Cree JB2835AWT-W or like, 2835','LED_SMD:LED_PLCC_2835','',True); p=q
+    return p
 def ld1():
-    b=B('LD-1_light_board','LD-1 Light board'); b.intro='Used in the prototype and in production. Seven filler lights and one light inside the cabinet, 24 V.'
+    b=B('LD-1_light_board','LD-1 Light board'); b.intro='Used in the prototype and in production. The light inside the cabinet, and the plugs for the seven refill lights on the deck (board LR-1).\nThe refill lights sit at seven places up to half a meter apart, so they cannot be on this board.'
     b.sheet('1_lights','Lights'); b.block('Cable from SB-1'); b.J('LD-1',['+24V_LD']+[f'LD_{i}' for i in range(1,9)]); b.flag('+24V_LD')
-    N=['tank A','tank B','tank C','acid','EC stock','spare bottle','pH up','inside']
-    for i,n in enumerate(N,1):
-        k=2 if i==8 else 1; b.block(f'Light {i}: {n}','Six white LEDs in a row at 20 mA' if 1 else '')
-        for m in range(k):
-            p='+24V_LD'
-            for j in range(6): q=f'L{i}{"ab"[m]}{j}'; b.add('D','Device:LED','white',{'A':p,'K':q},'Cree JB2835AWT-W or like, 2835','LED_SMD:LED_PLCC_2835','',True); p=q
-            b.R('300 0.25W',p,f'LD_{i}','any, 300 ohm 1206',R12)
+    b.block('Light 8: inside','Two rows of six white LEDs at 17 mA')
+    for m in'ab': b.R('300 0.25W',six(b,'+24V_LD','L8'+m),'LD_8','any, 300 ohm 1206',R12)
+    for i,n in enumerate(REFILL,1): b.block(f'Light {i}: {n}','Its six LEDs are on a small board LR-1. The resistor holds them at 17 mA.' if i==1 else ''); b.R('300 0.25W',f'LR_{i}',f'LD_{i}','any, 300 ohm 1206',R12); b.J(f'refill light {i}, {n}',['+24V_LD',f'LR_{i}'],kind='GH')
+    return b
+def lr1():
+    b=B('LR-1_refill_light','LR-1 Refill light, seven per machine'); b.intro='Used in the prototype and in production. Sits on the deck next to a filler opening and shows which one to fill.\nSix white LEDs in a row at 17 mA. The resistor is on board LD-1. Two wires are soldered on, then the board is potted in clear resin.'
+    b.sheet('1_light','Light'); b.block('Six LEDs, two wires'); e=six(b,'+24V_LD','K')
+    for n,v in(('+','+24V_LD'),('-',e)): b.add('TP','Connector:TestPoint',n,{'1':v},'copper only','TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm','',True)
+    b.flag('+24V_LD')
     return b
 # ================================================================ OS-1: outlet check, water stop and watchdog
 def os1():
@@ -230,13 +236,14 @@ def nbk():
     b.add('SW','Switch:SW_DIP_x03','kit number',{'1':'SLOT0','2':'SLOT1','3':'SLOT2','4':'GND','5':'GND','6':'GND'},'any, 3-way DIP switch','Button_Switch_SMD:SW_DIP_SPSTx03_Slide_6.7x9.18mm_W8.61mm_P2.54mm_LowProfile'); b.add('SW','Switch:SW_Push','reset leak or pump stop',{'1':'BUTTON','2':'GND'},'any, 6x6 mm push button','Button_Switch_SMD:SW_SPST_TL3342')
     for x in('SLOT0','SLOT1','SLOT2','BUTTON'): b.R('10k',x,'+3V3')
     b.R('1k','LED_G','LG1'); b.LED('green','GND','LG1'); b.R('1k','LED_R','LG2'); b.LED('red','GND','LG2'); b.sense('+24V','V_24')
-    b.block('Pumps and probe power','The pump\'s current is measured in its return line, 0.75 A gives 1.9 V.'); b.add('U','Driver_FET:ITS724G','ITS724G',{'VBB':'+24V','GND1/2':'GND','GND3/4':'GND','IN1':'IP_ON','IN2':'IP_ON','IN3':'AP_ON','IN4':'PR_ON','OUT1':'IPK_P','OUT2':'IPK_P','OUT3':'APK_P','OUT4':'PR_SW','ST1/2':'ST_P','ST3/4':'ST_A'},'Infineon ITS724GFUMA1 or BTS724GXUMA1, ITS716G fits too','Package_SO:Infineon_PG-DSO-20-32'); b.J('IP-K watering pump, AP-K air pump',['IPK_P','IPK_N','APK_P','GND']); b.D('SS14','IPK_P','GND',sym='Device:D_Schottky'); b.D('S1M','APK_P','GND')
+    b.block('Pumps and probe power','The pump\'s current is measured in its return line, 0.75 A gives 1.9 V.'); b.add('U','Driver_FET:ITS724G','ITS724G',{'VBB':'+24V','GND1/2':'GND','GND3/4':'GND','IN1':'IP_ON','IN2':'IP_ON','IN3':'AP_ON','IN4':'PR_ON','OUT1':'IPK_P','OUT2':'IPK_P','OUT3':'APK_P','OUT4':'PR_SW','ST1/2':'ST_P','ST3/4':'ST_A'},'Infineon ITS724GFUMA1 or BTS724GXUMA1, ITS716G fits too','Package_SO:Infineon_PG-DSO-20-32'); b.J('IP-K watering pump, AP-K air pump',['IPK_P','IPK_N','APK_P','GND'],kind='MST'); b.D('SS14','IPK_P','GND',sym='Device:D_Schottky'); b.D('S1M','APK_P','GND')
     b.add('U','Amplifier_Current:INA180A2','INA180A2',{'+':'IPK_N','-':'GND','V+':'+3V3','GND':'GND','1':'IP_AMP'},'TI INA180A2IDBVR','Package_TO_SOT_SMD:SOT-23-5'); b.R('0.05 1W','IPK_N','GND','any, 50 mohm 1% 1 W 1206',R12); b.R('1k','IP_AMP','IP_A'); b.C('100nF','IP_A'); b.C('100nF','+3V3'); b.C('100nF 50V','+24V'); b.R('10k','ST_P','+3V3'); b.R('10k','ST_A','+3V3'); b.R('10k','IP_ON','GND'); b.R('10k','AP_ON','GND'); b.R('10k','PR_ON','GND'); b.PF('0.2A 33V','PR_SW','+24V_PR','Littelfuse 1812L020/60 or like'); b.flag('+24V_PR')
     b.sheet('2_sensors','Sensors and data lines'); b.ldo('+24V','+5V','5.0'); b.block('Level and air pressure','Sensors with 0.5 to 4.5 V output.'); b.J('LT-K level, air pressure',['+5V','GND','LVL_IN','+5V','GND','AIR_IN'])
     for a,c in(('LVL_IN','LVL'),('AIR_IN','AIRP')): b.R('10k',a,c); b.R('20k',c,'GND'); b.C('100nF',c)
     b.block('Flow meter FT-K'); b.J('FT-K',['+5V','GND','FTK_P']); b.R('2.2k','FTK_P','+3V3'); b.R('1k','FTK_P','FT_K'); b.C('10nF','FT_K')
     b.loop('LS-K, floor leak sensor','LS_EXC','LEAK','LS-K','LSK_C')
-    g,_=b.iso485('Probes AT-Kp and AT-Ke','PR_TX','PR_RX','PR_DE','PR_A','PR_B','+24V_PR','Switched off between measurements.'); b.block('Probe sockets'); b.J('AT-Kp',['+12V_PR_ISO',g,'PR_A','PR_B']); b.J('AT-Ke',['+12V_PR_ISO',g,'PR_A','PR_B'])
+    g,_=b.iso485('Probes AT-Kp and AT-Ke','PR_TX','PR_RX','PR_DE','PR_A','PR_B','+24V_PR','Switched off between measurements.'); b.block('Probe sockets'); b.J('AT-Kp',['+12V_PR_ISO',g,'PR_A','PR_B',g]); b.J('AT-Ke',['+12V_PR_ISO',g,'PR_A','PR_B',g])
     b.rs485('Data line B3 to the machine','B3_TX','B3_RX','B3_DE','B3_LA','B3_LB'); b.PF('0.1A 60V','B3_LA','B3_A','Littelfuse 1812L010/60 or like'); b.PF('0.1A 60V','B3_LB','B3_B','Littelfuse 1812L010/60 or like'); b.TVS('SMAJ12CA','B3_A',fp='Diode_SMD:D_SMA'); b.TVS('SMAJ12CA','B3_B',fp='Diode_SMD:D_SMA')
     return b
-ALL=[sp1,plc1,os1,sb1,wb1,lt,ld1,nbk]
+def ltw(): return lt(True)
+ALL=[sp1,plc1,os1,sb1,wb1,lt,ltw,ld1,lr1,nbk]

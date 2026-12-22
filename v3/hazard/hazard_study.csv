@@ -167,3 +167,5 @@ Machine part,SB-1 pump plugs: DP-D acid and DP-U pH up exchanged,Controller prog
 Machine part,SB-1 pump plugs: DP-D acid and DP-F fine acid exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; Fine acid pump needs a look
 Machine part,SB-1 pump plugs: DP-F fine acid and DP-U pH up exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Delivery stopped by the outlet check; Fine acid pump needs a look
 Machine part,SB-1 pump plugs: DP-E EC and DP-D acid exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed
+Machine part,WB-1 scale plugs: WT-01 and WT-02 exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Scale reading is wrong; Acid is leaving the bottle; Acid amount not confirmed; Your water has changed; Batch too strong; Pump running dry
+Machine part,LT level strips: LT-A and LT-B exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,"none: no effect on the crops, or hidden until the test that covers it"

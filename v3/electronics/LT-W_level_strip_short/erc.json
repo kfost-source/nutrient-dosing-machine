@@ -1,0 +1,19 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T17:49:37+0000",
+    "kicad_version": "9.0.3",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/01d6096f-ce24-5a33-b565-5bd139b21256",
+            "violations": []
+        },
+        {
+            "path": "/Level strip/",
+            "uuid_path": "/01d6096f-ce24-5a33-b565-5bd139b21256/ab401c33-3464-534b-9a46-8d2dc81f84f8",
+            "violations": []
+        }
+    ],
+    "source": "LT-W_level_strip_short.kicad_sch"
+}

@@ -25,8 +25,8 @@ class N:
                 for q,m in s.on(r).items():
                     if m not in seen and m not in stop and not skip(r,p,q): seen.add(m); todo.append(m)
         return seen
-KEYS=['SP-1_input_guard','PLC-1_controller','OS-1_safety_board','SB-1_pump_board','WB-1_scale_board','LT_level_strip','LD-1_light_board','NB-K_kit_board']
-B={k.split('_')[0]:N(k) for k in KEYS}; SP,PL,OS,SB,WB,LT,LD,NB=[B[k] for k in('SP-1','PLC-1','OS-1','SB-1','WB-1','LT','LD-1','NB-K')]
+KEYS=['SP-1_input_guard','PLC-1_controller','OS-1_safety_board','SB-1_pump_board','WB-1_scale_board','LT_level_strip','LT-W_level_strip_short','LD-1_light_board','LR-1_refill_light','NB-K_kit_board']
+B={k.split('_')[0]:N(k) for k in KEYS}; SP,PL,OS,SB,WB,LT,LW,LD,LR,NB=[B[k] for k in('SP-1','PLC-1','OS-1','SB-1','WB-1','LT','LT-W','LD-1','LR-1','NB-K')]
 # ---- 1. what KiCad says
 for k in KEYS:
     f=f'{H}/{k}/erc.json'; v=[x for s in json.load(open(f))['sheets'] for x in s['violations']]; ok(f'{k}: KiCad electrical rules check',not v,f'{len(v)} errors or warnings')
@@ -34,7 +34,8 @@ for k in KEYS:
 def val(t):
     m=re.match(r'([\d.]+)\s*([pnumkM]?)',t); return float(m[1])*dict(p=1e-12,n=1e-9,u=1e-6,m=1e-3,k=1e3,M=1e6).get(m[2],1)
 for k,b in B.items():
-    lone=[n for n,q in b.net.items() if len(q)<2 and not n.startswith('unconnected')]; ok(f'{k}: no wire that goes to one place only',not lone,lone or f'{len(b.net)} nets, {len(b.c)} parts')
+    # the plates of the level strip are copper areas, not parts
+    lone=[n for n,q in b.net.items() if len(q)<2 and not n.startswith('unconnected') and not(k[:2]=='LT' and re.fullmatch('E_AIR|E_LEVEL|E_LIQUID|SHIELD',n))]; ok(f'{k}: no wire that goes to one place only',not lone,lone or f'{len(b.net)} nets, {len(b.c)} parts')
     no=[r for r,c in b.c.items() if not c['mpn']]; ok(f'{k}: every part has a part number or a value to buy by',not no,no or '')
     nofp=[r for r,c in b.c.items() if not c['fp'] and r[0]!='E']; ok(f'{k}: every part has a land pattern',not nofp,nofp or '')
     weak=[]
@@ -92,10 +93,11 @@ D=[r for r in PL.refs('D') if PL.c[r]['v']=='S1M']; need=[f'OUT_{t}' for t in('S
 def J(b,name): r=[r for r,c in b.c.items() if r[0]=='J' and c['v']==name]; assert r,name; q=b.on(r[0]); return [q[str(i+1)] for i in range(len(q))]
 a,b_=J(PL,'OS-1 link'),J(OS,'PLC-1 link'); m={'+3V3_OS':'P_3V3','GND':'P_GND','HEARTBEAT':'P_HB','OS_TX':'P_TX','OS_RX':'P_RX','OS_FINE':'P_FINE','WD_A':'P_WDA','WD_B':'P_WDB'}; ok('The link cable PLC-1 to OS-1 has the same order at both ends',[m[x] for x in a]==b_)
 ok('The meter and tray cable has the same order at both ends',J(PL,'FT-01 pulse and LS-T, to OS-1')==['F1_P','LST_C','GND'] and J(OS,'FT-01 pulse and LS-T, from PLC-1')==['FT01_P','LST_S','GND'])
-sig=[[re.sub(r'\+24V.*','24V',x) for x in J(b,n)] for b,n in((PL,'B1 with 24 V, two sockets in parallel'),(PL,'B1 second socket'),(SB,'F1 24 V, 0 V, B1'),(WB,'24 V, 0 V, B1'),(LT,'24 V, 0 V, B1'))]; ok('Every plug on data line B1 has the same order',all(s[:4]==sig[0] for s in sig),sig[0]); pl=[(SB.c[r]['fp'],tuple(SB.pins(r)) if hasattr(SB,'pins') else r) for r in SB.c if r[0]=='J']; fps=[f for f,_ in pl if 'Phoenix' in f]; ok('SB-1: a plug for power, data or lights fits no pump socket and no other place',sorted(collections.Counter(fps).values())==[1,1,1,1,1,7],f'{len(set(fps))} kinds of plug'); ok('Lights: SB-1 and LD-1 plugs match',J(SB,'LD-1')==J(LD,'LD-1'))
+sig=[[re.sub(r'\+24V.*','24V',x) for x in J(b,n)] for b,n in((PL,'B1 with 24 V, two sockets in parallel'),(PL,'B1 second socket'),(SB,'F1 24 V, 0 V, B1'),(WB,'24 V, 0 V, B1'),(LT,'24 V, 0 V, B1'),(LT,'24 V, 0 V, B1 to the next strip'),(LW,'24 V, 0 V, B1'),(LW,'24 V, 0 V, B1 to the next strip'))]; ok('Every plug on data line B1 has the same order',all(s[:4]==sig[0] for s in sig),sig[0]); pl=[(SB.c[r]['fp'],tuple(SB.pins(r)) if hasattr(SB,'pins') else r) for r in SB.c if r[0]=='J']; fps=[f for f,_ in pl if 'Phoenix' in f]; ok('SB-1: a plug for power, data or lights fits no pump socket and no other place',sorted(collections.Counter(fps).values())==[1,1,1,1,1,7],f'{len(set(fps))} kinds of plug'); ok('Lights: SB-1 and LD-1 plugs match',J(SB,'LD-1')==J(LD,'LD-1'))
 sys.path.insert(0,os.environ.get('DIAGRAMS',H+'/../diagrams')); import netlist as W
 sw={x.group(1) for n in PL.net for x in [re.match(r'OUT_(.+)',n)] if x and n!='OUT_OFF'}; tags={r[2]:r[1] for r in W.OUT if r[1][0]=='Q'}; tags.pop('WD-1',0); ok('PLC-1 switches exactly the outputs Q1 to Q25 of the wiring diagrams, Q24 is the watchdog pulse',sw==set(tags),sorted(sw^set(tags)) or f'{len(sw)} outputs and the pulse')
 have=set(PL.net)|{'I1','I2','I3','U3','U4'}; ti={r[1] for r in W.INP if r[1][0] in'IU'}; mp={'I1':'FT01','I2':'FT02','I3':'FT03','I9':'OS_FINE'}; mis=[t for t in ti if t not in('U3','U4') and mp.get(t,t) not in PL.net]; ok('PLC-1 has every input of the wiring diagrams; pump currents come from SB-1',not mis and all(n in SB.net for n in('IS_P01','IS_P02')),mis or f'{len(ti)} inputs')
+kind=lambda b,name:{b.c[r]['fp'].split('_1x')[0] for r in b.c if r[0]=='J' and b.c[r]['v']==name}; k3=[kind(NB,x) for x in('24 V, 0 V, B3','IP-K watering pump, AP-K air pump','LT-K level, air pressure','FT-K')]+[kind(NB,'AT-Kp')|kind(NB,'AT-Ke')]; ok('NB-K: power, pumps, probes, level and flow plugs all differ, so the pump cannot be put on a socket that is always live',all(len(x)==1 for x in k3) and len(set.union(*k3))==5,f'{len(set.union(*k3))} kinds of plug')
 # ---- 5. the values, recalculated from the netlists
 def R(b,n1,n2): return next(val(b.c[r]['v']) for r in b.refs('R') if set(b.on(r).values())=={n1,n2})
 r3,r2,r1=R(SP,'VIN','UV'),R(SP,'UV','OV'),R(SP,'OV','GND'); s=r1+r2+r3; uv=.5*s/(r1+r2); ov=.5*s/r1; lim=1.015*1.02
@@ -116,7 +118,18 @@ for b,n in((PL,'V_F1'),(PL,'V_F8'),(PL,'V_F10'),(PL,'U5'),(OS,'V_F2'),(OS,'V_K4'
     rt=next(val(b.c[r]['v']) for r in b.refs('R') if n in b.on(r).values() and 'GND' not in b.on(r).values()); rb=R(b,n,'GND'); v=33*rb/(rt+rb); 
     if v>3.2: ok(f'{b.key}: {n} at 33 V',False,v)
 ok('All voltage readings stay under 3.3 V when a supply reads 33 V',True)
-rl=next(val(LD.c[r]['v']) for r in LD.refs('R')); ok('LD-1: LED current',10<(24-6*3.0-.9)/rl*1e3<25,f'{(24-6*3.0-.9)/rl*1e3:.0f} mA')
+ok('LT and LT-W: the short strip has the same circuit as the long one',sorted((c['v'],c['mpn'],c['fp']) for c in LT.c.values())==sorted((c['v'],c['mpn'],c['fp']) for c in LW.c.values()) and {n:sorted(q) for n,q in LT.net.items()}=={n:sorted(q) for n,q in LW.net.items()},f'{len(LT.c)} parts')
+def row(b,a,z):
+    "how many LEDs lie in one row between net a and net z, all the right way round"
+    n=0
+    while a!=z:
+        nx=[b.on(r) for r in b.refs('LED') if b.by(r,'A')==[a]]
+        if len(nx)!=1: return 0
+        a=nx[0]['1']; n+=1
+    return n
+rl={val(LD.c[r]['v']) for r in LD.refs('R')}; mA=(24-6*3.0-.9)/max(rl)*1e3; ok('LD-1 and LR-1: LED current, the same in all lights',len(rl)==1 and 10<mA<25,f'{mA:.0f} mA')
+rf=sorted((q[1],q[2]) for r in LD.refs('Conn_01x02') for q in [{int(k):v for k,v in LD.on(r).items()}]); ends=[next((z for q in LD.refs('R') for z in LD.on(q).values() if x in LD.on(q).values() and z!=x),None) for _,x in rf]; ok('LD-1: each of the seven refill plugs has 24 V and its own switched return from SB-1',len(rf)==7 and {a for a,_ in rf}=={'+24V_LD'} and sorted(ends)==[f'LD_{i}' for i in range(1,8)],sorted(ends))
+tp=[LR.on(r)['1'] for r in LR.refs('TestPoint')]; ok('LR-1: six LEDs in one row, the right way round',row(LR,'+24V_LD',next(n for n in tp if n!='+24V_LD'))==6)
 dry,wet=3.3*47/(47+10),3.3*10/20; ok('LS-T: dry, wet, cut and shorted read differently',wet<dry-.5 and dry<3.0,f'dry {dry:.1f} V, wet below {wet:.1f} V, cut 3.3 V, shorted 0 V')
 wn=24*(1/(1/10+1/15.3))/(4.7+1/(1/10+1/15.3)); ok('Wand trigger: 5 mA at most with both wires shorted, and still a clear signal',24/4.7<5.2 and wn*3.3/15.3>2.3,f'{24/4.7:.1f} mA, {wn*3.3/15.3:.1f} V')
 print('%d checks, %d failed'%(len(out),bad)); open(H+'/check_results.txt','w').write('\n'.join(out)+'\n%d checks, %d failed\n'%(len(out),bad)); sys.exit(bad>0)

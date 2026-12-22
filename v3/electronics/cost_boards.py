@@ -14,14 +14,15 @@ def price(p):
     if p.ref[0]=='C': return .15 if '1210' in m and '22uF' in m else .10 if '1210' in m or '100V' in m else .04 if '1206' in m or '0805' in m else .008,'e'
     if 'LED' in m: return .02,'e'
     raise SystemExit(f'no price for {m}')
-# board: length and width in mm (SB-1 from its layout, the others a first guess), layers, how many in one machine or kit
-SIZE={'SP-1':(100,70,2,1),'PLC-1':(300,88,4,1),'OS-1':(150,88,4,1),'SB-1':(130,90,4,1),'WB-1':(70,45,2,1),'LT':(338,30,2,4),'LD-1':(520,12,2,1),'NB-K':(110,80,2,1)}
+# board: length and width in mm, layers, how many in one machine or kit. PLC-1 and OS-1 are a first guess, the others come from their layouts.
+SIZE={'SP-1':(100,62,2,1),'PLC-1':(300,88,4,1),'OS-1':(150,88,4,1),'SB-1':(130,90,4,1),'WB-1':(75,50,4,1),'LT':(338,30,2,3),'LT-W':(160,30,2,1),'LD-1':(520,12,2,1),'LR-1':(32,6,2,7),'NB-K':(112,80,4,1)}
+EXTRA={'LT':46*34/100,'LT-W':46*34/100}; RATE={'LT':1.6,'LT-W':1.6,'SP-1':1.5}   # side head of the strips in cm2; film, and copper of double thickness, cost more per cm2
 rows=[]; tot={}; parts=[]
 for f in boards.ALL:
-    b=f(); k=b.key.split('_')[0]; P=[p for p in b.parts if p.ref[0]!='#']; w,h,la,q=SIZE[k]; c=collections.Counter(); pub=0
+    b=f(); k=b.key.split('_')[0]; P=[p for p in b.parts if p.ref[0] not in'#E']; w,h,la,q=SIZE[k]; c=collections.Counter(); pub=0
     for p in P: v,bs=price(p); c['parts']+=v; pub+=v*(bs=='S'); parts.append([b.key,p.ref,p.value,p.mpn,p.fp,v,bs])
-    cm=w*h/100; c['bare board']=cm*(.045 if la==2 else .08)*(1.6 if k=='LT' else 1); c['fitting']=.03*len(P)+.25*sum(p.ref[0]=='J' for p in P)+(2 if k not in('LT','LD-1') else 1); c['program and test']={'PLC-1':6,'OS-1':6,'SB-1':5}.get(k,2)
-    vol=sum(c.values()); one=round((2*c['parts']+{'PLC-1':250,'OS-1':190,'SB-1':170,'LT':45}.get(k,90))/5)*5       # one: parts at small-lot prices plus a share of a five-board order
+    cm=w*h/100+EXTRA.get(k,0); c['bare board']=cm*(.045 if la==2 else .08)*RATE.get(k,1); c['fitting']=.03*len(P)+.25*sum(p.ref[0]=='J' for p in P)+(2 if k[:2] not in('LT','LD','LR') else .8 if k=='LR-1' else 1); c['program and test']={'PLC-1':6,'OS-1':6,'SB-1':5,'LR-1':.3,'LD-1':.5}.get(k,2)
+    vol=sum(c.values()); one=round((2*c['parts']+{'PLC-1':250,'OS-1':190,'SB-1':170,'LT':45,'LR-1':13}.get(k,90))/5)*5       # one: parts at small-lot prices plus a share of a five-board order
     tot[k]=dict(vol=round(vol,2),one=one,qty=q,parts=len(P),public=round(pub,2)); rows.append([b.key,len(P),q,*[round(c[x],2) for x in('parts','bare board','fitting','program and test')],round(vol,2),one,f'{w} x {h}, {la} layers']); print(rows[-1])
 with open(H+'/boards_cost.csv','w',newline='') as f: x=csv.writer(f); x.writerow(['board','parts on it','per machine or kit','parts USD at 1000','bare board','fitting','program and test','each at 1000 machines USD','each for one prototype USD','size used for the cost, mm']); x.writerows(rows)
 with open(H+'/boards_parts.csv','w',newline='') as f: x=csv.writer(f); x.writerow(['board','reference','value','part number or what to buy','land pattern','price at 1000 USD','basis (S = public price, e = estimate)']); x.writerows(parts)

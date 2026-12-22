@@ -2,6 +2,36 @@
 
 No version has been built, tested on hardware or certified.
 
+## 3.3.0, 22 December 2026
+
+Every board for the prototype and the crop kits has a layout, and a fault in the crop kit board is fixed.
+
+Corrected
+- **the crop kit board of 3.1.0 and 3.2.0 had a fault: its pump plug also fitted a socket that is always live, so the watering pump could have
+  run nonstop.** The plugs now differ in size. Don't use the older crop kit board
+
+Added
+- layouts and board maker files for the input guard, the scale board, the level strips, the light boards and the crop kit board, in
+  [`v3/electronics/`](v3/electronics/), with 115 layout checks in all
+- a short level strip of its own for the water tank, LT-W (sheet 304)
+- two new simulated faults, for exchanged scale plugs and exchanged level strips: 131 of 133 part faults end safely
+
+Changed
+- the refill lights are now seven small boards, LR-1 (sheet 305), because they sit too far apart for one board
+- the level strips carry their electronics on a side head (sheet 301)
+- estimated cost is now about $6,850 each at 1,000 units and $17,640 for one prototype, and six crop kits are about $2,490 at volume
+
+Known limits
+- no board has been made or tried, and an electronics engineer should review them before anyone orders them
+- the two boards for production only, PLC-1 and OS-1, are still schematics, and no board has a program
+- the 3D model and pictures don't show the new boards, lights and level strips yet, nor the pump box lid
+- sheets 132 and 173 don't show the wire holes and notches for the refill lights yet: don't cut the deck or the filler collars
+- nothing has been built or run on hardware, and the controller program has only run in simulation
+- strength figures are hand calculations
+- no seller has quoted
+- the sizes of the motor valves are assumed: measure the real parts first
+- the wiring needs review by a qualified person
+
 ## 3.2.0, 22 December 2026
 
 The first of our own boards has a layout, and the pump box can be opened.
