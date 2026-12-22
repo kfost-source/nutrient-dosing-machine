@@ -6,7 +6,7 @@ A cart that fits through a door and acts as the central brain of a hydroponic ga
 adjusts pH and strength, and feeds up to eight crop zones, each with its own recipe. It is sized for about 40 m² of vegetables, herbs and
 fruit.
 
-**Current version: 3.3.0**, in [`v3/`](v3/). The original machine (PR-02) is version
+**Current version: 3.4.0**, in [`v3/`](v3/). The original machine (PR-02) is version
 1.0.0: [see it as it was](https://github.com/kfost-source/nutrient-dosing-machine/tree/60a69491a74221d244316ca855be12d0e9bd1692). [What changed](CHANGELOG.md).
 
 > **Status: a design on paper, not a product. No version has been built or run on hardware.**
@@ -14,10 +14,15 @@ fruit.
 > - The controller program has only run in simulation, and strength figures are hand calculations.
 > - No seller has quoted, so every cost is an estimate.
 > - The sizes of the motor valves are assumed. Measure the real parts first.
-> - None of our own circuit boards has been made, tried or programmed. Every board for the prototype and the crop kits has a layout, and an
->   electronics engineer should review them before anyone orders them. The two boards for production only are still schematics.
-> - The 3D model and pictures still show the old closed pump box, level sensors and refill lights. The build drawings show the new ones.
+> - None of our own circuit boards has been made, tried or programmed. All ten have a layout, and an electronics engineer should
+>   review them before anyone orders them.
+> - The 3D model and pictures still show two known mistakes: the volume marks on the stock tanks are too high (8 L is at 205 mm, not 262), and
+>   the inside light has a fourth screw that would hit a frame tube. The build drawings use three.
 > - The wiring needs review by a qualified person. Nothing is certified.
+>
+> **Correction to 3.1.0 through 3.3.0:** the plans of the two boards for production had mistakes. Two small output chips on the main controller
+> would have joined 24 V to 0 V. A 24 V plug also fitted the screen computer's 5 V socket, and a relay plug fitted the stop button's
+> socket. Version 3.4.0 fixes them. Don't use the older plans of PLC-1 and OS-1.
 >
 > **Correction to 3.1.0 and 3.2.0:** on the crop kit board, the pump plug also fitted a socket that is always live, so the watering pump could
 > have run nonstop. Version 3.3.0 fixes this with plugs of different sizes. Don't use the older crop kit board.
@@ -32,7 +37,7 @@ fruit.
 | | Version 3 |
 |---|---|
 | Size | 997.1 × 609.5 × 1079.5 mm (39.3 × 24.0 × 42.5 in) |
-| Mass | 161.5 kg empty, 220.9 kg full (calculated) |
+| Mass | 162.2 kg empty, 221.6 kg full (calculated) |
 | Stability | tips only past 20.0 degrees, at worst (calculated) |
 | Outlets | 8 crop zones, 6 in use, plus a drain |
 | Batch | up to 19 L mixed at three times strength, then blended with water on the way out: 57 L in about 35 minutes |
@@ -41,7 +46,7 @@ fruit.
 | Safety | hard-wired emergency stop, watchdog, high-level switch, a limit on house water, and a separate check of pH and strength at the outlet |
 | Cost | about $6,850 each at 1,000 units, about $17,640 for one prototype (estimates) |
 | Build drawings | [88 sheets](v3/drawings/NDM-V3_build_drawings.pdf) |
-| Circuits | [31 pages of schematics](v3/electronics/NDM-V3_circuits.pdf) for ten boards, and [layouts](v3/electronics/) for eight of them |
+| Circuits | [31 pages of schematics](v3/electronics/NDM-V3_circuits.pdf) and [layouts](v3/electronics/) for all ten boards of our own |
 | Fault handling | 88 of 88 simulated test lines pass; 131 of 133 part faults end safely in simulation |
 
 ## What is new in Version 3
@@ -65,6 +70,8 @@ fruit.
 | Motor valves for the crop zones (their size is assumed, from a sister model) | Drip tray pulled out |
 | ![Rear, with the water inlet](v3/pictures/layout-3/11-rear.jpg) | ![Cutaway of the kit that stands at each crop](v3/zone-kit/pictures/NDM-V3_zone_kit_cutaway.png) |
 | Rear, with the water inlet | The kit at each crop, cut open |
+| ![Stock pump box without its lid, with our own pump board](v3/pictures/layout-3/14-pump-box-open.jpg) | ![Inside the control box, with our own input guard board](v3/pictures/layout-3/15-input-guard.jpg) |
+| Stock pump box without its lid, with our own pump board | Inside the control box, with our own input guard board |
 
 ![Plumbing of the machine](v3/diagrams/sheet1_plumbing.png)
 

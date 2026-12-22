@@ -2,6 +2,40 @@
 
 No version has been built, tested on hardware or certified.
 
+## 3.4.0, 22 December 2026
+
+All ten of our own boards have a layout, and the 3D model and pictures show the current design.
+
+Corrected
+- **the plans of the main controller for production, PLC-1, had a fault in 3.1.0, 3.2.0 and 3.3.0: two small output chips would have joined
+  24 V to 0 V.** They now have the right land pattern
+- **on PLC-1 and the safety board OS-1, some plugs also fitted a wrong socket: the 24 V plug fitted the screen computer's 5 V socket, and a relay
+  plug fitted the stop button's socket.** Those plugs now differ in size. Don't use the older plans of these two boards
+
+Added
+- layouts and board maker files for PLC-1 and OS-1, in [`v3/electronics/`](v3/electronics/), with 160 layout checks in all
+- in the 3D model: our own boards, the open pump box with its lid, the new level strips, the refill lights and the box for the scale board
+- three more pictures of the machine and one of the crop kit's control box
+- one more danger in the hazard study: a plug in a wrong socket during service
+
+Changed
+- sheets 132 and 173 have the wire holes and notches for the refill lights, so the warning in 3.3.0 not to cut the deck and the filler collars
+  no longer applies
+- small holes for the inside light and the scale box on sheets 116, 120 and 121, and three screws instead of four for the inside light on
+  sheet 303
+- calculated mass is now 162.2 kg empty and 221.6 kg full
+
+Known limits
+- the 3D model and pictures show the volume marks on the stock tanks too high: 8 L is 205 mm above the outlet, not 262
+- they also show a fourth screw at the inside light that would hit a frame tube. The drawings use three
+- the 3D model leaves out some thin wires and three parts on our boards
+- no board has been made or tried, no board has a program, and an electronics engineer should review them all before anyone orders them
+- nothing has been built or run on hardware, and the controller program has only run in simulation
+- strength figures are hand calculations
+- no seller has quoted
+- the sizes of the motor valves are assumed: measure the real parts first
+- the wiring needs review by a qualified person
+
 ## 3.3.0, 22 December 2026
 
 Every board for the prototype and the crop kits has a layout, and a fault in the crop kit board is fixed.

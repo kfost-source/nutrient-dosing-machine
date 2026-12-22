@@ -1,31 +1,31 @@
 strike at 0.5 m/s, full machine | peak N | times a 100 kg rating | frame factor full, empty
-now: 125 mm wheel, firm rubber                    3053  3.11   2.4   2.8
-125 mm, soft tread                                2059  2.10   4.4   5.0
-125 mm, firm rubber on a rubber mounting pad      1644  1.68   4.7   6.3
-125 mm, soft tread on a rubber mounting pad       1417  1.44   4.7   6.3
-CHOSEN: 125 mm elastic rubber on a rubber mounting pad  1551  1.58   4.7   6.3
-125 mm elastic rubber, no pad                     2555  2.60   3.1   3.6
-160 mm wheel, firm rubber                         2710  2.76   2.8   3.2
-160 mm, soft tread                                1857  1.89   4.6   5.4
-160 mm, soft tread on a rubber mounting pad       1275  1.30   5.3   7.1
+now: 125 mm wheel, firm rubber                    3058  3.12   2.3   2.8
+125 mm, soft tread                                2063  2.10   4.3   4.9
+125 mm, firm rubber on a rubber mounting pad      1647  1.68   4.7   6.3
+125 mm, soft tread on a rubber mounting pad       1419  1.45   4.7   6.3
+CHOSEN: 125 mm elastic rubber on a rubber mounting pad  1554  1.58   4.7   6.3
+125 mm elastic rubber, no pad                     2559  2.61   3.0   3.5
+160 mm wheel, firm rubber                         2715  2.77   2.8   3.2
+160 mm, soft tread                                1861  1.90   4.6   5.4
+160 mm, soft tread on a rubber mounting pad       1277  1.30   5.3   7.0
 speed limit for 2x rating now 0.32
-now: 125 mm wheel, firm rubber {'moment_Nm': 290, 'bolt_N': 1570, 'bolt_factor': np.float64(10.5), 'wall_only_2mm': np.float64(0.5), 'wall_plus_welded_4mm_pad': np.float64(2.7), 'sleeve_through_tube': np.float64(12.7)}
-125 mm, soft tread {'moment_Nm': 196, 'bolt_N': 1059, 'bolt_factor': np.float64(15.6), 'wall_only_2mm': np.float64(0.8), 'wall_plus_welded_4mm_pad': np.float64(4.0), 'sleeve_through_tube': np.float64(18.8)}
-125 mm, firm rubber on a rubber mounting pad {'moment_Nm': 156, 'bolt_N': 845, 'bolt_factor': np.float64(19.5), 'wall_only_2mm': np.float64(1.0), 'wall_plus_welded_4mm_pad': np.float64(5.1), 'sleeve_through_tube': np.float64(23.6)}
-125 mm, soft tread on a rubber mounting pad {'moment_Nm': 135, 'bolt_N': 729, 'bolt_factor': np.float64(22.6), 'wall_only_2mm': np.float64(1.2), 'wall_plus_welded_4mm_pad': np.float64(5.9), 'sleeve_through_tube': np.float64(27.3)}
-CHOSEN: 125 mm elastic rubber on a rubber mounting pad {'moment_Nm': 148, 'bolt_N': 798, 'bolt_factor': np.float64(20.7), 'wall_only_2mm': np.float64(1.1), 'wall_plus_welded_4mm_pad': np.float64(5.4), 'sleeve_through_tube': np.float64(25.0)}
-125 mm elastic rubber, no pad {'moment_Nm': 243, 'bolt_N': 1314, 'bolt_factor': np.float64(12.5), 'wall_only_2mm': np.float64(0.7), 'wall_plus_welded_4mm_pad': np.float64(3.3), 'sleeve_through_tube': np.float64(15.2)}
-160 mm wheel, firm rubber {'moment_Nm': 300, 'bolt_N': 1620, 'bolt_factor': np.float64(10.2), 'wall_only_2mm': np.float64(0.5), 'wall_plus_welded_4mm_pad': np.float64(2.6), 'sleeve_through_tube': np.float64(12.3)}
-160 mm, soft tread {'moment_Nm': 205, 'bolt_N': 1110, 'bolt_factor': np.float64(14.8), 'wall_only_2mm': np.float64(0.8), 'wall_plus_welded_4mm_pad': np.float64(3.8), 'sleeve_through_tube': np.float64(18.0)}
-160 mm, soft tread on a rubber mounting pad {'moment_Nm': 141, 'bolt_N': 762, 'bolt_factor': np.float64(21.6), 'wall_only_2mm': np.float64(1.1), 'wall_plus_welded_4mm_pad': np.float64(5.6), 'sleeve_through_tube': np.float64(26.1)}
+now: 125 mm wheel, firm rubber {'moment_Nm': 291, 'bolt_N': 1572, 'bolt_factor': np.float64(10.5), 'wall_only_2mm': np.float64(0.5), 'wall_plus_welded_4mm_pad': np.float64(2.7), 'sleeve_through_tube': np.float64(12.7)}
+125 mm, soft tread {'moment_Nm': 196, 'bolt_N': 1061, 'bolt_factor': np.float64(15.5), 'wall_only_2mm': np.float64(0.8), 'wall_plus_welded_4mm_pad': np.float64(4.0), 'sleeve_through_tube': np.float64(18.8)}
+125 mm, firm rubber on a rubber mounting pad {'moment_Nm': 157, 'bolt_N': 847, 'bolt_factor': np.float64(19.4), 'wall_only_2mm': np.float64(1.0), 'wall_plus_welded_4mm_pad': np.float64(5.0), 'sleeve_through_tube': np.float64(23.5)}
+125 mm, soft tread on a rubber mounting pad {'moment_Nm': 135, 'bolt_N': 730, 'bolt_factor': np.float64(22.6), 'wall_only_2mm': np.float64(1.2), 'wall_plus_welded_4mm_pad': np.float64(5.9), 'sleeve_through_tube': np.float64(27.3)}
+CHOSEN: 125 mm elastic rubber on a rubber mounting pad {'moment_Nm': 148, 'bolt_N': 799, 'bolt_factor': np.float64(20.6), 'wall_only_2mm': np.float64(1.1), 'wall_plus_welded_4mm_pad': np.float64(5.3), 'sleeve_through_tube': np.float64(24.9)}
+125 mm elastic rubber, no pad {'moment_Nm': 243, 'bolt_N': 1316, 'bolt_factor': np.float64(12.5), 'wall_only_2mm': np.float64(0.6), 'wall_plus_welded_4mm_pad': np.float64(3.2), 'sleeve_through_tube': np.float64(15.1)}
+160 mm wheel, firm rubber {'moment_Nm': 300, 'bolt_N': 1623, 'bolt_factor': np.float64(10.2), 'wall_only_2mm': np.float64(0.5), 'wall_plus_welded_4mm_pad': np.float64(2.6), 'sleeve_through_tube': np.float64(12.3)}
+160 mm, soft tread {'moment_Nm': 206, 'bolt_N': 1112, 'bolt_factor': np.float64(14.8), 'wall_only_2mm': np.float64(0.8), 'wall_plus_welded_4mm_pad': np.float64(3.8), 'sleeve_through_tube': np.float64(17.9)}
+160 mm, soft tread on a rubber mounting pad {'moment_Nm': 141, 'bolt_N': 763, 'bolt_factor': np.float64(21.6), 'wall_only_2mm': np.float64(1.1), 'wall_plus_welded_4mm_pad': np.float64(5.6), 'sleeve_through_tube': np.float64(26.1)}
 member | axial N, shear N, torsion Nm, bending Nm (largest of each) | weld factor | bolted factor
-base cross {'axial_N': 272, 'shear_N': 363, 'torsion_Nm': np.float64(13.5), 'bending_Nm': np.float64(23.7), 'weld_factor': np.float64(9.5), 'two_M6_factor': np.float64(8.0)}
-base rail {'axial_N': 962, 'shear_N': 1024, 'torsion_Nm': np.float64(7.6), 'bending_Nm': np.float64(76.4), 'weld_factor': np.float64(3.2), 'two_M6_factor': np.float64(3.4)}
-cradle rail {'axial_N': 141, 'shear_N': 232, 'torsion_Nm': np.float64(1.7), 'bending_Nm': np.float64(52.9), 'weld_factor': np.float64(4.3), 'two_M6_factor': np.float64(6.4)}
-inner base rail {'axial_N': 480, 'shear_N': 464, 'torsion_Nm': np.float64(8.0), 'bending_Nm': np.float64(74.3), 'weld_factor': np.float64(3.4), 'two_M6_factor': np.float64(4.1)}
-post {'axial_N': 1126, 'shear_N': 715, 'torsion_Nm': np.float64(2.3), 'bending_Nm': np.float64(59.2), 'weld_factor': np.float64(3.4), 'two_M6_factor': np.float64(4.2)}
-shelf rail {'axial_N': 547, 'shear_N': 266, 'torsion_Nm': np.float64(2.5), 'bending_Nm': np.float64(49.5), 'weld_factor': np.float64(4.3), 'two_M6_factor': np.float64(5.9)}
-top cross {'axial_N': 8, 'shear_N': 20, 'torsion_Nm': np.float64(0.0), 'bending_Nm': np.float64(5.5), 'weld_factor': np.float64(42.0), 'two_M6_factor': np.float64(63.6)}
+base cross {'axial_N': 273, 'shear_N': 364, 'torsion_Nm': np.float64(13.6), 'bending_Nm': np.float64(23.8), 'weld_factor': np.float64(9.5), 'two_M6_factor': np.float64(8.0)}
+base rail {'axial_N': 964, 'shear_N': 1029, 'torsion_Nm': np.float64(7.6), 'bending_Nm': np.float64(76.1), 'weld_factor': np.float64(3.2), 'two_M6_factor': np.float64(3.4)}
+cradle rail {'axial_N': 141, 'shear_N': 234, 'torsion_Nm': np.float64(1.8), 'bending_Nm': np.float64(53.1), 'weld_factor': np.float64(4.3), 'two_M6_factor': np.float64(6.4)}
+inner base rail {'axial_N': 482, 'shear_N': 465, 'torsion_Nm': np.float64(8.1), 'bending_Nm': np.float64(74.5), 'weld_factor': np.float64(3.4), 'two_M6_factor': np.float64(4.1)}
+post {'axial_N': 1131, 'shear_N': 715, 'torsion_Nm': np.float64(2.3), 'bending_Nm': np.float64(59.4), 'weld_factor': np.float64(3.4), 'two_M6_factor': np.float64(4.2)}
+shelf rail {'axial_N': 549, 'shear_N': 267, 'torsion_Nm': np.float64(2.5), 'bending_Nm': np.float64(49.6), 'weld_factor': np.float64(4.3), 'two_M6_factor': np.float64(5.8)}
+top cross {'axial_N': 8, 'shear_N': 21, 'torsion_Nm': np.float64(0.0), 'bending_Nm': np.float64(5.5), 'weld_factor': np.float64(41.8), 'two_M6_factor': np.float64(63.3)}
 top rail {'axial_N': 31, 'shear_N': 46, 'torsion_Nm': np.float64(0.0), 'bending_Nm': np.float64(12.6), 'weld_factor': np.float64(18.1), 'two_M6_factor': np.float64(27.1)}
 push 300 N {'MPa': 13, 'factor': 15.3, 'two_M6_per_leg_factor': 43.9, 'deck_wall_1_5mm_factor': 2.3, 'with_4mm_backing_plate': 18.9}
 250 N hung on it {'MPa': 25, 'factor': 8.3, 'two_M6_per_leg_factor': 23.7, 'deck_wall_1_5mm_factor': 1.3, 'with_4mm_backing_plate': 10.2}

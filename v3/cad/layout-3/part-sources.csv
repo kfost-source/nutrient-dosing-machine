@@ -25,10 +25,8 @@ Cable glands,standard threads; body is a stand-in,M12; M20; M25 x 1.5,EN 60423 t
 Push-fit fittings and outlets,standard threads; body is a stand-in,1/2 inch tube fittings in the style of John Guest; bulkhead hole 26.9 mm,John Guest PP1216W hole size,Body shape typical
 DIN rail; slotted duct; terminals,standard,35 x 7.5 mm rail to EN 60715,EN 60715,Terminal bodies typical
 Converter PS-02,real part: main sizes,Mean Well DDR-480B-24: 85.5 x 125.2 x 129.2 mm,Mean Well DDR-480 data sheet,Drawn turned sideways on a side bracket of our own; see the notes
-Relays K-3 and K-4; breaker; surge module; safety relay; watchdog; box sensor,stand-in,Typical DIN rail sizes,none,No part numbers picked for the exact shapes
+Relays K-3 and K-4; breaker; safety relay; watchdog; box sensor,stand-in,Typical DIN rail sizes,none,No part numbers picked for the exact shapes
 Contactors K-1 and K-2,real part: main sizes only,Carlo Gavazzi CGMS-9D-24S-01: 45 x 58 x 59 mm,3D_MODEL_CHANGES.md item 39,Size not checked against the maker's own sheet from here; shape and weight are typical
-Speed driver for P-01 and P-02,real part: board size,Cytron MDD10A: 84.5 x 62 mm,Seller's page (core-electronics.com.au),Holes; height and part placing are typical
-Stepper driver board,own design with stand-in parts,Seven Pololu 2133 size carriers (15.2 x 20.3 mm) on a 100 x 100 mm board,3D_MODEL_CHANGES.md item 41,Prototype only; layout is a placeholder and the board has no drawing
 Air pumps AP-01 to AP-03; air stones; air check valves,stand-in,Typical 24 V diaphragm air pump,none,No part number picked
 Water wand; trigger valve; hose; quick coupler; vacuum breaker VB-W,stand-in,Typical parts with 3/8 inch threads,none,No part numbers picked
 Mixing tank scale WT-01,stand-in: size assumed,Zemic L6D 50 kg single-point cell drawn as 130 x 30 x 22 mm,The size could not be read from the data sheet,Check against the drawing
@@ -42,4 +40,9 @@ Fuse block,stand-in at the catalog size,Blue Sea 5026: 164.4 x 84.2 mm,Philippi 
 Main switch QS-1,stand-in at the listed size,Blue Sea 6004: 75 x 75 mm; about 102 mm deep,3D_MODEL_CHANGES.md,How much of the depth is outside the door is assumed
 Horn,stand-in,PUI AI-2604 class: 26 mm across,3D_MODEL_CHANGES.md,Depth assumed
 Probe transmitter boxes,stand-in at the listed size,140 x 63 x 42 mm,Seeed Studio product drawing,Lid; screws and cable exits assumed
-Level strips; ballast plate; scale beam; probe box tray and cover; hanger plates,own design,This machine,none,Ours
+Ballast plate; scale beam; probe box tray and cover; hanger plates,own design,This machine,none,Ours
+Circuit boards SB-1; SP-1; WB-1; LD-1; NB-K,own design: read from the board files with every part on them,electronics/ (the .step file of each board),This machine; part shapes from KiCad's libraries,KiCad's libraries are CC-BY-SA 4.0 with an exception for designs made with them. Two parts have no shape in KiCad: converter chip U1 and light fuse F1 on SB-1; choke on SP-1 too
+Level strips LT-A to LT-C and LT-W; refill lights LR-1,own design,drawings/step/NDM3-301; 304 and 305,This machine,Strips LT-A to LT-C are bent to the tank wall here; the drawing shows them flat
+Pump box tray; its lid; box DB-02,own design,drawings/step/NDM3-160; 180 and 161,This machine,none
+Plugs on SB-1; board leads; ring lugs; cable entries; rail holder of SP-1; light spacers,stand-in,Typical sizes,none,Cable paths inside the pump box are ours
+Scale box around WB-1,stand-in at the listed size,Splash-proof box 100 x 35 x 75 mm with three M12 glands,3D_MODEL_CHANGES.md item 44,No part number picked

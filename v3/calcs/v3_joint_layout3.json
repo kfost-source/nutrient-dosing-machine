@@ -1,74 +1,74 @@
 {
  "strike": {
   "now: 125 mm wheel, firm rubber": {
-   "peak_N": 3053,
-   "times_100kg": 3.11,
+   "peak_N": 3058,
+   "times_100kg": 3.12,
    "times_250kg": 1.25,
-   "frame_full": 2.4,
+   "frame_full": 2.3,
    "frame_empty": 2.8
   },
   "125 mm, soft tread": {
-   "peak_N": 2059,
+   "peak_N": 2063,
    "times_100kg": 2.1,
    "times_250kg": 0.84,
-   "frame_full": 4.4,
-   "frame_empty": 5.0
+   "frame_full": 4.3,
+   "frame_empty": 4.9
   },
   "125 mm, firm rubber on a rubber mounting pad": {
-   "peak_N": 1644,
+   "peak_N": 1647,
    "times_100kg": 1.68,
    "times_250kg": 0.67,
    "frame_full": 4.7,
    "frame_empty": 6.3
   },
   "125 mm, soft tread on a rubber mounting pad": {
-   "peak_N": 1417,
-   "times_100kg": 1.44,
+   "peak_N": 1419,
+   "times_100kg": 1.45,
    "times_250kg": 0.58,
    "frame_full": 4.7,
    "frame_empty": 6.3
   },
   "CHOSEN: 125 mm elastic rubber on a rubber mounting pad": {
-   "peak_N": 1551,
+   "peak_N": 1554,
    "times_100kg": 1.58,
    "times_250kg": 0.63,
    "frame_full": 4.7,
    "frame_empty": 6.3
   },
   "125 mm elastic rubber, no pad": {
-   "peak_N": 2555,
-   "times_100kg": 2.6,
+   "peak_N": 2559,
+   "times_100kg": 2.61,
    "times_250kg": 1.04,
-   "frame_full": 3.1,
-   "frame_empty": 3.6
+   "frame_full": 3.0,
+   "frame_empty": 3.5
   },
   "160 mm wheel, firm rubber": {
-   "peak_N": 2710,
-   "times_100kg": 2.76,
+   "peak_N": 2715,
+   "times_100kg": 2.77,
    "times_250kg": 1.11,
    "frame_full": 2.8,
    "frame_empty": 3.2
   },
   "160 mm, soft tread": {
-   "peak_N": 1857,
-   "times_100kg": 1.89,
+   "peak_N": 1861,
+   "times_100kg": 1.9,
    "times_250kg": 0.76,
    "frame_full": 4.6,
    "frame_empty": 5.4
   },
   "160 mm, soft tread on a rubber mounting pad": {
-   "peak_N": 1275,
+   "peak_N": 1277,
    "times_100kg": 1.3,
    "times_250kg": 0.52,
    "frame_full": 5.3,
-   "frame_empty": 7.1
+   "frame_empty": 7.0
   }
  },
  "speed_for_2x_rating_m_s": 0.32,
  "caster_mount": {
   "now: 125 mm wheel, firm rubber": {
-   "moment_Nm": 290,
-   "bolt_N": 1570,
+   "moment_Nm": 291,
+   "bolt_N": 1572,
    "bolt_factor": 10.5,
    "wall_only_2mm": 0.5,
    "wall_plus_welded_4mm_pad": 2.7,
@@ -76,23 +76,23 @@
   },
   "125 mm, soft tread": {
    "moment_Nm": 196,
-   "bolt_N": 1059,
-   "bolt_factor": 15.6,
+   "bolt_N": 1061,
+   "bolt_factor": 15.5,
    "wall_only_2mm": 0.8,
    "wall_plus_welded_4mm_pad": 4.0,
    "sleeve_through_tube": 18.8
   },
   "125 mm, firm rubber on a rubber mounting pad": {
-   "moment_Nm": 156,
-   "bolt_N": 845,
-   "bolt_factor": 19.5,
+   "moment_Nm": 157,
+   "bolt_N": 847,
+   "bolt_factor": 19.4,
    "wall_only_2mm": 1.0,
-   "wall_plus_welded_4mm_pad": 5.1,
-   "sleeve_through_tube": 23.6
+   "wall_plus_welded_4mm_pad": 5.0,
+   "sleeve_through_tube": 23.5
   },
   "125 mm, soft tread on a rubber mounting pad": {
    "moment_Nm": 135,
-   "bolt_N": 729,
+   "bolt_N": 730,
    "bolt_factor": 22.6,
    "wall_only_2mm": 1.2,
    "wall_plus_welded_4mm_pad": 5.9,
@@ -100,39 +100,39 @@
   },
   "CHOSEN: 125 mm elastic rubber on a rubber mounting pad": {
    "moment_Nm": 148,
-   "bolt_N": 798,
-   "bolt_factor": 20.7,
+   "bolt_N": 799,
+   "bolt_factor": 20.6,
    "wall_only_2mm": 1.1,
-   "wall_plus_welded_4mm_pad": 5.4,
-   "sleeve_through_tube": 25.0
+   "wall_plus_welded_4mm_pad": 5.3,
+   "sleeve_through_tube": 24.9
   },
   "125 mm elastic rubber, no pad": {
    "moment_Nm": 243,
-   "bolt_N": 1314,
+   "bolt_N": 1316,
    "bolt_factor": 12.5,
-   "wall_only_2mm": 0.7,
-   "wall_plus_welded_4mm_pad": 3.3,
-   "sleeve_through_tube": 15.2
+   "wall_only_2mm": 0.6,
+   "wall_plus_welded_4mm_pad": 3.2,
+   "sleeve_through_tube": 15.1
   },
   "160 mm wheel, firm rubber": {
    "moment_Nm": 300,
-   "bolt_N": 1620,
+   "bolt_N": 1623,
    "bolt_factor": 10.2,
    "wall_only_2mm": 0.5,
    "wall_plus_welded_4mm_pad": 2.6,
    "sleeve_through_tube": 12.3
   },
   "160 mm, soft tread": {
-   "moment_Nm": 205,
-   "bolt_N": 1110,
+   "moment_Nm": 206,
+   "bolt_N": 1112,
    "bolt_factor": 14.8,
    "wall_only_2mm": 0.8,
    "wall_plus_welded_4mm_pad": 3.8,
-   "sleeve_through_tube": 18.0
+   "sleeve_through_tube": 17.9
   },
   "160 mm, soft tread on a rubber mounting pad": {
    "moment_Nm": 141,
-   "bolt_N": 762,
+   "bolt_N": 763,
    "bolt_factor": 21.6,
    "wall_only_2mm": 1.1,
    "wall_plus_welded_4mm_pad": 5.6,
@@ -141,60 +141,60 @@
  },
  "joints_with_chosen_casters": {
   "base cross": {
-   "axial_N": 272,
-   "shear_N": 363,
-   "torsion_Nm": 13.5,
-   "bending_Nm": 23.7,
+   "axial_N": 273,
+   "shear_N": 364,
+   "torsion_Nm": 13.6,
+   "bending_Nm": 23.8,
    "weld_factor": 9.5,
    "two_M6_factor": 8.0
   },
   "base rail": {
-   "axial_N": 962,
-   "shear_N": 1024,
+   "axial_N": 964,
+   "shear_N": 1029,
    "torsion_Nm": 7.6,
-   "bending_Nm": 76.4,
+   "bending_Nm": 76.1,
    "weld_factor": 3.2,
    "two_M6_factor": 3.4
   },
   "cradle rail": {
    "axial_N": 141,
-   "shear_N": 232,
-   "torsion_Nm": 1.7,
-   "bending_Nm": 52.9,
+   "shear_N": 234,
+   "torsion_Nm": 1.8,
+   "bending_Nm": 53.1,
    "weld_factor": 4.3,
    "two_M6_factor": 6.4
   },
   "inner base rail": {
-   "axial_N": 480,
-   "shear_N": 464,
-   "torsion_Nm": 8.0,
-   "bending_Nm": 74.3,
+   "axial_N": 482,
+   "shear_N": 465,
+   "torsion_Nm": 8.1,
+   "bending_Nm": 74.5,
    "weld_factor": 3.4,
    "two_M6_factor": 4.1
   },
   "post": {
-   "axial_N": 1126,
+   "axial_N": 1131,
    "shear_N": 715,
    "torsion_Nm": 2.3,
-   "bending_Nm": 59.2,
+   "bending_Nm": 59.4,
    "weld_factor": 3.4,
    "two_M6_factor": 4.2
   },
   "shelf rail": {
-   "axial_N": 547,
-   "shear_N": 266,
+   "axial_N": 549,
+   "shear_N": 267,
    "torsion_Nm": 2.5,
-   "bending_Nm": 49.5,
+   "bending_Nm": 49.6,
    "weld_factor": 4.3,
-   "two_M6_factor": 5.9
+   "two_M6_factor": 5.8
   },
   "top cross": {
    "axial_N": 8,
-   "shear_N": 20,
+   "shear_N": 21,
    "torsion_Nm": 0.0,
    "bending_Nm": 5.5,
-   "weld_factor": 42.0,
-   "two_M6_factor": 63.6
+   "weld_factor": 41.8,
+   "two_M6_factor": 63.3
   },
   "top rail": {
    "axial_N": 31,

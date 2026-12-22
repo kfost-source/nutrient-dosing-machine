@@ -26,10 +26,17 @@ The points are under "Round 2" in cad/layout-3/notes-for-the-design.md. All 15 c
 - Probe boxes: tray, cover and shelf are sheets 176, 177 and 178.
 - Level strip: 338 mm long, not 372, with the chip on its top end. It still reaches above the full mark of 8.5 L.
 - Fuse block, main switch, strainer, tray slides, motor valves: the assumed sizes are on the list "Measure before cutting" in README.md.
-- Weight 161.5 kg empty and 220.9 kg full: joints and handles checked again (v3_joint_layout3.py). Joints 3.2, frame 4.7 at the threshold. A handle may not lift the full machine (2.8).
+- Weight 162.2 kg empty and 221.6 kg full (after round 4, below): joints and handles checked again (v3_joint_layout3.py). Joints 3.2, frame 4.7 at the threshold. A handle may not lift the full machine (2.8).
 
 What the comparison with the parts list showed:
 - The outlet fittings and the 11 check valves on the list were for 3/8 in outside tube. Our tubes are 1/2 in outside and 3/8 in inside. Now John Guest PP1216W and 1/2SCV. The holes in the model and on sheet 133 were already right.
 - In the model or the diagrams but missing from the list, now added: contactors K1 and K2, breaker CB-1 (20 A), main fuse F0, hand shutoffs HV-A to HV-C, the light on top BC-01, the paddle, the mains cord, the sensors for box temperature and pump current.
 - One cup too many was on the list: 3, not 4.
 - Items 39 to 41 of 3D_MODEL_CHANGES.md (contactors, outlet check controller, driver boards) went into the model after that. The two driver boards add eight screw holes in the back of the stock pump box, sheet 160. They are for the prototype only; the production machine has one own board.
+
+## Round 4, after items 42 to 54 went into the model
+The points are under "Round 4" in cad/layout-3/notes-for-the-design.md. All are accepted as modelled, except one screw.
+- Holes from the model, now on the sheets: 132 (seven 4.5 mm holes for the wires of the refill lights), 173 (notch), 120 (two 4.3 mm holes for the box of scale board WB-1), 121 (two 3.3 mm holes) and 116 (one M3 thread) for the inside light.
+- The third screw of the inside light, at x 544, is not used. Its hole would meet the side wall of the right cradle cross tube. With three screws the board sags about 1.1 mm between x 376 and 714 (hand formula, 32 g board), which does no harm. Sheets 116 and 303.
+- Rail holder of input guard SP-1: two rail clips, on the parts list. Ring lugs, spacers, screws and the leads in the pump box are in the lines for fasteners and wire.
+- The new weight adds 0.7 kg. Push test, joints and handles were run again: 312 N, factor 1.25, joints 3.2, frame 4.7 at the threshold. Nothing fell below its goal.

@@ -1,8 +1,8 @@
 # Circuits of the own boards, Version 3, 22 December 2026
-Circuit boards that cannot be bought ready-made, or cost much more that way. All have schematics. Every board of the prototype and the crop kit also has its layout; the two boards for production only, PLC-1 and OS-1, do not yet. No board is made and no program is written. A qualified person must review everything first.
-- NDM-V3_circuits.pdf: all schematics, 27 pages. Each board also has its own KiCad 9 project folder
+Circuit boards that cannot be bought ready-made, or cost much more that way. All have schematics and layouts. No board is made and no program is written. A qualified person must review everything first.
+- NDM-V3_circuits.pdf: all schematics, 31 pages. Each board also has its own KiCad 9 project folder
 - In the folder of each finished board: the layout (.kicad_pcb), a PDF of every layer, a picture, the shape with its parts for the 3D model (.step), and fabrication/ with the files a board maker asks for: copper layers and drill files, order notes (material, copper, finish), parts list and places of the parts
-- check_results.txt: 116 checks of the circuits, all pass. layout_results.txt: 115 checks of the finished layouts, all pass. boards_cost.csv: cost of each board. boards_parts.csv: every part with its part number, land pattern and price
+- check_results.txt: 118 checks of the circuits, all pass. layout_results.txt: 160 checks of the finished layouts, all pass. boards_cost.csv: cost of each board. boards_parts.csv: every part with its part number, land pattern and price
 
 ## Which boards, and why
 | Board | Used in | What it does | Could it be bought? |
@@ -14,8 +14,8 @@ Circuit boards that cannot be bought ready-made, or cost much more that way. All
 | LD-1 light board | prototype and production | The inside light, and the plugs of the seven refill lights | Not in this shape |
 | LR-1 refill light, 7 a machine | prototype and production | Shows which filler to use | Perhaps; this one costs about 2 |
 | NB-K crop kit board | crop kits | Runs one crop kit, with or without the machine | A general controller would cost several times as much |
-| PLC-1 controller | production | The main controller: 24 outputs, 14 inputs, three data lines, memory, clock | Yes: the prototype uses an Arduino Opta with four output modules, about 795 against 123 |
-| OS-1 safety board | production | Outlet check, water stop and two watchdogs, apart from the controller | Yes: the prototype uses a second Opta and a bought watchdog relay, about 380 against 48 |
+| PLC-1 controller | production | The main controller: 24 outputs, 14 inputs, three data lines, memory, clock | Yes: the prototype uses an Arduino Opta with four output modules, about 795 against 119 |
+| OS-1 safety board | production | Outlet check, water stop and two watchdogs, apart from the controller | Yes: the prototype uses a second Opta and a bought watchdog relay, about 380 against 49 |
 
 No own board: the tray and floor leak sensors (two contacts and one resistor), and the screen. A 7 in screen with its own HDMI link and a small bought computer cost about 70 USD more per machine than a screen board of our own, but that board would be the hardest to design and to prove.
 Prices are USD each, for 1,000 machines. Most come from estimates (basis e in boards_parts.csv). Nobody has quoted.
@@ -31,6 +31,8 @@ Prices are USD each, for 1,000 machines. Most come from estimates (basis e in bo
 | LD-1 | 520 x 12 | 2 | four 3.2 mm along the middle |
 | LR-1 | 32 x 6 | 2 | none, potted in clear resin and bonded down |
 | NB-K | 112 x 80 | 4 | four 3.2 mm, 104 x 72 apart |
+| OS-1 | 150 x 88 | 4 | four 3.2 mm, 142 x 80 apart |
+| PLC-1 | 300 x 88 | 4 | four 3.2 mm, 292 x 80 apart |
 
 What the layouts changed:
 - Lights: the refill lights sit up to half a meter apart, so one board cannot carry them. LD-1 is now the inside light with a small plug for each refill light, and the refill lights are seven small boards LR-1
@@ -38,6 +40,8 @@ What the layouts changed:
 - Level strips again: a solid sheet of copper behind the plates would load the sensing chip with about 1,000 pF, and it stands 400. The sheet is now a fine mesh, about 236 pF. This needs at least 0.1 mm of film between the copper layers
 - WB-1 and NB-K have four layers instead of two, about 2 to 3 USD more each. SP-1 needs copper of double thickness
 - NB-K: the pump plug would have fitted the power sockets, and the watering pump would then have run without a stop. Its plug is now of a bigger size, and the probe plugs have five poles, so none of the three kinds fits the socket of another
+- PLC-1 and OS-1: many plugs had the same size. The 24 V plug would have fitted the 5 V socket of the screen computer, and the plug of the relay K4 the socket of the stop button's two channels. Plugs that could do harm in a wrong place now differ in size or poles. Plugs of the same kind are contacts and sensors, or two sockets of one line. The nine zone valves share one 12-pole plug
+- PLC-1: two small output chips (SV-01 and K3) had the wrong land pattern. Their metal tab carries 24 V and would have been soldered to 0 V. The comparison of layout and circuit found it; corrected. Tracks around the processor are 0.15 mm wide
 
 ## More about SB-1
 All 186 parts are on one side. Plugs stand upright, so the board fits behind the lid of the pump box and cables come off toward the front. The seven dosing pumps plug in along the top, each with its driver right behind it. The two water pumps have their own thick copper areas at the lower left.
@@ -57,11 +61,11 @@ All 186 parts are on one side. Plugs stand upright, so the board fits behind the
 
 ## What was checked
 KiCad's electrical rules check on all ten circuits: no errors or warnings. Own checks on the netlists KiCad exported: every wire goes somewhere, land patterns, voltage ratings, separation of the safety paths, plugs that fit each other and the wiring lists in ../diagrams, and values recalculated (supplies, limits, timers, motor currents). One watchdog was simulated in ngspice with 512 combinations of part tolerances: it lets go after 0.62 to 0.91 s and never by mistake. The other one is calculated: 0.63 to 0.89 s.
-Layouts: KiCad's layout rules (0 errors on all eight), every connection against the schematic, sizes and holes, capacitors close to their chips, and the currents in the finished copper, solved from the layout itself. SP-1 at 20 A: copper at most 18 C warmer. Heat is calculated with assumed values for each chip, not measured.
+Layouts: KiCad's layout rules (0 errors on all ten), every connection against the schematic, sizes and holes, capacitors close to their chips, and the currents in the finished copper, solved from the layout itself. SP-1 at 20 A: copper at most 18 C warmer. Heat is calculated with assumed values for each chip, not measured.
 The checks found four mistakes before the first release: a watchdog that could hold on for seconds, a cut-off voltage above what the converter stands, two isolated sides joined by one name, and a data line chip that cannot reach the controller. All are corrected.
 
 ## Not checked, not done
-The layouts of PLC-1 and OS-1, heat on a real board, radio noise, real parts. Pin tables were read from the makers' data and KiCad's libraries, but every new symbol needs a second pair of eyes. The level strip must be tried on the real black tank wall. On WB-1 the plugs of the two scales are the same size: label them. Sizes of PLC-1 and OS-1 are guesses for the cost.
+Heat on a real board, radio noise, real parts. Pin tables were read from the makers' data and KiCad's libraries, but every new symbol needs a second pair of eyes. The level strip must be tried on the real black tank wall. On WB-1 the plugs of the two scales are the same size: label them. 
 The output chip on PLC-1 and NB-K is now ITS724G, in stock at two sellers on 22 December 2026. The first choice, ITS716G, has the same pins but is on back order until mid 2027.
 Still open: the charge controller for solar panels, signed updates, the two-year log program, and a safety performance level.
 

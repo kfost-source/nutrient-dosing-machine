@@ -14,7 +14,7 @@ def price(p):
     if p.ref[0]=='C': return .15 if '1210' in m and '22uF' in m else .10 if '1210' in m or '100V' in m else .04 if '1206' in m or '0805' in m else .008,'e'
     if 'LED' in m: return .02,'e'
     raise SystemExit(f'no price for {m}')
-# board: length and width in mm, layers, how many in one machine or kit. PLC-1 and OS-1 are a first guess, the others come from their layouts.
+# board: length and width in mm, layers, how many in one machine or kit. All sizes come from the layouts.
 SIZE={'SP-1':(100,62,2,1),'PLC-1':(300,88,4,1),'OS-1':(150,88,4,1),'SB-1':(130,90,4,1),'WB-1':(75,50,4,1),'LT':(338,30,2,3),'LT-W':(160,30,2,1),'LD-1':(520,12,2,1),'LR-1':(32,6,2,7),'NB-K':(112,80,4,1)}
 EXTRA={'LT':46*34/100,'LT-W':46*34/100}; RATE={'LT':1.6,'LT-W':1.6,'SP-1':1.5}   # side head of the strips in cm2; film, and copper of double thickness, cost more per cm2
 rows=[]; tot={}; parts=[]

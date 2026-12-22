@@ -27,6 +27,13 @@ def stp(n,_c={}):
 @cached
 def bar(n,L):
     q=stp(n); return fil(q,.5,lambda e:at('x',0)(e) or at('x',L)(e) or (at('y',34)(e) and isinstance(e.Curve,Part.Circle)))
+import boards as BD
+def brd(b,name,pos,rot,org,sys_,grp,mass,conn=(),silk=True):
+    "one of our own circuit boards with its parts; org: the point of the board file that lands on pos"
+    c,f,ch,_,_=BD.load(b); A(name,T(c,*[-x for x in org]),'pcb',sys_,grp,mass,T(ch,*[-x for x in org]),conn,c=0,at=None if pos is None else (pos,rot)); P[-1]['fc']=f
+    if silk:
+        L=[T(ftxt(t,h,.05),x-org[0],-y-org[1],1.515-org[2],R('z',a)) for t,x,y,a,h in BD.texts(b)]
+        if L: A(name+' print',Part.makeCompound(L),'labelw',sys_,'Labels',0,c=0,at=(pos,rot))
 NOPOL={'MF-01 lower manifold','MF-01 upper manifold','Probe box strap'}
 def rt(x0,x1,y0,y1,z0,z1,wt,ax): return rb(x0,x1,y0,y1,z0,z1,wt*1.8,0,ax).cut(rb(*[q+(wt if i%2==0 else -wt)*(0 if 'xyz'[i//2]==ax else 1)+(0 if 'xyz'[i//2]!=ax else (-5 if i%2==0 else 5)) for i,q in enumerate((x0,x1,y0,y1,z0,z1))],wt*.8,0,ax))
 # ================================================================ frame: 316 tube, welded
@@ -272,6 +279,9 @@ def keyshape(n,r,h,re=0,z=0):
     elif n=='B': q=r*.88; pts=[(-q,-q,6),(q,-q,6),(q,q,6),(-q,q,6)]
     else: pts=[(1.28*r*math.cos(t),1.28*r*math.sin(t)-r*.16,9) for t in(math.pi/2,math.pi*7/6,math.pi*11/6)]
     o=(cyl(r,abs(h)) if re==0 else rev([(0,0),(r,0,.3),(r,abs(h),re),(0,abs(h))])) if pts is None else (Part.Face(poly(pts)).extrude(V(0,0,abs(h))) if re==0 else ext(pts,abs(h),re*.6)); return T(o,0,0,z if h>0 else h)
+def shead(n):
+    "the side head of a level strip with its electronics under resin, from the build drawing"
+    q=stp(n); return q.common(box(30.05,80,0,400,-1,9))
 @cached
 def lstrip():
     "flexible level strip, 30 x 0.5 mm: down the front wall, round the bend and down the cone to 10 mm above the outlet"
@@ -282,13 +292,13 @@ for n,x in zip('ABC',XT):
     tg='TK-'+n; A(tg+' stock tank',TK,'pe_black',tg,'Stock tanks',1.55,at=((x,YC,ZTK),App.Rotation()),real='replica',chk=tbody(0).fuse(cyl(72.6,144,(0,0,200))).cut(tbody(4)).cut(cyl(65,200,(0,0,250))),c=0)
     A(tg+' lid',LC,'pe_black',tg,'Stock tanks',.2,at=((x,YC,ZTK+318),App.Rotation(V(0,0,1),-360*.7045/6.35)),real='replica',chk=cyl(82.6,38).cut(cyl(72.7,30,(0,0,-1))),c=0)
     A(tg+' lid badge',keyshape(n,38 if n=='C' else 29,1.4,.6),COL[n],tg,'Labels',.005,at=((x,YC,ZTK+353),App.Rotation()),c=0); A(tg+' keyed filler plate',fuse(rev([(0,0),(64.4,0,.5),(64.4,3,.8),(0,3)]),keyshape(n,33,-20,.6),keyshape(n,33,9,.8)).cut([keyshape(n,30.4,40,0,-25)]),COL[n],tg,'Stock tanks',.05,at=((x,YC,ZTK+330),App.Rotation()),conn=['deck'],c=.25); A(tg+' lid letter',ftxt(n,26,.3),'labelw',tg,'Labels',0,at=((x,YC-(3 if n=='C' else 0),ZTK+354.4),App.Rotation()),c=0)
-    A(tg+' volume marks',marks([ZTK+150,ZTK+206,ZTK+262],['4','6','8 L'],x+32,YC-187),'greyl',tg,'Labels',0,c=0)
+    A(tg+' volume marks',marks([ZTK+150,ZTK+206,ZTK+262],['4','6','8 L'],x-68.5,YC-187),'greyl',tg,'Labels',0,c=0)
     A('Stock '+n,T(tbody(4.3),x,YC,ZTK).common(box(x-95,x+95,0,W,ZTK,ZTK+230)),'liqs',tg,'Fluids',c=0)
-    A('Fill collar '+n,rev([(85.8,0,.5),(90.5,0,.4),(90.5,3,1.2),(85.8,3,1.2)]),COL[n],'deck','Stock tanks',at=((x,YC,ZD+3),App.Rotation()),c=0)
+    A('Fill collar '+n,rev([(85.8,0,.5),(90.5,0,.4),(90.5,3,1.2),(85.8,3,1.2)]).cut(rb(-16.5,16.5,-99,-89.6,-1,5,.8,0)),COL[n],'deck','Stock tanks',at=((x,YC,ZD+3),App.Rotation()),c=0)
     # outlet: bulkhead under the cone, elbow, quarter-turn valve, hose tail
     A('Outlet elbow '+n,fuse([T(ngon(30,6,8,both=True),x,YC,ZTK-10),cyl(9.5,34,(x,YC,ZTK-43)),Part.makeSphere(10.2,V(x,YC,ZTK-43)),T(rev([(0,0),(9.6,0),(9.6,24,.8),(0,24)]),x,YC,ZTK-43,to((0,-1,0))),T(ngon(20,6,7,both=True),x,YC-18,ZTK-43,to((0,-1,0)))]).cut([cyl(5,60,(x,YC,ZTK-43)),cyl(5,60,(x,YC,ZTK-43),'y',-1)]),'pp',tg,'Stock tanks',.04,real='stand-in')
     put('HV-%s shutoff'%n,[S(T(bv_body(8,26),rot=R('z',90)),'ppw',.02),S(T(bv_lever(8,26),rot=R('z',-90)),COL[n],.01),S(T(barb(3.2,14),0,-12.6,0,to((0,-1,0))),'ppw',.004)],(x,YC-37,ZTK-43),None,tg,'Stock tanks',real='stand-in')
-    put('LT-%s level strip'%n,[S(lstrip(),'teal',.02),S(rb(-9,9,-191.5,-187.7,250,268,2,.8,'y'),'pp',.005),S(T(ftxt('LEVEL '+n,5,.2),0,-187.65,200,R('x',90).multiply(R('z',90))),'labelw',0)],(x,YC,ZTK),None,tg,'Stock tanks',real='custom')
+    put('LT-%s level strip'%n,[S(lstrip(),'teal',.02),S(T(shead('301'),-15,-187.12,-68,rot2((0,-1,0),(1,0,0))),'pp',.012),S(T(ftxt('LT-'+n,5,.2),38,-192.72,253,R('x',90)),'labelw',0),S(T(ftxt('LEVEL '+n,5,.2),0,-187.65,200,R('x',90).multiply(R('z',90))),'labelw',0)],(x,YC,ZTK),None,tg,'Stock tanks',real='custom')
 # ================================================================ pump dry boxes and Kamoer pumps
 SMALL=(198,380)   # the two low-flow heads, DP-F and DP-U
 def drybox(n,x0,x1,y0,y1,holes,ax,top=60):
@@ -298,26 +308,46 @@ def drybox(n,x0,x1,y0,y1,holes,ax,top=60):
         b=b.cut(rb(c-21.75,c+21.75,y0-1,y0+4,PZ-21.75,PZ+21.75,2,0,'y') if ax=='y' else cyl(11.5,8,(x1-5,c,PZ),'x') if c in SMALL else rb(x1-4,x1+1,c-21.75,c+21.75,PZ-21.75,PZ+21.75,2,0,'x'))
         b=b.cut([cyl(1.75,6,(c+dx,y0-1,PZ+dz),'y') if ax=='y' else cyl(1.75,6,(x1-4,c+dx*(.681 if c in SMALL else 1),PZ+dz*(1.106 if c in SMALL else 1)),'x') for dx in(-23.5,23.5) for dz in(-23.5,23.5)])
     A(n+' dry box',b,'white',n,'Dosing pumps')
-YD=122; drybox('DB-01',205,715,72,142,XT,'y'); drybox('DB-02',765,835,30,530,[YD,198,275,380],'x',54)
-# two driver boards of the prototype, on the back wall between the pump motors
+YD=122; A('DB-01 tray',T(stp('160'),205,75.5,PZ-60),'white','DB-01','Dosing pumps'); A('DB-01 lid',T(stp('180'),205,72,PZ-60),'white','DB-01','Dosing pumps'); A('DB-02 dry box',T(stp('161'),765,30,PZ-60),'white','DB-02','Dosing pumps')
+LSC=[(x,z) for x in(211.5,330,400,520,590,708.5) for z in(616.5,705.5)]
+A('DB-01 lid seal',rb(205.3,714.7,74,75.5,PZ-59.7,PZ+41.7,3.2,0,'y').cut(rb(218,702,70,80,PZ-47,PZ+29,4,0,'y')).cut([cyl(5.1,5,(x,72.5,z),'y') for x,z in LSC]),'foam','DB-01','Dosing pumps',c=0)
 @cached
-def pcb(w,h,hx,hy): return rb(-w/2,w/2,-h/2,h/2,6,7.6,2.5,.15).cut([cyl(1.7,5,(sx*hx,sy*hy,4)) for sx in(-1,1) for sy in(-1,1)])
+def rivnut4(): return rev([(1.65,0),(4.6,0,.1),(4.6,.7,.15),(3.35,.7),(3.35,2.7),(4.6,3.1,.4),(4.6,4.5,.4),(3.35,5.1),(3.35,12.5,.4),(1.65,12.5)])
+for x,z in LSC:
+    put('Lid screw M4x12',[S(bhs(4,12),'ss',.002,cyl(3.8,2.2))],(x,70.6,z),to((0,-1,0)),'DB-01','Hardware',(),False,'standard'); put('Sealing washer M4',[S(rev([(2.15,.7,.1),(4.5,.7,.2),(4.5,1.4,.25),(2.15,1.4,.1)]),'ss',.0005),S(rev([(2.0,0,.1),(4.3,0,.2),(4.3,.7),(2.0,.7)]),'rubber',.0002)],(x,72,z),to((0,-1,0)),'DB-01','Hardware',(),False,'standard'); put('Rivet nut M4',[S(rivnut4(),'ss',.0025)],(x,74.8,z),to((0,1,0)),'DB-01','Hardware',(),False,'standard')
+# pump and light board SB-1 on four pressed standoffs
+BY=132; bp=lambda fx,fy,w=0:(fx+275,BY-w,fy+740)
 @cached
-def standoff(): return ngon(6,6,6,both=True).cut(cyl(1.25,9,(0,0,-1)))
-def tstrip(n,p=5,w=8,h=10): return rb(-n*p/2,n*p/2,-w/2,w/2,7.6,7.6+h,.8,.4).cut([cyl(1.5,3,((i-(n-1)/2)*p,.6,7.6+h-2)) for i in range(n)]+[rb((i-(n-1)/2)*p-1.6,(i-(n-1)/2)*p+1.6,-w/2-1,-w/2+4,9,13,.5,0) for i in range(n)])
-def cap_(d,h): return rev([(0,7.6),(d/2,7.6,.4),(d/2,7.6+h,.8),(0,7.6+h)])
-def steppers():
-    "seven stepper driver carriers, 15.2 x 20.3 mm each, in two rows on one board"
-    q=[(-34.5+i*23,14) for i in range(4)]+[(-34.5+i*23,-17) for i in range(3)]; g=lambda f:Part.makeCompound([T(f,x,y,0) for x,y in q])
-    return [S(pcb(100,100,46,46),'green',.03),S(g(Part.makeCompound([rb(s*6.35-1.25,s*6.35+1.25,-10.1,10.1,7.6,16,.3,.2) for s in(-1,1)])),'dark',.02),S(g(rb(-7.6,7.6,-10.15,10.15,16.05,17.6,.6,.15)),'green',.01),S(g(fuse([rb(-4.5,4.5,-4.5,4.5,17.65,19.5,.4,.2)]+[rb(-4.5+i*2.1,-3.3+i*2.1,-4.5,4.5,19.2,24,.3,.2) for i in range(5)])),'al',.01),S(Part.makeCompound([T(tstrip(16),0,40,0,R('z',180)),T(tstrip(8),-18,-41,0)]),'green',.02),S(Part.makeCompound([T(cap_(10,16),34.5,-12,0),T(cap_(10,16),34.5,-25,0)]),'dark',.006)]
-def speedd():
-    "two-pump speed driver, 84.5 x 62 mm by the seller's page; part placing is typical"
-    return [S(pcb(62,84.5,27.5,38.7),'dark',.03),S(T(tstrip(6,7.5,11,14),0,-34+0,0),'green',.012),S(Part.makeCompound([rb(sx*17-7,sx*17+7,y-5,y+5,7.65,10,.5,.3) for sx in(-1,1) for y in(-14,2)]),'dark',.004),S(Part.makeCompound([T(cap_(12.5,20),sx*8,-18+34,0) for sx in(-1,1)]),'dark',.008),S(Part.makeCompound([rb(sx*17-3,sx*17+3,y-3,y+3,7.65,12,.5,.3) for sx in(-1,1) for y in(18,28)]),'greyl',.002),S(rb(-7,7,33.5,39.5,7.65,16,.5,.3),'ppw',.002)]
-for x,n,L_,hx,hy in((370,'Stepper driver board for the dosing pumps',steppers(),46,46),(552,'Speed driver for P-01 and P-02',speedd(),27.5,38.7)):
-    r_=to((0,-1,0)); put(n,L_,(x,139.6,PZ),rot2((0,-1,0),(1,0,0)),'DB-01','Dosing pumps',real='replica' if 'Speed' in n else 'stand-in')
-    for sx in(-1,1):
-        for sz in(-1,1):
-            put('Board standoff',[S(standoff(),'ppw',.001)],(x+sx*hx,139.6,PZ+sz*hy),r_,'DB-01','Hardware',real='stand-in'); put('Board screw M3',[S(bhs(3,4),'ss',.001,cyl(2.85,1.65))],(x+sx*hx,132,PZ+sz*hy),to((0,-1,0)),'DB-01','Hardware',(),False,'standard'); put('Board screw M3',[S(bhs(3,4),'ss',.001,cyl(2.85,1.65))],(x+sx*hx,142,PZ+sz*hy),to((0,1,0)),'DB-01','Hardware',(),False,'standard'); drill(['DB-01 dry box'],cyl(1.6,8,(x+sx*hx,137,PZ+sz*hy),'y'))
+def pstand(): return fuse(cyl(2.68,2),rev([(0,1.9),(2.9,1.9),(2.9,10,.3),(0,10)])).cut(T(thread(3.1,.5,9.5,0,0),0,0,2.2))
+for x in(309,431):
+    for z in(624,706):
+        put('Pressed standoff M3x8',[S(pstand(),'ss',.002,cyl(2.9,8,(0,0,2)))],(x,142,z),to((0,-1,0)),'DB-01','Hardware',(),False,'standard'); put('Board screw M3x6',[S(bhs(3,6),'ss',.001,cyl(2.85,1.65))],(x,BY-1.52,z),to((0,-1,0)),'DB-01','Hardware',(),False,'standard')
+brd('SB-1_pump_board','SB-1 pump and light board',(370,BY,665),rot2((0,-1,0),(1,0,0)),(95,-75,0),'DB-01','Dosing pumps',.11)
+def mplug(n,p,h): return ext([(-3.6,0,.4),(3.6,0,.4),(3.6,h-2,.4),(1.6,h,.4),(-3.6,h,.4)],n*p+.9,.3).cut([cyl(1.25,1.4,(1.0,h-1.2,.45+p*(i+.5)),'y') for i in range(n)]) if n else None
+PLG=dict(J4=(45.8,-34.5,4,0),J5=(62.2,-34.5,4,0),J6=(78.6,-34.5,4,0),J7=(95,-34.5,4,0),J8=(111.4,-34.5,4,0),J9=(127.8,-34.5,4,0),J10=(144.2,-34.5,4,0),J11=(49.25,-115,4,1),J12=(75.2,-115,5,1),J3=(101.25,-115.7,6,0),J1=(123.05,-115.7,5,0),J13=(155.7,-93.5,9,0))
+for j,(fx,fy,n,big) in PLG.items():
+    p=5.08 if big else 3.5; w=13.65 if big else 10.85; L_=n*p+.9; b=mplug(n,p,9)   # profile x = across the plug, y = away from the board, length along the row
+    A('Plug '+j,T(b,0,0,-L_/2),'plugg','DB-01','Dosing pumps',.004,c=0,at=(bp(fx,fy,w),rot2((1,0,0),(0,0,1)) if j!='J13' else rot2((0,0,1),(-1,0,0))),real='stand-in')
+def lead(n,pts,od=4.0,rr=6): A(n,tube(pts,od,0,rr),'cable','DB-01','Cables',.02,c=0,conn=['W03 loom','DB-01','plate'],real='standard')
+def pend(j,dx=0,dz=0):
+    fx,fy,n,big=PLG[j]; x,y,z=bp(fx+dx,fy+dz,(13.65 if big else 10.85)+9); return (x,y,z)
+E1=(108.5,670)   # middle of the cable entry
+def ent(row,col): return (E1[0]-12.45+col*8.3,E1[1]+(12,0,-12)[row]),(178.6,183.6,188.6)[row]
+ENT=[('Lead DP-U','J8',0,0,0,(98,711)),('Lead DP-D','J10',0,0,1,(98,717)),('Lead DP-F','J9',0,0,2,(104,717)),('Lead DP-E','J7',0,0,3,(104,711)),
+     ('Lead F1 and B1','J1',0,1,0,(87.5,630)),('Lead LD-1','J13',0,1,1,(93,640)),('Lead F7 and K3','J3',0,1,2,(92.5,634)),
+     ('Lead F6','J12',5,2,0,(98.5,620)),('Lead P-02','J12',-6,2,1,(98.5,629)),('Lead F5','J11',4.5,2,2,(104.5,620)),('Lead P-01','J11',-4.5,2,3,(104.5,629))]
+for n,j,dx,ro,co,(ly,lz) in ENT:   # cable from the loom through the entry, first up or down, then sideways to its lane, then to its plug
+    (y,z),xr=ent(ro,co); e=pend(j,dx); lead(n,[(181+(xr-183.6)*.85,y,602),(xr,y,620),(xr,y,z),(213,y,z),(236,y,lz),(252,ly,lz),(e[0],ly,lz),(e[0],e[1]+.5,e[2])],4.0,4.5)
+for n,x0,j,y,z in(('A',279,'J4',103.5,700.5),('B',461,'J5',103.5,700.5),('C',643,'J6',109,700.3)):
+    e=pend(j); lead('Lead DP-'+n,[(x0,y if n!='C' else 106,695.5),(x0,y if n!='C' else 106,z),(e[0],y,z),(e[0],e[1]+.5,e[2])],4.0,3.5)
+@cached
+def entry(r,R_,h,holes):
+    "rubber cable entry: flange outside (up to z=h), groove for the 2 mm wall below z=0, soft tubes around the cables"
+    o=rev([(0,-4,0),(R_-2.5,-4,1),(R_-2.5,-2.02),(r-.1,-2.02),(r-.1,-.02),(R_,-.02),(R_,3,1.5),(R_-3,5,2),(0,5)]); return fuse([o]+[rev([(0,4),(q+1.9,4),(q+1.3,h,.4),(0,h)]).translated(V(x,y,0)) for x,y,q in holes]).cut([cyl(q,h+9,(x,y,-5)) for x,y,q in holes])
+_h=[(ent(ro,co)[0][0]-E1[0],ent(ro,co)[0][1]-E1[1],2.05) for _,_,_,ro,co,_ in ENT]
+A('DB-01 cable entry',entry(25,30,12,_h),'rubber','DB-01','Dosing pumps',.025,c=0,at=((205,*E1),rot2((-1,0,0),(0,1,0))) if False else ((205,*E1),App.Rotation(App.Placement(App.Matrix(0,0,-1,0, 1,0,0,0, 0,-1,0,0, 0,0,0,1)).Rotation)),real='stand-in')
+_g=[(sx*4,sz*4,2.05) for sx in(-1,1) for sz in(-1,1)]
+A('DB-02 cable entry',entry(12.5,16,12,_g),'rubber','DB-02','Dosing pumps',.01,c=0,at=((800,530,701),rot2((0,1,0),(1,0,0))),real='stand-in')
 def tag(t,w=44,h=13,f='labelw'): return [S(rb(-w/2,w/2,-h/2,h/2,0,.8,2.2,.3),'dark',.001),S(T(ftxt(t,h*.45,.2),0,0,.8),f,0)]
 @cached
 def qx_base():
@@ -334,7 +364,7 @@ def kp(tg,c,face,ax,up,od):
 IX=dict(A=297,B=479,C=637,D=252,E=540)
 def TT(n,pts,od,fin,conn=(),id_=None,r=None,m=None): A(n,tube(pts,od,od*.7 if id_ is None else id_,r),fin,n,'Tubing',m,conn=conn,c=.25,real='standard')
 for n,x in zip('ABC',XT):
-    kp('DP-'+n,x,72,'y',-1,6.4); z=PZ-68.4; put('Tag DP-'+n,tag('DP-'+n),(x+62,72,PZ+38),to((0,-1,0)),'DB-01','Labels')
+    kp('DP-'+n,x,72,'y',-1,6.4); z=PZ-68.4; put('Tag DP-'+n,tag('DP-'+n,32,11),(x+53.5,72,PZ+18),to((0,-1,0)),'DB-01','Labels')
     zd=604.65; TT('L-S'+n,[(x-18,55,PZ-45),(x-18,55,z)]+([(x-18,96,z),(x-10,124,z),(x-10,180,z)] if n=='A' else [(x-18,170,z)])+[(x,200,z),(x,219,ZTK-43)],6.4,'bpt',['DP-'+n,'TK-'+n],3.2,12); TT('L-D'+n,[(x+18,55,PZ-45),(x+18,55,zd)]+([(661,84,zd),(637,120,zd)] if n=='C' else [])+[(IX[n],155,zd)],6.4,'bpt',['DP-'+n,'MX-01'],3.2,10)
 for k,y in(('D',YD),('F',198),('E',275),('U',380)): kp('DP-'+k,y,835,'x',1,4.8)
 # ================================================================ adjustment bottles
@@ -440,7 +470,7 @@ G['IV-01']=val('IV-01',(310+DXI,YI,ZI),'x'); put('FT-01 water meter',ft110(),(36
 A('FT-01 coupling',coupler(11.5,6.4,30,21).cut(cyl(8.6,9,(0,0,-1))),'ppw','FT-01','Water inlet',.02,at=((384+DXI,YI,ZI),to(X0)),real='stand-in',c=.3); A('Fill spout',tube([(393+DXI,YI,ZI),(450+DXI,YI,ZI),(450+DXI,YI,ZI-28)],12.7,9.5,16),'tubeb','FT-01','Water inlet',real='standard')
 BK=(415,XV-4,477,552,ZS,500); bo=rb(*BK,8,2.5); A('TK-W break tank',bo.cut(rb(BK[0]+3,BK[1]-3,BK[2]+3,BK[3]-3,BK[4]+3,BK[5]+9,5.5,2.5)).cut(rb(BK[1]-9,BK[1]+2,500,530,480,494,3,0,'x')).cut(cyl(9.9,9,(BK[0]-4,514,335),'x')),'ppw','TK-W','Break tank',.75); A('Dilution water',rb(BK[0]+3.2,BK[1]-3.2,BK[2]+3.2,BK[3]-3.2,BK[4]+3.2,478,5,1),'water','TK-W','Fluids',c=0)
 A('Break tank rim',rb(BK[0]-2,BK[1]+2,BK[2]-2,BK[3]+2,493.6,497,10,1.2).cut(rb(BK[0]+.05,BK[1]-.05,BK[2]+.05,BK[3]-.05,490,500,7.9,0)).cut(box(BK[1]-9,BK[1]+9,499,531,470,494)),'ppw','TK-W','Break tank',.05,c=.3)
-put('LT-W level strip',[S(rb(545,575,552.1,552.6,318,478,2,.1,'y'),'teal',.01),S(rb(551,569,552.5,556,458,476,2,.8,'y'),'pp',.005)],(0,0,0),None,'TK-W','Break tank',real='custom')
+put('LT-W level strip',[S(rb(0,30,0,160,0,.5,2,.1),'teal',.01),S(shead('304'),'pp',.012),S(T(ftxt('LT-W',5,.2),53,143,5.6),'labelw',0)],(575,552.1,318),rot2((0,1,0),(-1,0,0)),'TK-W','Break tank',real='custom')
 put('TK-W outlet',[S(fuse(T(ngon(26,6,6,both=True),0,0,.8),cyl(9.5,12,(0,0,-10)),T(barb(12.7,17),0,0,6.7)).cut(cyl(4.8,60,(0,0,-20))),'pp',.02,fuse(cyl(15,7),cyl(9.5,12,(0,0,-10)),cyl(7.3,23))),S(rev([(9.6,0,.1),(14.5,0,.3),(14.5,.9,.3),(9.6,.9,.1)]),'rubber',.001)],(BK[0],514,335),to((-1,0,0)),'TK-W','Break tank',real='stand-in')
 # ================================================================ the two water pumps, SHURflo 2088-474-144
 px=276
@@ -489,7 +519,7 @@ def chkv(): return fuse([ngon(11,6,5,both=True),rev([(0,4.8),(5,4.8),(5,10,.8),(
 def chkvs(): return fuse([ngon(11,6,5,both=True),rev([(0,4.8),(5,4.8),(5,13.6,1.4),(0,13.6)]),T(barb(3.6,7,2),0,-4.4,8.6,to((0,-1,0))),cyl(4,3,(0,0,-2.6))])
 for k,x in IX.items(): A('CV-%s injection check valve'%k,chkvs() if k in COL else chkv(),COL.get(k,'red' if k=='D' else 'yel'),'MX-01','Fittings',.01,at=((x,165,596.05),App.Rotation()),conn=['L-D'+k],real='stand-in',c=0)
 for x in(244,648):
-    A('MX-01 hanger plate',rb(x-7,x+7,142.1,144.1,560,650,3,.6,'y').cut(cyl(2.2,9,(x,140,569),'y')),'ss','MX-01','Hardware',conn=['DB-01'],real='custom'); scr(x,144.1,636,(0,1,0),['DB-01 dry box','MX-01 hanger plate'],'MX-01',False,L=10,conn=['DB-01'],thr=4.1)
+    A('MX-01 hanger plate',rb(x-7,x+7,142.1,144.1,560,650,3,.6,'y').cut(cyl(2.2,9,(x,140,569),'y')),'ss','MX-01','Hardware',conn=['DB-01'],real='custom'); scr(x,144.1,636,(0,1,0),['MX-01 hanger plate'],'MX-01',False,L=10,conn=['DB-01'],thr=4.1)
     put('Spacer 5 mm',[S(rev([(2.2,0,.2),(4.5,0,.4),(4.5,4.9,.4),(2.2,4.9,.2)]),'ss',.002)],(x,144.1,569),to((0,1,0)),'MX-01','Hardware',real='custom'); put('Screw M4x45',[S(bhs(4,45),'ss',.005,cyl(3.8,2.2))],(x,181,569),to((0,1,0)),'MX-01','Hardware',real='standard'); put('Nut M4',[S(nut(4),'ss',.001,cyl(4,3.2))],(x,142.1,569),to((0,-1,0)),'MX-01','Hardware',real='standard')
 # ---------------------------------------------------------------- concentrate path
 A('CT concentrate tee',T(tee(10.6,6.4,22),191,440,400,rot2((1,0,0),(0,0,1))),'ppw','CT','Fittings',.03,conn=['FT-02'],real='standard',c=.3); A('CT adaptor',coupler(11,6.4,12,20).cut(cyl(8.6,6,(0,0,7))),'ppw','CT','Fittings',.01,at=((211,440,400),to(X0)),real='standard',c=.3,conn=['FT-02'])
@@ -666,7 +696,7 @@ for i in range(6):
 def din(n,y0,w,z,d,col='greyl',h=90,real='stand-in',txt=None):
     A(n,rb(125-d,125,y0,y0+w-.4,z-h/2,z+h/2,1.5,1,'y'),col,'EN-01','Control box',.12,real=real); A(n+' face',rb(125-d-8,125-d+1,y0+1.5,y0+w-1.9,z-22,z+22,1.5,1,'x'),'dark' if col!='dark' else 'greyl','EN-01','Control box',.02,real=real)
     A(n+' screws',Part.makeCompound([cyl(1.8,.8,(125-d-.6,y0+w*(k+.5)/max(2,int(w//8)),z+s*(h/2-9)),'x') for k in range(max(2,int(w//8))) for s in(-1,1)]),'zinc','EN-01','Control box',0,c=0,real=real)
-for n,y0,w,d,col,z in(('CB-1 breaker',232,18,60,'white',518),('U-1 surge module',276,36,56,'greyl',518),('SR-1 safety relay',313,22.5,60,'yel',518),('WD-1 watchdog relay',337,22.5,60,'greyl',518),('K-3 changeover relay',266,16,58,'greyl',395),('K-4 relay',283,16,58,'greyl',395),('TE-1 box temperature sensor',232,18,45,'white',395)): din(n,y0,w,ZE+z,d,col)
+for n,y0,w,d,col,z in(('CB-1 breaker',232,18,60,'white',518),('SR-1 safety relay',318,22.5,60,'yel',518),('WD-1 watchdog relay',342,22.5,60,'greyl',518),('K-3 changeover relay',266,16,58,'greyl',395),('K-4 relay',283,16,58,'greyl',395),('TE-1 box temperature sensor',232,18,45,'white',395)): din(n,y0,w,ZE+z,d,col)
 @cached
 def contactor():
     "small contactor, 45 wide, 58 high, 59 deep: three main poles and one closed auxiliary contact. x across, y up, z out"
@@ -677,9 +707,27 @@ def contactor():
 def contscr(): return Part.makeCompound([rev([(0,0),(2.9,0,.2),(2.9,1.6,.5),(0,1.6)]).cut(fuse(rb(-2.2,2.2,-.4,.4,.8,3,.3,0),rb(-.4,.4,-2.2,2.2,.8,3,.3,0))).translated(V(-16.5+k*11,sy*24.2,27.4)) for k in range(4) for sy in(-1,1)])
 for n,y0 in(('K-1',300),('K-2',345)):
     put(n+' contactor',[S(contactor(),'greyl',.19),S(contscr(),'zinc',.01),S(rb(-5.6,5.6,-4.1,4.1,54.5,57.6,1,.4),'dark',.002),S(T(ftxt(n.replace('-',''),5.5,.2),-0,9.2,58),'ink',0)]+[S(T(ftxt(t,2.6,.15),-16.5+k*11,sy*16.2,51),'ink',0) for sy,q in((1,'1 3 5 21'),(-1,'2 4 6 22')) for k,t in enumerate(q.split())],(125,y0+22.4,ZE+395),FD,'EN-01','Control box')
-_o=rot2((0,-1,0),(0,0,1)); A('OS-1 outlet check controller',opta(),'dark','EN-01','Control box',.25,at=((125,431,ZE+518),_o),c=0,real='replica'); A('OS-1 terminal screws',optas(),'zinc','EN-01','Control box',.01,at=((125,431,ZE+518),_o),c=0)
-A('OS-1 name',ftxt('OS-1',5.5,.2),'labelw','EN-01','Labels',0,at=((125-59.5,396.2,ZE+528),FD),c=0); A('OS-1 name',ftxt('OUTLET CHECK',3.6,.2),'labelw','EN-01','Labels',0,at=((125-59.5,396.2,ZE+520),FD),c=0)
-for k in range(4): A('OS-1 light',cyl(1.1,.4),'lens_g','EN-01','Control box',0,at=((125-59.5,406.7-k*7,ZE+507),FD),c=0)
+_o=rot2((0,-1,0),(0,0,1)); A('OS-1 outlet check controller',opta(),'dark','EN-01','Control box',.25,at=((125,436,ZE+518),_o),c=0,real='replica'); A('OS-1 terminal screws',optas(),'zinc','EN-01','Control box',.01,at=((125,436,ZE+518),_o),c=0)
+A('OS-1 name',ftxt('OS-1',5.5,.2),'labelw','EN-01','Labels',0,at=((125-59.5,401.2,ZE+528),FD),c=0); A('OS-1 name',ftxt('OUTLET CHECK',3.6,.2),'labelw','EN-01','Labels',0,at=((125-59.5,401.2,ZE+520),FD),c=0)
+for k in range(4): A('OS-1 light',cyl(1.1,.4),'lens_g','EN-01','Control box',0,at=((125-59.5,411.7-k*7,ZE+507),FD),c=0)
+# input guard SP-1, upright on a rail holder
+XG,YG,ZG=105,281.5,893
+@cached
+def gholder():
+    "rail holder for an open board: shallow tray with four posts and a snap foot. x up, y across, z out; board back at z=10.5"
+    o=rb(-50,50,-31,31,0,3,3,.6).cut([rb(-38+i*16,-28+i*16,-22,22,-1,5,2,.3) for i in(0,1,4)]); return fuse([o]+[T(rev([(0,2.5),(3.6,2.5),(3.6,10.5,.3),(0,10.5)]),sx*46,sy*27) for sx in(-1,1) for sy in(-1,1)]+[rb(-50,50,sy*30-1,sy*30+1,2,7,.8,.4) for sy in(-1,1)]+[rb(-27,17,-12,12,-2.5,1,2,.6)]+[rb(*sorted((q*18-5,q*21.5-5)),-12,12,-9.5,0,1.2,.4) for q in(-1,1)]).cut([cyl(1.25,7,(sx*46,sy*27,4)) for sx in(-1,1) for sy in(-1,1)])
+A('SP-1 rail holder',gholder(),'dark','EN-01','Control box',.03,at=((115.5,YG,ZG),rot2((-1,0,0),(0,0,1))),c=0,real='stand-in')
+brd('SP-1_input_guard','SP-1 input guard',(XG,YG,ZG),rot2((-1,0,0),(0,0,1)),(80,-61,0),'EN-01','Control box',.075)
+for sx in(-1,1):
+    for sy in(-1,1): put('Board screw M3x6',[S(bhs(3,6),'ss',.001,cyl(2.85,1.65))],(XG-1.52,YG+sy*27,ZG+sx*46),to((-1,0,0)),'EN-01','Hardware',(),False,'standard')
+@cached
+def lug():
+    "M4 ring lug with an insulated sleeve; ring at 0 0, wire leaves toward -x"
+    return fuse([rev([(2.2,0,.1),(4.6,0,.2),(4.6,.9,.2),(2.2,.9,.1)]),rb(-9,-3.6,-2.2,2.2,0,.9,.6,.2),T(rev([(0,0),(2.9,0,.4),(2.9,8,.5),(0,8)]),-8,0,3.1,R('y',-90))])
+for t,fx,fy,x2 in(('CB-1 to SP-1, +',38,-44,88),('battery 0 V to SP-1',38,-68,94),('SP-1 to PS-02, +',115.5,-44,77),('SP-1 to PS-02, 0 V',116,-81.6,77)):
+    z=ZG+fx-80; y=YG+fy+61; red='+' in t; put('Board screw M4x8',[S(bhs(4,8),'zinc',.001,cyl(3.8,2.2))],(XG-2.45,y,z),to((-1,0,0)),'EN-01','Hardware',(),False,'standard'); put('Nut M4',[S(nut(4),'zinc',.001,cyl(4,3.2))],(XG+.02,y,z),to((1,0,0)),'EN-01','Hardware',(),False,'standard')
+    x0=XG-1.53-3.1; up=fx>50; sd=1 if fy>-50 else -1; A('Ring lug M4',lug(),'zinc','EN-01','Hardware',.002,at=((XG-1.53,y,z),rot2((-1,0,0),(0,0,1)) if up else rot2((-1,0,0),(0,-sd,0))),c=0,real='standard')
+    A('Wire '+t,tube([(x0,y,z-15.9),(x0,y,z-21),(x2,y,z-32),(x2,y,ZE+440)] if up else [(x0,y+sd*15.7,z),(x0-4,y+sd*15.9,z),(x2,y+sd*15.9,z-6),(x2,y+sd*15.9,ZE+440)],4.6,0,2.5),'red' if red else 'cable','EN-01','Cables',.02,c=0,real='standard')
 @cached
 def dcdc():
     "Mean Well DDR-480B-24: 85.5 wide, 125.2 high, 129.2 deep. Here x = depth (front at -x), y = height, z = width"
@@ -720,6 +768,18 @@ A('Supply cable to main switch',tube([(92,440,ZE+6),(92,440,ZE+22),(80,432,ZE+44
 A('Supply cable to breaker',tube([(72,402,ZE+86),(78,418,ZE+112),(86,428,ZE+140),(86,428,ZE+212),(108,424,ZE+241),(108,358,ZE+241)],8.2,0,14),'cable','EN-01','Cables',.05,c=0,real='custom')
 for i,(col,x,z) in enumerate((('red',69,169),('red',78,169),('ink',87,169),('ink',96,169),('red',61,79),('red',70,79),('ink',87,79),('ink',96,79))):
     A('PS-02 wire',tube([(x,336,ZE+z+4),(x,348,ZE+z+4),(x,352 if z>100 else 361,ZE+z+16),(76+i*5,352 if z>100 else 361,ZE+206),(76+i*5,352 if z>100 else 361,ZE+231)],3.4,0,6),'red' if col=='red' else 'cable','EN-01','Cables',.01,c=0,real='custom')
+# scale board WB-1 in a splash-proof box at the rear of the tank shelf
+WX,WZ=290,316
+@cached
+def wbox(): return rb(-50,50,0,31,0,75,4,1.2,'y').cut(rb(-47.5,47.5,-1,28.5,2.5,72.5,3,.8,'y')).fuse([T(rev([(0,0),(3.6,0),(3.6,18,.3),(0,18)]),sx*33.5,29,37.5+sz*21,to((0,-1,0))) for sx in(-1,1) for sz in(-1,1)]+[T(rev([(0,0),(3.4,0),(3.4,27.8,.3),(0,27.8)]),sx*44.3,29,37.5+sz*31.8,to((0,-1,0))) for sx in(-1,1) for sz in(-1,1)]).cut([cyl(1.25,14,(sx*33.5,10,37.5+sz*21),'y') for sx in(-1,1) for sz in(-1,1)]+[cyl(1.25,14,(sx*44.3,0,37.5+sz*31.8),'y') for sx in(-1,1) for sz in(-1,1)]+[cyl(6.05,9,(45,16,z),'x') for z in(20,37.5,55)]+[cyl(2.1,9,(x,21.5,-1)) for x in(-30,30)])
+A('WB-1 box',wbox(),'greyl','WB-1','Scale',.075,at=((WX,551,WZ),R('z',180)),c=0,real='stand-in')
+A('WB-1 box lid',rb(-50,50,-4,0,0,75,4,1.4,'y').cut([cyl(1.7,9,(sx*44.3,-6,37.5+sz*31.8),'y') for sx in(-1,1) for sz in(-1,1)]+[cyl(3.1,2.6,(sx*44.3,-5,37.5+sz*31.8),'y') for sx in(-1,1) for sz in(-1,1)]),'greyl','WB-1','Scale',.03,at=((WX,551,WZ),R('z',180)),c=0,real='stand-in')
+A('WB-1 box label',ftxt('WB-1  SCALES',6,.2),'ink','WB-1','Labels',0,at=((WX,555,WZ+37.5),rot2((0,1,0),(-1,0,0))),c=0)
+for sx in(-1,1):
+    for sz in(-1,1): put('Lid screw M3x12',[S(bhs(3,12),'ss',.001,cyl(2.85,1.65))],(WX+sx*44.3,553.4,WZ+37.5+sz*31.8),to((0,1,0)),'WB-1','Hardware',(),False,'standard'); put('Board screw M3x6',[S(bhs(3,6),'ss',.001,cyl(2.85,1.65))],(WX+sx*33.5,540+1.52,WZ+37.5+sz*21),to((0,1,0)),'WB-1','Hardware',(),False,'standard')
+brd('WB-1_scale_board','WB-1 scale board',(WX,540,WZ+37.5),rot2((0,1,0),(-1,0,0)),(67.5,-55,0),'WB-1','Scale',.035)
+for x in(-30,30): put('Box spacer',[S(rev([(2.1,0,.2),(5,0,.4),(5,5,.4),(2.1,5,.2)]),'ppw',.001)],(WX+x,529.5,ZS),None,'WB-1','Scale',['frame'],real='standard'); put('Box screw M4x16',[S(bhs(4,16),'ss',.002,cyl(3.8,2.2))],(WX+x,529.5,ZS-3),R('x',180),'WB-1','Hardware',['frame'],real='standard'); put('Nut M4',[S(nut(4),'ss',.001,cyl(4,3.2))],(WX+x,529.5,WZ+2.5),None,'WB-1','Hardware',['frame'],real='standard'); drill(['Tank shelf'],cyl(2.15,9,(WX+x,529.5,ZS-6)))
+for z in(20,37.5,55): put('Cable gland M12',[S(gland(12,1.5,15,4.2,19,7),'pp',.006,fuse(cyl(8.2,19),cyl(6,7,(0,0,-7))))],(WX-50,535,WZ+z),to((-1,0,0)),'WB-1','Scale',real='standard')
 # ================================================================ work top, lights
 CUPS=(250,330,410,490,570)
 A('Work top mat',fuse(rb(212,735,24,182,ZD+3,ZD+5.4,9,.5),rb(212,735,24,182,ZD+3,ZD+11,9,2).cut(rb(216,731,28,178,ZD,ZD+20,5.5,0))).cut([cyl(22.5,20,(x,60,ZD-1)) for x in CUPS]),'mat','work top','Calibration')
@@ -728,10 +788,20 @@ def ccup(): return rev([(0,-38),(20,-38,3),(22,3.6),(26,3.6,.5),(26,5.8,.9),(19.
 for x,c,t in zip(CUPS,('red','green','yel','ppw','greyl'),('pH 4','pH 7','EC','RINSE','STORE')):
     A('Calibration cup '+t,ccup(),c,'work top','Calibration',.03,at=((x,60,ZD+2),App.Rotation()),conn=['deck'],c=.25); A('Cup label',ftxt(t,8.5,.25),'labelw','work top','Labels',0,at=((x,108,ZD+5.4),App.Rotation()),c=0)
 def led(l,h=4,w=5): return [S(rb(-l/2,l/2,-w/2,w/2,0,h,1.2,.8),'silver',.004),S(rb(-l/2+2,l/2-2,-w/2+1.1,w/2-1.1,h-.6,h+.5,.8,.4),'light',.002)]
-put('Inside light',led(500,8,10),(460,31,ZC-25),R('x',180),'lights','Lights',['frame'],real='stand-in')
-for x in XT: put('Refill light',led(44),(x,188,ZD+3),None,'lights','Lights',['deck'],real='stand-in')
-for y in YB.values(): put('Refill light',led(30),(XB-54.5,y,ZD+3),R('z',90),'lights','Lights',['deck'],real='stand-in')
-put('Refill light',led(20),(786,230,ZD+3),None,'lights','Lights',['deck'],real='stand-in')
+brd('LD-1_light_board','LD-1 inside light board',(200,25.5,ZC-20),rot2((0,0,-1),(1,0,0)),(30,-30,0),'lights','Lights',.032,['frame'])
+@cached
+def bhsp():
+    "M3 x 30 button head, 18 mm of thread"
+    return fuse(bhs(3,8),cyl(1.42,13.6,(0,0,-13.55)),T(thread(3,.5,17,1,0),0,0,-30))
+for x,h_ in((206,20),(376,5),(544,5),(714,20)):
+    put('Light spacer',[S(rev([(1.65,0,.2),(3,0,.3),(3,h_,.3),(1.65,h_,.2)]),'ppw',.001)],(x,31.5,ZC-20),None,'lights','Lights',['frame'],real='standard')
+    if h_==20: put('Light screw M3x30',[S(bhsp(),'ss',.002,cyl(2.85,1.65))],(x,31.5,ZC-20-1.52),R('x',180),'lights','Hardware',['frame'],real='standard'); put('Nut M3',[S(nut(3),'ss',.0005,cyl(3.2,2.4))],(x,31.5,ZC+3),None,'lights','Hardware',['frame'],real='standard'); drill(['Tank cradle plate'],cyl(1.65,9,(x,31.5,ZC-3)))
+    else: put('Light screw M3x10',[S(bhs(3,10),'ss',.001,cyl(2.85,1.65))],(x,31.5,ZC-20-1.52),R('x',180),'lights','Hardware',['frame'],real='standard'); drill(['Cradle cross tube'],cyl(1.3,5,(x,31.5,ZC-16)))
+def rlight(x,y,a):
+    q=T(stp('305'),-16,-3,0); r_=R('z',a); put('Refill light',[S(q.common(box(-20,20,-5,5,-1,1.6)),'ppw',.0008),S(q.common(box(-20,20,-5,5,1.6,9)),'light',.0005)],(x,y,ZD+3),r_,'lights','Lights',['deck'],real='custom'); p_=r_.multVec(V(-13.4,0,0)); drill(['Top deck'],cyl(2.25,9,(x+p_.x,y+p_.y,ZD-2)))
+for x in XT: rlight(x,186.9,0)
+for y in YB.values(): rlight(XB-54.5,y,90)
+rlight(790,227,0)
 # hinged cover over the acid cap, opened with a key
 A('Acid cover, key locked',shell(738,883.5,20,221,ZD+3,ZD+38,2,9,3,'z','-').cut([box(700,900,0,300,ZD-9,ZD+3.2),cyl(18.5,14,(898,40,ZD))]),'white','acid cover','Adjustment bottles',.42,conn=['deck'],c=.4)
 for x in(757.5,869): put('Acid cover hinge',[S(fuse(cyl(3.2,28,(-14,0,3.4),'x'),rb(-14,14,1,9,0,1.6,1.5,.3)),'zinc',.01),S(rb(-14,14,-4.6,-2.6,2,16,1.5,.3,'y'),'zinc',.006)],(x,225.8,ZD+3),None,'acid cover','Hardware',['deck'],real='stand-in')
@@ -770,7 +840,7 @@ for y in(176,248): scr(165.1,y,276,(-1,0,0),['Probe box shelf','Enclosure mounti
 for y in(164,254): A('Probe box strap',rb(25.8,93.4,y-6,y+6,299.8,344.4,4,.3,'y').cut(rb(27.9,91.2,y-9,y+9,290,342.3,3,0,'y')),'rubber','probe boxes','Sensors',.004,c=0)
 # ================================================================ cable looms and drops
 A('W01 loom',tube([(108,440,ZE+333),(112,464,ZE+333),(112,465,ZE+44),(122,425,ZE+18),(122,425,292),(136,427,272),(150,430,286),(150,430,322),(196,430,322),(196,505,322),(183,515,366),(183,515,700),(725,517,700),(752,517,700),(752,517,575),(840,517,575)],13,0,18),'cable','W01 loom','Cables',c=0,conn=['plate','EN-01','divider'],real='custom')
-A('W03 loom',tube([(95,352,ZE+241),(95,396,ZE+241),(86,400,ZE+205),(86,392,ZE+34),(122,385,ZE+16),(122,385,285),(135,394,264),(149,405,274),(149,405,298),(181,405,298),(181,480,298),(181,480,691),(181,120,691),(181,85,640),(181,85,585)],9.5,0,14),'cable','W03 loom','Cables',c=0,conn=['W01 loom'],real='custom'); A('W02 valve loom',tube([(845,60,575),(845,517,575)],10,0,10),'cable','W02 loom','Cables',c=0,conn=['W01 loom'],real='custom')
+A('W03 loom',tube([(95,352,ZE+241),(95,396,ZE+241),(86,400,ZE+205),(86,392,ZE+34),(122,385,ZE+16),(122,385,285),(135,394,264),(149,405,274),(149,405,298),(181,405,298),(181,480,298),(181,480,691),(181,155,691),(181,155,598),(181,85,598),(181,85,585)],9.5,0,14),'cable','W03 loom','Cables',c=0,conn=['W01 loom'],real='custom'); A('W02 valve loom',tube([(845,60,575),(845,517,575)],10,0,10),'cable','W02 loom','Cables',c=0,conn=['W01 loom'],real='custom')
 def wire(n,pts,sys_,conn,od=5): A(n,tube(pts,od,0,9),'cable',sys_,'Cables',.01,c=0,conn=conn,real='standard')
 for i,(z,y) in enumerate(ZP):
     g=G['ZV-%d'%(i+1)]; s=1 if y<400 else -1
@@ -781,11 +851,15 @@ g=G['CV-01']; wire('Cable CV-01',[(g.x,g.y,g.z-3),(g.x,g.y,690),(g.x+6,512,699)]
 g=G['FV-01']; wire('Cable FV-01',[(g.x,g.y,g.z-3),(g.x,g.y,690),(g.x+4,512,699)],'W01 loom',['FV-01'])
 g=G['RV-01']; wire('Cable RV-01', [(g.x,g.y,g.z),(g.x,g.y+8,g.z),(186,g.y+8,690)],'W03 loom',['RV-01'])
 g=G['SV-01']; wire('Cable SV-01',[(g.x,g.y,g.z-3),(g.x,g.y,g.z+6),(g.x,516,573)],'W01 loom',['SV-01'])
-g=G['WV-01']; wire('Cable WV-01',[(g.x,g.y,g.z),(g.x-10,g.y,g.z),(201,60,600),(183,84,655)],'W03 loom',['WV-01'])
+g=G['WV-01']; wire('Cable WV-01',[(g.x,g.y,g.z),(g.x-10,g.y,g.z),(201,60,606),(190,76,606),(182,87,601)],'W03 loom',['WV-01'])
 for n,x,z in(('AT-01A',238,ZS+56+129),('AT-01B',303,ZS+56+129),('AT-02',368,ZS+101+44)): wire('Cable '+n,[(x,81,z),(x,81,z+14),(x,98,z+42),(x,98,570),(200,97,574),(184,90,588)],'W03 loom',['FC-01','L-06 cell feed'],5.4)
-for n,x,z in(('AT-03',634,ZS+56+129),('AT-04',688,ZS+101+44)): wire('Cable '+n,[(x,40,z),(x,40,z+16),(x,60,z+50),(x,60,620-6),(x,60,PZ-60)] if 0 else [(x,40,z),(x,40,z+16),(x,64,z+60),(x,64,640)],'DB-01',['OC-01'],5.4)
+ATP={'AT-03':[(634,40,496),(634,40,512),(634,47,560),(634,47,592),(189,47,592),(189,66,592),(183,82,588)],'AT-04':[(688,40,456),(688,40,592),(228,40,592),(208,47,586),(189,47,586),(189,64,586),(184,80,583)]}
+for n,x,z in(('AT-03',634,ZS+56+129),('AT-04',688,ZS+101+44)): wire('Cable '+n,[(x,40,z),(x,40,z+16),(x,60,z+50),(x,60,620-6),(x,60,PZ-60)] if 0 else ATP[n],'W03 loom',['OC-01','DB-01'],5.4)
 for n,z in(('P-01',p1),('P-02',p2)): wire('Cable '+n,[(px-36,PY+75,z+20),(px-44,PY+110,z+36),(px-58,PY+178,z+30),(180.5,PY+182,z+30),(180.5,PY+182,687)],'W03 loom',[n],6)
 
+for k,z in enumerate((20,37.5,55)): wire(('Cable B1 to WB-1','Cable WT-02','Cable WT-01')[k],[(WX-50-17,535,WZ+z),(WX-50-34,535,WZ+z),(194,524,WZ+z+22),(186,518,WZ+z+60)],'W01 loom',['WB-1'],4.2)
+for sx in(-1,1):
+    for sz in(-1,1): wire('Cable DB-02 to DB-01',[(800+sx*4,520,701+sz*4),(800+sx*4,547+sz*3,701+sz*4),(800+sx*4,547+sz*3,668-sx*4),(766,540+sz*3,646-sx*4),(755,524+sz*2,630-sx*4)],'W01 loom',['DB-02'],4)
 # =====================================================================================================
 def key(s): q=Part.Shape(s); q.Placement=App.Placement(); return q.hashCode()
 BASE={}   # unique geometry: id -> [shape at origin, chamfer]
@@ -803,7 +877,7 @@ def farm(mode,jobs,n=4,tl=1e9):
     ps=[subprocess.Popen([sys.executable,HERE+'/worker.py',D],stdout=subprocess.DEVNULL) for _ in range(min(n,len(jobs)))]; [p.wait() for p in ps]
     o=[json.load(open('%s/%d.out'%(D,i))) if os.path.exists('%s/%d.out'%(D,i)) else dict(err='lost') for i in range(len(jobs))]; shutil.rmtree(D,ignore_errors=True); return o
 def finish():
-    for q in P: q['thr']=q['grp'] not in('Fluids','Dosing pumps') and q['name'] not in('MX-03 static mixer','Tank cradle plate') and any(type(f.Surface).__name__=='BSplineSurface' for f in q['shape'].Faces) or (q['grp']=='Dosing pumps' and q['fin']=='ss' and any(type(f.Surface).__name__=='BSplineSurface' for f in q['shape'].Faces))
+    for q in P: q['thr']='fc' not in q and q['grp'] not in('Fluids','Dosing pumps') and q['name'] not in('MX-03 static mixer','Tank cradle plate') and any(type(f.Surface).__name__=='BSplineSurface' for f in q['shape'].Faces) or (q['grp']=='Dosing pumps' and q['fin']=='ss' and any(type(f.Surface).__name__=='BSplineSurface' for f in q['shape'].Faces))
     n=drillall(); JOB={}; done={}
     for q in P:
         pm=q['shape'].Placement; o=Part.Shape(q['shape']); o.Placement=App.Placement(); inv=pm.inverse(); cuts=[]
@@ -819,7 +893,7 @@ def finish():
     PJ={}
     for q in P:   # second pass on the edges the kernel skipped
         k=q['k']; mk='%s/pol_%s'%(CACHE,k)
-        if q['grp'] in('Fluids','Labels','Tubing') or q['fin'] in('ink','labelw','screen','cable') or k in PJ or q['name'] in NOPOL or os.path.exists(mk): continue
+        if q['grp'] in('Fluids','Labels','Tubing') or q['fin'] in('ink','labelw','screen','cable') or k in PJ or 'fc' in q or q['name'] in NOPOL or os.path.exists(mk): continue
         PJ[k]=dict(s='%s/fin_%s.brep'%(CACHE,k),mark=mk,cap=60,name=q['name'])
     if PJ: PR=farm('pol',list(PJ.values())); print('second edge pass',len(PJ),'before',sum(r.get('a',0) for r in PR),'after',sum(r.get('b',0) for r in PR),'errors',[r['err'] for r in PR if r.get('err')][:3],flush=True)
     for q in P:

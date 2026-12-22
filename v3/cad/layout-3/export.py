@@ -5,11 +5,17 @@ def mesh(M):
     OUT=M.OUT; os.makedirs(OUT,exist_ok=True); t=time.time(); todo=[]; seen=set()
     for q in M.P:
         k=q['k']; p='%s/%s.stl'%(OUT,k)
+        if 'fc' in q:   # circuit board: one mesh for each color
+            for c in sorted(set(q['fc'])):
+                p='%s/%s_%s.stl'%(OUT,k,c)
+                if k+c in seen or os.path.exists(p): continue
+                seen.add(k+c); b='%s/fin_%s_%s.brep'%(M.CACHE,k,c); Part.makeCompound([g for g,e in zip(M.FIN[k].Faces,q['fc']) if e==c]).exportBrep(b); todo.append(dict(s=b,out=p,d=.03,n=q['fc'].count(c)))
+            continue
         if k in seen or os.path.exists(p): continue
         seen.add(k); L=M.FIN[k].BoundBox.DiagonalLength; todo.append(dict(s='%s/fin_%s.brep'%(M.CACHE,k),out=p,d=.03 if L<40 else .06 if L<150 else .12,n=len(M.FIN[k].Faces)))
     todo.sort(key=lambda a:-a['n']); R=M.farm('mesh',todo) if todo else []; idx=[]
-    for q in M.P:
-        m=q['pm'].toMatrix(); idx.append(dict(f=q['k']+'.stl',name=q['name'],fin=q['fin'],grp=q['grp'],sys=q['sys'],real=q['real'],m=[[m.A11,m.A12,m.A13,m.A14/1000],[m.A21,m.A22,m.A23,m.A24/1000],[m.A31,m.A32,m.A33,m.A34/1000],[0,0,0,1]]))
+    for q,fn,c in [(q,q['k']+('_'+c if c else ''),c or q['fin']) for q in M.P for c in(sorted(set(q['fc'])) if 'fc' in q else [None])]:
+        m=q['pm'].toMatrix(); idx.append(dict(f=fn+'.stl',name=q['name'],fin=c,grp=q['grp'],sys=q['sys'],real=q['real'],m=[[m.A11,m.A12,m.A13,m.A14/1000],[m.A21,m.A22,m.A23,m.A24/1000],[m.A31,m.A32,m.A33,m.A34/1000],[0,0,0,1]]))
     json.dump(idx,open(OUT+'/index.json','w')); print('meshed',len(todo),'errors',[r for r in R if r.get('err')][:3],'%.0fs'%(time.time()-t),flush=True)
 GROUPS=None
 def cad(M,light=False,out=None):

@@ -13,23 +13,26 @@ study that is not published here.
 ## At a glance
 
 - **Size:** 997.1 x 609.5 x 1,079.5 mm.
-- **Weight:** 161.5 kg empty, 220.9 kg full, calculated from the 3D model.
+- **Weight:** 162.2 kg empty, 221.6 kg full, calculated from the 3D model.
 - **Stability:** tips only past 20.0 degrees at worst. The empty machine takes about 312 N sideways at the top; the goal is 250 N.
 - **Cost:** about $6,850 each at 1,000 units and $17,640 for one prototype. These are estimates: see [Cost](#cost).
 - **Drawings:** 88 build drawings, for a first prototype.
-- **Circuits:** schematics for the ten circuit boards of our own, and finished layouts for eight of them.
+- **Circuits:** schematics for the ten circuit boards of our own, each with a finished layout.
 
 ## Before you build
 
-- **None of our own circuit boards has been made, tried or programmed.** Every board of the prototype (seven designs) and of the crop kit
-  (one) has a layout. An electronics engineer should review them before anyone orders them. The two boards for production only, PLC-1 and
-  OS-1, are still schematics.
+- **None of our own circuit boards has been made, tried or programmed.** All ten designs have a layout. An electronics engineer should
+  review them before anyone orders them.
+- **Don't use the PLC-1 or OS-1 plans of versions 3.1.0 to 3.3.0.** These two boards are for production only. On PLC-1, two small output chips
+  would have joined 24 V to 0 V. The 24 V plug of OS-1 also fitted the screen computer's 5 V socket, and a relay plug fitted the stop
+  button's socket. This version corrects all three.
 - **Don't use the crop kit board of version 3.1.0 or 3.2.0.** Its pump plug also fitted a socket that is always live, so the watering pump
-  could have run without a stop. In this version the plugs differ in size.
-- **The 3D model and the pictures are behind the drawings.** They still show the old closed pump box, the old level strips and the old refill
-  lights. Sheets 160, 161, 180, 301 and 303 to 305 show the new parts.
-- **Sheets 132 and 173 still need a change for the refill lights.** Each light needs a 4.5 mm wire hole in the top deck, and the filler collars
-  need a new notch. Don't cut the deck or the collars yet.
+  could have run without a stop. Since 3.3.0 the plugs differ in size.
+- **The 3D model and the pictures still show two known mistakes.** The volume marks on the three stock tanks are too high: 8 L is 205 mm above
+  the outlet, not 262, so a tank filled to its 8 L mark would hold more than 8 L. Set the marks with measured water. The inside light also
+  has a fourth screw that would hit a frame tube. Use three, as sheets 116 and 303 show.
+- **The model leaves out a few small things:** the thin wires of the refill lights, the cables at the level strips and three parts on our
+  boards. The end of [`3D_MODEL_CHANGES.md`](3D_MODEL_CHANGES.md) lists them.
 - **The wiring needs review by a qualified person.** Fuse and wire sizes are first choices from calculated loads.
 - **A welder and a machinist should review the drawings** before work starts.
 - **Some sizes are assumed,** above all the motor valves. Measure the real parts first.
@@ -53,18 +56,19 @@ study that is not published here.
 | [`v3_parts.csv`](v3_parts.csv) | the choice made for each part of the machine, and what is open |
 | [`v3_requirements.csv`](v3_requirements.csv) | 144 requirements with the status of each |
 | [`v3_stock_packs.csv`](v3_stock_packs.csv) | grams of each salt in a stock pack |
-| [`electronics/`](electronics/) | [schematics of our own ten boards in one PDF](electronics/NDM-V3_circuits.pdf), 31 pages, with the KiCad 9 projects, the reasons for each board, checks, parts and cost. Each board with a layout also has a PDF of its layers, a picture, a 3D shape and the files a board maker asks for |
+| [`electronics/`](electronics/) | [schematics of our own ten boards in one PDF](electronics/NDM-V3_circuits.pdf), 31 pages, with the KiCad 9 projects, the reasons for each board, checks, parts and cost. Each board also has a PDF of its layers, a picture, a 3D shape and the files a board maker asks for |
 | [`diagrams/`](diagrams/) | [plumbing, power, controller wiring and crop kit](diagrams/NDM-V3_plumbing_and_wiring.pdf), with lists and a rule check |
 | [`controls/`](controls/) | controller program, simulated machine, 88 test lines and touchscreen |
 | [`hazard/`](hazard/) | part-by-part hazard study |
 | [`zone-kit/`](zone-kit/) | the kit that stands at each crop: sizes, cost, program, 13 test cases, 3D model |
 | [`calcs/`](calcs/) | calculations for cost, pressure and flow, pH, shelves, joints, handles and casters, with their results |
-| [`pictures/layout-3/`](pictures/layout-3/) | 13 computer renders of the current model, which is behind the drawings: see [Before you build](#before-you-build). The two files in `pictures/` show the earlier layout 2 |
+| [`pictures/layout-3/`](pictures/layout-3/) | 16 computer renders of the current model. The two files in `pictures/` show the earlier layout 2 |
 | [`tools/`](tools/) | `check_numbers.py` compares sizes, weights, part counts and cost between all of these files |
 | [`3D_MODEL_CHANGES.md`](3D_MODEL_CHANGES.md) | the working list behind the 3D model |
 | [`cad/`](cad/) | the earlier, simpler layout 2, kept for its scripts and the frame strength check |
 
-Every shape in the 3D files was drawn for this project. No supplier CAD, drawing or logo is included. Many bought parts follow the maker's
+The shapes in the 3D files were drawn for this project, except the small parts on our circuit boards, which come from
+KiCad's free libraries: see [LICENSING.md](../LICENSING.md). No supplier CAD, drawing or logo is included. Many bought parts follow the maker's
 published sizes, and the rest are stand-ins: [`part-sources.csv`](cad/layout-3/part-sources.csv) says which.
 
 `calcs/v3_checks.py` is the first paper estimate. Its cost and mass are out of date: use `v3_bom.csv` and `cad/layout-3/layout3_results.json`.
@@ -101,7 +105,7 @@ Battery or solar supply, stock salts, acid and other chemicals, pH and conductiv
 
 ## Names that differ
 
-The 3D model labels the seven small check valves CV-A to CV-U; the diagrams and the parts list call them CK-A to CK-U. The model's TE-1 is TT-P, F-1 is fuses F1 to F11, U-1 is SP-1, K-1 to K-4 are K1 to K4.
+The 3D model labels the seven small check valves CV-A to CV-U; the diagrams and the parts list call them CK-A to CK-U. The model's TE-1 is TT-P, F-1 is fuses F1 to F11, K-1 to K-4 are K1 to K4.
 
 ## Run the simulations and checks
 

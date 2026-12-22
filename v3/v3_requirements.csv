@@ -1,5 +1,5 @@
 id,requirement,v3_status,v3_position
-P1-01,First brief: realistic Blender and FreeCAD model of the custom product,Met on paper,"Realistic FreeCAD model (layout 3) with 1,924 solids, real threads and labels, and Blender pictures of it"
+P1-01,First brief: realistic Blender and FreeCAD model of the custom product,Met on paper,"Realistic FreeCAD model (layout 3) with 2,039 solids, real threads and labels, and Blender pictures of it"
 P1-02,"First brief: keep the control panel and its components, replace the EZLogix PLC",Met on paper,"Schneider enclosure, breaker (now 20 A), fuses, relay, terminals, E-stop location kept; EZLogix gone"
 P1-03,First brief: parts as exact replicas,Not met,"Version 3 has a realistic 3D model, 88 build drawings and a parts list where every line has a part number or a drawing. Bought parts without a published size are stand-ins, listed in cad/layout-3/part-sources.csv"
 P1-04,"First brief: fits through a door, handles, wheels",Met on paper,"609.5 mm wide against 610, two handles, four 125 mm casters"
@@ -12,20 +12,20 @@ P1-10,"First brief: quality for 1,000 paying customers",Still to be designed,Pro
 P1-11,First brief: open source,Met on paper,Licenses already chosen; supplier shapes must be replaced before CAD is published
 P1-12,First brief: Growing Pod sales with decentralized payment,Met on paper,Concept and threat model done in Version 1; no software
 MEC-01,Width 610 mm or less,Met on paper,"609.5 mm in layout 3, tray handle and caster pads included"
-MEC-02,"Length 1,000 mm or less (target)",Met on paper,"997.1 mm in layout 3; no clashes in 2,469 checked pairs"
+MEC-02,"Length 1,000 mm or less (target)",Met on paper,"997.1 mm in layout 3; no clashes in 2,775 checked pairs"
 MEC-03,"Height 1,100 mm or less (target)",Met on paper,"1,079.5 mm in layout 3"
 MEC-04,Dry mass 60 kg or less (target),Waived by the owner,"About 162 kg empty in layout 3, with the stiffer shelves and the steel plate in the base. Owner, Dec 21: the weight does not need to be reduced"
 MEC-05,"No tipping at 15 degrees, liquid moving",Met on paper,"20.0 degrees at worst in layout 3 (stock tanks full, lower tanks empty), 20.5 full, liquid moving"
 MEC-06,Two push handles and lift points,Met on paper,"Handles hold 250 N with factor 8. One end of the empty machine lifted by a handle: factor 3.9; of the full machine 2.8, so lift a full machine by the eyes, not by a handle (calcs/v3_joint_layout3.py)"
-MEC-07,"Four casters 125 mm, two or more total-lock, each a third of full mass",Met on paper,Need 73.6 kg each. Four 125 mm elastic-rubber casters rated 250 kg with total lock
+MEC-07,"Four casters 125 mm, two or more total-lock, each a third of full mass",Met on paper,Need 73.9 kg each. Four 125 mm elastic-rubber casters rated 250 kg with total lock
 MEC-08,Corrosion-resistant metal frame,Met on paper,"316 stainless: closed tube base, posts and rails, folded top rails"
-MEC-09,"Safety factor 3, 20 mm threshold at 0.5 m/s",Needs a physical test,"At the real weight (221 kg full) with an elastic-rubber wheel on a rubber pad: strike 1.55 kN, frame factor 4.7, welded joints 3.2 or more if welded to full wall thickness (calcs/v3_joint_layout3.py). A firm wheel would give 2.4. Assumed rubber stiffness"
+MEC-09,"Safety factor 3, 20 mm threshold at 0.5 m/s",Needs a physical test,"At the real weight (222 kg full) with an elastic-rubber wheel on a rubber pad: strike 1.55 kN, frame factor 4.7, welded joints 3.2 or more if welded to full wall thickness (calcs/v3_joint_layout3.py). A firm wheel would give 2.4. Assumed rubber stiffness"
 MEC-10,Tray 110% of largest tank,Met on paper,"32.4 L level against 25.0 L, 100 mm deep and 664 mm long (layout 3)"
 MEC-11,"Same on a 2 degree slope, drains without lifting over 5 kg",Met on paper,"28.6 L on the slope (layout 3); drain valve on the tray front, so the full tray is not lifted"
 MEC-12,Lift points factor 5 on ultimate,Needs a physical test,Version 1 eyes; pull test needed
 MEC-13,No reachable pinch points or sharp edges,Needs a physical test,"Panels, doors, frame, handles and tray are rounded in the model, finger gaps are 25 mm or more. Small sharp edges are left on the straps of the probe boxes, the light on top and a few cap and hinge edges under 5 mm: feel them on the prototype"
 MEC-14,"Ten-year life, 25,600 batches (target)",Needs a physical test,
-MEC-15,Full mass 120 kg or less (target),Waived by the owner,About 221 kg full in layout 3
+MEC-15,Full mass 120 kg or less (target),Waived by the owner,About 222 kg full in layout 3
 MEC-16,No tip at 100 N sideways or 250 N on a handle,Met on paper,"Empty machine tips at about 312 N sideways at the top (1.08 m), 1.25 times 250 N; about 283 N without the 14 kg steel plate in the base. 250 N hung on a handle does not tip it"
 SRV-01,"Fill below 1.2 m, no container over 5 kg",Met on paper,"Fill height about 1.01 m. Water for stock comes through the wand, so only dry packs are lifted (RO, rain or soft supply)"
 SRV-02,"Ports labeled, colored, shaped",Met on paper,"Version 1 keyed collars, now for four bottles"

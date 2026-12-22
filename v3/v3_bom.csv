@@ -46,8 +46,8 @@ Tanks and bottles,BT-D,4.5 L keyed acid bottle and coupler,custom drawing,1,40,2
 Tanks and bottles,,Cups under the bottles,custom drawing,3,9,4.5,e,both,
 Tanks and bottles,,Stirring paddle with clip,like part,1,10,4,e,both,For stirring stock by hand
 Electrical,PLC,Controller with four output modules,"Arduino Opta AFX00001, AFX00006 x4",1,795.2,572.54,S,prototype,Prototype only. The analog module (229) is no longer needed: SB-1 sets the pump speeds and reads their currents
-Electrical,PLC-1,Controller board,"own board, circuit in electronics/PLC-1_controller",1,405,123.19,e,production,Production only. Does the work of the bought controller set
-Electrical,OS-1,"Safety board: outlet check, water stop, watchdog","own board, circuit in electronics/OS-1_safety_board",1,235,47.62,e,production,Production only. Does the work of the second bought controller and the bought watchdog relay
+Electrical,PLC-1,Controller board,"own board, circuit in electronics/PLC-1_controller",1,395,119.21,e,production,Production only. Does the work of the bought controller set
+Electrical,OS-1,"Safety board: outlet check, water stop, watchdog","own board, circuit in electronics/OS-1_safety_board",1,235,48.82,e,production,Production only. Does the work of the second bought controller and the bought watchdog relay
 Electrical,SB-1,"Pump and light board: seven dosing pumps, speed of both pumps, lights","own board, circuit in electronics/SB-1_pump_board",1,255,68.49,e,both,"Replaces seven bought drivers, a bought speed driver and two current sensors. In the prototype nothing made the pulses for them before"
 Electrical,OS-1,Outlet check processor: a second small controller with its own data line and relays,Arduino Opta AFX00001,1,192,138.24,S,prototype,Prototype only; price from Version 1's list
 Electrical,WD-1,Watchdog relay,Dold MK7850N.82/200/61,1,188,135.36,S,prototype,"Prototype only; 141.39 pounds, assumed rate 1.33. Check that it restarts its time on every pulse"
@@ -69,6 +69,7 @@ Electrical,,Mains cord for the wall adapter,like part,1,8,3,e,both,
 Electrical,"H1, H2, H3","Lamps, 22 mm, 24 V, IP65: red, amber, green","VCC PCL2224V, red is PCL2224V100B",3,11.42,6.2,S,both,"6.20 each from 1,005 is a real price. Look up the codes for amber and green"
 Electrical,H4,"Horn, 82 dB at 30 cm",PUI AI-2604-TF-LW120-24V,1,5.65,2.65,S,both,"2.65 from 1,000. Canadian prices, assumed rate 0.72. No water rating: mount it inside behind the vent"
 Electrical,SP-1,"Input guard board: reversed, too low, too high, too much current","own board, circuit in electronics/SP-1_input_guard",1,130,31.39,e,both,"Replaces a bought reverse guard, a surge diode and a choke (11 at volume), which could not cut off at low or high voltage. A supply over 32 V is cut off, up to 50 V and more"
+Electrical,SP-1,"Rail holder for board SP-1: two rail clips, 60 x 20 mm",CamdenBoss CDR bracket,2,2.22,1.6,S,both,1.67 pounds. Its hole pattern was not on the page: drill the clips to the board
 Electrical,QS-1,"Main switch that locks off, 48 V, 300 A",Blue Sea 6004,1,36,25.92,S,both,Special order at the seller seen; 6005 with a removable key is in stock at 32.56
 Electrical,F1 to F11,"Fuse block, 12 circuits, blade fuses",Blue Sea 5026,1,49.95,35.96,S,both,
 Electrical,,Eleven blade fuses,ATO type,11,0.5,0.36,e,both,

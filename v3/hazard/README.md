@@ -1,5 +1,5 @@
 # Hazard study, Version 3, 22 December 2026
-- hazard_study.csv: 37 dangers with guard, how it was checked, a severity and likelihood score, and what is left; then 133 part faults
+- hazard_study.csv: 38 dangers with guard, how it was checked, a severity and likelihood score, and what is left; then 133 part faults
 - sweep.cpp, sweep_results.csv: one fault at a time in every sensor, valve, pump, relay, bottle, calibration and own circuit board. Each fault is tried in 3 waters at 3 moments. 131 end safely. Two are accepted: a wand leak that needs two faults, and one delivery under way when the house water changes suddenly
 - make_study.py: builds the list
 "Safely" means: under 2 L too acidic, 2 L too strong or 2 L on the floor, no acid with pH up, no overfull tank, crop strength within 12% and settled pH 5.0 to 6.9.

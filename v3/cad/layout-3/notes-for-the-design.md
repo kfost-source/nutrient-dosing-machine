@@ -1,7 +1,30 @@
 # What the realistic model found, for the design files
 What the 3D model found for the rest of the design, newest round first. The answers are in calcs/v3_layout3_answers.md, and the design files have been changed to match.
 
-# Round 3: items 39 to 41 are in the model
+# Round 4: items 42 to 44 and 46 to 54 are in the model
+Checked here: every named place is free. 0 clashes in 2,775 pairs. Item 45 is not drawn. The z heights below are heights above the floor.
+
+What was added, or done a little differently:
+- Items 46 to 48: tray, lid and board stand where the list says. The three pump tags are now 32 x 11 mm, at z 722, right of each pump, clear of the lid screws.
+- Item 49: 11 cables of 4 mm go through the entry of DB-01, in three rows. They bend down 5 to 15 mm outside the rubber and join loom W03 at z 636. W03 now runs down at y 155 instead of 120, behind the entry, and forward again below it. The four motor cables of DB-02 leave its rear end and join loom W01, 8 mm clear of the rear skin.
+- AT-03 and AT-04: they run to the left just below the box at z 620 to 626, not beside the lid. That leaves the lid free. WV-01's cable ends 50 mm lower.
+- Item 43: SP-1 needs a rail holder for a 100 x 62 mm open board. No part number yet. The back of the board is at x 105, 13 mm in front of the rail. It has four ring lugs M4 and their wires to the duct.
+- Item 44: the lid of the WB-1 box faces the rear, so it opens once the rear skin is off. Three M12 glands on the left as seen from the front. Two M4 x 16 screws from below through the tank shelf at x 260 and 320, y 529.5, on 5 mm spacers: two 4.3 mm holes to add to the shelf's sheet. Placed further back they would hit the shelf rail.
+- Items 50 and 51: free as listed. No cable is drawn at the heads of the four strips. LT-W's head stays 2.3 mm from the rear skin.
+- Item 52: seven 4.5 mm holes in the deck, centers x 265.6, 447.6 and 629.6 at y 186.9; x 768.5 at y 261.6, 366.6 and 471.6; x 776.6 at y 227. The wires from the lights to LD-1 are not drawn.
+- Item 53: LD-1 hangs on spacers: 5 mm and M3 x 10 screws into the cradle cross tubes at x 376 and 544, 20 mm and M3 x 30 screws with nuts through the cradle plate at x 206 and 714. Two 3.3 mm holes to add to the cradle plate at y 31.5. The nut sits in front of the stock tanks.
+- Item 54: in zone-kit/cad. The kit box now is a real box: 3 mm walls, lid, seal, four M4 lid screws, four posts for the board, two cable glands. 52 parts, no clashes, 20.6 kg. The two probe cables enter 15 mm lower. In the main picture the lid is lifted; a second picture shows the board.
+
+New small parts for the parts list: 11 leads in DB-01 (three from its own pumps come on top), rail holder for SP-1, four ring lugs M4 with screws and nuts, spacers and screws for LD-1, scale box screws and spacers.
+
+Not on the boards: chip U1 and fuse F1 on SB-1 and choke L1 on SP-1 have no shape in the board files, so they are missing in the model too. L1 is about 17 x 17 x 7 mm and there is room for it.
+
+Numbers that changed (old figure in brackets): 162.2 kg empty (161.5), 221.6 kg full (220.9), caster load 73.9 kg (73.6). Of the 0.7 kg, 0.4 kg are cables. Unchanged: size 997.1 x 609.5 x 1079.5 mm, tilt 20.0 degrees at worst, 312 N at the top, factor 1.25, tray volume. Frame factors: full 9.9 standing, 4.7 on three wheels, 4.7 over a threshold, 32.4 lifted; empty 12.3, 6.4, 6.3 and 50.8.
+157 of 668 shapes keep a small sharp edge, most of the new ones at cable ends. The small parts on the circuit boards are not counted. The light STEP file is now 92.5 MB, close to the 95 MB limit.
+
+The design files give the new figures too, and tools/check_numbers.py passes.
+
+# Round 3: items 39 to 41, answered (the driver boards of item 41 are gone again, see round 4)
 - K-1 and K-2 are contactors, 45 x 58 x 59 mm, at y 300 to 345 and 345 to 390. K-3 and K-4 stay at y 266 and 283. TE-1 is at y 232.
 - SW-1 and PF-1 are out. OS-1 stands in PF-1's place, y 361 to 431, on the same rail.
 - The two driver boards are in DB-01, on the back wall between the pump motors, centers at x 370 (stepper drivers) and x 552 (speed driver), z 704. New small parts: 8 nylon standoffs M3 x 6 mm and 16 screws M3 x 4. DB-01 gets eight 3.2 mm holes in its back wall, at x 324, 416, 524.5 and 579.5; z in layout3_parts.json. The hole pattern of the speed driver is assumed, so drill after measuring the board.

@@ -13,7 +13,7 @@ PASS  SP-1: every part has a part number or a value to buy by
 PASS  SP-1: every part has a land pattern
 PASS  SP-1: every capacitor on a 24 V line stands 50 V or more
 PASS  SP-1: every chip supply has a capacitor: 0 chips
-PASS  PLC-1: no wire that goes to one place only: 216 nets, 292 parts
+PASS  PLC-1: no wire that goes to one place only: 216 nets, 291 parts
 PASS  PLC-1: every part has a part number or a value to buy by
 PASS  PLC-1: every part has a land pattern
 PASS  PLC-1: every capacitor on a 24 V line stands 50 V or more
@@ -91,6 +91,8 @@ PASS  Lights: SB-1 and LD-1 plugs match
 PASS  PLC-1 switches exactly the outputs Q1 to Q25 of the wiring diagrams, Q24 is the watchdog pulse: 24 outputs and the pulse
 PASS  PLC-1 has every input of the wiring diagrams; pump currents come from SB-1: 14 inputs
 PASS  NB-K: power, pumps, probes, level and flow plugs all differ, so the pump cannot be put on a socket that is always live: 5 kinds of plug
+PASS  PLC-1: no plug fits a socket where it could do harm: 15 kinds of plug; those of one kind are contacts, sensors or the same line
+PASS  OS-1: no plug fits a socket where it could do harm: 7 kinds of plug; those of one kind are contacts, sensors or the same line
 PASS  SP-1: works from 21 to 30 V, cuts off outside that and before 33.6 V: off below 19.8 V, on again above 20.8 V, off above 31.8 V (at most 33.0)
 PASS  SP-1: current limit above the 13 A peak and below fuse F0: 25 A, 20 to 30 A over its tolerance; FETs lose 0.8 W at 13 A
 PASS  SP-1: stands 50 V all the time, and its surge clamp stays under the 100 V of the chips: clamp starts at 56.7 V, 82.4 V at full surge
@@ -114,4 +116,4 @@ PASS  LD-1: each of the seven refill plugs has 24 V and its own switched return 
 PASS  LR-1: six LEDs in one row, the right way round
 PASS  LS-T: dry, wet, cut and shorted read differently: dry 2.7 V, wet below 1.6 V, cut 3.3 V, shorted 0 V
 PASS  Wand trigger: 5 mA at most with both wires shorted, and still a clear signal: 5.1 mA, 2.9 V
-116 checks, 0 failed
+118 checks, 0 failed

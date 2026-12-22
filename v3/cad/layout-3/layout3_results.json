@@ -29,11 +29,11 @@
   610,
   1100
  ],
- "solids": 1924,
- "unique_shapes": 757,
- "threaded_pieces": 546,
+ "solids": 2039,
+ "unique_shapes": 802,
+ "threaded_pieces": 583,
  "invalid_shapes": [],
- "pairs_checked": 2469,
+ "pairs_checked": 2775,
  "clashes": [],
  "joined_overlaps_over_250mm3": [
   [
@@ -140,7 +140,6 @@
   "Drip tray": [],
   "Mixing tank": [
    "CK-C",
-   "DB-01",
    "FC-01",
    "L-01 batch to P-01",
    "L-03 concentrate",
@@ -155,6 +154,7 @@
    "OC-01",
    "TK-B",
    "TK-C",
+   "W03 loom",
    "static mixer"
   ],
   "Flow cell": [
@@ -174,40 +174,40 @@
    "wand line"
   ],
   "Outlet cell": [
-   "DB-01",
    "L-12 outlet to series valve",
    "L-DF fine acid to dilution water",
    "L-DU pH up to dilution water",
+   "W03 loom",
    "static mixer"
   ]
  },
- "modelled_dry_kg": 156.5,
+ "modelled_dry_kg": 157.2,
  "allowance_kg": 5.0,
- "dry_kg": 161.5,
+ "dry_kg": 162.2,
  "kg_by_group": {
   "Frame": 49.52,
-  "Control box": 23.74,
+  "Control box": 23.71,
   "Skins": 12.6,
   "Doors": 6.85,
   "Valves": 6.82,
-  "Stock tanks": 5.72,
+  "Stock tanks": 5.74,
   "Drip tray": 5.72,
   "Casters": 5.33,
-  "Dosing pumps": 5.2,
+  "Dosing pumps": 5.28,
   "Pumps": 4.81,
   "Handles": 3.06,
   "Sensors": 3.01,
-  "Hardware": 2.51,
+  "Hardware": 2.6,
   "Mixing tank": 2.38,
   "Adjustment bottles": 2.26,
   "Outlets": 2.24,
   "Power": 2.21,
+  "Scale": 2.1,
   "Care cabinet": 2.05,
   "Aeration": 1.94,
-  "Scale": 1.94,
+  "Cables": 1.42,
   "Fittings": 1.15,
   "Water wand": 1.0,
-  "Cables": 0.99,
   "Break tank": 0.84,
   "Water inlet": 0.71,
   "Outlet check": 0.61,
@@ -219,84 +219,84 @@
   "Cleaning": 0.01
  },
  "tilt_dry": {
-  "kg": 161.5,
+  "kg": 162.2,
   "cog": [
-   438,
-   275,
-   510
+   437,
+   274,
+   511
   ],
   "tilt": {
    "+X": 36.7,
-   "-X": 32.6,
+   "-X": 32.5,
    "+Y": 23.6,
    "-Y": 22.6
   },
   "worst": 22.6
  },
  "tilt_full": {
-  "kg": 220.9,
+  "kg": 221.6,
   "cog": [
-   464,
+   463,
    277,
    561
   ],
   "tilt": {
    "+X": 32.0,
-   "-X": 31.8,
+   "-X": 31.7,
    "+Y": 21.0,
    "-Y": 20.5
   },
   "worst": 20.5
  },
  "tilt_half": {
-  "kg": 191.2,
+  "kg": 191.9,
   "cog": [
-   453,
+   452,
    276,
-   530
+   531
   ],
   "tilt": {
    "+X": 34.2,
-   "-X": 32.4,
+   "-X": 32.3,
    "+Y": 22.1,
    "-Y": 21.4
   },
   "worst": 21.4
  },
  "tilt_top_full_bottom_empty": {
-  "kg": 198.5,
+  "kg": 199.2,
   "cog": [
    452,
    273,
    572
   ],
   "tilt": {
-   "+X": 32.5,
-   "-X": 30.7,
+   "+X": 32.6,
+   "-X": 30.6,
    "+Y": 21.2,
    "-Y": 20.0
   },
   "worst": 20.0
  },
  "tilt_top_half_bottom_empty": {
-  "kg": 180.0,
+  "kg": 180.7,
   "cog": [
-   446,
+   445,
    274,
    537
   ],
   "tilt": {
    "+X": 34.6,
-   "-X": 31.8,
+   "-X": 31.7,
    "+Y": 22.3,
-   "-Y": 21.2
+   "-Y": 21.1
   },
-  "worst": 21.2
+  "worst": 21.1
  },
  "push_at_top": {
   "rule": "250 N sideways at the highest point, empty machine, all wheels turned inward",
   "overturning_Nm": 269.9,
-  "holding_Nm": 336.7,
+  "holding_Nm": 336.5,
   "factor": 1.25,
   "wheel_contacts_apart_mm": 435.0
  },
@@ -305,7 +305,7 @@
   "tray_kg": 38.1,
   "factor": 3.07
  },
- "caster_need_kg": 73.6,
+ "caster_need_kg": 73.9,
  "caster_rating_kg": 250,
  "litres": {
   "Stock A": 9.47,
@@ -352,5 +352,5 @@
  "tray_L_level": 32.4,
  "tray_L_2deg": 28.6,
  "tray_need_L": 25.0,
- "seconds": 367
+ "seconds": 322
 }

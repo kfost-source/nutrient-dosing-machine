@@ -93,6 +93,51 @@ PASS  LR-1: every connection of the schematic is there, and no other
 PASS  LR-1: size: 32 x 6 mm, 2 copper layers
 PASS  LR-1: screw holes: none, it is glued or potted
 PASS  LR-1: all parts are on the top side: 8 parts
+PASS  OS-1: KiCad layout rules check: 0 errors, 1 notes on printed outlines
+PASS  OS-1: every connection of the schematic is there, and no other
+PASS  OS-1: size: 150 x 88 mm, 4 copper layers
+PASS  OS-1: screw holes: 4 of 3.2 mm
+PASS  OS-1: all parts are on the top side: 128 parts
+PASS  OS-1: supply capacitor close to each STM32 type chip: farthest 1.9 mm
+PASS  OS-1: supply capacitor close to each TPS54360 type chip: farthest 2.0 mm
+PASS  OS-1: supply capacitor close to each 74HC type chip: farthest 2.4 mm
+PASS  OS-1: PR_GND_ISO and GND lie apart on every layer
+PASS  OS-1: P_GND and GND lie apart on every layer
+PASS  OS-1: PR_GND_ISO and P_GND lie apart on every layer
+PASS  OS-1: 24 V to the relays and coils, 0.3 A: loses 20 mV and 6 mW, copper at most 1 C warmer, at most 0.18 A in one via
+PASS  OS-1: house valve shutoff, 1 A: loses 15 mV and 15 mW, copper at most 5 C warmer, at most 0.00 A in one via
+PASS  OS-1: inlet valve, 1 A: loses 16 mV and 16 mW, copper at most 6 C warmer, at most 1.00 A in one via
+PASS  OS-1: relay K4 coil, 0.3 A: loses 3 mV and 1 mW, copper at most 0 C warmer, at most 0.00 A in one via
+PASS  OS-1: stop channel 1, 0.2 A: loses 5 mV and 1 mW, copper at most 0 C warmer, at most 0.00 A in one via
+PASS  OS-1: 3.3 V to the processor, 0.2 A: loses 3 mV and 1 mW, copper at most 0 C warmer, at most 0.00 A in one via
+PASS  OS-1: 3.3 V converter: 0.2 W, about 63 C inside the chip with 55 C air (limit 150 C)
+PASS  OS-1: 5 V supply: 0.15 W, about 64 C inside the chip with 55 C air (limit 150 C)
+PASS  PLC-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
+PASS  PLC-1: every connection of the schematic is there, and no other
+PASS  PLC-1: size: 300 x 88 mm, 4 copper layers
+PASS  PLC-1: screw holes: 4 of 3.2 mm
+PASS  PLC-1: all parts are on the top side: 291 parts
+PASS  PLC-1: supply capacitor close to each RP2350 type chip: farthest 2.2 mm
+PASS  PLC-1: supply capacitor close to each TPS54360 type chip: farthest 3.2 mm
+PASS  PLC-1: supply capacitor close to each ITS724 type chip: farthest 2.2 mm
+PASS  PLC-1: supply capacitor close to each W25Q type chip: farthest 3.4 mm
+PASS  PLC-1: the probe side has its own 0 V area on every layer
+PASS  PLC-1: 24 V to the converters, 1.2 A: loses 37 mV and 44 mW, copper at most 9 C warmer, at most 0.00 A in one via
+PASS  PLC-1: 24 V to the screen, 1 A: loses 1 mV and 1 mW, copper at most 1 C warmer, at most 0.00 A in one via
+PASS  PLC-1: 5.1 V to the screen computer, 3 A: loses 3 mV and 10 mW, copper at most 4 C warmer, at most 0.00 A in one via
+PASS  PLC-1: 24 V to the valve chips, 4 A: loses 9 mV and 35 mW, copper at most 6 C warmer, at most 0.60 A in one via
+PASS  PLC-1: 24 V to the farthest valve chip, 1.5 A: loses 8 mV and 12 mW, copper at most 1 C warmer, at most 0.25 A in one via
+PASS  PLC-1: 24 V to the air pump chip, 1 A: loses 89 mV and 89 mW, copper at most 5 C warmer, at most 0.58 A in one via
+PASS  PLC-1: 24 V to the series valve, 1 A: loses 52 mV and 52 mW, copper at most 6 C warmer, at most 0.57 A in one via
+PASS  PLC-1: 24 V to the lamps, 0.6 A: loses 116 mV and 70 mW, copper at most 2 C warmer, at most 0.60 A in one via
+PASS  PLC-1: fill valve, 1 A: loses 7 mV and 7 mW, copper at most 4 C warmer, at most 0.00 A in one via
+PASS  PLC-1: series valve, 1 A: loses 9 mV and 9 mW, copper at most 5 C warmer, at most 1.00 A in one via
+PASS  PLC-1: 3.3 V to the processor, 0.4 A: loses 84 mV and 34 mW, copper at most 3 C warmer, at most 0.40 A in one via
+PASS  PLC-1: 1.1 V core, 0.15 A: loses 0 mV and 0 mW, copper at most 0 C warmer, at most 0.01 A in one via
+PASS  PLC-1: 5.1 V converter at 3 A: 0.8 W, about 89 C inside the chip with 55 C air (limit 150 C)
+PASS  PLC-1: its diode at 3 A: 1.2 W, about 115 C inside the chip with 55 C air (limit 150 C)
+PASS  PLC-1: 3.3 V converter: 0.35 W, about 70 C inside the chip with 55 C air (limit 150 C)
+PASS  PLC-1: valve chip, two outputs at 1 A: 0.4 W, about 73 C inside the chip with 55 C air (limit 150 C)
 PASS  NB-K: KiCad layout rules check: 0 errors, 0 notes on printed outlines
 PASS  NB-K: every connection of the schematic is there, and no other
 PASS  NB-K: size: 112 x 80 mm, 4 copper layers
@@ -113,4 +158,4 @@ PASS  NB-K: 3.3 V to the processor, 0.3 A: loses 10 mV and 3 mW, copper at most 
 PASS  NB-K: output chip: 0.35 W, about 71 C inside the chip with 55 C air (limit 150 C)
 PASS  NB-K: 3.3 V converter: 0.35 W, about 70 C inside the chip with 55 C air (limit 150 C)
 PASS  NB-K: 5 V supply: 0.4 W, about 79 C inside the chip with 55 C air (limit 150 C)
-115 checks, 0 failed
+160 checks, 0 failed

@@ -2,6 +2,7 @@
 import sys; A_=sys.argv[-2:]
 import FreeCAD as App,Part,MeshPart
 import json,math,os
+sys.path.insert(0,os.environ.get('LAYOUT3',os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','cad','layout-3'))); import boards as BD   # reads our own circuit boards
 V=App.Vector; P=[]
 def add(n,s,fin,grp,kg=0.,conn=(),cut=False): P.append(dict(name=n,shape=s,fin=fin,grp=grp,kg=kg,conn=list(conn),cut=cut)); return s
 def cyl(c,r,h,d='z'): return Part.makeCylinder(r,h,V(*c),dict(x=V(1,0,0),y=V(0,1,0),z=V(0,0,1))[d])
@@ -54,15 +55,26 @@ for n,x,c,k in(('pH probe',-150,'blue',.15),('EC and temperature probe',-105,'da
     add(n,fuse([cyl((x,55,zt+8.05),18,16),cyl((x,55,120),13.5,zt+8.1-120),cyl((x,55,zt+24),7,40)]).fuse(cyl((x,55,96),9,25)),c,'probes',k,['Head plate'])
 add('Level dip tube',cyl((-60,55,55),6,zt+40-55).cut(cyl((-60,55,54),4,zt+50)),'pc2','probes',.05,['Head plate'])
 # node box and air pump box on the head plate, dry side up
-nb=box(-10,140,-105,-5,zt+30,zt+90,10); add('Kit control box, IP67',nb,'absl','node',.35)
+def rbox(a,b,c,d,e,f,r,t,top):
+    "box with round corners and a rounded top or bottom edge"
+    s=box(a,b,c,d,e,f,r); z=f if top else e; return s.makeFillet(t,[k for k in s.Edges if abs(k.BoundBox.ZMin-z)<.01 and k.BoundBox.ZLength<.01])
+zs=zt+76; posts=[(x,y) for x in(-2.5,132.5) for y in(-97.5,-12.5)]; bz=zt+40; bc=[(65+sx*52,-55+sy*36) for sx in(-1,1) for sy in(-1,1)]
+nb=rbox(-10,140,-105,-5,zt+30,zs,10,2.5,False).cut(box(-7,137,-102,-8,zt+33,zs+5,7)); nb=fuse([nb]+[cyl((x,y,zt+32),5,zs-zt-32) for x,y in posts]+[cyl((x,y,zt+32),3.6,bz-zt-32) for x,y in bc]).cut([cyl((x,y,zs-14),1.7,20) for x,y in posts]+[cyl((x,y,zt+34),1.25,9) for x,y in bc])
+add('Kit control box, IP67',nb,'absl','node',.25)
+ld=rbox(-10,140,-105,-5,zs+.8,zt+90,10,2.5,True).cut(box(-7,137,-102,-8,zs-5,zt+87,7)); ld=fuse([ld]+[cyl((x,y,zs+.8),5,zt+88-zs-.8) for x,y in posts]).cut([cyl((x,y,zs),2.2,30) for x,y in posts]+[cyl((x,y,zt+86.5),4.2,9) for x,y in posts]); add('Kit control box lid',ld,'absl','node',.1)
+sl=box(-9,139,-104,-6,zs-5,zs+5,9).common(Part.makeBox(300,300,.8,V(-100,-200,zs))).cut(box(-6.8,136.8,-101.8,-8.2,zs-3,zs+3,7)).cut([cyl((x,y,zs-1),2.2,5) for x,y in posts]); add('Lid seal',sl,'rubber','node',.01)
+for i,(x,y) in enumerate(posts): add('Lid screw M4 %d'%(i+1),fuse([cyl((x,y,zt+86.55),3.8,2.4),cyl((x,y,zs-10),1.95,zt+87-zs+10)]).cut(cyl((x,y,zt+87.6),1.25,3)),'ss','node',.003,['Kit control box, IP67'])
+_c,_f,_ch,_,_=BD.load('NB-K_kit_board'); _c.translate(V(65-86,-55+70,bz)); _ch.translate(V(65-86,-55+70,bz)); add('NB-K kit board',_c,'pcb','node',.06); P[-1]['fc']=_f; P[-1]['chk']=_ch
+for i,(x,y) in enumerate(bc): add('Board screw M3 %d'%(i+1),fuse([cyl((x,y,bz+1.55),2.85,1.6),cyl((x,y,bz-5),1.25,6.6)]).cut(cyl((x,y,bz+2.4),1,3)),'ss','node',.001,['Kit control box, IP67','NB-K kit board'])
+for n,y in(('pH',-29.5),('EC',-15)): add('Cable gland '+n,fuse([cyl((-24,y,zt+67),4.5,14,'x'),Part.makeCylinder(6,11,V(-21,y,zt+67),V(1,0,0))]).cut(cyl((-30,y,zt+67),2.6,40,'x')),'pp','node',.01,['Kit control box, IP67',n+' cable'])
 add('Box stand',fuse([box(-9,-1,-100,-10,zt+8,zt+30),box(-9,139,-100,-10,zt+26,zt+30),box(131,139,-100,-10,zt,zt+30)]),'ppw','node',.12,['Head plate','Kit control box, IP67','Lid'])
-add('Status light',cyl((30,-55,zt+90),7,5),'green','node',.01,['Kit control box, IP67']); add('Reset button',cyl((60,-55,zt+90),9,6),'dark','node',.01,['Kit control box, IP67'])
+add('Status light',cyl((30,-55,zt+90),7,5),'green','node',.01,['Kit control box lid']); add('Reset button',cyl((60,-55,zt+90),9,6),'dark','node',.01,['Kit control box lid'])
 add('Machine cable',tube([(141,-55,zt+60),(200,-55,zt+60),(330,-55,zt+60),(330,-55,8),(330,-420,8)],8,0,30),'dark','node',.6,['Cable plug']); add('Cable plug',cyl((140,-55,zt+60),9,40,'x'),'ss','node',.03,['Kit control box, IP67','Machine cable'])
 add('Air pump box',box(25,125,15,100,zt+0.05,zt+70,10),'pp','air',.45,['Lid','Air line'])
 add('Air line',tube([(90,101,zt+30),(90,130,zt+30),(90,130,75),(90,58,75),(90,58,63)],8,5,8),'pc2','air',.05,['Air pump box','Lid','Air stone'])
 add('Air stone',rnd(cyl((90,58,38),45,24),4),'stone','air',.3,['Air line'])
 add('Dip air line',tube([(-60,55,zt+40),(-60,55,zt+60),(24,55,zt+60)],5,0,8),'pc2','air',.01,['Level dip tube','Air pump box'])
-for n,x in(('pH cable',-150),('EC cable',-105)): add(n,tube([(x,55,zt+64),(x,55,zt+85),(x,-20 if x==-105 else -8-20,zt+85),(-11,-20 if x==-105 else -28,zt+(85 if x==-105 else 85))],5,0,7) if x==-105 else tube([(x,55,zt+64),(x,55,zt+84),(x,-32,zt+84),(-11,-32,zt+84)],5,0,7),'dark','probes',.03,['pH probe','EC and temperature probe','Kit control box, IP67'])
+for n,x,y,pn in(('pH cable',-150,-29.5,'pH probe'),('EC cable',-105,-15,'EC and temperature probe')): add(n,tube([(x,55,zt+60),(x,55,zt+82),(x,y+30,zt+82),(x,y,zt+67),(-8,y,zt+67)],5,0,7),'dark','probes',.03,[pn,'Kit control box, IP67'])
 # watering pump and outlet
 add('Watering pump, 24 V submersible',fuse([rnd(cyl((-60,-120,6),42,70),5),cyl((-60,-120,76),12,14)]),'dark','pump',.6,['Drum, 55 gal, food-grade HDPE'])
 add('Pump riser',tube([(-60,-120,90),(-60,-120,300),(-110,-190,430),(-110,-190,H+70),(-110,-330,H+70),(-110,-330,560),(-110,-560,560)],19,15,28),'tubeb','pump',.3,['Watering pump, 24 V submersible','Lid','Hose grommet'])
@@ -81,14 +93,17 @@ for i,a in enumerate(S):
     assert a['shape'].isValid(),a['name']
     for b in S[i+1:]:
         if a['name'] in b['conn'] or b['name'] in a['conn'] or not a['shape'].BoundBox.intersect(b['shape'].BoundBox): continue
-        v=a['shape'].common(b['shape']).Volume
+        v=a.get('chk',a['shape']).common(b.get('chk',b['shape'])).Volume
         if v>2: bad.append((a['name'],b['name'],round(v)))
 out,mesh=A_; doc=App.newDocument('zone_kit'); idx=[]
 for i,q in enumerate(P):
     o=doc.addObject('Part::Feature','p%02d'%i); o.Label=q['name']; o.Shape=q['shape']; s=q['shape']
     if q['cut']: s=s.cut(Part.makeBox(700,700,1000,V(-420,-700,60)))
     if q['grp']=='Fluids': s=s.cut(Part.makeBox(1000,700,1000,V(-420,-700,-1)))
-    if q['name']=='Lid' or q['name']=='Locking ring': pass
+    if q['name'].startswith(('Kit control box lid','Lid screw M4','Status light','Reset button')): s=s.copy(); s.translate(V(0,0,75))   # picture only: the lid is lifted to show the board
+    if 'fc' in q:
+        for c in sorted(set(q['fc'])): MeshPart.meshFromShape(Shape=Part.makeCompound([g for g,e in zip(s.Faces,q['fc']) if e==c]),LinearDeflection=.05,AngularDeflection=.3).write(mesh+'/%02d_%s.stl'%(i,c)); idx.append(dict(f='%02d_%s.stl'%(i,c),name=q['name'],fin=c,grp=q['grp']))
+        continue
     MeshPart.meshFromShape(Shape=s,LinearDeflection=.4,AngularDeflection=.2).write(mesh+'/%02d.stl'%i); idx.append(dict(f='%02d.stl'%i,name=q['name'],fin=q['fin'],grp=q['grp']))
 doc.recompute(); doc.saveAs(out+'/NDM-V3_zone_kit.FCStd'); Part.export([o for o in doc.Objects if o.Label!='Nutrient solution'],out+'/NDM-V3_zone_kit.step')
 json.dump(idx,open(mesh+'/index.json','w'))

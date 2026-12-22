@@ -97,7 +97,7 @@ def edges(M):
     "sharp convex edges left on any part, threads aside"
     seen={}; 
     for q in M.P:
-        if q['grp'] in('Fluids','Labels') or q['fin'] in('ink','labelw','screen'): continue
+        if q['grp'] in('Fluids','Labels') or q['fin'] in('ink','labelw','screen') or 'fc' in q: continue
         seen.setdefault(q['k'],q['name'])
     ks=list(seen); R=M.farm('sharp',[dict(s='%s/fin_%s.brep'%(M.CACHE,k)) for k in ks]); o=sorted([(round(r.get('l',-1)),r.get('n'),seen[k],r.get('w')) for k,r in zip(ks,R) if r.get('n',1)],key=lambda x:-x[0])
     json.dump(dict(rule='convex edge turning more than 52 degrees, longer than 1 mm, helical thread faces left out',unique_shapes=len(ks),shapes_with_any=len(o),list=o),open(M.HERE+'/edge_check.json','w'),indent=0); print('shapes',len(ks),'with sharp edges',len(o)); [print('  ',x) for x in o[:45]]
