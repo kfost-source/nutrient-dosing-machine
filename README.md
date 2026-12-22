@@ -34,6 +34,10 @@ fruit for a family of four.
 | ![Touchscreen showing an example alarm](renders/screen.jpg) | ![Inside the control panel](renders/open_panel.jpg) |
 | ![Exploded view](renders/exploded.jpg) | ![Rolling through a doorway](renders/doorway.jpg) |
 
+[![The machine turning through a full circle](renders/turntable.webp)](renders/turntable.mp4)
+
+Click the animation for the sharper 20-second video.
+
 These are computer renders made in Blender, not photographs. Many small fittings are simplified. The model files
 here use plainer [stand-ins](cad/README.md#stand-in-parts) for 57 supplier parts, so they look slightly different. The values on the touchscreen are
 examples.
@@ -47,7 +51,7 @@ examples.
 | [`controls/`](controls/) | controller logic, simulator, touchscreen and Arduino Opta program |
 | [`cad/`](cad/) | the full FreeCAD and STEP model, the scripts that build it, part data and check results. [57 supplier parts are simple stand-ins](cad/README.md#stand-in-parts) |
 | [`electrical/`](electrical/), [`calc/`](calc/) | wiring data, sizing calculations and their results |
-| [`renders/`](renders/) | pictures of the current model |
+| [`renders/`](renders/) | pictures and a turntable video |
 | [`blender/`](blender/) | four Blender files (machine, exploded view, doorway, greenhouse), scene scripts and label textures |
 
 ## Try it
