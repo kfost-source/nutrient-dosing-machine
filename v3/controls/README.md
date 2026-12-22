@@ -4,10 +4,11 @@ Reworked copy of Version 1's portable core, simulator and screens (MIT license, 
 - sim/plant.h: simulated machine: volumes, flows, scale, simple carbonate and phosphate chemistry, faults. Flows and stock strengths are design estimates.
 - boards/: the programs of our own circuit boards, with their own README and 60 tests. Every case below runs through them.
 - sim/sim.cpp: 111 test lines. S, F and R are Version 1's 22 cases; its one random double-fault case is now four sets of 40. N cases are new. Z cases cover the crop-zone kits. W cases cover the water stop. B cases break a board or its cable. U cases are the first start. Results in sim/results.csv.
-- sim/live.cpp, hmi/server.py, hmi/index.html: the screens running on the simulated machine.
+- firmware/: the programs of the prototype's two bought controllers, with their own README, wiring and 19 test cases on a PC.
+- sim/live.cpp, hmi/server.py, hmi/index.html: the screens, on the simulated machine or, with --serial, on the real controller.
 Run the tests: cd sim; g++ -std=c++11 -O2 -Wall -Wno-misleading-indentation -I../core sim.cpp -o sim -pthread; ./sim
 Run the screens: cd hmi; python3 server.py --sim, then open http://localhost:8080
-Not done: the layer that moves values to and from the pins of a real board, two years of logs, signed updates.
+Not done: the part that drives the pins of our own boards' chips, a first build with the real Arduino tools, two years of logs, signed updates.
 Process: weigh in water, titrate it with the machine's own acid, add acid to 91% of the need, air, A, B, C each by weight and EC, check strength (a weak batch gets more A, B and C together, EC stock for the last 3% at most), blend with plain water on the way out, test both valves, rinse.
 Crop areas, strengths and tank sizes now follow the 40 m2 crop plan. The first run used Version 1 areas and small tanks by mistake; all cases were rerun.
 First start (screen page Set up, 22 December 2026): a new machine makes nothing until seven steps are done: scales set with a known weight, small water tank, level strips set with 4 L of plain water in each stock tank, probes in the cups, pumps and tubes (every pump runs and is weighed, about an hour by itself), the house's water measured with the machine's own acid, and the safety test. The machine does about 1.3 h of it by itself in the simulation. The same page fills the tube of a new pump and sets a new scale or strip board. It also sends 10 L of plain water through one outlet to test hose, valve and meter. Outlets are switched on and off on the Recipes page, and an outlet without a kit can be given one batch from the Overview page.
@@ -41,3 +42,11 @@ Found while the building guide was planned, wrong in versions 3.0.0 to 3.6.0 and
 - A stock tank that was emptied and rinsed read like a broken level strip, so it could not be refilled with the wand. It now reads zero.
 - The EC probes could not be calibrated, although alarms asked for it. They can now, in one solution.
 - Stock tanks can be pumped out by the first start only while they hold plain water, so A and B never meet undiluted.
+
+Found by joining all parts for the real controller, wrong in every version up to 3.7.0 and corrected here (firmware cases L-01 to L-19):
+- The program for the probes asked for the wrong value and would have read the temperature as pH.
+- The EC stock and pH up bottles had no level reading at all. The machine now counts what it takes out, and the page Fill and clean has a button for each full bottle.
+- After a delivery the crop tank's level was compared with a reading that could be five minutes old, which could have raised a false alarm. The kits now measure when asked, before and after, and do not water meanwhile.
+- A wet tray also raised a false "outlet check" alarm, and three lost answers from an outlet probe stopped a delivery.
+- Later safety board OS-1 could be reset by a message only. It now has a wire of its own from the reset button, and no message can reset it.
+- A dead output module or a failed memory is now named on the screen, and nothing runs with either.

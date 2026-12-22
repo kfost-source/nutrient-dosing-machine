@@ -93,21 +93,21 @@ PASS  LR-1: every connection of the schematic is there, and no other
 PASS  LR-1: size: 32 x 6 mm, 2 copper layers
 PASS  LR-1: screw holes: none, it is glued or potted
 PASS  LR-1: all parts are on the top side: 8 parts
-PASS  OS-1: KiCad layout rules check: 0 errors, 1 notes on printed outlines
+PASS  OS-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
 PASS  OS-1: every connection of the schematic is there, and no other
 PASS  OS-1: size: 150 x 88 mm, 4 copper layers
 PASS  OS-1: screw holes: 4 of 3.2 mm
-PASS  OS-1: all parts are on the top side: 128 parts
+PASS  OS-1: all parts are on the top side: 132 parts
 PASS  OS-1: supply capacitor close to each STM32 type chip: farthest 1.9 mm
 PASS  OS-1: supply capacitor close to each TPS54360 type chip: farthest 2.0 mm
-PASS  OS-1: supply capacitor close to each 74HC type chip: farthest 2.4 mm
+PASS  OS-1: supply capacitor close to each 74HC type chip: farthest 2.3 mm
 PASS  OS-1: PR_GND_ISO and GND lie apart on every layer
 PASS  OS-1: P_GND and GND lie apart on every layer
 PASS  OS-1: PR_GND_ISO and P_GND lie apart on every layer
-PASS  OS-1: 24 V to the relays and coils, 0.3 A: loses 20 mV and 6 mW, copper at most 1 C warmer, at most 0.18 A in one via
+PASS  OS-1: 24 V to the relays and coils, 0.3 A: loses 23 mV and 7 mW, copper at most 1 C warmer, at most 0.18 A in one via
 PASS  OS-1: house valve shutoff, 1 A: loses 15 mV and 15 mW, copper at most 5 C warmer, at most 0.00 A in one via
-PASS  OS-1: inlet valve, 1 A: loses 16 mV and 16 mW, copper at most 6 C warmer, at most 1.00 A in one via
-PASS  OS-1: relay K4 coil, 0.3 A: loses 3 mV and 1 mW, copper at most 0 C warmer, at most 0.00 A in one via
+PASS  OS-1: inlet valve, 1 A: loses 18 mV and 18 mW, copper at most 7 C warmer, at most 1.00 A in one via
+PASS  OS-1: relay K4 coil, 0.3 A: loses 1 mV and 0 mW, copper at most 0 C warmer, at most 0.00 A in one via
 PASS  OS-1: stop channel 1, 0.2 A: loses 5 mV and 1 mW, copper at most 0 C warmer, at most 0.00 A in one via
 PASS  OS-1: 3.3 V to the processor, 0.2 A: loses 3 mV and 1 mW, copper at most 0 C warmer, at most 0.00 A in one via
 PASS  OS-1: 3.3 V converter: 0.2 W, about 63 C inside the chip with 55 C air (limit 150 C)

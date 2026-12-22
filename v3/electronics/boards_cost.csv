@@ -1,7 +1,7 @@
 board,parts on it,per machine or kit,parts USD at 1000,bare board,fitting,program and test,each at 1000 machines USD,each for one prototype USD,"size used for the cost, mm"
 SP-1_input_guard,29,1,21.09,4.19,4.12,2,31.39,130,"100 x 62, 2 layers"
 PLC-1_controller,291,1,72.61,21.12,19.48,6,119.21,395,"300 x 88, 4 layers"
-OS-1_safety_board,128,1,23.67,10.56,8.59,6,48.82,235,"150 x 88, 4 layers"
+OS-1_safety_board,132,1,24.28,10.56,8.96,6,49.8,240,"150 x 88, 4 layers"
 SB-1_pump_board,186,1,42.8,9.36,11.33,5,68.49,255,"130 x 90, 4 layers"
 WB-1_scale_board,53,1,10.12,3.0,5.34,2,20.46,110,"75 x 50, 4 layers"
 LT_level_strip,31,3,5.64,8.43,3.43,2,19.5,55,"338 x 30, 2 layers"

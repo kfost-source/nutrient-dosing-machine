@@ -18,7 +18,7 @@ import importlib.util as I
 src=rd('guides/make_guides.py').split('def tables')[0].replace('import weasyprint','').replace('from PIL import Image',''); g={'__file__':H+'/make_guides.py'}; exec(src,g); A=g['alarms']()
 ok('All %d messages of the controller are in the user guide, word for word'%len(A),len(A)>40 and all('| %s | %s | %s |'%x[1:] in u for x in A),[x[1] for x in A if '| %s | %s | %s |'%x[1:] not in u])
 P=list(csv.reader(open(V+'/v3_stock_packs.csv')))[1:]; ok('Stock packs as in v3_stock_packs.csv',all('| %s | %s | %s |'%tuple(r) in u for r in P))
-btn='Start|Finish|Start cleaning|Start the safety test|Read 4|Read 7|Read, 1.41 solution|Park to move it|End parking|Rinse with the wand|Empty the mixing tank|Open service|Send one batch now|On|Off|Overview|Fill and clean|Recipes|Set up|Water test|Reset|OK|Fine acid|pH down|pH up|EC'.split('|')
+btn='Start|Finish|Start cleaning|Start the safety test|Read 4|Read 7|Read, 1.41 solution|Park to move it|End parking|Rinse with the wand|Empty the mixing tank|Open service|Send one batch now|On|Off|Overview|Fill and clean|Recipes|Set up|Water test|Reset|OK|Full EC bottle is in|Full pH up bottle is in|Fine acid|pH down|pH up|EC'.split('|')
 lab=scr+' '; q=[x for x in btn if re.search(r'\*\*'+re.escape(x)+r'\*\*',b+u) and not re.search("[>'\"]"+re.escape(x),lab)]; ok('Every button named in bold is on the screen',not q,q)
 ok('Pictures exist',all(os.path.exists(os.path.join(H,p)) for p in re.findall(r'\]\((\.\./[^)]+)\)',b+u))); ok('Both PDFs are there',all(os.path.exists(H+'/%s.pdf'%x) for x in('building_guide','user_guide')))
 ok('Tables have the same number of columns in every row',all(len({l.count('|') for l in m.strip().split('\n')})==1 for m in re.findall(r'(?:^\|.*\n)+',b+'\n\n'+u,re.M)))

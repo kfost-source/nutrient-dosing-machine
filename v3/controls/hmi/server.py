@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Nutrient Dosing Machine Version 3 touchscreen server. Python standard library only.
+  python3 server.py --serial /dev/ttyACM0    on the machine: the USB cable to the controller, whose program is in ../firmware
   python3 server.py --sim    runs the controller core against the simulated machine in ../sim
 The page can only send the requests listed in ALLOWED, and the controller checks every one again, so no request can bypass an interlock.
-The link to a real controller board is not written yet for Version 3."""
-import argparse, hashlib, hmac, http.server, json, os, re, secrets, subprocess, threading, time
+The machine never waits for this computer. The link was tested with a simulated controller only."""
+import argparse, calendar, hashlib, hmac, http.server, json, os, re, secrets, subprocess, threading, time
 H = os.path.dirname(os.path.abspath(__file__)); STATE = {'data': None, 't': 0}; LOCK = threading.Lock()
-ALLOWED = re.compile(r'^(ack \d{1,2}|reset|ec [1-8] [0-3]\.\d{1,2}|wand [0-2] [1-4]|rinse|wanddone|calstart|calread [0-2] [47]|calec [01] (1\.41|2\.76)|caldone|clean|cleanstop|safestart|safedone|park|unpark|zone [1-8] [01]|setup|setupend|setwater|setpumps|setmeasure|setdrain|settank [0-2]|setscale [01] \d{1,2}(\.\d{1,2})?|prime [0-6]|outlet [1-9]|sendnow [1-8])$')
-SIM_ONLY = re.compile(r'^(speed \d{1,3}|fault [a-z]{2,12}|clear|refill|newmachine|safesim [0-2]|estop [01]|trigger [01]|water [0-2](\.\d{1,2})?)$')
+ALLOWED = re.compile(r'^(ack \d{1,2}|ec [1-8] [0-3]\.\d{1,2}|wand [0-2] [1-4]|rinse|wanddone|calstart|calread [0-2] [47]|calec [01] (1\.41|2\.76)|caldone|clean|cleanstop|safestart|safedone|park|unpark|zone [1-8] [01]|setup|setupend|setwater|setpumps|setmeasure|setdrain|settank [0-2]|setscale [01] \d{1,2}(\.\d{1,2})?|prime [0-6]|bottle [01]|outlet [1-9]|sendnow [1-8])$')
+SIM_ONLY = re.compile(r'^(speed \d{1,3}|reset|fault [a-z]{2,12}|clear|refill|newmachine|safesim [0-2]|estop [01]|trigger [01]|water [0-2](\.\d{1,2})?)$')
 class Code:
     """Screen code of 4 to 8 digits against children and guests. There is no factory code: the owner picks one at the first use. Only a salted hash is stored."""
     def __init__(s, path): s.path, s.until, s.bad, s.wait = path, 0, 0, 0
@@ -35,13 +36,43 @@ class Sim:
         for l in s.p.stdout:
             with LOCK: STATE['data'] = json.loads(l); STATE['t'] = time.time()
     def send(s, c): s.p.stdin.write(c + '\n'); s.p.stdin.flush()
+class Board:
+    """The real controller at the end of a USB cable: one line of JSON twice a second, one line of text for each request. Opens the cable again whenever it was pulled."""
+    def __init__(s, path): s.path, s.f, s.told, s.gate = path, None, 0, threading.Lock(); threading.Thread(target=s.run, daemon=True).start()
+    def run(s):
+        import select, termios, tty
+        while True:
+            f, buf = None, b''
+            try:
+                f = os.open(s.path, os.O_RDWR | os.O_NOCTTY | os.O_NONBLOCK); tty.setraw(f); a = termios.tcgetattr(f); a[4] = a[5] = termios.B115200; termios.tcsetattr(f, termios.TCSANOW, a); s.f, s.told = f, 0
+                while True:
+                    if time.monotonic() - s.told > 600 or not s.told: s.told = time.monotonic(); s.send('clock %d' % calendar.timegm(time.localtime()))        # the controller keeps the local time; it needs it for the kits' day and for how long the power was off
+                    if not select.select([f], [], [], 5)[0]: continue
+                    b = os.read(f, 4096)
+                    if not b: raise OSError('cable pulled')
+                    buf = (buf + b)[-20000:]
+                    while b'\n' in buf:
+                        l, buf = buf.split(b'\n', 1)
+                        try: d = json.loads(l)
+                        except ValueError: continue                                # the first line after plugging in is often cut
+                        if isinstance(d, dict) and 'state' in d:
+                            with LOCK: STATE['data'] = d; STATE['t'] = time.time()
+            except (OSError, termios.error): pass
+            s.f = None
+            if f is not None: os.close(f)
+            time.sleep(2)
+    def send(s, c):
+        with s.gate:
+            if s.f is not None:
+                try: os.write(s.f, (c + '\n').encode('ascii'))
+                except OSError: pass
 class Hd(http.server.BaseHTTPRequestHandler):
     def log_message(s, *a): pass
     def out(s, b, ct='application/json', code=200):
         s.send_response(code); s.send_header('Content-Type', ct); s.send_header('Content-Length', str(len(b))); s.send_header('Cache-Control', 'no-store'); s.send_header('Content-Security-Policy', "default-src 'self' 'unsafe-inline'"); s.end_headers(); s.wfile.write(b)
     def do_GET(s):
         if s.path == '/state':
-            with LOCK: d = dict(STATE['data'] or {}); d['age'] = round(time.time() - STATE['t'], 1); d['sim'] = True; d['locked'] = LOCKER.locked(); d['nocode'] = not LOCKER.isset()
+            with LOCK: d = dict(STATE['data'] or {}); d['age'] = round(time.time() - STATE['t'], 1); d['sim'] = SIMULATED; d['locked'] = LOCKER.locked(); d['nocode'] = not LOCKER.isset()
             return s.out(json.dumps(d).encode())
         if s.path.split('?')[0] in ('/', '/index.html'): return s.out(open(H + '/index.html', 'rb').read(), 'text/html; charset=utf-8')
         s.out(b'{}', code=404)
@@ -55,9 +86,9 @@ class Hd(http.server.BaseHTTPRequestHandler):
         if ALLOWED.match(c) and c not in ('wanddone', 'cleanstop'):
             if LOCKER.locked(): return s.out(b'{"ok":false,"why":"locked"}', code=403)
             LOCKER.touch()
-        if ALLOWED.match(c) or SIM_ONLY.match(c): SRC.send(c); return s.out(b'{"ok":true}')
+        if ALLOWED.match(c) or (SIMULATED and SIM_ONLY.match(c)): SRC.send(c); return s.out(b'{"ok":true}')
         s.out(b'{"ok":false,"why":"request not allowed"}', code=400)
 if __name__ == '__main__':
-    a = argparse.ArgumentParser(); a.add_argument('--sim', action='store_true'); a.add_argument('--port', type=int, default=8080); a.add_argument('--code-file', default=H + '/screen_code.json'); a = a.parse_args()
-    if not a.sim: raise SystemExit('Only --sim works so far. The link to a real board is still to be written.')
-    LOCKER = Code(a.code_file); GATE = threading.Lock(); SRC = Sim(); print('open http://localhost:%d' % a.port, flush=True); http.server.ThreadingHTTPServer(('127.0.0.1', a.port), Hd).serve_forever()
+    a = argparse.ArgumentParser(); a.add_argument('--sim', action='store_true'); a.add_argument('--serial', metavar='DEVICE'); a.add_argument('--port', type=int, default=8080); a.add_argument('--code-file', default=H + '/screen_code.json'); a = a.parse_args()
+    if bool(a.sim) == bool(a.serial): raise SystemExit('Say either --serial DEVICE, for the machine, or --sim, for the simulation.')
+    LOCKER = Code(a.code_file); GATE = threading.Lock(); SIMULATED = a.sim; SRC = Sim() if a.sim else Board(a.serial); print('open http://localhost:%d' % a.port, flush=True); http.server.ThreadingHTTPServer(('127.0.0.1', a.port), Hd).serve_forever()

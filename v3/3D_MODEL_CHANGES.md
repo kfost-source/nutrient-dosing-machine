@@ -70,3 +70,7 @@ Checked against layout 3, items 43, 44 and 50 to 53: the places named are free. 
 Recheck afterwards: clashes, and the weight (the box gains about 0.1 kg with its screws, seal and cable entries).
 
 The open list a to e is DONE too (round 5): the wires of the refill lights, the cables of the four level strips, the three board parts without a shape (drawn as simple bodies, the boards' own .step files still lack them), the volume marks of the tanks (4 L at 141 mm, 6 L at 173, 8 L at 205 above the outlet), and the third screw of the inside light with its hole is out. Nothing is open. No sheet changed.
+
+New and open, small, prototype only, 22 December 2026:
+55. Control box: two rail converters PS-03 and PS-04 (24 V to 12 V, Mean Well DDR-15G-12) and the isolating hub for the data line. Take the sizes from the makers' sheets. Together about 0.2 kg. The converters need air above and below.
+56. OS-1 for production, revision B: one more small two-pole plug on the lower edge, electronics/OS-1_safety_board/OS-1_safety_board.step. Outline and holes are unchanged, and it is not drawn in the prototype.

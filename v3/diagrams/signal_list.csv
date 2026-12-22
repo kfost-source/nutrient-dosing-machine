@@ -65,3 +65,4 @@ X4 on OS-1,in,FT-01,"House water meter, read a second time",WaterStop
 X5 on OS-1,in,LS-T,"Drip tray, read a second time",WaterStop
 X6 on OS-1,out,K5,"House water, in series with Q1 and Q2",WaterStop
 X7 on OS-1,out,WD-1,"Two watchdogs, one in each stop channel",hardware
+X8 on OS-1,in,S1,"Reset button, by its own wire",reset

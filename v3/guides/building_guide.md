@@ -2,7 +2,7 @@
 
 **Nobody has built this machine yet.** This guide is the order worked out from the 3D model, the drawings and the simulated machine. Expect to find mistakes, write them down, and stop when something does not fit.
 
-What you can do today: everything up to and including stage 9. Stage 10 needs a small piece of program that is not written yet, the layer that ties the controller code to the pins of a real board.
+What you can do today: everything up to and including stage 9. The programs for the two bought controllers are written (controls/firmware) but have never been built with the real tools. Stage 10 still waits for one last piece: the small part that drives the chips' pins on our own boards SB-1, WB-1 and the level strips.
 
 Three people should look at this before work starts: a welder and a machinist at the sheets, and a qualified electrician at the wiring. The wire and fuse sizes come from calculated loads.
 
@@ -121,7 +121,7 @@ Work from the inside to the outside. Do not tighten tube fittings before the nex
 |---|---|---|
 | 7.1 | Put the enclosure mounting plate on the frame. Screw the box to it on its four standoffs. | 130, 174, EN-01 |
 | 7.2 | On the bench: lay the rails, ducts and parts on the back panel, then drill. The converter PS-02 stands upright on its side bracket, input terminals down, with 40 mm of free air above and below. | 156, 169, PS-02, EN-02 |
-| 7.3 | Fit breaker CB-1, input guard SP-1 on its two rail clips, the fuse block, safety relay SR-1, contactors K1 and K2, relays K3 and K4, sensor TT-P, terminals, and the controller with its modules (PLC). For the prototype also watchdog WD-1 and the second controller OS-1. | electronics/, CB-1, SP-1, F1 to F11, SR-1, K1, K2, K3, K4, TT-P, WD-1, OS-1 |
+| 7.3 | Fit breaker CB-1, input guard SP-1 on its two rail clips, the fuse block, safety relay SR-1, contactors K1 and K2, relays K3 and K4, sensor TT-P, terminals, and the controller with its modules (PLC). For the prototype also watchdog WD-1, the second controller OS-1, the two small 12 V converters PS-03 and PS-04 and the isolating hub. | electronics/, PS-03, PS-04, CB-1, SP-1, F1 to F11, SR-1, K1, K2, K3, K4, TT-P, WD-1, OS-1 |
 | 7.4 | Door: screen (HMI), stop button in its yellow cup and reset button (ES-01, S1), lamps H1, H2, H3, horn H4, main switch QS-1. | 175 |
 | 7.5 | Sun hood, light BC-01 on top, care cabinet behind the box with its two shelves. | 153 to 155, 157, BC-01 |
 | 7.6 | Probe boxes: four on the tray low at the screen end under the splash cover, the fifth on its shelf. Tray for the wall adapter PS-01 with two straps. | 168, 176 to 178, PS-01 |
@@ -142,13 +142,25 @@ Use diagrams/ sheets 2 and 3, wire_list.csv for size and fuse, and signal_list.c
 | 8.7 | Data line B1 in one chain: controller, SB-1, WB-1, then the level strips LT-A, LT-B and LT-C through their second plugs. Close the end bridge JP3 on LT-C only. LT-W has its own cable from the loom at the rear: close JP3 there too. |
 | 8.8 | Address bridges on the strips: A, B, C and water tank must all be different (20 to 23). |
 | 8.9 | Data line B2: probes AT-01A, AT-01B and AT-02. Probes AT-03 and AT-04 go to the safety board, not to the controller. |
-| 8.10 | Refill lights: seven LR-1, two thin wires each, in one bundle to LD-1. Leave a loop, or the deck cannot be lifted. |
-| 8.11 | Scales WT-01 and WT-02 to board WB-1. Their two plugs are alike: label them. |
-| 8.12 | Leak sensor LS-T bonded to the lowest corner of the tray, with a loop of cable so the tray slides out. |
-| 8.13 | One earth point: frame, tray, deck and control box joined with green and yellow wire. |
-| 8.14 | Let every cable hang in a loop below its entry, so water drips off before it gets there. |
+| 8.10 | Reset button S1 has three contacts: safety relay SR-1, controller, and a wire of its own to the safety board. A message from the controller can never reset the outlet check. |
+| 8.11 | Refill lights: seven LR-1, two thin wires each, in one bundle to LD-1. Leave a loop, or the deck cannot be lifted. |
+| 8.12 | Scales WT-01 and WT-02 to board WB-1. Their two plugs are alike: label them. |
+| 8.13 | Leak sensor LS-T bonded to the lowest corner of the tray, with a loop of cable so the tray slides out. |
+| 8.14 | One earth point: frame, tray, deck and control box joined with green and yellow wire. |
+| 8.15 | Let every cable hang in a loop below its entry, so water drips off before it gets there. |
 
-**Check, still without power:** pull each crimp. Measure between + and 0 V of every branch: no short circuit. Frame to tray, deck and box under 0.1 ohm. With the stop button pressed, both channels are open. With the high switch lifted, the supply of FV-01 is open. Plug and socket of every board carry the same label.
+**Only for the prototype**, because its two controllers are bought ones. The terminal of every wire is in the first lines of controls/firmware/main/main.cpp and safety/safety.cpp, the reasons in controls/firmware/README.md.
+
+| Step | What to do |
+|---|---|
+| 8.16 | The bought controller has one data line only. Join B1 to it. The isolating hub sits right beside it on the same line: branch 1 carries the three batch probes, branch 2 goes to socket X20 for the crop kits. |
+| 8.17 | Set each probe on the bench first, one at a time on a USB adapter: AT-01A address 2, AT-01B 3, AT-02 4, all at 38,400 baud. AT-03 address 1 and AT-04 address 2 stay at 9,600. Label them at once. |
+| 8.18 | Put a 2.2 kilo-ohm resistor from the signal wire of each flow meter to 24 V. FT-01 goes on to both controllers. |
+| 8.19 | Converter PS-03 gives 12 V to the tray sensor LS-T and the box sensor TT-P. **Never give LS-T 24 V, it stands 18 V.** Lead its 24 V signal loop through the contact that is closed while dry. |
+| 8.20 | Converter PS-04 gives 12 V to the three batch probes only. Its 0 V touches nothing else in the machine. |
+| 8.21 | One short network cable straight from one controller to the other, never to a router. One USB cable from the main controller to the screen. |
+
+**Check, still without power:** pull each crimp. Measure between + and 0 V of every branch: no short circuit. Frame to tray, deck and box under 0.1 ohm. With the stop button pressed, both channels are open. Prototype: no connection between the 0 V of PS-04 and the frame. With the high switch lifted, the supply of FV-01 is open. Plug and socket of every board carry the same label.
 
 ![Level strips and the wires of the refill lights, deck taken off](../pictures/layout-3/17-level-and-light-wires.jpg)
 
@@ -157,7 +169,7 @@ Use diagrams/ sheets 2 and 3, wire_list.csv for size and fuse, and signal_list.c
 |---|---|---|
 | 9.1 | Laboratory supply at 24 V, limit 1 A, in place of the battery. No fuses in the block. Switch on. | PS-02 gives 24 V. SP-1 is cool. |
 | 9.2 | Go down to 19 V, then up to 32.5 V. | SP-1 cuts off below about 19.8 V and above about 31.8 V. |
-| 9.3 | Off. Put in F1, limit 2 A. On. | Lights on the controller and on all boards. Screen starts. |
+| 9.3 | Off. Put in F1, limit 2 A. On. | Lights on the controller and on all boards. Screen starts. Prototype: PS-03 and PS-04 give 12 V before their wires go on. |
 | 9.4 | Off. Add F2 and F4. On. | Safety board and SR-1 have power. K1 and K2 stay open. |
 | 9.5 | Press the stop button, release it, press reset. Without a running program the watchdog must keep K1 and K2 open. | Bus 2 stays dead. The red lamp is on. |
 | 9.6 | Off. Slide in the drip tray on its slides, fit deck, collars, filler plates and the refill lights bonded down all round, then rear skin and doors with their key latches, acid cover with its lock, work top with the five cups, handles. | Sheets 131, 132, 135 to 139, 140 to 145, 152, 162, 170 to 173, 305; TR-01, TR-02, FR, SK |
@@ -168,9 +180,9 @@ Use diagrams/ sheets 2 and 3, wire_list.csv for size and fuse, and signal_list.c
 ![The finished machine, screen end](../pictures/layout-3/02-finished-screen-end.jpg)
 
 ## Stage 10: first start
-This stage waits for the program layer named at the top. With it, the machine leads you through seven steps on the page **Set up**. It makes nothing before the last one is done. Have ready: 5 kg and 2 kg weights, fresh pH 4 and pH 7 buffer, EC standard 1.41 mS/cm, the filled acid, pH up and EC bottles, and an open house tap that gives at least 5 L a minute.
+This stage waits for the program part named at the top. With it, the machine leads you through seven steps on the page **Set up**. It makes nothing before the last one is done. Have ready: 5 kg and 2 kg weights, fresh pH 4 and pH 7 buffer, EC standard 1.41 mS/cm, the filled acid, pH up and EC bottles, and an open house tap that gives at least 5 L a minute.
 
-First with fuses F5 to F11 out, load the programs and see that every board answers. Then put them in one by one, watching the current.
+First, with fuses F5 to F11 out, load the two controller programs (controls/firmware/platformio.ini, one controller at a time on USB) and the programs of our own boards. Start the screen with the USB port of the controller. The page **Overview** names every board that does not answer. Check the high switch, tray sensor, reset button and wand trigger one by one with a multimeter at their terminals. Then put the fuses in one by one, watching the current.
 
 | Step on the screen | What you do | What the machine does |
 |---|---|---|
@@ -178,7 +190,7 @@ First with fuses F5 to F11 out, load the programs and see that every board answe
 | 2 Small water tank | Open the house tap, press **Start**. | Pumps the tank dry, sets the sensor, fills in 2.8 L by the meter. |
 | 3 Stock tanks | For each tank: see that it is empty and dry, press **Tank A is empty**, then hold the wand in the lit filler. | Stops at 4.0 L and sets the level strip. Refuses it if the strip does not lie flat. |
 | 4 Probes | All five probes in the cups on the work top. | Checks each reading before it accepts it. |
-| 5 Pumps and tubes | Open the three hand shutoffs, put the bottles in, press **Start**. Watch every joint for drips. | About an hour: pumps the plain water out through each stock pump, weighs it, fills the small tubes, sends everything to the drain. |
+| 5 Pumps and tubes | Open the three hand shutoffs, put four full bottles in, press **Start**. The machine counts the EC and pH up bottles from here on. Watch every joint for drips. | About an hour: pumps the plain water out through each stock pump, weighs it, fills the small tubes, sends everything to the drain. |
 | 6 Your water | Press **Start**. | Finds out how much acid your water needs, about 15 minutes. |
 | 7 Safety test | Lift the float, wet the tray sensor, press the stop button. | Accepts only when it has seen all three. |
 

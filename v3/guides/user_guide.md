@@ -65,8 +65,10 @@ Goggles and gloves on. One bottle at a time.
 | Bottle | What is in it | How |
 |---|---|---|
 | pH down, 4.4 L, red cap | Sulfuric acid 1 N, bought ready made. Never thin strong acid yourself | Unlock the acid cover, part the coupler, lift the bottle out, put the full one on the scale plate, couple it, lock the cover |
-| pH up, 1 L | 100 g of potassium bicarbonate, filled up with water to 1 L | Part the coupler, swap, couple |
-| EC, 1 L | 101 g of potassium nitrate, the salt of pack C, filled up with water to 1 L | The same |
+| pH up, 1 L | 100 g of potassium bicarbonate, filled up with water to 1 L | Part the coupler, swap, couple, then press **Full pH up bottle is in** on the page Fill and clean |
+| EC, 1 L | 101 g of potassium nitrate, the salt of pack C, filled up with water to 1 L | The same, then press **Full EC bottle is in** |
+
+The machine weighs the acid bottle by itself. It has no sensor for the two 1 L bottles: it counts what it takes out. Press the button only when a full bottle is really in, or it will run the bottle dry without a warning.
 
 Each cap has its own shape. If a bottle ran completely dry, fill its tube again: page **Set up**, **Open service**, then **pH down**, **pH up** or **EC**. After the acid ran dry, do **Fine acid** too.
 
@@ -130,6 +132,8 @@ Main switch off, house tap closed, and press the red button first.
 | Battery, adapter or fuse | Nothing. Use the same kind and size |
 
 Only one cable at a time. The seven pump plugs look alike: check the letter.
+
+If the message "A circuit board does not answer" names an output module or the memory of the controller, pull no cables while the power is on. Switch off, check the module's plug, switch on. If it comes back, that module or controller needs replacing.
 
 ## Crops, harvest and what goes down the drain
 - Keep the solution at the roots and off the leaves you eat. Wash everything you harvest.

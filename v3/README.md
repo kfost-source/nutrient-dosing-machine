@@ -15,16 +15,23 @@ study that is not published here.
 - **Size:** 997.1 x 609.5 x 1,079.5 mm.
 - **Weight:** 162.5 kg empty, 221.9 kg full, calculated from the 3D model.
 - **Stability:** tips only past 19.9 degrees at worst. The empty machine takes about 312 N sideways at the top; the goal is 250 N.
-- **Cost:** about $6,860 each at 1,000 units and $17,660 for one prototype. These are estimates: see [Cost](#cost).
+- **Cost:** about $6,860 each at 1,000 units and $17,730 for one prototype. These are estimates: see [Cost](#cost).
 - **Drawings:** 88 build drawings, for a first prototype.
 - **Circuits:** schematics for the ten circuit boards of our own, each with a finished layout.
 
 ## Before you build
 
-- **Don't use the controller program on a real machine yet.** It has only run in simulation, and the part that connects it to a real
-  controller isn't written yet.
+- **Don't use the controller programs on a real machine yet.** The programs for the prototype's two bought controllers have only run on a PC.
+  They were never built with the makers' real tools and never ran on a real controller.
+- **One part is still missing.** The pump, scale and level boards have no program part yet that drives their chips' pins. Without it they don't
+  answer, and the machine can't start.
 - **Nobody has built or used a machine with the guides.** The [building guide](guides/building_guide.md) can be followed only up to stage 9,
   because stage 10 needs that missing part.
+- **Don't use the controller or board programs of versions 3.0.0 to 3.7.0.** Joining all the parts showed more mistakes. The program for the
+  probes, added in 3.5.0, asked for the wrong value and would have read the water temperature as pH. The EC stock and pH up bottles had no level
+  reading. A wet tray also raised a false outlet alarm. All are fixed in simulation, and [`controls/README.md`](controls/README.md) has the full list.
+- **Don't use the OS-1 plans of versions 3.1.0 to 3.7.0.** A message alone could reset this safety board, so a program running wild could have
+  done it too. It is for production only. Now only the reset button can, by a wire of its own.
 - **A welder, a machinist and a qualified electrician should look at the plans before work starts.** Fuse and wire sizes are first choices from
   calculated loads.
 - **Don't use the controller program of versions 3.0.0 to 3.6.0.** A brand-new machine could never make its first batch, and a power cut made it
@@ -35,11 +42,13 @@ study that is not published here.
   before anyone orders them.
 - **The board programs have only run in simulation.** They have never run on a real chip, and the part that ties them to the chips' pins is
   still missing. They are in [`controls/boards/`](controls/boards/).
-- **Don't use the PLC-1 or OS-1 plans of versions 3.1.0 to 3.3.0.** These two boards are for production only. On PLC-1, two small output chips
+- **Don't use the PLC-1 plans of versions 3.1.0 to 3.3.0 either.** PLC-1 and OS-1 are for production only. On PLC-1, two small output chips
   would have joined 24 V to 0 V. The 24 V plug of OS-1 also fitted the screen computer's 5 V socket, and a relay plug fitted the stop
   button's socket. This version corrects all three.
 - **Don't use the crop kit board of version 3.1.0 or 3.2.0.** Its pump plug also fitted a socket that is always live, so the watering pump
   could have run without a stop. Since 3.3.0 the plugs differ in size.
+- **The 3D model doesn't show three small new parts yet:** two 12 V converters and the isolating hub in the prototype's control box, about
+  0.2 kg together.
 - **Cable sizes and paths in the 3D model are estimates.** So are the volume marks on the stock tanks: check them with measured water.
 - **Some sizes are assumed,** above all the motor valves. Measure the real parts first.
 - **The house supply must give at least 5 L/min.** At 4 L/min, ten of the simulated cases fail.
@@ -63,7 +72,7 @@ study that is not published here.
 | [`v3_stock_packs.csv`](v3_stock_packs.csv) | grams of each salt in a stock pack |
 | [`electronics/`](electronics/) | [schematics of our own ten boards in one PDF](electronics/NDM-V3_circuits.pdf), 31 pages, with the KiCad 9 projects, the reasons for each board, checks, parts and cost. Each board also has a PDF of its layers, a picture, a 3D shape and the files a board maker asks for |
 | [`diagrams/`](diagrams/) | [plumbing, power, controller wiring and crop kit](diagrams/NDM-V3_plumbing_and_wiring.pdf), with lists and a rule check |
-| [`controls/`](controls/) | controller program, [the programs of our own boards](controls/boards/), simulated machine, 111 test lines, 60 board tests and touchscreen |
+| [`controls/`](controls/) | controller program, [the programs of the prototype's two bought controllers](controls/firmware/) with their wiring list, [the programs of our own boards](controls/boards/), simulated machine, 111 test lines, 60 board tests, 19 tests of the controllers' programs, and touchscreen |
 | [`hazard/`](hazard/) | part-by-part hazard study |
 | [`zone-kit/`](zone-kit/) | the kit that stands at each crop: sizes, cost, program, 13 test cases, 3D model |
 | [`calcs/`](calcs/) | calculations for cost, pressure and flow, pH, shelves, joints, handles and casters, with their results |
@@ -80,7 +89,7 @@ published sizes, and the rest are stand-ins: [`part-sources.csv`](cad/layout-3/p
 
 ## Cost
 
-About $6,860 each at 1,000 units and $17,660 for one prototype. No seller has quoted. The first figure assumes a 28% volume discount on the
+About $6,860 each at 1,000 units and $17,730 for one prototype. No seller has quoted. The first figure assumes a 28% volume discount on the
 parts that have a public price; without it the figure is about $8,220. The kits at the crops are extra, about $2,490 for six at volume.
 
 ## Measure before cutting
@@ -129,6 +138,11 @@ g++ -std=c++11 -O2 -I. -I../controls/core -I../controls/sim zone_kit_sim.cpp -o 
 ```sh
 cd controls/boards
 g++ -std=c++11 -O2 -I../core -I../../zone-kit test_boards.cpp -o tb && ./tb
+```
+
+```sh
+cd controls/firmware
+g++ -std=c++11 -O2 -w -I. -Ipc -I../core -I../boards -I../sim -I../../zone-kit test_firmware.cpp -o tf -pthread && ./tf
 ```
 
 The hazard run takes a while: see [`hazard/README.md`](hazard/README.md). `python3 diagrams/check.py` runs the wiring and plumbing

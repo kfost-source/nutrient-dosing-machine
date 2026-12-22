@@ -1,6 +1,7 @@
 """Makes the files a board maker needs from each finished layout, a layout PDF, a picture and a STEP shape. Run with KiCad's own Python: python3 make_fabrication.py [board ...]"""
 import subprocess,sys,os,glob,zipfile,csv,shutil,re,collections,tempfile
 import pcbnew as K
+REV={'OS-1_safety_board':'B'}                                              # B: input for the reset button
 H=os.path.dirname(os.path.abspath(__file__)); run=lambda *a:subprocess.run(['kicad-cli',*a],check=True,capture_output=True)
 FR='FR-4, 1.6 mm thick, copper 35 um outside'; FX='polyimide film circuit, two copper layers of 18 to 35 um with at least 0.1 mm of film between them, cover film on both sides, adhesive tape on the bottom under the 30 mm wide strip, FR-4 stiffener 0.8 mm on the bottom under the 46 x 34 mm head. J3 is not fitted'
 NOTE={'PLC-1_controller':FR+', 18 to 35 um inside. Tracks down to 0.15 mm, gaps 0.2 mm, nine 0.2 mm holes under U3','SP-1_input_guard':'FR-4, 1.6 mm thick, copper 70 um (2 oz) on both layers. This is needed for the 25 A','LT_level_strip':FX,'LT-W_level_strip_short':FX,'LD-1_light_board':FR+', white solder mask','LR-1_refill_light':FR+', white solder mask. Seven per machine: order them as a panel. TP1 and TP2 are wire holes, not parts'}
@@ -22,5 +23,5 @@ for f in sorted(glob.glob(H+'/*/*.kicad_pcb')):
     with open(f'{d}/{key}_parts.csv','w',newline='') as h:
         w=csv.writer(h); w.writerow(['Quantity','Value','Buy as','Land pattern','Places'])
         for (v,l,m),r in sorted(G.items(),key=lambda x:(x[1][0][0],-len(x[1]),x[0])): w.writerow([len(r),v,m,l,' '.join(sorted(r,key=lambda x:int(re.sub(r'\D','',x) or 0)))])
-    q=b.GetBoardEdgesBoundingBox(); open(f'{d}/{key}_order_notes.txt','w').write(f'{key}, revision A. Prototype, not tested. Have a qualified person review it before ordering.\n{n} copper layers, outline about {q.GetWidth()/1e6:.0f} x {q.GetHeight()/1e6:.0f} mm, all parts on the top side.\nMaterial: '+NOTE.get(key,FR+(', 18 to 35 um inside' if n==4 else ''))+'.\nFinish: lead-free tin or gold, fit for soldering. Smallest track and gap: see the job file in the zip.\n')
+    q=b.GetBoardEdgesBoundingBox(); open(f'{d}/{key}_order_notes.txt','w').write(f'{key}, revision {REV.get(key,"A")}. Prototype, not tested. Have a qualified person review it before ordering.\n{n} copper layers, outline about {q.GetWidth()/1e6:.0f} x {q.GetHeight()/1e6:.0f} mm, all parts on the top side.\nMaterial: '+NOTE.get(key,FR+(', 18 to 35 um inside' if n==4 else ''))+'.\nFinish: lead-free tin or gold, fit for soldering. Smallest track and gap: see the job file in the zip.\n')
     print(key,n,'layers',sum(map(len,G.values())),'parts',len(G),'kinds')

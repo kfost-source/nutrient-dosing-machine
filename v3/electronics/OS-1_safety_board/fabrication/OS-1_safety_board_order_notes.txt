@@ -1,4 +1,4 @@
-OS-1_safety_board, revision A. Prototype, not tested. Have a qualified person review it before ordering.
+OS-1_safety_board, revision B. Prototype, not tested. Have a qualified person review it before ordering.
 4 copper layers, outline about 150 x 88 mm, all parts on the top side.
 Material: FR-4, 1.6 mm thick, copper 35 um outside, 18 to 35 um inside.
 Finish: lead-free tin or gold, fit for soldering. Smallest track and gap: see the job file in the zip.

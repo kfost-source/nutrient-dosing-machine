@@ -2,6 +2,44 @@
 
 No version has been built, tested on hardware or certified.
 
+## 3.8.0, 22 December 2026
+
+The programs for the prototype's two bought controllers are written. Joining all the parts for them showed more mistakes, now fixed in simulation.
+
+Corrected
+- **the program for the probes, in 3.5.0 to 3.7.0, asked for the wrong value and would have read the water temperature as pH**
+- **the EC stock and pH up bottles had no level reading, in every version from 3.0.0.** The machine now counts what it takes out, and the screen
+  has a button for each full bottle
+- **the later safety board OS-1, in 3.1.0 to 3.7.0, could be reset by a message alone.** Now only the reset button can, by a wire of its own.
+  This is revision B of the board. Don't use the older plans
+- a wet tray also raised a false outlet alarm, and three lost answers from an outlet probe stopped a delivery
+- after a delivery, the crop tank's level was compared with a reading that could be five minutes old, which could have raised a false alarm. The
+  crop kits now measure when asked, before and after
+
+Added
+- [the programs of the two bought controllers](v3/controls/firmware/), with a wiring list, the data lines, a memory that survives a power cut and
+  the link to the screen
+- 19 tests that run these two programs on a PC with the simulated machine and our own boards' programs. All pass
+- two small 12 V converters for the prototype, because the bought tray sensor stands 18 V at most, and a few resistors
+- six wiring steps for the prototype in the building guide, and the two bottle buttons in the user guide
+- an output module that stops answering, or a failed memory, is now named on the screen, and nothing runs with either
+
+Changed
+- one prototype is now about $17,730, an estimate. At 1,000 units it stays about $6,860 each
+
+Known limits
+- **don't use the controller programs on a real machine yet.** They were never built with the makers' real tools and never ran on a real
+  controller
+- the pump, scale and level boards still lack the program part that drives their chips' pins, so the building guide can be followed only up to
+  stage 9
+- the 3D model doesn't show the two converters and the isolating hub yet, about 0.2 kg together
+- nobody has built or used a machine with the guides. A welder, a machinist and a qualified electrician should look at the plans before work
+  starts
+- no board has been made or tried, and an electronics engineer should review them all before anyone orders them
+- cable sizes and paths are estimates, and strength figures are hand calculations
+- no seller has quoted
+- the sizes of the motor valves are assumed: measure the real parts first
+
 ## 3.7.0, 22 December 2026
 
 The controller mistakes known since 3.6.0 are fixed in simulation, and there is a building guide and a user guide.

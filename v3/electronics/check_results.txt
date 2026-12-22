@@ -18,7 +18,7 @@ PASS  PLC-1: every part has a part number or a value to buy by
 PASS  PLC-1: every part has a land pattern
 PASS  PLC-1: every capacitor on a 24 V line stands 50 V or more
 PASS  PLC-1: every chip supply has a capacitor: 18 chips
-PASS  OS-1: no wire that goes to one place only: 127 nets, 128 parts
+PASS  OS-1: no wire that goes to one place only: 128 nets, 132 parts
 PASS  OS-1: every part has a part number or a value to buy by
 PASS  OS-1: every part has a land pattern
 PASS  OS-1: every capacitor on a 24 V line stands 50 V or more
@@ -84,6 +84,7 @@ PASS  OS-1: the probes have no copper path to the rest
 PASS  NB-K: the probes have no copper path to the rest
 PASS  PLC-1: every valve, pump and relay output has a diode
 PASS  The link cable PLC-1 to OS-1 has the same order at both ends
+PASS  OS-1: the reset button reaches its processor by a wire of its own, not over the link
 PASS  The meter and tray cable has the same order at both ends
 PASS  Every plug on data line B1 has the same order: ['24V', 'GND', 'B1_A', 'B1_B']
 PASS  SB-1: a plug for power, data or lights fits no pump socket and no other place: 6 kinds of plug
@@ -116,4 +117,4 @@ PASS  LD-1: each of the seven refill plugs has 24 V and its own switched return 
 PASS  LR-1: six LEDs in one row, the right way round
 PASS  LS-T: dry, wet, cut and shorted read differently: dry 2.7 V, wet below 1.6 V, cut 3.3 V, shorted 0 V
 PASS  Wand trigger: 5 mA at most with both wires shorted, and still a clear signal: 5.1 mA, 2.9 V
-118 checks, 0 failed
+119 checks, 0 failed

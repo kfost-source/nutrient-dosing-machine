@@ -32,7 +32,7 @@ Dosing and sensors,LT-W,"Level strip of the water tank, 160 mm long","own board,
 Dosing and sensors,"LT-A, LT-B, LT-C","Level strip outside the wall, with its own small processor on data line B1","own board, circuit in electronics/LT_level_strip",3,55,19.5,e,both,Outline on sheet 301. The chip alone (the old plan) can talk only a few centimeters. Must be tried on the real black tank wall first
 Dosing and sensors,PT-01,"Pressure switch, set to 38 psi (2.6 bar), stainless",Dwyer A6-653221,1,39.69,28.58,S,both,The program only asks whether a line is shut. Sensors with a reading cost 217 to 293. Second source: Dwyer CXA at 24
 Dosing and sensors,LSHH-M,"High switch, polypropylene",Madison M8700,1,30,21.6,S,both,NSF component
-Dosing and sensors,LS-T,Tray leak sensor,DFRobot SEN0454,1,18.12,13.05,S,prototype,Prototype only; 154 in stock
+Dosing and sensors,LS-T,Tray leak sensor,DFRobot SEN0454,1,18.12,13.05,S,prototype,"Prototype only; 154 in stock. Runs on 7 to 18 V, so it gets 12 V from PS-03, never 24 V. Use its resting contact (green), closed while dry"
 Dosing and sensors,LS-T,"Two stainless contacts in a plastic block, with a resistor across them so a cut wire is seen",custom drawing,1,0,5,e,production,Volume only
 Dosing and sensors,"AP-01, AP-02, AP-03","Air pumps, 24 V, 3 L/min",Robu 1710132,3,8.1,5.83,S,both,"729 rupees at a seller in India, about 8 USD (assumed rate). No life figure: run one for a season. Second source: Kamoer KLVP08-SD24, 0.8 L/min"
 Dosing and sensors,,"Air stones, tubes and air check valves",U.S. Plastic 64100 for the valves,4,8,5.76,e,both,
@@ -47,8 +47,10 @@ Tanks and bottles,,Cups under the bottles,custom drawing,3,9,4.5,e,both,
 Tanks and bottles,,Stirring paddle with clip,like part,1,10,4,e,both,For stirring stock by hand
 Electrical,PLC,Controller with four output modules,"Arduino Opta AFX00001, AFX00006 x4",1,795.2,572.54,S,prototype,Prototype only. The analog module (229) is no longer needed: SB-1 sets the pump speeds and reads their currents
 Electrical,PLC-1,Controller board,"own board, circuit in electronics/PLC-1_controller",1,395,119.21,e,production,Production only. Does the work of the bought controller set
-Electrical,OS-1,"Safety board: outlet check, water stop, watchdog","own board, circuit in electronics/OS-1_safety_board",1,235,48.82,e,production,Production only. Does the work of the second bought controller and the bought watchdog relay
+Electrical,OS-1,"Safety board: outlet check, water stop, watchdog","own board, circuit in electronics/OS-1_safety_board",1,240,49.8,e,production,Production only. Does the work of the second bought controller and the bought watchdog relay
 Electrical,SB-1,"Pump and light board: seven dosing pumps, speed of both pumps, lights","own board, circuit in electronics/SB-1_pump_board",1,255,68.49,e,both,"Replaces seven bought drivers, a bought speed driver and two current sensors. In the prototype nothing made the pulses for them before"
+Electrical,"PS-03, PS-04","Two small converters 24 V to 12 V, on the rail. PS-03: tray sensor and box sensor. PS-04: only the three batch probes behind the isolating hub, no wire from its 0 V to the rest",Mean Well DDR-15G-12,2,26.27,18.91,S,prototype,"Prototype only. The bought tray sensor stands 18 V at most. The hub isolates the data wires, but without a supply of their own the probes would be joined to the machine through their power wires"
+Electrical,,"Small parts for the bought controllers: six resistors 2.2 kohm and one 4.7 kohm, 0.5 W; network cable 0.5 m; USB cable to the screen",like part,1,11,7.92,e,prototype,Prototype only. Where each one goes: head of controls/firmware/main/main.cpp
 Electrical,OS-1,Outlet check processor: a second small controller with its own data line and relays,Arduino Opta AFX00001,1,192,138.24,S,prototype,Prototype only; price from Version 1's list
 Electrical,WD-1,Watchdog relay,Dold MK7850N.82/200/61,1,188,135.36,S,prototype,"Prototype only; 141.39 pounds, assumed rate 1.33. Check that it restarts its time on every pulse"
 Electrical,HMI,10.1 in touchscreen computer,Seeed reTerminal DM 114070262,1,489.5,352.44,S,prototype,Prototype only
@@ -61,7 +63,7 @@ Electrical,PS-01,"Listed adapter, 24 V 360 W",Mean Well GST360A24-C6P,1,136.33,9
 Electrical,SR-1,Safety relay,Dold LG5924-02-61-24,1,112,80.64,S,both,
 Electrical,"K1, K2","Two contactors the safety relay drives, 20 A, 24 V coil, with a closed contact that shows a stuck one",Carlo Gavazzi CGMS-9D-24S-01,2,31.01,22.33,S,both,"In the diagrams since the start, was missing here. 45 x 58 x 59 mm. Peak load about 10 A. Ask the maker for the 24 V direct-current rating and the mirror contact"
 Electrical,"K3, K4","Changeover relay and outlet stop relay, with sockets","AutomationDirect 781 series, two poles for K3",2,15,10.8,e,both,A stuck K4 is found by the self-test after each delivery
-Electrical,"ES-01, S1",Stop button and reset button,Siemens 3SU1 series,1,85,61.2,e,both,
+Electrical,"ES-01, S1",Stop button and reset button,Siemens 3SU1 series,1,85,61.2,e,both,"The reset button needs three contacts: safety relay, controller, and the safety board (or second controller) itself"
 Electrical,BC-01,"Light on top of the machine, red, amber, green, 55 mm, IP65",Werma 24042055,1,75,54.0,S,both,"In the model and diagrams, was missing here. Shows the same as the three lamps, seen from all sides"
 Electrical,CB-1,"Breaker 20 A, 48 V direct current, rail mount, kept from the original panel",Eaton FAZ-C20/1-SP,1,30,21.6,e,both,"In the model, was missing here. 20 A, not the old 10 A, because the input can reach 13 A. The kind with the higher approval (NA) costs 63.29; the main fuse F0 ahead of it does that job, an electrician should confirm"
 Electrical,F0,"Main fuse 30 A with holder, near the battery",like part,1,12,5,e,both,

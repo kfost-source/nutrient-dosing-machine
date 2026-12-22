@@ -134,6 +134,7 @@ X3|K4|Power for SV-01, DP-U and DP-F|OutletStop
 X4|FT-01|House water meter, read a second time|WaterStop
 X5|LS-T|Drip tray, read a second time|WaterStop
 X6|K5|House water, in series with Q1 and Q2|WaterStop
-X7|WD-1|Two watchdogs, one in each stop channel|hardware'''.split('\n')]
+X7|WD-1|Two watchdogs, one in each stop channel|hardware
+X8|S1|Reset button, by its own wire|reset'''.split('\n')]
 SERIES={'SV-S':['F8','Q1','K5'],'IV-01':['F8','Q2','K5'],'FV-01':['F8','Q3','LSHH-M'],'SV-01':['K4','F10','Q6']}      # what a valve's power passes, one after the other
 B1_NODES=['SB-1','WB-1','LT-W','LT-A','LT-B','LT-C']      # own boards on data line B1, all with the same order of wires; the level strips have small plugs and pass the line on from strip to strip. A1, A2, S1 to S8, U3 and U4 are terminals of SB-1, not of the controller

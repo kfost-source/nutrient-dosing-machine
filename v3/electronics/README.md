@@ -2,7 +2,7 @@
 Circuit boards that cannot be bought ready-made, or cost much more that way. All have schematics and layouts. No board is made. Their programs are in ../controls/boards, tested on a PC only. A qualified person must review everything first.
 - NDM-V3_circuits.pdf: all schematics, 31 pages. Each board also has its own KiCad 9 project folder
 - In the folder of each finished board: the layout (.kicad_pcb), a PDF of every layer, a picture, the shape with its parts for the 3D model (.step), and fabrication/ with the files a board maker asks for: copper layers and drill files, order notes (material, copper, finish), parts list and places of the parts
-- check_results.txt: 118 checks of the circuits, all pass. layout_results.txt: 160 checks of the finished layouts, all pass. boards_cost.csv: cost of each board. boards_parts.csv: every part with its part number, land pattern and price
+- check_results.txt: 119 checks of the circuits, all pass. layout_results.txt: 160 checks of the finished layouts, all pass. boards_cost.csv: cost of each board. boards_parts.csv: every part with its part number, land pattern and price
 
 ## Which boards, and why
 | Board | Used in | What it does | Could it be bought? |
@@ -15,7 +15,7 @@ Circuit boards that cannot be bought ready-made, or cost much more that way. All
 | LR-1 refill light, 7 a machine | prototype and production | Shows which filler to use | Perhaps; this one costs about 2 |
 | NB-K crop kit board | crop kits | Runs one crop kit, with or without the machine | A general controller would cost several times as much |
 | PLC-1 controller | production | The main controller: 24 outputs, 14 inputs, three data lines, memory, clock | Yes: the prototype uses an Arduino Opta with four output modules, about 795 against 119 |
-| OS-1 safety board | production | Outlet check, water stop and two watchdogs, apart from the controller | Yes: the prototype uses a second Opta and a bought watchdog relay, about 380 against 49 |
+| OS-1 safety board | production | Outlet check, water stop and two watchdogs, apart from the controller | Yes: the prototype uses a second Opta and a bought watchdog relay, about 380 against 50 |
 
 No own board: the tray and floor leak sensors (two contacts and one resistor), and the screen. A 7 in screen with its own HDMI link and a small bought computer cost about 70 USD more per machine than a screen board of our own, but that board would be the hardest to design and to prove.
 Prices are USD each, for 1,000 machines. Most come from estimates (basis e in boards_parts.csv). Nobody has quoted.
@@ -41,6 +41,7 @@ What the layouts changed:
 - WB-1 and NB-K have four layers instead of two, about 2 to 3 USD more each. SP-1 needs copper of double thickness
 - NB-K: the pump plug would have fitted the power sockets, and the watering pump would then have run without a stop. Its plug is now of a bigger size, and the probe plugs have five poles, so none of the three kinds fits the socket of another
 - PLC-1 and OS-1: many plugs had the same size. The 24 V plug would have fitted the 5 V socket of the screen computer, and the plug of the relay K4 the socket of the stop button's two channels. Plugs that could do harm in a wrong place now differ in size or poles. Plugs of the same kind are contacts and sensors, or two sockets of one line. The nine zone valves share one 12-pole plug
+- OS-1, revision B: an input for the reset button by a wire of its own. Until now only a message from the controller could reset the outlet check, so a program running wild could have reset it too. Found while the prototype's program was written
 - PLC-1: two small output chips (SV-01 and K3) had the wrong land pattern. Their metal tab carries 24 V and would have been soldered to 0 V. The comparison of layout and circuit found it; corrected. Tracks around the processor are 0.15 mm wide
 
 ## More about SB-1

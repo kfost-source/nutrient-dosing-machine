@@ -2,20 +2,20 @@ USD                               one at 1,000
 Water path                       2812     1765
 Dosing and sensors               2364     1319
 Tanks and bottles                 566      276
-Electrical                       3824     1442
+Electrical                       3887     1443
 Frame and body                   2859     1367
 Locks and guards (new)            109       32
 Assembly, test, packing          2700      663
-Overhead (Version 1 rule)        2423        -
-TOTAL                           17658     6864
+Overhead (Version 1 rule)        2430        -
+TOTAL                           17727     6865
 Share of the 1,000-unit parts cost that has a public price behind it: 56%
 At 1,000 units, split by how well it is known:
    parts with a public price        3490  (4844 at today's single-piece prices; the 28% discount is assumed)
-   parts that are estimates         2711, of which frame and panels 619, own circuit boards 387, wire 173
+   parts that are estimates         2712, of which frame and panels 619, own circuit boards 388, wire 173
    assembly, test, packing          663  (estimate)
-   with no discount on the public prices the total would be 8218
+   with no discount on the public prices the total would be 8219
 Before the cheaper parts: 6,967. Before the last part numbers: 6,535. Before the build drawings: 6,272. Before the finished 3D model: 6,490. Before the circuits of the own boards: 6,689. Before the layout of board SB-1: 6,812. Before the other layouts: 6,842. Before the last wires in the model: 6,854
 Not taken: half price on valves by contract, and own electronics behind the probes. Neither has a price behind it; bare probes cost 160 to 177, more than the complete ones
 The wall adapter stays in the box: the owner chose that on 22 December 2026
-On Version 1's own basis this list comes to 7347, against 7,455 for Version 1
-101 lines, 0 without a part number or drawing, 33 custom, 20 still an estimate
+On Version 1's own basis this list comes to 7348, against 7,455 for Version 1
+103 lines, 0 without a part number or drawing, 33 custom, 21 still an estimate

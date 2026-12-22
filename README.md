@@ -6,21 +6,27 @@ A cart that fits through a door and acts as the central brain of a hydroponic ga
 adjusts pH and strength, and feeds up to eight crop zones, each with its own recipe. It is sized for about 40 m² of vegetables, herbs and
 fruit.
 
-**Current version: 3.7.0**, in [`v3/`](v3/). The original machine (PR-02) is version
+**Current version: 3.8.0**, in [`v3/`](v3/). The original machine (PR-02) is version
 1.0.0: [see it as it was](https://github.com/kfost-source/nutrient-dosing-machine/tree/60a69491a74221d244316ca855be12d0e9bd1692). [What changed](CHANGELOG.md).
 
 > **Status: a design on paper, not a product. No version has been built or run on hardware.**
 >
-> - The controller program and the programs of our own boards have only run in simulation, never on a real chip.
+> - The programs of the controllers and of our own boards have only run in simulation, never on a real chip.
 > - Strength figures are hand calculations.
 > - No seller has quoted, so every cost is an estimate.
 > - The sizes of the motor valves are assumed. Measure the real parts first.
 > - None of our own circuit boards has been made or tried. All ten have a layout, and an electronics engineer should review them before anyone
->   orders them. The part that ties their programs to the chips' pins is still missing.
-> - **Don't use the controller program on a real machine yet.** The part that connects it to a real controller isn't written yet, so the
+>   orders them.
+> - **Don't use the controller programs on a real machine yet.** They were never built with the makers' real tools and never ran on a real
+>   controller. The pump, scale and level boards also still lack the program part that drives their chips' pins, so the
 >   [building guide](v3/guides/building_guide.md) can be followed only up to stage 9.
 > - Nobody has built or used a machine with the guides. A welder, a machinist and a qualified electrician should look at the plans before work
 >   starts. Nothing is certified.
+>
+> **Correction to 3.0.0 through 3.7.0:** joining all the parts for the real controller showed more mistakes. The worst is in 3.5.0 through 3.7.0:
+> the program for the probes asked for the wrong value and would have read the water temperature as pH. The EC stock and pH up bottles had no
+> level reading, a wet tray also raised a false outlet alarm, and a message alone could reset the safety board OS-1. Version 3.8.0 fixes them, in
+> simulation: see [the full list](v3/controls/README.md). Don't use the older programs or the older OS-1 plans.
 >
 > **Correction to 3.0.0 through 3.6.0:** with the older controller program, a brand-new machine could never make its first batch, and a power cut
 > made it forget its probe calibration and the dates of its safety tests. Version 3.7.0 fixes both, in simulation.
@@ -31,7 +37,7 @@ fruit.
 >
 > **Correction to 3.1.0 through 3.3.0:** the plans of the two boards for production had mistakes. Two small output chips on the main controller
 > would have joined 24 V to 0 V. A 24 V plug also fitted the screen computer's 5 V socket, and a relay plug fitted the stop button's
-> socket. Version 3.4.0 fixes them. Don't use the older plans of PLC-1 and OS-1.
+> socket. Version 3.4.0 fixes them. Don't use the older plans of these boards.
 >
 > **Correction to 3.1.0 and 3.2.0:** on the crop kit board, the pump plug also fitted a socket that is always live, so the watering pump could
 > have run nonstop. Version 3.3.0 fixes this with plugs of different sizes. Don't use the older crop kit board.
@@ -53,11 +59,11 @@ fruit.
 | Power | 24 V DC, about 36 W on a peak day |
 | Controller | prototype: Arduino Opta with four output modules, our own pump and scale boards, and a separate 10.1 inch touchscreen |
 | Safety | hard-wired emergency stop, watchdog, high-level switch, a limit on house water, and a separate check of pH and strength at the outlet |
-| Cost | about $6,860 each at 1,000 units, about $17,660 for one prototype (estimates) |
+| Cost | about $6,860 each at 1,000 units, about $17,730 for one prototype (estimates) |
 | Guides | [building guide](v3/guides/building_guide.md) and [user guide](v3/guides/user_guide.md), not tried on a real machine |
 | Build drawings | [88 sheets](v3/drawings/NDM-V3_build_drawings.pdf) |
 | Circuits | [31 pages of schematics](v3/electronics/NDM-V3_circuits.pdf) and [layouts](v3/electronics/) for all ten boards of our own |
-| Fault handling | 111 of 111 simulated test lines pass; 144 of 145 part faults end safely in simulation |
+| Fault handling | 111 of 111 simulated test lines and 19 of 19 tests of the prototype's controller programs pass; 144 of 145 part faults end safely in simulation |
 
 ## What is new in Version 3
 
@@ -94,7 +100,7 @@ maker's published sizes. Others, the motor valves among them, are stand-ins:
 
 | Folder | Contents |
 |---|---|
-| [`v3/`](v3/) | **Version 3, the current design:** building and user guides, build drawings, 3D model, parts list, circuits, requirements, diagrams, controller program, hazard study and calculations |
+| [`v3/`](v3/) | **Version 3, the current design:** building and user guides, build drawings, 3D model, parts list, circuits, requirements, diagrams, controller programs, hazard study and calculations |
 | [`PR-02.md`](PR-02.md) | the front page of the original machine, Version 1, with its pictures and turntable video |
 | `docs/`, `drawings/`, `controls/`, `cad/`, `electrical/`, `calc/`, `renders/`, `blender/` | the original machine, unchanged |
 
