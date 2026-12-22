@@ -14,7 +14,7 @@ What each board refuses by itself, whatever the controller asks:
 
 When a board is silent or ill, the controller keeps the last good reading (a dead scale is not an empty tank), holds the batch where it matters, and shows which board it is.
 
-Still to do, on real boards: the thin layer that moves these values to and from the chip's pins (clock, serial ports, timers, converter, start-up checks, the chip's own watchdog), calibration values in the chip's memory, and finding out the numbers marked "to be measured", like mL for one pump turn and pulses for one litre.
+The part that joins these programs to the pins of the boards' chips is in chip/, with ready-made files to load and 31 tests on a simulated chip.
+Still to do, on real boards: find out the numbers marked "to be measured", like mL for one pump turn and pulses for one litre, and everything on the list at the end of chip/README.md.
 Speed: the data lines are made for 115,200 baud. The prototype runs all of them at 38,400, because its bought controller has a single line and the probes go no faster.
 Run: g++ -std=c++11 -O2 -Wall -I../core -I../../zone-kit test_boards.cpp -o tb && ./tb
-Size: built for the boards' own kind of chip (Cortex-M0+), each program's logic takes 3 to 6 KB of its 32 KB and under 0.3 KB of memory. The pin layer comes on top.

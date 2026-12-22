@@ -23,10 +23,13 @@ study that is not published here.
 
 - **Don't use the controller programs on a real machine yet.** The programs for the prototype's two bought controllers have only run on a PC.
   They were never built with the makers' real tools and never ran on a real controller.
-- **One part is still missing.** The pump, scale and level boards have no program part yet that drives their chips' pins. Without it they don't
-  answer, and the machine can't start.
-- **Nobody has built or used a machine with the guides.** The [building guide](guides/building_guide.md) can be followed only up to stage 9,
-  because stage 10 needs that missing part.
+- **The programs of our own boards have only run on a simulated chip,** never on a real one. The files to load are in
+  [`controls/boards/chip/`](controls/boards/chip/). The level sensor and scale programs were compared with summaries of the maker's data sheets, not
+  the full documents. The settings of the voltage converter inside the chips haven't been compared yet: they come from a sister chip.
+- **Whoever builds the first machine needs someone who can read the programs and correct them at the bench.** Expect small corrections.
+- **Nobody has built or used a machine with the guides.** The [building guide](guides/building_guide.md) now covers all 11 stages, because every
+  program of the prototype is written.
+- **The later controller board PLC-1 has no finished program yet.** The prototype uses bought controllers instead.
 - **Don't use the controller or board programs of versions 3.0.0 to 3.7.0.** Joining all the parts showed more mistakes. The program for the
   probes, added in 3.5.0, asked for the wrong value and would have read the water temperature as pH. The EC stock and pH up bottles had no level
   reading. A wet tray also raised a false outlet alarm. All are fixed in simulation, and [`controls/README.md`](controls/README.md) has the full list.
@@ -40,8 +43,6 @@ study that is not published here.
   the valve could stay half open. In the simulation, the next delivery then sent 29 L to the wrong crop. This version corrects it.
 - **None of our own circuit boards has been made or tried.** All ten designs have a layout. An electronics engineer should review them
   before anyone orders them.
-- **The board programs have only run in simulation.** They have never run on a real chip, and the part that ties them to the chips' pins is
-  still missing. They are in [`controls/boards/`](controls/boards/).
 - **Don't use the PLC-1 plans of versions 3.1.0 to 3.3.0 either.** PLC-1 and OS-1 are for production only. On PLC-1, two small output chips
   would have joined 24 V to 0 V. The 24 V plug of OS-1 also fitted the screen computer's 5 V socket, and a relay plug fitted the stop
   button's socket. This version corrects all three.
@@ -72,7 +73,7 @@ study that is not published here.
 | [`v3_stock_packs.csv`](v3_stock_packs.csv) | grams of each salt in a stock pack |
 | [`electronics/`](electronics/) | [schematics of our own ten boards in one PDF](electronics/NDM-V3_circuits.pdf), 31 pages, with the KiCad 9 projects, the reasons for each board, checks, parts and cost. Each board also has a PDF of its layers, a picture, a 3D shape and the files a board maker asks for |
 | [`diagrams/`](diagrams/) | [plumbing, power, controller wiring and crop kit](diagrams/NDM-V3_plumbing_and_wiring.pdf), with lists and a rule check |
-| [`controls/`](controls/) | controller program, [the programs of the prototype's two bought controllers](controls/firmware/) with their wiring list, [the programs of our own boards](controls/boards/), simulated machine, 111 test lines, 60 board tests, 19 tests of the controllers' programs, and touchscreen |
+| [`controls/`](controls/) | controller program, [the programs of the prototype's two bought controllers](controls/firmware/) with their wiring list, [the programs of our own boards](controls/boards/) with [files ready to load](controls/boards/chip/), simulated machine, 111 test lines, 60 board tests, 19 tests of the controllers' programs, 31 tests on a simulated chip, and touchscreen |
 | [`hazard/`](hazard/) | part-by-part hazard study |
 | [`zone-kit/`](zone-kit/) | the kit that stands at each crop: sizes, cost, program, 13 test cases, 3D model |
 | [`calcs/`](calcs/) | calculations for cost, pressure and flow, pH, shelves, joints, handles and casters, with their results |
@@ -144,6 +145,9 @@ g++ -std=c++11 -O2 -I../core -I../../zone-kit test_boards.cpp -o tb && ./tb
 cd controls/firmware
 g++ -std=c++11 -O2 -w -I. -Ipc -I../core -I../boards -I../sim -I../../zone-kit test_firmware.cpp -o tf -pthread && ./tf
 ```
+
+The 31 tests on a simulated chip need more: see [`controls/boards/chip/README.md`](controls/boards/chip/README.md). `python3 controls/boards/chip/check_registers.py`
+compares the chip's register addresses with an independent list.
 
 The hazard run takes a while: see [`hazard/README.md`](hazard/README.md). `python3 diagrams/check.py` runs the wiring and plumbing
 rules, `python3 electronics/check_boards.py` checks the circuits, and `python3 tools/check_numbers.py` compares the numbers in all the files.

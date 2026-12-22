@@ -85,7 +85,7 @@ DOS-25,Rejected batch diluted to pH 5.0 before drain,Needs a physical test,In th
 DOS-26,Zone pH inside the crop range over 7 days (target),Not met,"Much closer. By calculation every crop settles within 0.4 of its goal for waters from 0 to 125 mg/L, 0.12 on average. Cucumber ends at 5.8 at most against a range of 5.0 to 5.5. Plant uptake over 7 days is not included"
 CTL-01,Runs with no screen or network,Met on paper,"Version 3 code, simulated"
 CTL-02,"Screen can request, never bypass",Met on paper,
-CTL-03,Free archived tools and a second controller,Still to be designed,"Same code on the bought controller and on own board PLC-1. Its circuit is drawn in KiCad, free and open; the program for the bought controllers is written and passes 19 cases on a PC, never built with the real tools; the part for PLC-1's own chip is not written"
+CTL-03,Free archived tools and a second controller,Still to be designed,"Same code on the bought controller and on own board PLC-1. Its circuit is drawn in KiCad, free and open; the program for the bought controllers is written and passes 19 cases on a PC, never built with the real tools; the programs of the own boards pass 31 tests on a simulated chip; the part for PLC-1's own chip is not written"
 CTL-04,"Dose limits by rate, batch and day",Met on paper,
 CTL-05,Crops survive 24 h alone,Met on paper,Simulated: every crop gets a full peak day of water with the machine off
 CTL-06,Harm limits per crop and stage,Met on paper,Limits table carried over

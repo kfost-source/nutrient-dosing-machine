@@ -1,5 +1,5 @@
 // Programs of the own boards SB-1 (pumps and lights), WB-1 (scales) and LT (level strips), and the controller's side of data line B1. Version 3.
-// Portable C++11, no heap. Everything that decides something is in here and is tested on a PC. What is missing is the thin layer that moves these values to and from the pins of the STM32C0 chips.
+// Portable C++11, no heap. Everything that decides something is in here and is tested on a PC. chip/ joins it to the pins of the STM32C0 chips.
 // Tested in simulation only, never on a real board.
 //
 // Data line B1: RS-485, 115,200 baud, 8N1, Modbus RTU, so the bought prototype controller can speak it with its standard library. The controller asks, a board answers.

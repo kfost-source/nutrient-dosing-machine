@@ -2,13 +2,13 @@
 Reworked copy of Version 1's portable core, simulator and screens (MIT license, as the original). Checked in simulation only. It has never run on a real board.
 - core/ndm3_core.h: the controller. Portable C++11, no heap. Also holds OutletStop, the separate outlet check, and WaterStop, the limit on house water. Both are meant for the processor on safety board OS-1, each with its own relay.
 - sim/plant.h: simulated machine: volumes, flows, scale, simple carbonate and phosphate chemistry, faults. Flows and stock strengths are design estimates.
-- boards/: the programs of our own circuit boards, with their own README and 60 tests. Every case below runs through them.
+- boards/: the programs of our own circuit boards, with their own README and 60 tests, and in boards/chip the finished programs for their chips with 31 tests on a simulated chip. Every case below runs through them.
 - sim/sim.cpp: 111 test lines. S, F and R are Version 1's 22 cases; its one random double-fault case is now four sets of 40. N cases are new. Z cases cover the crop-zone kits. W cases cover the water stop. B cases break a board or its cable. U cases are the first start. Results in sim/results.csv.
 - firmware/: the programs of the prototype's two bought controllers, with their own README, wiring and 19 test cases on a PC.
 - sim/live.cpp, hmi/server.py, hmi/index.html: the screens, on the simulated machine or, with --serial, on the real controller.
 Run the tests: cd sim; g++ -std=c++11 -O2 -Wall -Wno-misleading-indentation -I../core sim.cpp -o sim -pthread; ./sim
 Run the screens: cd hmi; python3 server.py --sim, then open http://localhost:8080
-Not done: the part that drives the pins of our own boards' chips, a first build with the real Arduino tools, two years of logs, signed updates.
+Not done: a first build with the real Arduino tools, a first run on real chips, the same part for the later controller PLC-1, two years of logs, signed updates.
 Process: weigh in water, titrate it with the machine's own acid, add acid to 91% of the need, air, A, B, C each by weight and EC, check strength (a weak batch gets more A, B and C together, EC stock for the last 3% at most), blend with plain water on the way out, test both valves, rinse.
 Crop areas, strengths and tank sizes now follow the 40 m2 crop plan. The first run used Version 1 areas and small tanks by mistake; all cases were rerun.
 First start (screen page Set up, 22 December 2026): a new machine makes nothing until seven steps are done: scales set with a known weight, small water tank, level strips set with 4 L of plain water in each stock tank, probes in the cups, pumps and tubes (every pump runs and is weighed, about an hour by itself), the house's water measured with the machine's own acid, and the safety test. The machine does about 1.3 h of it by itself in the simulation. The same page fills the tube of a new pump and sets a new scale or strip board. It also sends 10 L of plain water through one outlet to test hose, valve and meter. Outlets are switched on and off on the Recipes page, and an outlet without a kit can be given one batch from the Overview page.

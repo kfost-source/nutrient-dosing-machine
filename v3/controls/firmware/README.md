@@ -36,6 +36,6 @@ Run: g++ -std=c++11 -O2 -w -I. -Ipc -I../core -I../boards -I../sim -I../../zone-
 
 ## Open
 - First build with the real tools, then every terminal by hand, before any pump has power
-- The programs of our own boards still need the small part that drives their chips' pins (../boards). Without it SB-1, WB-1 and the level strips do not answer, and the machine cannot start
-- PLC-1 and OS-1, our own controllers for production, need the same small part
+- The programs of our own boards are ready to load (../boards/chip) and have run on a simulated chip only
+- PLC-1, our own controller for production, still needs its own version of this program
 - Whether the reason for a restart can be read on this controller. If not, a restart by the watchdog shows as a power cut, which is handled the same safe way

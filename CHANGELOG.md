@@ -2,6 +2,35 @@
 
 No version has been built, tested on hardware or certified.
 
+## 3.9.0, 22 December 2026
+
+The last missing program part is written, so the building guide now covers all 11 stages. Nothing has run on a real board or controller.
+
+Added
+- [the finished programs of our own boards](v3/controls/boards/chip/), with files ready to load: pump board SB-1, scale board WB-1, the level strips,
+  the crop kit board NB-K and the later safety board OS-1
+- 31 tests that run these finished programs on a simulated chip. All pass
+- a check of 81 register addresses against an independent list
+- two steps in the building guide for loading the programs, and a list of what to check on the first real boards
+- [notices](LICENSES/third-party-board-programs.md) for the small pieces of others' work in these programs
+
+Changed
+- the building guide's check of the stop button in stage 9 now runs with the controller's fuse out, because its program is loaded by then
+
+Known limits
+- **don't use the programs on a real machine without someone who can read them and correct them at the bench.** The two bought controllers' programs
+  were never built with the makers' real tools. The boards' programs have only run on a simulated chip
+- the level sensor and scale programs were compared with summaries of the maker's data sheets, not the full documents. The settings of the voltage
+  converter inside the chips haven't been compared yet
+- the later controller board PLC-1 has no finished program yet. The prototype doesn't need it
+- the 3D model doesn't show the two 12 V converters and the isolating hub yet, about 0.2 kg together
+- nobody has built or used a machine with the guides. A welder, a machinist and a qualified electrician should look at the plans before work
+  starts
+- no board has been made or tried, and an electronics engineer should review them all before anyone orders them
+- cable sizes and paths are estimates, and strength figures are hand calculations
+- no seller has quoted
+- the sizes of the motor valves are assumed: measure the real parts first
+
 ## 3.8.0, 22 December 2026
 
 The programs for the prototype's two bought controllers are written. Joining all the parts for them showed more mistakes, now fixed in simulation.

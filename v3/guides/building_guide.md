@@ -2,7 +2,7 @@
 
 **Nobody has built this machine yet.** This guide is the order worked out from the 3D model, the drawings and the simulated machine. Expect to find mistakes, write them down, and stop when something does not fit.
 
-What you can do today: everything up to and including stage 9. The programs for the two bought controllers are written (controls/firmware) but have never been built with the real tools. Stage 10 still waits for one last piece: the small part that drives the chips' pins on our own boards SB-1, WB-1 and the level strips.
+What you can do today: all eleven stages, because every program of the prototype is written now. But none of them has ever run on a real controller or board, only on a computer. Whoever builds the first machine needs someone who can read the programs and correct them at the bench.
 
 Three people should look at this before work starts: a welder and a machinist at the sheets, and a qualified electrician at the wiring. The wire and fuse sizes come from calculated loads.
 
@@ -32,7 +32,9 @@ Usual torque for stainless screws, not tested here: M3 on circuit boards 0.5 N m
 | 1.2 | Before anything is cut, go through the 16 points of "Measure before cutting" with the real parts in hand. The motor ball valves come first: they decide whether both rows of outlets fit. | README.md |
 | 1.3 | Have the circuit boards made and stocked. The prototype needs SP-1, SB-1, WB-1, LD-1, seven LR-1, three LT and one LT-W. | electronics/, folder fabrication of each board |
 | 1.4 | Build and try board SP-1 on the laboratory supply: it must let 24 V through and cut off at 18 V, at 33 V, at 50 V and with the wires reversed. | electronics/README.md |
-| 1.5 | Stick one level strip LT on a real black tank and try it with water. The whole idea of reading through the wall depends on this. | Sheet 301 |
+| 1.5 | Load the programs of SB-1, WB-1 and the four level strips on the bench, one board at a time, and see the green light blink. Set the solder bridges of the strips first. | controls/boards/chip/README.md |
+| 1.6 | Load the programs of the two bought controllers. This is their first build with the real tools, so expect to correct small things. | controls/firmware/README.md |
+| 1.7 | Stick one level strip LT on a real black tank and try it with water. The whole idea of reading through the wall depends on this. | Sheet 301 |
 
 **Check:** a list with all 16 measured sizes, and every sheet that needs another hole is changed.
 
@@ -171,8 +173,8 @@ Use diagrams/ sheets 2 and 3, wire_list.csv for size and fuse, and signal_list.c
 | 9.2 | Go down to 19 V, then up to 32.5 V. | SP-1 cuts off below about 19.8 V and above about 31.8 V. |
 | 9.3 | Off. Put in F1, limit 2 A. On. | Lights on the controller and on all boards. Screen starts. Prototype: PS-03 and PS-04 give 12 V before their wires go on. |
 | 9.4 | Off. Add F2 and F4. On. | Safety board and SR-1 have power. K1 and K2 stay open. |
-| 9.5 | Press the stop button, release it, press reset. Without a running program the watchdog must keep K1 and K2 open. | Bus 2 stays dead. The red lamp is on. |
-| 9.6 | Off. Slide in the drip tray on its slides, fit deck, collars, filler plates and the refill lights bonded down all round, then rear skin and doors with their key latches, acid cover with its lock, work top with the five cups, handles. | Sheets 131, 132, 135 to 139, 140 to 145, 152, 162, 170 to 173, 305; TR-01, TR-02, FR, SK |
+| 9.5 | Off. Take F1 out again. On. Press the stop button, release it, press reset. The controller has no power now and gives no pulse, so the watchdog must keep K1 and K2 open. | Bus 2 stays dead. The red lamp is on. |
+| 9.6 | Off. Put F1 back. Slide in the drip tray on its slides, fit deck, collars, filler plates and the refill lights bonded down all round, then rear skin and doors with their key latches, acid cover with its lock, work top with the five cups, handles. | Sheets 131, 132, 135 to 139, 140 to 145, 152, 162, 170 to 173, 305; TR-01, TR-02, FR, SK |
 | 9.7 | Stick on the labels of the list in the user guide. | |
 
 **Check:** length at most 1,000 mm, width at most 610 mm. The tray stops about 460 mm out. Push sideways at the top with a spring scale, machine empty: it must stand at 250 N. Catch it with a strap while you try.
@@ -180,9 +182,9 @@ Use diagrams/ sheets 2 and 3, wire_list.csv for size and fuse, and signal_list.c
 ![The finished machine, screen end](../pictures/layout-3/02-finished-screen-end.jpg)
 
 ## Stage 10: first start
-This stage waits for the program part named at the top. With it, the machine leads you through seven steps on the page **Set up**. It makes nothing before the last one is done. Have ready: 5 kg and 2 kg weights, fresh pH 4 and pH 7 buffer, EC standard 1.41 mS/cm, the filled acid, pH up and EC bottles, and an open house tap that gives at least 5 L a minute.
+The machine leads you through seven steps on the page **Set up**. It makes nothing before the last one is done. Have ready: 5 kg and 2 kg weights, fresh pH 4 and pH 7 buffer, EC standard 1.41 mS/cm, the filled acid, pH up and EC bottles, and an open house tap that gives at least 5 L a minute.
 
-First, with fuses F5 to F11 out, load the two controller programs (controls/firmware/platformio.ini, one controller at a time on USB) and the programs of our own boards. Start the screen with the USB port of the controller. The page **Overview** names every board that does not answer. Check the high switch, tray sensor, reset button and wand trigger one by one with a multimeter at their terminals. Then put the fuses in one by one, watching the current.
+The programs are in the controllers and boards since stage 1. First, with fuses F5 to F11 out, start the screen with the USB port of the controller. The page **Overview** names every board that does not answer. Check the high switch, tray sensor, reset button and wand trigger one by one with a multimeter at their terminals. Then put the fuses in one by one, watching the current.
 
 | Step on the screen | What you do | What the machine does |
 |---|---|---|
