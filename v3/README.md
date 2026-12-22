@@ -29,8 +29,12 @@ study that is not published here.
 - **Whoever builds the first machine needs someone who can read the programs and correct them at the bench.** Expect small corrections.
 - **Nobody has built or used a machine with the guides.** The [building guide](guides/building_guide.md) now covers all 11 stages, because every
   program of the prototype is written.
-- **Don't order the later controller board PLC-1, from any version.** Two of its chips answer at the same address and would disturb each other.
-  That isn't corrected yet, and the board has no finished program. The prototype uses bought controllers instead.
+- **Never use the PLC-1 plans of versions 3.1.0 to 3.10.0.** On this later controller board, two chips answered at the same address and would have
+  disturbed each other. Revision B leaves one of them out. The prototype uses bought controllers instead.
+- **Don't order PLC-1 yet, from this version either.** The corrected board still carries the printed name "rev A" by mistake, so nobody could tell
+  it from the old one. Its program has only run on a simulated chip.
+- **The signature lock in PLC-1's processor is untried and can't be undone.** Lose its key, and no new program can ever go into that board. The
+  USB number in its program is one for tests, so a machine that is sold needs its own.
 - **Don't use the controller programs of versions 3.0.0 to 3.9.0.** A stuck EC pump could make the machine take a healthy crop for a weak one and
   feed it up to 14% too strong. After a power cut or a stop, the outlet check could also stop the next delivery for no reason. Both are fixed in
   simulation.
@@ -48,7 +52,7 @@ study that is not published here.
   the valve could stay half open. In the simulation, the next delivery then sent 29 L to the wrong crop. This version corrects it.
 - **None of our own circuit boards has been made or tried.** All ten designs have a layout. An electronics engineer should review them
   before anyone orders them.
-- **Don't use the PLC-1 plans of versions 3.1.0 to 3.3.0 either.** PLC-1 and OS-1 are for production only. On PLC-1, two small output chips
+- **Versions 3.1.0 to 3.3.0 had more mistakes on these two boards.** PLC-1 and OS-1 are for production only. On PLC-1, two small output chips
   would have joined 24 V to 0 V. The 24 V plug of OS-1 also fitted the screen computer's 5 V socket, and a relay plug fitted the stop
   button's socket. This version corrects all three.
 - **Don't use the crop kit board of version 3.1.0 or 3.2.0.** Its pump plug also fitted a socket that is always live, so the watering pump
@@ -61,7 +65,7 @@ study that is not published here.
 - **Strength is calculated by hand,** with simple beams and joints. Lifting one end of the full machine by a handle stays just under our own
   safety margin (2.8 against 3), so empty it first.
 - **The mixing recipe needs jar tests,** and the acid step needs a test with real water.
-- Of 144 requirements, 66 are met on paper, 52 need a physical test, 18 still have to be designed, 6 are not met and 2 were waived: see
+- Of 144 requirements, 66 are met on paper, 53 need a physical test, 17 still have to be designed, 6 are not met and 2 were waived: see
   [`v3_requirements.csv`](v3_requirements.csv).
 - One of the 145 simulated part faults does not end safely: a wand leak that needs two faults at once and spills about 3 L on the floor.
 
@@ -78,7 +82,7 @@ study that is not published here.
 | [`v3_stock_packs.csv`](v3_stock_packs.csv) | grams of each salt in a stock pack |
 | [`electronics/`](electronics/) | [schematics of our own ten boards in one PDF](electronics/NDM-V3_circuits.pdf), 31 pages, with the KiCad 9 projects, the reasons for each board, checks, parts and cost. Each board also has a PDF of its layers, a picture, a 3D shape and the files a board maker asks for |
 | [`diagrams/`](diagrams/) | [plumbing, power, controller wiring and crop kit](diagrams/NDM-V3_plumbing_and_wiring.pdf), with lists and a rule check |
-| [`controls/`](controls/) | controller program, [the programs of the prototype's two bought controllers](controls/firmware/) with their wiring list, [the programs of our own boards](controls/boards/) with [files ready to load](controls/boards/chip/), [signed updates](controls/update/), simulated machine, 112 test lines, 60 board tests, 21 tests of the controllers' programs, 31 tests on a simulated chip, and touchscreen |
+| [`controls/`](controls/) | controller program, [the programs of the prototype's two bought controllers](controls/firmware/) with their wiring list, [the same program for our own controller PLC-1](controls/firmware/plc1/), [the programs of our own boards](controls/boards/) with [files ready to load](controls/boards/chip/), [signed updates](controls/update/), simulated machine, 112 test lines, 60 board tests, 21 tests of the controllers' programs, 45 tests on simulated chips, [the free tools used](controls/TOOLS.md), and touchscreen |
 | [`hazard/`](hazard/) | part-by-part hazard study |
 | [`zone-kit/`](zone-kit/) | the kit that stands at each crop: sizes, cost, program, 13 test cases, 3D model |
 | [`calcs/`](calcs/) | calculations for cost, pressure and flow, pH, shelves, joints, handles and casters, with their results |
@@ -151,7 +155,8 @@ cd controls/firmware
 g++ -std=c++11 -O2 -w -I. -Ipc -I../core -I../boards -I../sim -I../../zone-kit test_firmware.cpp -o tf -pthread && ./tf
 ```
 
-The 31 tests on a simulated chip need more: see [`controls/boards/chip/README.md`](controls/boards/chip/README.md). `python3 controls/boards/chip/check_registers.py`
+The 45 tests on simulated chips need more: see [`controls/boards/chip/README.md`](controls/boards/chip/README.md) and
+[`controls/firmware/plc1/README.md`](controls/firmware/plc1/README.md). `python3 controls/boards/chip/check_registers.py`
 compares the chip's register addresses with an independent list.
 
 The hazard run takes a while: see [`hazard/README.md`](hazard/README.md). `python3 diagrams/check.py` runs the wiring and plumbing

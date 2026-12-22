@@ -1,6 +1,6 @@
 # Notices for the programs of our own boards
 
-These notices cover pieces of others' work in `v3/controls/boards/chip/`. Everything else there is ours, under [MIT](MIT.txt).
+These notices cover pieces of others' work in `v3/controls/boards/chip/` and `v3/controls/firmware/plc1/`. Everything else there is ours, under [MIT](MIT.txt).
 
 ## stm32-metapac
 
@@ -10,8 +10,16 @@ holder. We use it under MIT, with the text below.
 
 ## Zig compiler routines
 
-The files in `built/` were made with the Zig compiler. It adds small routines for arithmetic that the chip can't do by itself.
+The files in both `built/` folders were made with the Zig compiler. It adds small routines for arithmetic that the chips can't do by themselves.
 Copyright (c) Zig contributors, under MIT, with the text below.
+
+Zig took some of its mathematical routines from the C library musl. Copyright © 2005-2020 Rich Felker, et al., under the same MIT text. musl's
+[copyright file](https://git.musl-libc.org/cgit/musl/tree/COPYRIGHT) also names Sun Microsystems (1993, 2004), David Schultz, Steven G. Kargl, Bruce D.
+Evans, Stephen L. Moshier and Arm Limited for its mathematical code.
+
+## Register addresses of PLC-1
+
+`rp2350.h` was written for this project and compared with the chip maker's own description, which is not copied here.
 
 ## The MIT license text
 

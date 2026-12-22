@@ -40,5 +40,5 @@ Run: g++ -std=c++11 -O2 -w -I. -Ipc -I../core -I../boards -I../sim -I../../zone-
 - First build with the real tools, then every terminal by hand, before any pump has power
 - The programs of our own boards are ready to load (../boards/chip) and have run on a simulated chip only
 - Whether the memory library takes 32 bytes at a time, as the diary and the state need. By the chip's data it can
-- PLC-1, our own controller for production, still needs its own version of this program
+- PLC-1, our own controller for production, runs the same program: plc1/ has the part for its own chip
 - Whether the reason for a restart can be read on this controller. If not, a restart by the watchdog shows as a power cut, which is handled the same safe way

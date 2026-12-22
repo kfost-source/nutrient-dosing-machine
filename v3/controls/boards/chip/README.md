@@ -29,4 +29,4 @@ Each program takes 8 to 10 KB of the chip's 32 KB and under 0.6 KB of its memory
 - mL for one turn of each pump, and pulses for one litre of the kit's flow meter
 - The level sensor FDC1004 and the scale converter ADS1232 were compared with summaries of their maker's data sheets, by eye, not with the full documents side by side. Compared for the FDC1004: address, device number, the fields that choose plates and offset, rate, start and done bits, order of the bytes and size of one step. For the ADS1232: ready signal, order and number of bits, the 25th pulse, negative values, waiting after a change of channel, pulse widths and the start-up order. The start-up order was wrong and is corrected. No real part has been connected
 - The converter inside the chip is not compared yet: its registers are those of a sister chip, the STM32G0
-- PLC-1, the later main controller, has another kind of chip and no program of this kind yet
+- PLC-1, the later main controller, has another kind of chip. Its program is in ../../firmware/plc1

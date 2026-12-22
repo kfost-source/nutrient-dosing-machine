@@ -109,13 +109,11 @@ PLC-1_controller,U6,W25Q128JV,Winbond W25Q128JVSIQ,Package_SO:SOIC-8_5.3x5.3mm_P
 PLC-1_controller,R14,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 PLC-1_controller,C42,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 PLC-1_controller,C43,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
-PLC-1_controller,U7,FM24CL16B,Infineon FM24CL16B-G,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,1.3,e
 PLC-1_controller,U8,RV-3028-C7,Micro Crystal RV-3028-C7,Package_SON:MicroCrystal_C7_SON-8_1.5x3.2mm_P0.9mm,1.7,e
 PLC-1_controller,R15,4.7k,"any, 4.7k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 PLC-1_controller,R16,4.7k,"any, 4.7k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 PLC-1_controller,R17,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 PLC-1_controller,C44,0.22F 5.5V,Eaton KR-5R5H224-R or like,Capacitor_THT:CP_Radial_D14.0mm_P5.00mm,0.9,e
-PLC-1_controller,C45,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 PLC-1_controller,C46,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 PLC-1_controller,U9,74HC595,"any, 74HC595PW",Package_SO:TSSOP-16_4.4x5mm_P0.65mm,0.12,e
 PLC-1_controller,U10,74HC595,"any, 74HC595PW",Package_SO:TSSOP-16_4.4x5mm_P0.65mm,0.12,e

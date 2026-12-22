@@ -1,4 +1,4 @@
-PLC-1_controller, revision A. Prototype, not tested. Have a qualified person review it before ordering.
+PLC-1_controller, revision B. Prototype, not tested. Have a qualified person review it before ordering.
 4 copper layers, outline about 300 x 88 mm, all parts on the top side.
 Material: FR-4, 1.6 mm thick, copper 35 um outside, 18 to 35 um inside. Tracks down to 0.15 mm, gaps 0.2 mm, nine 0.2 mm holes under U3.
 Finish: lead-free tin or gold, fit for soldering. Smallest track and gap: see the job file in the zip.

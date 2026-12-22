@@ -19,8 +19,8 @@ KiCad's exception for designs lets us share them under CERN-OHL-P-2.0. See
 [KiCad's licence note](LICENSES/KiCad-libraries.md).
 
 **The programs of our own boards hold small pieces from others,** all under licences as permissive as ours. The register list in
-`v3/controls/boards/chip/chip_facts.json` comes from stm32-metapac. The finished `.hex` files in `v3/controls/boards/chip/built/` also hold a few
-arithmetic routines that the Zig compiler adds. Keep [these notices](LICENSES/third-party-board-programs.md) when you pass those files on.
+`v3/controls/boards/chip/chip_facts.json` comes from stm32-metapac. The finished programs in `v3/controls/boards/chip/built/` and
+`v3/controls/firmware/plc1/built/` also hold a few arithmetic routines that the Zig compiler adds. Keep [these notices](LICENSES/third-party-board-programs.md) when you pass those files on.
 
 None of these requires you to publish your own changes. The one file above only asks for the same licence if you share it.
 

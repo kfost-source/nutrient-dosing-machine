@@ -1,5 +1,5 @@
 # Circuits of the own boards, Version 3, 22 December 2026
-Circuit boards that cannot be bought ready-made, or cost much more that way. All have schematics and layouts. No board is made. Their programs are in ../controls/boards, tested on a PC and on a simulated chip only. The controller PLC-1 has no finished program yet. A qualified person must review everything first.
+Circuit boards that cannot be bought ready-made, or cost much more that way. All have schematics and layouts. No board is made. Their programs are in ../controls/boards, tested on a PC and on a simulated chip only. The program of the controller PLC-1 is in ../controls/firmware/plc1, tested the same way. A qualified person must review everything first.
 - NDM-V3_circuits.pdf: all schematics, 31 pages. Each board also has its own KiCad 9 project folder
 - In the folder of each finished board: the layout (.kicad_pcb), a PDF of every layer, a picture, the shape with its parts for the 3D model (.step), and fabrication/ with the files a board maker asks for: copper layers and drill files, order notes (material, copper, finish), parts list and places of the parts
 - check_results.txt: 119 checks of the circuits, all pass. layout_results.txt: 160 checks of the finished layouts, all pass. boards_cost.csv: cost of each board. boards_parts.csv: every part with its part number, land pattern and price
@@ -14,7 +14,7 @@ Circuit boards that cannot be bought ready-made, or cost much more that way. All
 | LD-1 light board | prototype and production | The inside light, and the plugs of the seven refill lights | Not in this shape |
 | LR-1 refill light, 7 a machine | prototype and production | Shows which filler to use | Perhaps; this one costs about 2 |
 | NB-K crop kit board | crop kits | Runs one crop kit, with or without the machine | A general controller would cost several times as much |
-| PLC-1 controller | production | The main controller: 24 outputs, 14 inputs, three data lines, memory, clock | Yes: the prototype uses an Arduino Opta with four output modules, about 795 against 119 |
+| PLC-1 controller | production | The main controller: 24 outputs, 14 inputs, three data lines, memory, clock | Yes: the prototype uses an Arduino Opta with four output modules, about 795 against 118 |
 | OS-1 safety board | production | Outlet check, water stop and two watchdogs, apart from the controller | Yes: the prototype uses a second Opta and a bought watchdog relay, about 380 against 50 |
 
 No own board: the tray and floor leak sensors (two contacts and one resistor), and the screen. A 7 in screen with its own HDMI link and a small bought computer cost about 70 USD more per machine than a screen board of our own, but that board would be the hardest to design and to prove.
@@ -68,9 +68,9 @@ The checks found four mistakes before the first release: a watchdog that could h
 ## Not checked, not done
 Heat on a real board, radio noise, real parts. Pin tables were read from the makers' data and KiCad's libraries, but every new symbol needs a second pair of eyes. The level strip must be tried on the real black tank wall. On WB-1 the plugs of the two scales are the same size: label them. 
 The output chip on PLC-1 and NB-K is now ITS724G, in stock at two sellers on 22 December 2026. The first choice, ITS716G, has the same pins but is on back order until mid 2027.
-**Known mistake on PLC-1, found on 22 December 2026 while its program was being planned, not corrected yet:** the memory for saved totals and the clock sit on the same two wires, and that memory (FM24CL16B) also answers at the clock's address. They would disturb each other. The state is kept in the flash memory anyway, so that part will most likely go. Do not order this board before it is corrected. The prototype does not use it.
+**PLC-1 is revision B since 22 December 2026.** Revision A had a mistake that writing its program brought to light: a memory chip for saved totals (FM24CL16B, U7) sat on the same two wires as the clock and also answered at the clock's address. It is taken out with its capacitor C45, and the totals are kept in the memory chip of the diary, in blocks used in turn. All other parts and tracks are where they were. Do not use the files of revision A (every release up to 3.10.0).
 
-Still open: the charge controller for solar panels, the program of PLC-1 with its own check of signatures, and a safety performance level.
+Still open: the charge controller for solar panels, a trial of PLC-1's own check of signatures, and a safety performance level.
 
 ## Run
 python3 make_boards.py writes the projects from boards.py (set KICAD_SYMBOLS to KiCad's symbols folder). Then, for each board, with KiCad 9: kicad-cli sch erc --format json --severity-all -o erc.json <board>.kicad_sch and kicad-cli sch export netlist -o <board>.net <board>.kicad_sch

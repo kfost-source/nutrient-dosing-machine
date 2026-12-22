@@ -18,6 +18,7 @@ v3/zone-kit/kits
 v3/controls/boards/tb
 v3/controls/firmware/tf
 v3/controls/boards/chip/out/
+v3/controls/firmware/plc1/out/
 v3/controls/hmi/journal*.csv
 # Keys for signed updates belong to each owner, never in here
 *.pem

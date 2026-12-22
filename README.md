@@ -6,7 +6,7 @@ A cart that fits through a door and acts as the central brain of a hydroponic ga
 adjusts pH and strength, and feeds up to eight crop zones, each with its own recipe. It is sized for about 40 m² of vegetables, herbs and
 fruit.
 
-**Current version: 3.10.0**, in [`v3/`](v3/). The original machine (PR-02) is version
+**Current version: 3.11.0**, in [`v3/`](v3/). The original machine (PR-02) is version
 1.0.0: [see it as it was](https://github.com/kfost-source/nutrient-dosing-machine/tree/60a69491a74221d244316ca855be12d0e9bd1692). [What changed](CHANGELOG.md).
 
 > **Status: a design on paper, not a product. No version has been built or run on hardware.**
@@ -20,10 +20,13 @@ fruit.
 > - **Don't use the controller programs on a real machine yet.** They were never built with the makers' real tools and never ran on a real
 >   controller. The programs of our own boards have only run on a simulated chip. The [building guide](v3/guides/building_guide.md) now covers all
 >   11 stages, but whoever builds the first machine needs someone who can read the programs and correct them at the bench.
-> - **Don't order the later controller board PLC-1.** Two of its chips share one address, in every version so far, and that isn't corrected yet.
->   The first machine doesn't use this board.
+> - **Don't order the later controller board PLC-1 yet.** Its circuit is corrected, but the board still carries the printed name "rev A" by mistake,
+>   so nobody could tell it from the old one. The first machine doesn't use this board.
 > - Nobody has built or used a machine with the guides. A welder, a machinist and a qualified electrician should look at the plans before work
 >   starts. Nothing is certified.
+>
+> **Correction to 3.1.0 through 3.10.0:** on the later controller board PLC-1, two chips answered at the same address and would have disturbed each
+> other. Version 3.11.0 leaves one of them out. Never use the older PLC-1 plans.
 >
 > **Correction to 3.0.0 through 3.9.0:** a pump for EC stock that never stops could make the machine take a healthy crop for a weak one and feed it
 > up to 14% too strong, in the simulation. After a power cut or a stop, the outlet check could also stop the next delivery for no reason. Version
@@ -69,7 +72,7 @@ fruit.
 | Guides | [building guide](v3/guides/building_guide.md) and [user guide](v3/guides/user_guide.md), not tried on a real machine |
 | Build drawings | [88 sheets](v3/drawings/NDM-V3_build_drawings.pdf) |
 | Circuits | [31 pages of schematics](v3/electronics/NDM-V3_circuits.pdf) and [layouts](v3/electronics/) for all ten boards of our own |
-| Fault handling | 112 of 112 simulated test lines and 21 of 21 tests of the prototype's controller programs pass; 31 of 31 tests of our own boards' programs pass on a simulated chip; 144 of 145 part faults end safely in simulation |
+| Fault handling | 112 of 112 simulated test lines and 21 of 21 tests of the prototype's controller programs pass; 45 of 45 tests of our own boards' programs pass on simulated chips; 144 of 145 part faults end safely in simulation |
 
 ## What is new in Version 3
 

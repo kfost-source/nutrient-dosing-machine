@@ -13,11 +13,11 @@ PASS  SP-1: every part has a part number or a value to buy by
 PASS  SP-1: every part has a land pattern
 PASS  SP-1: every capacitor on a 24 V line stands 50 V or more
 PASS  SP-1: every chip supply has a capacitor: 0 chips
-PASS  PLC-1: no wire that goes to one place only: 216 nets, 291 parts
+PASS  PLC-1: no wire that goes to one place only: 213 nets, 289 parts
 PASS  PLC-1: every part has a part number or a value to buy by
 PASS  PLC-1: every part has a land pattern
 PASS  PLC-1: every capacitor on a 24 V line stands 50 V or more
-PASS  PLC-1: every chip supply has a capacitor: 18 chips
+PASS  PLC-1: every chip supply has a capacitor: 17 chips
 PASS  OS-1: no wire that goes to one place only: 128 nets, 132 parts
 PASS  OS-1: every part has a part number or a value to buy by
 PASS  OS-1: every part has a land pattern

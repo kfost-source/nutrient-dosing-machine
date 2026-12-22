@@ -116,7 +116,7 @@ PASS  PLC-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
 PASS  PLC-1: every connection of the schematic is there, and no other
 PASS  PLC-1: size: 300 x 88 mm, 4 copper layers
 PASS  PLC-1: screw holes: 4 of 3.2 mm
-PASS  PLC-1: all parts are on the top side: 291 parts
+PASS  PLC-1: all parts are on the top side: 289 parts
 PASS  PLC-1: supply capacitor close to each RP2350 type chip: farthest 2.2 mm
 PASS  PLC-1: supply capacitor close to each TPS54360 type chip: farthest 3.2 mm
 PASS  PLC-1: supply capacitor close to each ITS724 type chip: farthest 2.2 mm

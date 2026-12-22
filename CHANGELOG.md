@@ -2,6 +2,40 @@
 
 No version has been built, tested on hardware or certified.
 
+## 3.11.0, 22 December 2026
+
+The mistake on the later controller board PLC-1 is corrected, and its program is written. The first machine doesn't use this board.
+
+Corrected
+- **on PLC-1 in 3.1.0 to 3.10.0, the memory for saved totals and the clock answered at the same address and would have disturbed each other.**
+  Revision B leaves that memory out and keeps the totals in the diary's memory chip. Never use the older PLC-1 plans
+
+Known mistake, not corrected yet
+- **don't order PLC-1 yet.** The corrected board still carries the printed name "rev A", in its layout, its picture and the files for the board
+  maker. Nobody could tell it from the old one
+
+Added
+- [the program of PLC-1](v3/controls/firmware/plc1/), with files ready to load. It is the same program as in the prototype, joined to our own board
+- 14 tests that run this finished program on a simulated chip, with the whole simulated machine behind it. All pass
+- signed updates can also load PLC-1, with one more check, 22 in all
+- [a list of the free tools](v3/controls/TOOLS.md) used, with their versions and licenses
+
+Known limits
+- **the signature lock in PLC-1's processor is untried and can't be undone.** Lose its key, and no new program can ever go into that board
+- the USB number in PLC-1's program is one for tests. A machine that is sold needs its own
+- **don't use the programs on a real machine without someone who can read them and correct them at the bench.** The two bought controllers' programs
+  were never built with the makers' real tools. The programs of our own boards have only run on simulated chips
+- loading an update onto a real controller was never tried
+- the level sensor and scale programs were compared with summaries of the maker's data sheets, not the full documents. The settings of the voltage
+  converter inside the small boards' chips haven't been compared yet
+- the 3D model doesn't show the two 12 V converters and the isolating hub yet, about 0.2 kg together
+- nobody has built or used a machine with the guides. A welder, a machinist and a qualified electrician should look at the plans before work
+  starts
+- no board has been made or tried, and an electronics engineer should review them all before anyone orders them
+- cable sizes and paths are estimates, and strength figures are hand calculations
+- no seller has quoted
+- the sizes of the motor valves are assumed: measure the real parts first
+
 ## 3.10.0, 22 December 2026
 
 Two more controller mistakes are fixed in simulation, and the machine keeps a diary and takes signed updates.
