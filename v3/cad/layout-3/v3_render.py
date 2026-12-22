@@ -27,6 +27,7 @@ VIEWS=dict(   # camera, target, lens, hidden systems, hidden names
  tray=((1.55,-1.95,1.15),(.52,-.02,.33),58,(),()),
  pumpbox=((.56,-.56,.755),(.335,.11,.693),78,('front door','DP-A','DP-B','DP-C','L-SA','L-SB','L-SC','L-DA','L-DB','L-DC'),('DB-01 lid','DB-01 lid seal','Lid screw M4x12','Sealing washer M4','Tag DP-A','Tag DP-B','Tag DP-C')),
  scalebox=((.05,1.02,.62),(.285,.53,.40),64,('rear skin',),()),
+ wires=((1.02,-.42,1.50),(.60,.19,.96),58,('front door','deck','work top','acid cover','paddle'),('Top rail front','TK-A lid','TK-B lid','TK-C lid','TK-A keyed filler plate','TK-B keyed filler plate','TK-C keyed filler plate','TK-A lid badge','TK-B lid badge','TK-C lid badge','TK-A lid letter','TK-B lid letter','TK-C lid letter','Rivet nut M5')),
  guard=((-.62,.02,.98),(.10,.31,.885),75,(),()),
  inside=((-1.0,-.75,1.15),(.09,.28,.70),58,(),()))
 cam,tgt,lens,hs,hn=VIEWS[view]
@@ -53,6 +54,6 @@ for q in idx:
 k=1.0
 area((-.8,-2.3,2.7),(.5,.3,.5),1.7,62*k); area((2.9,-1.0,1.9),(.5,.3,.5),1.4,34*k); area((.6,2.5,2.7),(.5,.3,.7),1.5,34*k); area((-2.4,.1,1.7),(.2,.3,.6),1.3,22 if view in('front','open') else 34)
 if view=='thread': area((.45,-.05,1.12),(.81,.09,1.03),.05,1.1); area((.70,-.10,1.03),(.78,.13,1.10),.03,.35)
-if view in('valves','valve1','probes','pumps','pump2','latch','caster','inside','pumpbox','guard','scalebox'): area(tuple(c+d for c,d in zip(cam,(-.25,-.15,.35))),tgt,.35,2.2)
+if view in('valves','valve1','probes','pumps','pump2','latch','caster','inside','pumpbox','guard','scalebox','wires'): area(tuple(c+d for c,d in zip(cam,(-.25,-.15,.35))),tgt,.35,2.2)
 sc_=bpy.context.scene; sc_.cycles.max_bounces=6; sc_.cycles.transparent_max_bounces=14; sc_.cycles.caustics_reflective=False; sc_.cycles.caustics_refractive=False
 camera(cam,tgt,lens,dof={'valve1':9,'cap':13,'thread':13,'latch':11,'caster':11,'handle':12,'inlet':12}.get(view)); go(out)

@@ -26,7 +26,7 @@ The points are under "Round 2" in cad/layout-3/notes-for-the-design.md. All 15 c
 - Probe boxes: tray, cover and shelf are sheets 176, 177 and 178.
 - Level strip: 338 mm long, not 372, with the chip on its top end. It still reaches above the full mark of 8.5 L.
 - Fuse block, main switch, strainer, tray slides, motor valves: the assumed sizes are on the list "Measure before cutting" in README.md.
-- Weight 162.2 kg empty and 221.6 kg full (after round 4, below): joints and handles checked again (v3_joint_layout3.py). Joints 3.2, frame 4.7 at the threshold. A handle may not lift the full machine (2.8).
+- Weight 162.5 kg empty and 221.9 kg full (after round 5, below): joints and handles checked again (v3_joint_layout3.py). Joints 3.2, frame 4.7 at the threshold. A handle may not lift the full machine (2.8).
 
 What the comparison with the parts list showed:
 - The outlet fittings and the 11 check valves on the list were for 3/8 in outside tube. Our tubes are 1/2 in outside and 3/8 in inside. Now John Guest PP1216W and 1/2SCV. The holes in the model and on sheet 133 were already right.
@@ -40,3 +40,9 @@ The points are under "Round 4" in cad/layout-3/notes-for-the-design.md. All are 
 - The third screw of the inside light, at x 544, is not used. Its hole would meet the side wall of the right cradle cross tube. With three screws the board sags about 1.1 mm between x 376 and 714 (hand formula, 32 g board), which does no harm. Sheets 116 and 303.
 - Rail holder of input guard SP-1: two rail clips, on the parts list. Ring lugs, spacers, screws and the leads in the pump box are in the lines for fasteners and wire.
 - The new weight adds 0.7 kg. Push test, joints and handles were run again: 312 N, factor 1.25, joints 3.2, frame 4.7 at the threshold. Nothing fell below its goal.
+
+## Round 5, after the open list went into the model
+- No drawing changes. The only drawn part that is different is the right cradle cross tube: its hole is gone, as sheet 116 already says. Everything else that is new is wire, plugs and labels.
+- New on the parts list: one line for the plugs and cables of the level strips and refill lights, 14 USD for one machine and 10 at 1,000, an estimate. The total goes from about 6,850 to about 6,860.
+- 0.3 kg more, an estimate for the cables. Push test, joints and handles were run again: 312 N, factor 1.25, joints 3.2, frame 4.7 at the threshold. The angle at which it tips goes from 20.0 to 19.9 degrees, goal 15.
+- Wiring steps: on SP-1 the ring lug of the + wire to PS-02 turns sideways to the board edge, away from the choke. Unplug the seven refill lights at board LD-1 before the deck is lifted.

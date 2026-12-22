@@ -32,6 +32,26 @@ def parse(p):
                 q=ids(E[x][1]); sg.append((KIND.get(E.get(q[-1],('',))[0],'BSplineSurface'),len(q)-1))
             o.append((sg,[C.get(x) or C.get(i) for x in f]))
     return o
+TOP=1.55   # top of the copper on a 1.51 mm board
+def _box(x0,x1,y0,y1,z0,z1,r=0):
+    b=Part.makeBox(x1-x0,y1-y0,z1-z0,App.Vector(x0,y0,z0)); return b.makeFillet(r,b.Edges) if r else b
+def extra(n):
+    "bodies for the parts whose library shape is missing, from their data sheet sizes: (solid, finish), in the coordinates of the board file"
+    o=[]
+    if n=='SB-1_pump_board':
+        x,y=127,-96   # U1, TI TPS54360B in the 8 pin DDA package: body 4.9 x 3.9 x 1.6, 6.0 over the leads, pitch 1.27
+        b=_box(x-1.95,x+1.95,y-2.45,y+2.45,TOP+.1,TOP+1.6); b=b.makeChamfer(.12,b.Edges).cut(Part.makeCylinder(.3,.2,App.Vector(x-1.25,y+1.75,TOP+1.52))); o.append((b,'chip'))
+        for s in(-1,1):
+            for k in range(4):
+                p=[(1.9,.95),(2.35,.95),(2.55,.22),(3.0,.22),(3.0,0),(2.38,0),(2.18,.73),(1.9,.73)]; yy=y+(k-1.5)*1.27-.205
+                o.append((Part.Face(Part.makePolygon([App.Vector(x+s*u,yy,TOP+w) for u,w in p+p[:1]])).extrude(App.Vector(0,.41,0)),'zinc'))
+        x,y=144.95,-96.4   # F1, Littelfuse 1812L050 resettable fuse: 4.55 x 3.24 x 0.63, end bands 0.5
+        o+=[(_box(x-1.8,x+1.8,y-1.55,y+1.55,TOP,TOP+.58,.08),'pcb'),(_box(x-2.275,x-1.78,y-1.62,y+1.62,TOP,TOP+.63,.08),'zinc'),(_box(x+1.78,x+2.275,y-1.62,y+1.62,TOP,TOP+.63,.08),'zinc')]
+    if n=='SP-1_input_guard':
+        x,y=95.9,-43.2   # L1, Vishay IHLP-6767GZ choke: 17.15 x 17.15 x 7.0, a flat terminal bent under each side
+        o.append((_box(x-8.5,x+8.5,y-8.575,y+8.575,TOP+.15,TOP+7,.7),'chip'))
+        for s in(-1,1): o.append((_box(min(x+s*8.4,x+s*8.65),max(x+s*8.4,x+s*8.65),y-5.9,y+5.9,TOP,TOP+3.6,.08),'zinc')); o.append((_box(min(x+s*6.2,x+s*8.65),max(x+s*6.2,x+s*8.65),y-5.9,y+5.9,TOP,TOP+.2,.05),'zinc'))
+    return o
 def load(n):
     "(shape, fin of every face, one box for each part)"
     p=path(n); s=Part.Shape(); s.read(p); J=parse(p); so=s.Solids; f=[]; bad=0; D={}
@@ -48,6 +68,7 @@ def load(n):
         b=x.BoundBox
         if len(bx)==0 and b.DiagonalLength>30: pass
         bx.append(b)
+    for x,c in extra(n): so=so+[x]; f+=[c]*len(x.Faces); bx.append(x.BoundBox)
     big=max(so,key=lambda x:x.BoundBox.XLength*x.BoundBox.YLength); ch=[big]+[Part.makeBox(max(b.XLength,.01),max(b.YLength,.01),max(b.ZLength,.01),App.Vector(b.XMin,b.YMin,b.ZMin)) for x,b in zip(so,bx) if x is not big]
     c=Part.makeCompound(so); assert len(c.Faces)==len(f),(len(c.Faces),len(f)); return c,f,Part.makeCompound(ch),bad,big
 def texts(n):

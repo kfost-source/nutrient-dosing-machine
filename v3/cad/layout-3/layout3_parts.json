@@ -261,7 +261,7 @@
 "group": "Frame",
 "finish": "ss",
 "basis": "custom",
-"mass_kg": 0.4652,
+"mass_kg": 0.4653,
 "box": [
 542.0,
 25.0,
@@ -9401,10 +9401,10 @@
 "box": [
 210.5,
 92.5,
-824.6,
+815.3,
 247.0,
 93.6,
-945.5
+888.9
 ]
 },
 {
@@ -9657,10 +9657,10 @@
 "box": [
 392.5,
 92.5,
-824.6,
+815.3,
 429.0,
 93.6,
-945.5
+888.9
 ]
 },
 {
@@ -9913,10 +9913,10 @@
 "box": [
 574.5,
 92.5,
-824.6,
+815.3,
 611.0,
 93.6,
-945.5
+888.9
 ]
 },
 {
@@ -14793,10 +14793,10 @@
 "box": [
 445.9,
 89.5,
-415.0,
+415.4,
 493.1,
 90.6,
-558.4
+559.5
 ]
 },
 {
@@ -27705,9 +27705,9 @@
 "box": [
 97.2,
 293.5,
-946.5,
+957.5,
 103.5,
-303.5,
+314.5,
 967.5
 ]
 },
@@ -27720,11 +27720,11 @@
 "mass_kg": 0.02,
 "box": [
 74.3,
-296.2,
+311.9,
 844.0,
-103.1,
-300.8,
-946.6
+100.5,
+316.7,
+964.8
 ]
 },
 {
@@ -30087,38 +30087,6 @@
 "basis": "standard",
 "mass_kg": 0.001,
 "box": [
-540.8,
-28.3,
-762.0,
-547.2,
-34.7,
-767.0
-]
-},
-{
-"name": "Light screw M3x10",
-"system": "lights",
-"group": "Hardware",
-"finish": "ss",
-"basis": "standard",
-"mass_kg": 0.001,
-"box": [
-541.1,
-28.6,
-758.8,
-546.9,
-34.4,
-760.5
-]
-},
-{
-"name": "Light spacer",
-"system": "lights",
-"group": "Lights",
-"finish": "ppw",
-"basis": "standard",
-"mass_kg": 0.001,
-"box": [
 710.8,
 28.3,
 762.0,
@@ -32301,6 +32269,1158 @@
 863.4,
 387.5,
 608.4
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-A",
+"group": "Cables",
+"finish": "capw",
+"basis": "standard",
+"mass_kg": 0.0003,
+"box": [
+340.0,
+88.7,
+940.3,
+341.7,
+91.7,
+946.5
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-A",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+341.2,
+89.7,
+941.0,
+346.6,
+90.7,
+942.4
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-A",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+341.2,
+89.7,
+942.3,
+346.6,
+90.7,
+943.4
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-A",
+"group": "Cables",
+"finish": "yel",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+341.2,
+89.7,
+943.4,
+346.6,
+90.7,
+944.5
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-A",
+"group": "Cables",
+"finish": "green",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+341.2,
+89.7,
+944.4,
+346.6,
+90.7,
+945.8
+]
+},
+{
+"name": "Cable LT-A",
+"system": "TK-A",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.02,
+"box": [
+173.3,
+81.9,
+627.5,
+356.4,
+92.4,
+960.4
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-B",
+"group": "Cables",
+"finish": "capw",
+"basis": "standard",
+"mass_kg": 0.0003,
+"box": [
+522.0,
+88.7,
+940.3,
+523.7,
+91.7,
+946.5
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-B",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+523.2,
+89.7,
+941.0,
+528.6,
+90.7,
+942.4
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-B",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+523.2,
+89.7,
+942.3,
+528.6,
+90.7,
+943.4
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-B",
+"group": "Cables",
+"finish": "yel",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+523.2,
+89.7,
+943.4,
+528.6,
+90.7,
+944.5
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-B",
+"group": "Cables",
+"finish": "green",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+523.2,
+89.7,
+944.4,
+528.6,
+90.7,
+945.8
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-A",
+"group": "Cables",
+"finish": "capw",
+"basis": "standard",
+"mass_kg": 0.0003,
+"box": [
+340.0,
+88.7,
+930.5,
+341.7,
+91.7,
+936.7
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-A",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+341.2,
+89.7,
+931.2,
+346.6,
+90.7,
+932.6
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-A",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+341.2,
+89.7,
+932.5,
+346.6,
+90.7,
+933.6
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-A",
+"group": "Cables",
+"finish": "yel",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+341.2,
+89.7,
+933.6,
+346.6,
+90.7,
+934.7
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-A",
+"group": "Cables",
+"finish": "green",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+341.2,
+89.7,
+934.6,
+346.6,
+90.7,
+936.0
+]
+},
+{
+"name": "Cable LT-A to LT-B",
+"system": "TK-B",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.02,
+"box": [
+345.7,
+88.4,
+931.2,
+538.4,
+92.0,
+960.4
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-C",
+"group": "Cables",
+"finish": "capw",
+"basis": "standard",
+"mass_kg": 0.0003,
+"box": [
+704.0,
+88.7,
+940.3,
+705.7,
+91.7,
+946.5
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-C",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+705.2,
+89.7,
+941.0,
+710.6,
+90.7,
+942.4
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-C",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+705.2,
+89.7,
+942.3,
+710.6,
+90.7,
+943.4
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-C",
+"group": "Cables",
+"finish": "yel",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+705.2,
+89.7,
+943.4,
+710.6,
+90.7,
+944.5
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-C",
+"group": "Cables",
+"finish": "green",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+705.2,
+89.7,
+944.4,
+710.6,
+90.7,
+945.8
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-B",
+"group": "Cables",
+"finish": "capw",
+"basis": "standard",
+"mass_kg": 0.0003,
+"box": [
+522.0,
+88.7,
+930.5,
+523.7,
+91.7,
+936.7
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-B",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+523.2,
+89.7,
+931.2,
+528.6,
+90.7,
+932.6
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-B",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+523.2,
+89.7,
+932.5,
+528.6,
+90.7,
+933.6
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-B",
+"group": "Cables",
+"finish": "yel",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+523.2,
+89.7,
+933.6,
+528.6,
+90.7,
+934.7
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-B",
+"group": "Cables",
+"finish": "green",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+523.2,
+89.7,
+934.6,
+528.6,
+90.7,
+936.0
+]
+},
+{
+"name": "Cable LT-B to LT-C",
+"system": "TK-C",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.02,
+"box": [
+527.6,
+88.4,
+931.2,
+720.4,
+92.0,
+960.4
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-W",
+"group": "Cables",
+"finish": "capw",
+"basis": "standard",
+"mass_kg": 0.0003,
+"box": [
+497.3,
+553.2,
+503.3,
+499.0,
+556.2,
+509.5
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-W",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+492.4,
+554.2,
+504.0,
+497.8,
+555.2,
+505.4
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-W",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+492.4,
+554.2,
+505.3,
+497.8,
+555.2,
+506.4
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-W",
+"group": "Cables",
+"finish": "yel",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+492.4,
+554.2,
+506.4,
+497.8,
+555.2,
+507.5
+]
+},
+{
+"name": "Level strip plug",
+"system": "TK-W",
+"group": "Cables",
+"finish": "green",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+492.4,
+554.2,
+507.4,
+497.8,
+555.2,
+508.8
+]
+},
+{
+"name": "Cable LT-W",
+"system": "TK-W",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.02,
+"box": [
+476.2,
+517.6,
+504.1,
+493.4,
+559.3,
+734.8
+]
+},
+{
+"name": "Plug LD-1",
+"system": "lights",
+"group": "Lights",
+"finish": "plugg",
+"basis": "stand-in",
+"mass_kg": 0.012,
+"box": [
+213.8,
+36.6,
+753.0,
+246.2,
+51.2,
+760.2
+]
+},
+{
+"name": "Cable LD-1",
+"system": "lights",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.05,
+"box": [
+178.5,
+51.1,
+627.3,
+233.1,
+87.4,
+760.3
+]
+},
+{
+"name": "Refill light wire, lower end",
+"system": "lights",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+276.2,
+33.0,
+747.1,
+280.2,
+44.1,
+755.2
+]
+},
+{
+"name": "Refill light wire, lower end",
+"system": "lights",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+275.0,
+33.0,
+747.0,
+278.9,
+44.2,
+755.2
+]
+},
+{
+"name": "Refill light plug",
+"system": "lights",
+"group": "Lights",
+"finish": "capw",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+277.1,
+32.1,
+755.0,
+280.9,
+35.3,
+756.3
+]
+},
+{
+"name": "Refill light wire, lower end",
+"system": "lights",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+458.2,
+33.0,
+747.1,
+462.2,
+44.1,
+755.2
+]
+},
+{
+"name": "Refill light wire, lower end",
+"system": "lights",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+457.0,
+33.0,
+747.0,
+460.9,
+44.2,
+755.2
+]
+},
+{
+"name": "Refill light plug",
+"system": "lights",
+"group": "Lights",
+"finish": "capw",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+459.1,
+32.1,
+755.0,
+462.9,
+35.3,
+756.3
+]
+},
+{
+"name": "Refill light wire, lower end",
+"system": "lights",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+640.2,
+33.0,
+747.1,
+644.2,
+44.1,
+755.2
+]
+},
+{
+"name": "Refill light wire, lower end",
+"system": "lights",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+639.0,
+33.0,
+747.0,
+642.9,
+44.2,
+755.2
+]
+},
+{
+"name": "Refill light plug",
+"system": "lights",
+"group": "Lights",
+"finish": "capw",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+641.1,
+32.1,
+755.0,
+644.9,
+35.3,
+756.3
+]
+},
+{
+"name": "Refill light wire, lower end",
+"system": "lights",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+671.2,
+33.0,
+747.1,
+675.2,
+44.1,
+755.2
+]
+},
+{
+"name": "Refill light wire, lower end",
+"system": "lights",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+670.0,
+33.0,
+747.0,
+673.9,
+44.2,
+755.2
+]
+},
+{
+"name": "Refill light plug",
+"system": "lights",
+"group": "Lights",
+"finish": "capw",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+672.1,
+32.1,
+755.0,
+675.9,
+35.3,
+756.3
+]
+},
+{
+"name": "Refill light wire, lower end",
+"system": "lights",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+679.2,
+33.0,
+747.1,
+683.2,
+44.1,
+755.2
+]
+},
+{
+"name": "Refill light wire, lower end",
+"system": "lights",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+678.0,
+33.0,
+747.0,
+681.9,
+44.2,
+755.2
+]
+},
+{
+"name": "Refill light plug",
+"system": "lights",
+"group": "Lights",
+"finish": "capw",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+680.1,
+32.1,
+755.0,
+683.9,
+35.3,
+756.3
+]
+},
+{
+"name": "Refill light wire, lower end",
+"system": "lights",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+687.2,
+33.0,
+747.1,
+691.2,
+44.1,
+755.2
+]
+},
+{
+"name": "Refill light wire, lower end",
+"system": "lights",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+686.0,
+33.0,
+747.0,
+689.9,
+44.2,
+755.2
+]
+},
+{
+"name": "Refill light plug",
+"system": "lights",
+"group": "Lights",
+"finish": "capw",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+688.1,
+32.1,
+755.0,
+691.9,
+35.3,
+756.3
+]
+},
+{
+"name": "Refill light wire, lower end",
+"system": "lights",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+695.2,
+33.0,
+747.1,
+699.2,
+44.1,
+755.2
+]
+},
+{
+"name": "Refill light wire, lower end",
+"system": "lights",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+694.0,
+33.0,
+747.0,
+697.9,
+44.2,
+755.2
+]
+},
+{
+"name": "Refill light plug",
+"system": "lights",
+"group": "Lights",
+"finish": "capw",
+"basis": "standard",
+"mass_kg": 0.0002,
+"box": [
+696.1,
+32.1,
+755.0,
+699.9,
+35.3,
+756.3
+]
+},
+{
+"name": "Refill light wires, bundled",
+"system": "lights",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.09,
+"box": [
+176.8,
+41.6,
+745.0,
+731.4,
+470.0,
+986.5
+]
+},
+{
+"name": "Refill light wire",
+"system": "lights",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+251.6,
+179.6,
+983.6,
+266.3,
+188.7,
+1012.0
+]
+},
+{
+"name": "Refill light wire",
+"system": "lights",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+251.5,
+178.5,
+983.5,
+266.3,
+186.5,
+1012.0
+]
+},
+{
+"name": "Refill light wire",
+"system": "lights",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+433.6,
+179.6,
+983.6,
+448.3,
+188.7,
+1012.0
+]
+},
+{
+"name": "Refill light wire",
+"system": "lights",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+433.5,
+178.5,
+983.5,
+448.3,
+186.5,
+1012.0
+]
+},
+{
+"name": "Refill light wire",
+"system": "lights",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+615.6,
+179.6,
+983.6,
+630.3,
+188.7,
+1012.0
+]
+},
+{
+"name": "Refill light wire",
+"system": "lights",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+615.5,
+178.5,
+983.5,
+630.3,
+186.5,
+1012.0
+]
+},
+{
+"name": "Refill light wire",
+"system": "lights",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+728.0,
+261.1,
+983.5,
+770.3,
+262.7,
+1012.0
+]
+},
+{
+"name": "Refill light wire",
+"system": "lights",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+728.0,
+260.5,
+983.5,
+768.1,
+262.1,
+1012.0
+]
+},
+{
+"name": "Refill light wire",
+"system": "lights",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+728.0,
+366.1,
+983.5,
+770.3,
+367.7,
+1012.0
+]
+},
+{
+"name": "Refill light wire",
+"system": "lights",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+728.0,
+365.5,
+983.5,
+768.1,
+367.1,
+1012.0
+]
+},
+{
+"name": "Refill light wire",
+"system": "lights",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+728.0,
+471.1,
+983.5,
+770.3,
+472.7,
+1012.0
+]
+},
+{
+"name": "Refill light wire",
+"system": "lights",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+728.0,
+470.5,
+983.5,
+768.1,
+472.1,
+1012.0
+]
+},
+{
+"name": "Refill light wire",
+"system": "lights",
+"group": "Cables",
+"finish": "redm",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+728.0,
+227.1,
+983.5,
+777.3,
+228.6,
+1012.0
+]
+},
+{
+"name": "Refill light wire",
+"system": "lights",
+"group": "Cables",
+"finish": "cable",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+728.0,
+225.4,
+983.5,
+777.3,
+226.9,
+1012.0
 ]
 },
 {

@@ -1,6 +1,26 @@
 # What the realistic model found, for the design files
 What the 3D model found for the rest of the design, newest round first. The answers are in calcs/v3_layout3_answers.md, and the design files have been changed to match.
 
+# Round 5: the open list of 3D_MODEL_CHANGES.md is done
+0 clashes in 3,032 pairs, 0 errors, no invalid shapes. The z heights below are heights above the floor.
+
+- Volume marks on TK-A, TK-B and TK-C (all the same tank): 4 L at 141 mm, 6 L at 173 mm and 8 L at 205 mm above the outlet, worked out from the inside shape (wall 4 mm). A real tank filled with measured water still beats this figure.
+- Marks on TK-M: 4, 8, 12, 16 and 19 L at 39.8, 75.9, 112, 148 and 175 mm above the weighing plate, wall 3.5 mm. They were up to 1.1 mm too low. The scale does the measuring, the marks are only a check by eye.
+- Inside light: three screws, at x 206, 376 and 714. The spacer, the screw and the hole at x 544 are gone, as sheets 116 and 303 say.
+- Level strips: 4-core cable, 3.6 mm outside, with a JST GHR-04V-S plug at each head. It leaves loom W03 at the front left (x 176, y 84), goes up to z 958 and in front of the tanks to LT-A, then LT-A to LT-B and LT-B to LT-C through the second plugs. Close the end of line jumper JP3 only on LT-C. LT-W has its own cable, down the rear skin from loom W01, so close JP3 there too if it ends its line. Lengths: about 0.55 m, two of 0.25 m, and 0.3 m for LT-W.
+- Refill lights: two thin wires each (at most 1.0 mm outside, the limit of the JST GH contact) with a GHR-02V-S plug at LD-1. The 14 wires run in one 5 mm bundle to the left under the cradle plate (y 45, z 748), up at x 180, y 72, and right again under the deck (y 180, z 984), then to the rear at x 728. Lengths with a little spare: tank A 0.6 m, B 1.0, C 1.4, acid 1.6, EC 1.7, spare 1.9, pH up 1.8. The bundle needs about eight cable ties with stick-on or screw bases; they are not drawn. The lights are bonded to the deck, so unplug them at LD-1 before you lift it, or leave a loop for it.
+- LD-1's nine-pole plug (Phoenix MC 1,5/9-ST-3,5, my size estimate) and its cable from loom W03 are drawn too.
+- Circuit boards: U1 and F1 on SB-1 and L1 on SP-1 are drawn as simple bodies from their data sheet sizes: 4.9 x 3.9 x 1.6 mm, 4.55 x 3.24 x 0.63 mm, 17.15 x 17.15 x 7 mm.
+- SP-1, found while adding L1: the ring lug of the + wire to PS-02 (at the output, file x 115.5, y -44) pointed over the choke, and its wire ran through it. The lug now points sideways to the board edge. Say so in the wiring steps.
+
+New small parts for the parts list: five GHR-04V-S and one on LT-W (six in all), seven GHR-02V-S, their crimp contacts (38), about 1.4 m of 4-core cable, about 20 m of thin wire, sleeve and ties, one nine-pole plug at LD-1. One light screw M3 x 10 and one 5 mm spacer less.
+
+Numbers that changed (old figure in brackets): 162.5 kg empty (162.2), 221.9 kg full (221.6), caster load 74.0 kg (73.9), worst tilt 19.9 degrees (20.0) with full stock tanks above empty lower tanks, 20.5 full. The 0.3 kg is an estimate for cables. Unchanged: size, 312 N at the top, factor 1.25, tray volume, the frame factors with all tanks full (9.9, 4.7, 4.7, 32.4). Empty: 12.2, 6.4, 6.3 and 50.7. 2,109 solids, 843 shapes, 582 with a real thread, 177 of 709 with a small sharp edge (the new ones are wire ends).
+
+The design files give the new figures too, and tools/check_numbers.py passes.
+
+A new picture, 17-level-and-light-wires.png, shows the sensors, the new marks and the wires with the deck and lids taken off, so the lights seem to float.
+
 # Round 4: items 42 to 44 and 46 to 54 are in the model
 Checked here: every named place is free. 0 clashes in 2,775 pairs. Item 45 is not drawn. The z heights below are heights above the floor.
 
@@ -10,14 +30,14 @@ What was added, or done a little differently:
 - AT-03 and AT-04: they run to the left just below the box at z 620 to 626, not beside the lid. That leaves the lid free. WV-01's cable ends 50 mm lower.
 - Item 43: SP-1 needs a rail holder for a 100 x 62 mm open board. No part number yet. The back of the board is at x 105, 13 mm in front of the rail. It has four ring lugs M4 and their wires to the duct.
 - Item 44: the lid of the WB-1 box faces the rear, so it opens once the rear skin is off. Three M12 glands on the left as seen from the front. Two M4 x 16 screws from below through the tank shelf at x 260 and 320, y 529.5, on 5 mm spacers: two 4.3 mm holes to add to the shelf's sheet. Placed further back they would hit the shelf rail.
-- Items 50 and 51: free as listed. No cable is drawn at the heads of the four strips. LT-W's head stays 2.3 mm from the rear skin.
-- Item 52: seven 4.5 mm holes in the deck, centers x 265.6, 447.6 and 629.6 at y 186.9; x 768.5 at y 261.6, 366.6 and 471.6; x 776.6 at y 227. The wires from the lights to LD-1 are not drawn.
-- Item 53: LD-1 hangs on spacers: 5 mm and M3 x 10 screws into the cradle cross tubes at x 376 and 544, 20 mm and M3 x 30 screws with nuts through the cradle plate at x 206 and 714. Two 3.3 mm holes to add to the cradle plate at y 31.5. The nut sits in front of the stock tanks.
+- Items 50 and 51: free as listed. Their cables came in round 5. LT-W's head stays 2.3 mm from the rear skin.
+- Item 52: seven 4.5 mm holes in the deck, centers x 265.6, 447.6 and 629.6 at y 186.9; x 768.5 at y 261.6, 366.6 and 471.6; x 776.6 at y 227. Their wires came in round 5.
+- Item 53: LD-1 hangs on spacers: 5 mm and M3 x 10 screw into the cradle cross tube at x 376 (the one at x 544 went in round 5), 20 mm and M3 x 30 screws with nuts through the cradle plate at x 206 and 714. Two 3.3 mm holes to add to the cradle plate at y 31.5. The nut sits in front of the stock tanks.
 - Item 54: in zone-kit/cad. The kit box now is a real box: 3 mm walls, lid, seal, four M4 lid screws, four posts for the board, two cable glands. 52 parts, no clashes, 20.6 kg. The two probe cables enter 15 mm lower. In the main picture the lid is lifted; a second picture shows the board.
 
 New small parts for the parts list: 11 leads in DB-01 (three from its own pumps come on top), rail holder for SP-1, four ring lugs M4 with screws and nuts, spacers and screws for LD-1, scale box screws and spacers.
 
-Not on the boards: chip U1 and fuse F1 on SB-1 and choke L1 on SP-1 have no shape in the board files, so they are missing in the model too. L1 is about 17 x 17 x 7 mm and there is room for it.
+Not on the boards: chip U1 and fuse F1 on SB-1 and choke L1 on SP-1 have no shape in the board files, so they were missing here until round 5.
 
 Numbers that changed (old figure in brackets): 162.2 kg empty (161.5), 221.6 kg full (220.9), caster load 73.9 kg (73.6). Of the 0.7 kg, 0.4 kg are cables. Unchanged: size 997.1 x 609.5 x 1079.5 mm, tilt 20.0 degrees at worst, 312 N at the top, factor 1.25, tray volume. Frame factors: full 9.9 standing, 4.7 on three wheels, 4.7 over a threshold, 32.4 lifted; empty 12.3, 6.4, 6.3 and 50.8.
 157 of 668 shapes keep a small sharp edge, most of the new ones at cable ends. The small parts on the circuit boards are not counted. The light STEP file is now 92.5 MB, close to the 95 MB limit.

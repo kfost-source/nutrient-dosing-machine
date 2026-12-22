@@ -76,6 +76,7 @@ Electrical,,Eleven blade fuses,ATO type,11,0.5,0.36,e,both,
 Electrical,,Terminals,"mixed, about 38",1,112,12,e,both,"Production: wires plug into the own board, so only a few remain. The earlier list counted both"
 Electrical,,Isolated data line,Waveshare RS485 HUB 2P,1,9.99,7.19,S,prototype,Prototype only
 Electrical,,"Wire, looms, duct",mixed,1,240,172.8,e,both,
+Electrical,"LT, LD-1, LR-1","Plugs and cables of the level strips and refill lights: six 4-pole and seven 2-pole plugs with 38 contacts, one 9-pole plug, 1.4 m of 4-core cable, 20 m of thin wire, sleeve and ties","JST GHR-04V-S and GHR-02V-S; Phoenix MC 1,5/9-ST-3,5",1,14,10.08,e,both,
 Electrical,,"Cable glands M12 to M25, four packs of five",AutomationDirect BM-ENX series,4,4.5,3.24,S,both,IP68
 Electrical,TT-P,Temperature sensor in the control box,like part,1,8,1.5,e,both,
 Electrical,LD-1,"Light board: inside light, and the plugs of the refill lights","own board, circuit in electronics/LD-1_light_board",1,100,12.04,e,both,Outline on sheet 303

@@ -1,5 +1,5 @@
 # What has to change in the 3D model, 22 December 2026
-The working list behind the realistic model in cad/layout-3. Items 1 to 54 are in the model, except items 16 and 54, which are in the crop kit, and item 45, which is for production only. What the model still leaves out is at the end. Sizes are against layout 2 (cad/v3_layout.py). Tags match diagrams/sheet1_plumbing.
+The working list behind the realistic model in cad/layout-3. Items 1 to 54 are in the model, except items 16 and 54, which are in the crop kit, and item 45, which is for production only. The points a to e found later are in it too. Sizes are against layout 2 (cad/v3_layout.py). Tags match diagrams/sheet1_plumbing.
 Must change
 1. Drip tray: pan 90 -> 100 mm deep, still slides out. Raise the tank shelf and everything above it 10 mm. Height 1,060.5 -> about 1,070.5 mm. Holds 25.8 L on a 2 degree slope with 10 mm of rim left. Slides: see item 22.
 2. Casters: 250 kg, 125 mm, soft tread, 150 mm high, on 8 mm rubber pads if the height allows. Move each one 15 mm further out sideways (centers y 27.5 and 532.5). Wheel contacts must stay 428 mm apart or more with all wheels turned inward, so that 250 N at the top does not tip the empty machine. The machine gets wider only while a wheel points outward.
@@ -69,9 +69,4 @@ From the circuits of our own boards, 22 December 2026. DONE: items 42 to 44 and 
 Checked against layout 3, items 43, 44 and 50 to 53: the places named are free. Item 46: nothing but the front door and the two loose cables of AT-03 and AT-04 is in the way of the lid when it comes 80 mm forward, a screwdriver reaches all 12 screws once the tags are moved, no part is closer than 4 mm to the board, and the board can be tilted in through the opening. Lead AT-03 and AT-04 beside the lid, not in front of it.
 Recheck afterwards: clashes, and the weight (the box gains about 0.1 kg with its screws, seal and cable entries).
 
-STILL OPEN in the model. Points a to d move no hole; point e takes one out. The drawings already have it right.
-a. The two thin wires from each refill light, through its 4.5 mm deck hole, to board LD-1.
-b. The cables at the heads of the four level strips LT-A, LT-B, LT-C and LT-W.
-c. Three parts without a shape in the board files: chip U1 and fuse F1 on SB-1, and choke L1 on SP-1 (17 x 17 x 7 mm, there is room for it).
-d. The raised volume marks on the stock tanks do not fit the drawn tank. By its inside shape 4 L stands 141 mm above the outlet, 6 L 173 mm and 8 L 205 mm; the marks are at 150, 206 and 262 mm. Move them, or set them from a real tank filled with measured water.
-e. Take out the third screw of the inside light, at x 544, with its spacer and its hole. The hole would meet the side wall of the right cradle cross tube (x 542 to 562). Three screws hold the board well enough: between x 376 and 714 it sags about 1 mm. Sheets 116 and 303 already say so.
+The open list a to e is DONE too (round 5): the wires of the refill lights, the cables of the four level strips, the three board parts without a shape (drawn as simple bodies, the boards' own .step files still lack them), the volume marks of the tanks (4 L at 141 mm, 6 L at 173, 8 L at 205 above the outlet), and the third screw of the inside light with its hole is out. Nothing is open. No sheet changed.

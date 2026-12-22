@@ -1,2 +1,2 @@
-as modelled                        162.2 kg, center 511 mm high, holds 336.5 N m against 269.9, factor 1.25, tips at about 312 N
-without the 14 kg steel plate      147.7 kg, center 545 mm high, holds 305.7 N m against 269.9, factor 1.13, tips at about 283 N
+as modelled                        162.5 kg, center 512 mm high, holds 337.2 N m against 269.9, factor 1.25, tips at about 312 N
+without the 14 kg steel plate      148.0 kg, center 546 mm high, holds 306.3 N m against 269.9, factor 1.13, tips at about 284 N

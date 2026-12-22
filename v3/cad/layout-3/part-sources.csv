@@ -41,8 +41,9 @@ Main switch QS-1,stand-in at the listed size,Blue Sea 6004: 75 x 75 mm; about 10
 Horn,stand-in,PUI AI-2604 class: 26 mm across,3D_MODEL_CHANGES.md,Depth assumed
 Probe transmitter boxes,stand-in at the listed size,140 x 63 x 42 mm,Seeed Studio product drawing,Lid; screws and cable exits assumed
 Ballast plate; scale beam; probe box tray and cover; hanger plates,own design,This machine,none,Ours
-Circuit boards SB-1; SP-1; WB-1; LD-1; NB-K,own design: read from the board files with every part on them,electronics/ (the .step file of each board),This machine; part shapes from KiCad's libraries,KiCad's libraries are CC-BY-SA 4.0 with an exception for designs made with them. Two parts have no shape in KiCad: converter chip U1 and light fuse F1 on SB-1; choke on SP-1 too
+Circuit boards SB-1; SP-1; WB-1; LD-1; NB-K,own design: read from the board files with every part on them,electronics/ (the .step file of each board),This machine; part shapes from KiCad's libraries,KiCad's libraries are CC-BY-SA 4.0 with an exception for designs made with them. Three parts have no shape in KiCad and are simple bodies from data sheet sizes: converter chip U1 (TI DDA package) and fuse F1 (Littelfuse 1812L) on SB-1; choke L1 (Vishay IHLP-6767GZ) on SP-1
 Level strips LT-A to LT-C and LT-W; refill lights LR-1,own design,drawings/step/NDM3-301; 304 and 305,This machine,Strips LT-A to LT-C are bent to the tank wall here; the drawing shows them flat
 Pump box tray; its lid; box DB-02,own design,drawings/step/NDM3-160; 180 and 161,This machine,none
 Plugs on SB-1; board leads; ring lugs; cable entries; rail holder of SP-1; light spacers,stand-in,Typical sizes,none,Cable paths inside the pump box are ours
 Scale box around WB-1,stand-in at the listed size,Splash-proof box 100 x 35 x 75 mm with three M12 glands,3D_MODEL_CHANGES.md item 44,No part number picked
+Wires and plugs of the level strips and refill lights,stand-in: right pitch and wire size,JST GH plugs with 1.25 mm pitch; wires 1.0 mm; 4-core cable 3.6 mm,JST GH data sheet (farnell.com 5438.pdf),Plug depth and height; cable size and the exact path are assumed

@@ -2,6 +2,36 @@
 
 No version has been built, tested on hardware or certified.
 
+## 3.6.0, 22 December 2026
+
+The known mistakes in the 3D model and pictures are fixed.
+
+Corrected
+- **the volume marks on the three stock tanks were too high in the 3D model and pictures of 3.0.0 to 3.5.0.** They are now at 141, 173 and 205 mm
+  above the outlet for 4, 6 and 8 L. Check them with measured water on a real tank
+- the inside light has three screws in the model, as on the drawings. The hole for the fourth, which met a frame tube, is gone
+- one wire on the input guard ran through a part of its board. Its lug now points to the side
+- notes in the circuit PDF and the wiring diagram now say where the board programs are
+
+Added
+- the wires of the refill lights, the cables of the level strips and three missing board parts in the 3D model
+- a picture of these wires. The other sixteen pictures of the machine are redone
+
+Changed
+- calculated mass is now 162.5 kg empty and 221.9 kg full, and the machine tips only past 19.9 degrees at worst, against 20.0
+- estimated cost is now about $6,860 each at 1,000 units and $17,660 for one prototype, with the plugs and cables counted
+
+Known limits
+- **the controller program is the same as in 3.5.0 and has two known mistakes. A brand-new machine can't make its first batch, and a power cut
+  makes it forget its probe calibration and the dates of its safety tests. Don't use it on a real machine. A later version will fix both**
+- no program has run on a real chip, and the part that ties the board programs to the chips' pins is still missing
+- no board has been made or tried, and an electronics engineer should review them all before anyone orders them
+- nothing has been built or run on hardware
+- cable sizes and paths are estimates, and strength figures are hand calculations
+- no seller has quoted
+- the sizes of the motor valves are assumed: measure the real parts first
+- the wiring needs review by a qualified person
+
 ## 3.5.0, 22 December 2026
 
 A mistake in the controller program is fixed, and our own boards have programs, in simulation.

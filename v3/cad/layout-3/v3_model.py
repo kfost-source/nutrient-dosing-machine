@@ -292,7 +292,7 @@ for n,x in zip('ABC',XT):
     tg='TK-'+n; A(tg+' stock tank',TK,'pe_black',tg,'Stock tanks',1.55,at=((x,YC,ZTK),App.Rotation()),real='replica',chk=tbody(0).fuse(cyl(72.6,144,(0,0,200))).cut(tbody(4)).cut(cyl(65,200,(0,0,250))),c=0)
     A(tg+' lid',LC,'pe_black',tg,'Stock tanks',.2,at=((x,YC,ZTK+318),App.Rotation(V(0,0,1),-360*.7045/6.35)),real='replica',chk=cyl(82.6,38).cut(cyl(72.7,30,(0,0,-1))),c=0)
     A(tg+' lid badge',keyshape(n,38 if n=='C' else 29,1.4,.6),COL[n],tg,'Labels',.005,at=((x,YC,ZTK+353),App.Rotation()),c=0); A(tg+' keyed filler plate',fuse(rev([(0,0),(64.4,0,.5),(64.4,3,.8),(0,3)]),keyshape(n,33,-20,.6),keyshape(n,33,9,.8)).cut([keyshape(n,30.4,40,0,-25)]),COL[n],tg,'Stock tanks',.05,at=((x,YC,ZTK+330),App.Rotation()),conn=['deck'],c=.25); A(tg+' lid letter',ftxt(n,26,.3),'labelw',tg,'Labels',0,at=((x,YC-(3 if n=='C' else 0),ZTK+354.4),App.Rotation()),c=0)
-    A(tg+' volume marks',marks([ZTK+150,ZTK+206,ZTK+262],['4','6','8 L'],x-68.5,YC-187),'greyl',tg,'Labels',0,c=0)
+    A(tg+' volume marks',marks([ZTK+z for z in(140.7,173.1,205.4)],['4','6','8 L'],x-68.5,YC-187),'greyl',tg,'Labels',0,c=0)
     A('Stock '+n,T(tbody(4.3),x,YC,ZTK).common(box(x-95,x+95,0,W,ZTK,ZTK+230)),'liqs',tg,'Fluids',c=0)
     A('Fill collar '+n,rev([(85.8,0,.5),(90.5,0,.4),(90.5,3,1.2),(85.8,3,1.2)]).cut(rb(-16.5,16.5,-99,-89.6,-1,5,.8,0)),COL[n],'deck','Stock tanks',at=((x,YC,ZD+3),App.Rotation()),c=0)
     # outlet: bulkhead under the cone, elbow, quarter-turn valve, hose tail
@@ -433,7 +433,7 @@ def mtank():
 BHZ=ZM+37
 tm_=T(mtank(),MX,MY,ZM).cut([cyl(10.8,20,(mx0-8,PY,BHZ),'x'),cyl(9.6,20,(690,165,ZM+195)),cyl(12.5,20,(620,420,ZM+195)),cyl(6.6,20,(440,372,ZM+195)),cyl(5.2,20,(465,140,ZM+195)),cyl(4.2,20,(480,430,ZM+195))])
 A('TK-M mixing tank',tm_,'pe_nat','TK-M','Mixing tank',2.1,real='replica',c=0); A('TK-M cap',capk(58,33,109.6,5.08,1.2,36,1.6,3,2),'ppw','TK-M','Mixing tank',.12,at=((MX,MY,ZM+207.3),App.Rotation(V(0,0,1),-360*1.024/5.08)),real='standard',c=0)
-A('TK-M volume marks',marks([ZM+3.5+8.97*l for l in(4,8,12,16,19)],['4','8','12','16','19 L'],mx0+36,my0,20),'blue','TK-M','Labels',0,c=0)
+A('TK-M volume marks',marks([ZM+z for z in(39.8,75.9,112,148,175)],['4','8','12','16','19 L'],mx0+36,my0,20),'blue','TK-M','Labels',0,c=0)
 A('Mixed batch, 19 L',rb(mx0+3.6,mx1-3.6,my0+3.6,my1-3.6,ZM+3.6,ZM+174.5,24,9),'liq','TK-M','Fluids',c=0)
 for n_,x,y,r,rr in(('return',690,165,9.2,9.6),('level switch',620,420,0,0),('fill',440,372,6.4,6.6),('sample',465,140,4.8,5.2),('air',480,430,4.05,4.2)):
     if r: A('Grommet '+n_,rev([(r,-1,.3),(rr+3.4,-.0,.6),(rr+3.4,2.4,.9),(r,2.4,.6)]),'rubber','TK-M','Hardware',at=((x,y,ZM+205.0),App.Rotation()),c=0,conn=['L-11 water to mixing tank b','L-06 cell return','L-13 air'])
@@ -726,7 +726,8 @@ def lug():
     return fuse([rev([(2.2,0,.1),(4.6,0,.2),(4.6,.9,.2),(2.2,.9,.1)]),rb(-9,-3.6,-2.2,2.2,0,.9,.6,.2),T(rev([(0,0),(2.9,0,.4),(2.9,8,.5),(0,8)]),-8,0,3.1,R('y',-90))])
 for t,fx,fy,x2 in(('CB-1 to SP-1, +',38,-44,88),('battery 0 V to SP-1',38,-68,94),('SP-1 to PS-02, +',115.5,-44,77),('SP-1 to PS-02, 0 V',116,-81.6,77)):
     z=ZG+fx-80; y=YG+fy+61; red='+' in t; put('Board screw M4x8',[S(bhs(4,8),'zinc',.001,cyl(3.8,2.2))],(XG-2.45,y,z),to((-1,0,0)),'EN-01','Hardware',(),False,'standard'); put('Nut M4',[S(nut(4),'zinc',.001,cyl(4,3.2))],(XG+.02,y,z),to((1,0,0)),'EN-01','Hardware',(),False,'standard')
-    x0=XG-1.53-3.1; up=fx>50; sd=1 if fy>-50 else -1; A('Ring lug M4',lug(),'zinc','EN-01','Hardware',.002,at=((XG-1.53,y,z),rot2((-1,0,0),(0,0,1)) if up else rot2((-1,0,0),(0,-sd,0))),c=0,real='standard')
+    x0=XG-1.53-3.1; up=fx==116; sd=1 if fy>-50 else -1;   # the + output lug points sideways, clear of the choke L1
+    A('Ring lug M4',lug(),'zinc','EN-01','Hardware',.002,at=((XG-1.53,y,z),rot2((-1,0,0),(0,0,1)) if up else rot2((-1,0,0),(0,-sd,0))),c=0,real='standard')
     A('Wire '+t,tube([(x0,y,z-15.9),(x0,y,z-21),(x2,y,z-32),(x2,y,ZE+440)] if up else [(x0,y+sd*15.7,z),(x0-4,y+sd*15.9,z),(x2,y+sd*15.9,z-6),(x2,y+sd*15.9,ZE+440)],4.6,0,2.5),'red' if red else 'cable','EN-01','Cables',.02,c=0,real='standard')
 @cached
 def dcdc():
@@ -793,12 +794,13 @@ brd('LD-1_light_board','LD-1 inside light board',(200,25.5,ZC-20),rot2((0,0,-1),
 def bhsp():
     "M3 x 30 button head, 18 mm of thread"
     return fuse(bhs(3,8),cyl(1.42,13.6,(0,0,-13.55)),T(thread(3,.5,17,1,0),0,0,-30))
-for x,h_ in((206,20),(376,5),(544,5),(714,20)):
+for x,h_ in((206,20),(376,5),(714,20)):
     put('Light spacer',[S(rev([(1.65,0,.2),(3,0,.3),(3,h_,.3),(1.65,h_,.2)]),'ppw',.001)],(x,31.5,ZC-20),None,'lights','Lights',['frame'],real='standard')
     if h_==20: put('Light screw M3x30',[S(bhsp(),'ss',.002,cyl(2.85,1.65))],(x,31.5,ZC-20-1.52),R('x',180),'lights','Hardware',['frame'],real='standard'); put('Nut M3',[S(nut(3),'ss',.0005,cyl(3.2,2.4))],(x,31.5,ZC+3),None,'lights','Hardware',['frame'],real='standard'); drill(['Tank cradle plate'],cyl(1.65,9,(x,31.5,ZC-3)))
     else: put('Light screw M3x10',[S(bhs(3,10),'ss',.001,cyl(2.85,1.65))],(x,31.5,ZC-20-1.52),R('x',180),'lights','Hardware',['frame'],real='standard'); drill(['Cradle cross tube'],cyl(1.3,5,(x,31.5,ZC-16)))
+RL=[]
 def rlight(x,y,a):
-    q=T(stp('305'),-16,-3,0); r_=R('z',a); put('Refill light',[S(q.common(box(-20,20,-5,5,-1,1.6)),'ppw',.0008),S(q.common(box(-20,20,-5,5,1.6,9)),'light',.0005)],(x,y,ZD+3),r_,'lights','Lights',['deck'],real='custom'); p_=r_.multVec(V(-13.4,0,0)); drill(['Top deck'],cyl(2.25,9,(x+p_.x,y+p_.y,ZD-2)))
+    q=T(stp('305'),-16,-3,0); r_=R('z',a); put('Refill light',[S(q.common(box(-20,20,-5,5,-1,1.6)),'ppw',.0008),S(q.common(box(-20,20,-5,5,1.6,9)),'light',.0005)],(x,y,ZD+3),r_,'lights','Lights',['deck'],real='custom'); p_=r_.multVec(V(-13.4,0,0)); RL.append((x+p_.x,y+p_.y,a)); drill(['Top deck'],cyl(2.25,9,(x+p_.x,y+p_.y,ZD-2)))
 for x in XT: rlight(x,186.9,0)
 for y in YB.values(): rlight(XB-54.5,y,90)
 rlight(790,227,0)
@@ -846,6 +848,33 @@ for i,(z,y) in enumerate(ZP):
     g=G['ZV-%d'%(i+1)]; s=1 if y<400 else -1
     if z==ZL: wire('Cable ZV-%d'%(i+1),[(g.x,g.y,g.z),(XVL+44,g.y,g.z),(XVL+44,y+s*52.5,g.z),(XVL+44,y+s*52.5,553),(845,y+s*52.5,573)],'W02 loom',['ZV-%d'%(i+1)])
     else: wire('Cable ZV-%d'%(i+1),[(g.x,g.y,g.z),(XVL+44,g.y,g.z),(XVL+44,g.y,553),(846,g.y,573)],'W02 loom',['ZV-%d'%(i+1)])
+# level strips: 24 V, 0 V and the data pair, from the loom to strip A, on to B and on to C; LT-W has its own cable
+WC=('redm','cable','yel','green')
+def fan(name,at_,d,sys_,n=4,L=6.5,conn=()):
+    "a 1.25 mm pitch plug at a board edge with its thin wires; at_: middle of the board edge, d: the way it points along x"
+    w=[tube([(1.2,0,(k-(n-1)/2)*1.25),(3,0,(k-(n-1)/2)*1.25),(L,0,(k-(n-1)/2)*.95)],1.0,0,1.5) for k in range(n)]
+    put(name,[S(rb(-.02,1.6,-1.5,1.5,-(n-1)*.625-1.25,(n-1)*.625+1.25,.4,.2),'capw',.0003)]+[S(q,WC[k],.0002) for k,q in enumerate(w)],at_,None if d>0 else R('z',180),sys_,'Cables',conn,real='standard')
+LZ,LY=924,90.2; J1Z,J2Z=ZTK+264.4,ZTK+254.6
+def lcab(n,pts,s_,conn=()): A(n,tube(pts,3.6,0,5),'cable',s_,'Cables',.02,c=0,conn=list(conn)+['lights','W03 loom','W01 loom','TK-A','TK-B','TK-C','TK-W'],real='standard')
+for k,x in enumerate(XT):
+    e=x+61.05; fan('Level strip plug',(e,LY,J1Z),1,'TK-'+'ABC'[k]); st=[(181,85,594),(175.5,84,612),(175.5,84,LZ-6),(184,LY,LZ)] if k==0 else [(XT[k-1]+61.05+5.6,LY,J2Z),(XT[k-1]+61.05+21,LY,J2Z),(XT[k-1]+61.05+21,LY,LZ)]
+    if k: fan('Level strip plug',(XT[k-1]+61.05,LY,J2Z),1,'TK-'+'ABC'[k-1])
+    lcab(('Cable LT-A','Cable LT-A to LT-B','Cable LT-B to LT-C')[k],st+[(e+14,LY,LZ),(e+14,LY,J1Z),(e+5.6,LY,J1Z)],'TK-'+'ABC'[k])
+fan('Level strip plug',(498.95,554.7,472.4),-1,'TK-W'); lcab('Cable LT-W',[(493.4,554.7,472.4),(482,554.7,472.4),(478,556.9,484),(478,556.9,690),(480,518,699)],'TK-W')
+# inside light: its cable from the loom, and the wires of the seven refill lights, tied into one bundle that goes up on the left and along under the deck
+put('Plug LD-1',[S(ext([(0,-3.6,.4),(12,-3.6,.4),(14.5,-1.2,.4),(14.5,3.6,.4),(0,3.6,.4)],32.4,.3).cut([cyl(1.25,3,(9.5,4.6,2.2+3.5*i),'y',-1) for i in range(9)]),'plugg',.012)],(213.8,36.65,722.6),rot2((1,0,0),(0,1,0)),'lights','Lights',real='stand-in')
+A('Cable LD-1',tube([(181,85,594),(183,80,612),(183,80,723),(200,66,723),(229.8,66,722.6),(229.8,51.1,722.6)],5,0,7),'cable','lights','Cables',.05,c=0,conn=['W03 loom'],real='standard')
+def lwire(n,pts,off):
+    "two thin wires side by side; off: half the spacing vector"
+    for s_,f in((1,'redm'),(-1,'cable')): A(n,tube([(a+s_*o[0],b+s_*o[1],c+s_*o[2]) for (a,b,c),o in zip(pts,off)],1.0,0,2.5),f,'lights','Cables',.002,c=0,conn=['deck'],real='standard')
+TY,TZ=45,713.5; UY,UZ=179.5,950
+for x in(279,461,643,674,682,690,698):
+    lwire('Refill light wire, lower end',[(x,33.7,721.2),(x,33.7,716),(x-3,TY-1,TZ)],[(.625,0,0),(.625,0,0),(.55,0,0)]); put('Refill light plug',[S(rb(-1.875,1.875,-1.6,1.6,-1.2,.05,.4,.2),'capw',.0002)],(x,33.7,722.2),None,'lights','Lights',real='standard')
+A('Refill light wires, bundled',tube([(700,TY,TZ),(215,TY,TZ),(200,60,TZ),(180,72,TZ+3),(180,72,936),(196,86,UZ-3),(214,UY,UZ),(728,UY,UZ),(728,470,UZ)],5,0,9),'cable','lights','Cables',.09,c=0,conn=['deck'],real='standard')
+for x,y,a in RL:
+    if a==0 and x<700: lwire('Refill light wire',[(x-14,UY,UZ),(x-6,UY+1,UZ+1.5),(x,y,UZ+8),(x,y,ZD+3)],[(0,.55,0),(0,.6,0),(0,1.1,0),(0,1.1,0)])
+    elif a==0: lwire('Refill light wire',[(728,y,UZ),(x-6,y,UZ+1),(x,y,UZ+8),(x,y,ZD+3)],[(0,.55,0),(0,.6,0),(0,1.1,0),(0,1.1,0)])
+    else: lwire('Refill light wire',[(728,y,UZ),(x-7,y,UZ+1),(x,y,UZ+8),(x,y,ZD+3)],[(0,.55,0),(.3,.6,0),(1.1,0,0),(1.1,0,0)])
 g=G['IV-01']; wire('Cable IV-01',[(g.x,g.y,g.z-3),(g.x,g.y,698)],'W01 loom',['IV-01'])
 g=G['CV-01']; wire('Cable CV-01',[(g.x,g.y,g.z-3),(g.x,g.y,690),(g.x+6,512,699)],'W01 loom',['CV-01'])
 g=G['FV-01']; wire('Cable FV-01',[(g.x,g.y,g.z-3),(g.x,g.y,690),(g.x+4,512,699)],'W01 loom',['FV-01'])
