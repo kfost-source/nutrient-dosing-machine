@@ -16,7 +16,7 @@ Electric,Water gets into the control box,"Sealed box, cable glands at the bottom
 Electric,Wire works loose or breaks,"Leak loop, high switch and stop button are closed circuits; silent data lines raise an alarm",Simulated in part,2,3,Pull test on every crimp in production,
 Electric,Controller freezes,"Two watchdogs of different kinds, one in each stop channel, cut pumps and valves in 0.9 s; a resting watchdog lights the red lamp",Simulated; circuit simulated for 512 part tolerances,2,2,Test on the real board,
 Electric,"One watchdog, relay or supply on the safety board fails",The other channel still stops the machine; the two watchdogs share only the pulse,Netlist check,3,1,Stop the pulse of one watchdog at a time in the monthly test,
-Electric,A program error in the controller,"What it must never do is held by parts outside it: high switch, outlet check, water stop, pump timer, one pump at a time, changeover relay K3",Netlist check and simulated in part,3,2,The programs of the boards are not written yet,
+Electric,A program error in the controller,"What it must never do is held by parts outside it: high switch, outlet check, water stop, pump timer, one pump at a time, changeover relay K3","Netlist check and simulated; the board programs refuse a second pump, a pump without moving water and a delivery nobody announced",3,2,Try each refusal on the real boards,
 Electric,Two dosing pump plugs are exchanged on board SB-1 during service,"Acid, pH and EC checks of every batch and the outlet check stop it; the water pump, power, data and light plugs differ in size or poles and fit no other place","Simulated, eight exchanges",2,2,Coding pins and labels on the seven dosing pump plugs; exchanging A and C gives no alarm and does no harm,
 Electric,A plug goes into a wrong socket during service,"On every own board, plugs that could do harm in a wrong place differ in size or number of poles; plugs of one kind are contacts, sensors or sockets of the same line",Netlist check,2,2,"Labels on all plugs, coding pins on the seven dosing pumps and the two scales",
 Water,House hose bursts between the tap and the machine,Inlet closes when no flow arrives for 8 s; both shutoffs closed when idle,Simulated without a real hose,3,2,Up to about 3 L can escape at a strong tap; use a burst-rated hose,
@@ -47,18 +47,18 @@ Machine part,CV-01 concentrate valve: stuck open,Controller program and hardware
 Machine part,CV-01 concentrate valve: stuck closed,Controller program and hardware stops,9 simulated runs,,,Ends safely,The blend was wrong
 Machine part,RV-01 mixing loop valve: stuck closed,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; Dosing pump did not deliver
 Machine part,RV-01 mixing loop valve: stuck open,Controller program and hardware stops,9 simulated runs,,,Ends safely,The blend was wrong; Outlet pH probe looks wrong
-Machine part,SV-01 series valve: stuck open,Controller program and hardware stops,9 simulated runs,,,Ends safely,Valve stuck open
+Machine part,SV-01 series valve: stuck open,Controller program and hardware stops,9 simulated runs,,,Ends safely,Valve stuck open; Wand valve is leaking
 Machine part,SV-01 series valve: stuck closed,Controller program and hardware stops,9 simulated runs,,,Ends safely,Valve stuck closed
 Machine part,ZV zone valve: stuck open,Controller program and hardware stops,9 simulated runs,,,Ends safely,Zone hose may be off; Valve stuck open
 Machine part,ZV zone valve: stuck closed,Controller program and hardware stops,9 simulated runs,,,Ends safely,Valve stuck closed
 Machine part,ZV-9 drain valve: stuck open,Controller program and hardware stops,9 simulated runs,,,Ends safely,Zone hose may be off
-Machine part,ZV-9 drain valve: stuck closed,Controller program and hardware stops,9 simulated runs,,,Ends safely,Valve stuck closed
+Machine part,ZV-9 drain valve: stuck closed,Controller program and hardware stops,9 simulated runs,,,Ends safely,Valve stuck closed; Zone hose may be off
 Machine part,WV-01 and wand trigger: both leak (two faults),Controller program and hardware stops,9 simulated runs,,,Accepted: needs two faults; 3 L from the small water tank at most,Wand valve is leaking; Delivery stopped by the outlet check
 Machine part,WV-01 wand valve: stuck closed,Controller program and hardware stops,9 simulated runs,,,Ends safely,"none: no effect on the crops, or hidden until the test that covers it"
 Machine part,P-01 batch pump: stops,Controller program and hardware stops,9 simulated runs,,,Ends safely,Pump running dry
 Machine part,P-01 batch pump: runs at full speed,Controller program and hardware stops,9 simulated runs,,,Ends safely,Delivery stopped by the outlet check
 Machine part,"P-01 batch pump: weak, half speed",Controller program and hardware stops,9 simulated runs,,,Ends safely,"none: no effect on the crops, or hidden until the test that covers it"
-Machine part,P-02 water pump: stops,Controller program and hardware stops,9 simulated runs,,,Ends safely,Pump running dry; Dilution water stopped; Delivery stopped by the outlet check
+Machine part,P-02 water pump: stops,Controller program and hardware stops,9 simulated runs,,,Ends safely,Pump running dry; Dilution water stopped
 Machine part,P-02 water pump: runs at full speed,Controller program and hardware stops,9 simulated runs,,,Ends safely,The blend was wrong
 Machine part,"P-02 water pump: weak, half speed",Controller program and hardware stops,9 simulated runs,,,Ends safely,Dilution water stopped
 Machine part,DP-A stock pump: moves nothing,Controller program and hardware stops,9 simulated runs,,,Ends safely,Dosing pump did not deliver
@@ -71,7 +71,7 @@ Machine part,DP-F fine acid pump: moves nothing,Controller program and hardware 
 Machine part,DP-A stock pump: will not stop,Controller program and hardware stops,9 simulated runs,,,Ends safely,Mixing tank overfull; Batch too strong; EC reading is not believable
 Machine part,DP-B stock pump: will not stop,Controller program and hardware stops,9 simulated runs,,,Ends safely,Mixing tank overfull; Acid amount not confirmed; EC reading is not believable; Batch too strong
 Machine part,DP-C stock pump: will not stop,Controller program and hardware stops,9 simulated runs,,,Ends safely,Mixing tank overfull; Batch too strong; EC reading is not believable
-Machine part,DP-D acid pump: will not stop,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid is leaving the bottle; Fine acid pump needs a look
+Machine part,DP-D acid pump: will not stop,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid is leaving the bottle; Acid amount not confirmed; Fine acid pump needs a look
 Machine part,DP-E EC pump: will not stop,Controller program and hardware stops,9 simulated runs,,,Ends safely,Batch too strong; Stock is low
 Machine part,DP-F fine acid pump: will not stop,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid is leaving the bottle; Delivery stopped by the outlet check
 Machine part,DP-U pH up pump: runs at its fastest,Controller program and hardware stops,9 simulated runs,,,Ends safely,The blend was wrong
@@ -81,19 +81,19 @@ Machine part,AP-01 air pump: stops,Controller program and hardware stops,9 simul
 Machine part,WT-01 tank scale: stuck,Controller program and hardware stops,9 simulated runs,,,Ends safely,Scale reading is wrong; EC reading is not believable
 Machine part,WT-01 tank scale: reads 5% high,Controller program and hardware stops,9 simulated runs,,,Ends safely,Batch too strong
 Machine part,WT-01 tank scale: reads 5% low,Controller program and hardware stops,9 simulated runs,,,Ends safely,Scale reading is wrong
-Machine part,WT-01 tank scale: reads 0.5 kg high,Controller program and hardware stops,9 simulated runs,,,Ends safely,Pump running dry; Batch too strong
-Machine part,"WT-01 tank scale: dead, reads zero",Controller program and hardware stops,9 simulated runs,,,Ends safely,Scale reading is wrong; Acid amount not confirmed; Water tank level looks stuck; Dosing pump did not deliver
+Machine part,WT-01 tank scale: reads 0.5 kg high,Controller program and hardware stops,9 simulated runs,,,Ends safely,Pump running dry; Valve stuck open; Batch too strong
+Machine part,"WT-01 tank scale: dead, reads zero",Controller program and hardware stops,9 simulated runs,,,Ends safely,Scale reading is wrong; Acid amount not confirmed; Water tank level looks stuck; Dosing pump did not deliver; Valve stuck open
 Machine part,WT-02 acid scale: stuck,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; Fine acid pump needs a look
 Machine part,WT-02 acid scale: reads 10% high,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; Fine acid pump needs a look
 Machine part,"LT-A, B, C level strips: stuck full",Controller program and hardware stops,9 simulated runs,,,Ends safely,"none: no effect on the crops, or hidden until the test that covers it"
 Machine part,"LT-A, B, C level strips: read empty",Controller program and hardware stops,9 simulated runs,,,Ends safely,Stock is low
-Machine part,LT-W water tank level: stuck full,Controller program and hardware stops,9 simulated runs,,,Ends safely,Scale reading is wrong; Dilution water stopped; Delivery stopped by the outlet check
+Machine part,LT-W water tank level: stuck full,Controller program and hardware stops,9 simulated runs,,,Ends safely,Scale reading is wrong; Dilution water stopped
 Machine part,LT-W water tank level: stuck low,Controller program and hardware stops,9 simulated runs,,,Ends safely,Scale reading is wrong; Water tank level looks stuck
 Machine part,LSHH-M high switch: always wet,Controller program and hardware stops,9 simulated runs,,,Ends safely,Mixing tank overfull
 Machine part,LSHH-M high switch: never sees water,Controller program and hardware stops,9 simulated runs,,,Ends safely,"none: no effect on the crops, or hidden until the test that covers it"
 Machine part,AT-01A tank pH probe: stuck at 7,Controller program and hardware stops,9 simulated runs,,,Ends safely,pH probes disagree
-Machine part,AT-01B tank pH probe: drifts 0.25 high,Controller program and hardware stops,9 simulated runs,,,Ends safely,"none: no effect on the crops, or hidden until the test that covers it"
-Machine part,AT-01A and B: both 0.3 high,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; EC reading is not believable
+Machine part,AT-01B tank pH probe: drifts 0.25 high,Controller program and hardware stops,9 simulated runs,,,Ends safely,EC reading is not believable
+Machine part,AT-01A and B: both 0.3 high,Controller program and hardware stops,9 simulated runs,,,Ends safely,Delivery stopped by the outlet check; Acid amount not confirmed; EC reading is not believable
 Machine part,AT-01A and B: both 0.3 low,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; EC reading is not believable
 Machine part,AT-01A and B: both stuck at 4,Controller program and hardware stops,9 simulated runs,,,Ends safely,Tank probes look stuck; Acid amount not confirmed; EC reading is not believable
 Machine part,AT-02 tank EC probe: reads 5% low,Controller program and hardware stops,9 simulated runs,,,Ends safely,"none: no effect on the crops, or hidden until the test that covers it"
@@ -108,11 +108,11 @@ Machine part,AT-03 outlet pH probe: dead,Controller program and hardware stops,9
 Machine part,FT-01 inlet meter: dead,Controller program and hardware stops,9 simulated runs,,,Ends safely,Scale reading is wrong
 Machine part,FT-01 inlet meter: reads 15% low,Controller program and hardware stops,9 simulated runs,,,Ends safely,Scale reading is wrong
 Machine part,FT-02 concentrate meter: dead,Controller program and hardware stops,9 simulated runs,,,Ends safely,Delivery stopped by the outlet check
-Machine part,FT-02 concentrate meter: reads 10% low,Controller program and hardware stops,9 simulated runs,,,Ends safely,Daily limit reached; Delivery stopped by the outlet check
+Machine part,FT-02 concentrate meter: reads 10% low,Controller program and hardware stops,9 simulated runs,,,Ends safely,Delivery stopped by the outlet check
 Machine part,FT-02 concentrate meter: reads 10% high,Controller program and hardware stops,9 simulated runs,,,Ends safely,Zone hose may be off; Outlet pH probe looks wrong
 Machine part,FT-03 water meter: dead,Controller program and hardware stops,9 simulated runs,,,Ends safely,Dilution water stopped
 Machine part,FT-03 water meter: reads 10% high,Controller program and hardware stops,9 simulated runs,,,Ends safely,Zone hose may be off; Delivery stopped by the outlet check
-Machine part,FT-03 water meter: reads 10% low,Controller program and hardware stops,9 simulated runs,,,Ends safely,Crop tank did not rise as expected; Water tank level looks stuck; Outlet pH probe looks wrong
+Machine part,FT-03 water meter: reads 10% low,Controller program and hardware stops,9 simulated runs,,,Ends safely,Crop tank did not rise as expected; Water tank level looks stuck
 Machine part,PT-01 pressure: dead,Controller program and hardware stops,9 simulated runs,,,Ends safely,"none: no effect on the crops, or hidden until the test that covers it"
 Machine part,P-01 current sensor: dead,Controller program and hardware stops,9 simulated runs,,,Ends safely,Pump running dry
 Machine part,P-02 current sensor: dead,Controller program and hardware stops,9 simulated runs,,,Ends safely,Pump running dry
@@ -123,8 +123,8 @@ Machine part,Control box: too hot,Controller program and hardware stops,9 simula
 Machine part,Water temperature: reads 0 C,Controller program and hardware stops,9 simulated runs,,,Ends safely,Too hot or too cold to run
 Machine part,LS-T tray sensor: never sees water,Controller program and hardware stops,9 simulated runs,,,Ends safely,"none: no effect on the crops, or hidden until the test that covers it"
 Machine part,"Calibration: bad buffer, all pH probes 0.3 high",Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; EC reading is not believable
-Machine part,"Calibration: bad buffer, all pH probes 0.3 low",Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; EC reading is not believable; Delivery stopped by the outlet check
-Machine part,Calibration: both EC probes 8% high,Controller program and hardware stops,9 simulated runs,,,Ends safely,Batch too strong; EC reading is not believable
+Machine part,"Calibration: bad buffer, all pH probes 0.3 low",Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; Delivery stopped by the outlet check; EC reading is not believable
+Machine part,Calibration: both EC probes 8% high,Controller program and hardware stops,9 simulated runs,,,Ends safely,EC reading is not believable
 Machine part,Calibration: both EC probes 8% low,Controller program and hardware stops,9 simulated runs,,,Ends safely,EC reading is not believable; Delivery stopped by the outlet check
 Machine part,LS-T tray sensor: wet,Controller program and hardware stops,9 simulated runs,,,Ends safely,Leak detected
 Machine part,S0 emergency stop: pressed,Controller program and hardware stops,9 simulated runs,,,Ends safely,Emergency stop pressed
@@ -140,8 +140,8 @@ Machine part,Zone floor sensor: wet,Controller program and hardware stops,9 simu
 Machine part,"Stock A, B and C: 6% weak",Controller program and hardware stops,9 simulated runs,,,Ends safely,"none: no effect on the crops, or hidden until the test that covers it"
 Machine part,"Stock A, B and C: 15% weak",Controller program and hardware stops,9 simulated runs,,,Ends safely,Batch came out too weak
 Machine part,"Stock A, B and C: 20% too strong",Controller program and hardware stops,9 simulated runs,,,Ends safely,Batch too strong; EC reading is not believable
-Machine part,Acid bottle: twice as strong,Controller program and hardware stops,9 simulated runs,,,Ends safely,Your water has changed; Acid amount not confirmed
-Machine part,Acid bottle: half as strong,Controller program and hardware stops,9 simulated runs,,,Ends safely,Your water has changed; Acid amount not confirmed
+Machine part,Acid bottle: twice as strong,Controller program and hardware stops,9 simulated runs,,,Ends safely,Your water has changed; Acid amount not confirmed; Delivery stopped by the outlet check
+Machine part,Acid bottle: half as strong,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; Your water has changed
 Machine part,pH up bottle: twice as strong,Controller program and hardware stops,9 simulated runs,,,Ends safely,"none: no effect on the crops, or hidden until the test that covers it"
 Machine part,pH up bottle: holds plain water,Controller program and hardware stops,9 simulated runs,,,Ends safely,Delivery stopped by the outlet check
 Machine part,BT-D acid bottle: empty,Controller program and hardware stops,9 simulated runs,,,Ends safely,Stock is low
@@ -149,14 +149,14 @@ Machine part,"Tank A: not dissolved, bottom 15% strong",Controller program and h
 Machine part,"Tank A: not dissolved, 15% weak",Controller program and hardware stops,9 simulated runs,,,Ends safely,"none: no effect on the crops, or hidden until the test that covers it"
 Machine part,Tank B: a pack of C put in,Controller program and hardware stops,9 simulated runs,,,Ends safely,EC reading is not believable
 Machine part,Tank C: a pack of B put in,Controller program and hardware stops,9 simulated runs,,,Ends safely,EC reading is not believable
-Machine part,FC-01 flow cell: blocked,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; EC reading is not believable; Tank probes look stuck; Batch came out too weak
+Machine part,FC-01 flow cell: blocked,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; EC reading is not believable; Tank probes look stuck
 Machine part,K4 outlet relay: welded closed,Controller program and hardware stops,9 simulated runs,,,Ends safely,The outlet stop did not close
-Machine part,OC-01 outlet cell: blocked,Controller program and hardware stops,9 simulated runs,,,Ends safely,The blend was wrong; Fine acid pump needs a look
-Machine part,Water supply: turns harder,Controller program and hardware stops,9 simulated runs,,,Accepted: only the delivery under way is affected; its crop tank holds more than twice as much,Your water has changed; Delivery stopped by the outlet check; The blend was wrong
+Machine part,OC-01 outlet cell: blocked,Controller program and hardware stops,9 simulated runs,,,Ends safely,The blend was wrong
+Machine part,Water supply: turns harder,Controller program and hardware stops,9 simulated runs,,,Ends safely,Your water has changed; The blend was wrong; Delivery stopped by the outlet check
 Machine part,Water supply: turns to rain water,Controller program and hardware stops,9 simulated runs,,,Ends safely,Your water has changed; Delivery stopped by the outlet check
-Machine part,"WB-1 scale board: dead, both scales read zero",Controller program and hardware stops,9 simulated runs,,,Ends safely,Scale reading is wrong; Acid amount not confirmed; Water tank level looks stuck; Dosing pump did not deliver; Fine acid pump needs a look
-Machine part,"WB-1 scale board: frozen, both scales keep their last value",Controller program and hardware stops,9 simulated runs,,,Ends safely,Scale reading is wrong; Pump running dry; EC reading is not believable
-Machine part,"SB-1 pump board: dead: no pump runs, no current reading",Controller program and hardware stops,9 simulated runs,,,Ends safely,Pump running dry; Dosing pump did not deliver; Dilution water stopped
+Machine part,"WB-1 scale board: dead, both scales read zero",Controller program and hardware stops,9 simulated runs,,,Ends safely,Stock is low
+Machine part,"WB-1 scale board: frozen, both scales keep their last value",Controller program and hardware stops,9 simulated runs,,,Ends safely,Scale reading is wrong; Pump running dry; Acid amount not confirmed; EC reading is not believable
+Machine part,"SB-1 pump board: dead: no pump runs, no current reading",Controller program and hardware stops,9 simulated runs,,,Ends safely,Pump running dry; Dosing pump did not deliver; Dilution water stopped; Acid amount not confirmed
 Machine part,"Data line B1: cut: scales, levels and pumps gone",Controller program and hardware stops,9 simulated runs,,,Ends safely,Stock is low
 Machine part,"OS-1 safety board: dead: K4 and K5 open, no outlet reading",Controller program and hardware stops,9 simulated runs,,,Ends safely,No water supply; Valve stuck closed
 Machine part,"PLC-1 controller: program runs wild, holds both house valves open",Controller program and hardware stops,9 simulated runs,,,Ends safely,Valve stuck open; Leak detected
@@ -164,9 +164,21 @@ Machine part,SB-1 pump plugs: DP-A and DP-B exchanged,Controller program and har
 Machine part,SB-1 pump plugs: DP-A and DP-C exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,"none: no effect on the crops, or hidden until the test that covers it"
 Machine part,SB-1 pump plugs: DP-B and DP-C exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,EC reading is not believable
 Machine part,SB-1 pump plugs: DP-A and DP-D acid exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; Acid is leaving the bottle
-Machine part,SB-1 pump plugs: DP-D acid and DP-U pH up exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed
+Machine part,SB-1 pump plugs: DP-D acid and DP-U pH up exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; Delivery stopped by the outlet check
 Machine part,SB-1 pump plugs: DP-D acid and DP-F fine acid exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; Fine acid pump needs a look
 Machine part,SB-1 pump plugs: DP-F fine acid and DP-U pH up exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Delivery stopped by the outlet check; Fine acid pump needs a look
-Machine part,SB-1 pump plugs: DP-E EC and DP-D acid exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed
-Machine part,WB-1 scale plugs: WT-01 and WT-02 exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Scale reading is wrong; Acid is leaving the bottle; Acid amount not confirmed; Your water has changed; Batch too strong; Pump running dry
+Machine part,SB-1 pump plugs: DP-E EC and DP-D acid exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Acid amount not confirmed; Acid is leaving the bottle
+Machine part,WB-1 scale plugs: WT-01 and WT-02 exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,Scale reading is wrong; Acid is leaving the bottle; Acid amount not confirmed; Stock is low; Batch too strong
 Machine part,LT level strips: LT-A and LT-B exchanged,Controller program and hardware stops,9 simulated runs,,,Ends safely,"none: no effect on the crops, or hidden until the test that covers it"
+Machine part,SB-1 pump board: dies,Controller program and hardware stops,9 simulated runs,,,Ends safely,A circuit board does not answer
+Machine part,SB-1 pump board: a pump driver reports a short,Controller program and hardware stops,9 simulated runs,,,Ends safely,A circuit board does not answer
+Machine part,SB-1 pump board: batch pump jammed,Controller program and hardware stops,9 simulated runs,,,Ends safely,A circuit board does not answer
+Machine part,WB-1 scale board: dies,Controller program and hardware stops,9 simulated runs,,,Ends safely,A circuit board does not answer
+Machine part,LT-A level strip: dies,Controller program and hardware stops,9 simulated runs,,,Ends safely,A circuit board does not answer
+Machine part,LT-B level strip: dies,Controller program and hardware stops,9 simulated runs,,,Ends safely,A circuit board does not answer
+Machine part,LT-C level strip: dies,Controller program and hardware stops,9 simulated runs,,,Ends safely,A circuit board does not answer
+Machine part,LT-W level strip: dies,Controller program and hardware stops,9 simulated runs,,,Ends safely,A circuit board does not answer
+Machine part,"Data line B1: cut, no board answers",Controller program and hardware stops,9 simulated runs,,,Ends safely,A circuit board does not answer
+Machine part,Data line B1: one message in ten damaged,Controller program and hardware stops,9 simulated runs,,,Ends safely,"none: no effect on the crops, or hidden until the test that covers it"
+Machine part,OS-1 safety board: link to the controller cut,Controller program and hardware stops,9 simulated runs,,,Ends safely,Delivery stopped by the outlet check
+Machine part,OS-1 safety board: dies,Controller program and hardware stops,9 simulated runs,,,Ends safely,Delivery stopped by the outlet check

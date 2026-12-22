@@ -7,7 +7,7 @@ P1-05,"First brief: sends a slightly concentrated formula to a downstream tank, 
 P1-06,First brief: feeds a family of four off-grid (scope later set by the owner to fresh produce only),Not met,"Vegetables 99%, fruit 25% of the guideline from 40 m2; none of the fruit at half yield"
 P1-07,First brief: adjusts the recipe to what each tank asks for,Met on paper,"Zone level, pH, EC, temperature drive each batch, delivery strength and pH up"
 P1-08,"First brief: three black tanks A, B, C plus pH up, pH down and EC adjustment",Met on paper,All fitted. Version 2 had left pH up and the EC bottle out
-P1-09,"First brief: feedback, fault resistance, screen alerts",Needs a physical test,Reworked code passes 88 of 88 simulated cases; never run on a real board
+P1-09,"First brief: feedback, fault resistance, screen alerts",Needs a physical test,Reworked code passes 103 of 103 simulated cases, with the programs of our own boards in between; never run on a real board
 P1-10,"First brief: quality for 1,000 paying customers",Still to be designed,Production package starts after detailed design
 P1-11,First brief: open source,Met on paper,Licenses already chosen; supplier shapes must be replaced before CAD is published
 P1-12,First brief: Growing Pod sales with decentralized payment,Met on paper,Concept and threat model done in Version 1; no software
@@ -85,7 +85,7 @@ DOS-25,Rejected batch diluted to pH 5.0 before drain,Needs a physical test,In th
 DOS-26,Zone pH inside the crop range over 7 days (target),Not met,"Much closer. By calculation every crop settles within 0.4 of its goal for waters from 0 to 125 mg/L, 0.12 on average. Cucumber ends at 5.8 at most against a range of 5.0 to 5.5. Plant uptake over 7 days is not included"
 CTL-01,Runs with no screen or network,Met on paper,"Version 3 code, simulated"
 CTL-02,"Screen can request, never bypass",Met on paper,
-CTL-03,Free archived tools and a second controller,Still to be designed,"Same code on the bought controller and on own board PLC-1. Its circuit is drawn in KiCad, free and open; the program that ties the code to either board is not written"
+CTL-03,Free archived tools and a second controller,Still to be designed,"Same code on the bought controller and on own board PLC-1. Its circuit is drawn in KiCad, free and open; the thin layer that ties the code to the pins of either board is not written"
 CTL-04,"Dose limits by rate, batch and day",Met on paper,
 CTL-05,Crops survive 24 h alone,Met on paper,Simulated: every crop gets a full peak day of water with the machine off
 CTL-06,Harm limits per crop and stage,Met on paper,Limits table carried over
@@ -130,7 +130,7 @@ SAF-29,Mode relay and two valves in series for delivery,Needs a physical test,K4
 ZON-01,"Zone level, pH, EC, temperature every 5 min",Needs a physical test,Kit designed: measures for 60 s in every 5 min; simulated faults are reported within about a minute of the next reading
 ZON-02,Zone tank a peak day plus one delivery,Met on paper,Six 55 gal drums and two 30 gal drums: 97 to 381 L usable against 29 to 297 needed
 ZON-03,Overflow to drain,Met on paper,"32 mm overflow carries 20 L/min against 11.3 at most, through a trap to a drain; a float valve closes first"
-ZON-04,Aeration settles pH in 12 h,Needs a physical test,Calculated: within 0.02 pH after 12 h; slowest tank needs 4.1 h. Bubble efficiency assumed
+ZON-04,Aeration settles pH in 12 h,Needs a physical test,Calculated: within 0.01 pH after 12 h; slowest tank needs 1.8 h. Bubble efficiency assumed
 ZON-05,"35 VDC or less, IP67 in the tank",Met on paper,"24 V; submersible pump and probes IP68, kit box IP67"
 ZON-06,Six kits 60 W or less (target),Met on paper,"About 26 W average for six kits on a peak day, by running pumps, air and probes only when needed"
 GRO-01,"95% of vegetables, 20% of fruit guideline (target)",Met on paper,"99% and 25%, at planning yields"

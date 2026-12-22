@@ -2,11 +2,12 @@
 Reworked copy of Version 1's portable core, simulator and screens (MIT license, as the original). Checked in simulation only. It has never run on a real board.
 - core/ndm3_core.h: the controller. Portable C++11, no heap. Also holds OutletStop, the separate outlet check, and WaterStop, the limit on house water. Both are meant for the processor on safety board OS-1, each with its own relay.
 - sim/plant.h: simulated machine: volumes, flows, scale, simple carbonate and phosphate chemistry, faults. Flows and stock strengths are design estimates.
-- sim/sim.cpp: 88 test lines. S, F and R are Version 1's 22 cases; its one random double-fault case is now four sets of 40. N cases are new. Z cases cover the crop-zone kits. W cases cover the water stop. Results in sim/results.csv.
+- boards/: the programs of our own circuit boards, with their own README and 51 tests. Every case below runs through them.
+- sim/sim.cpp: 103 test lines. S, F and R are Version 1's 22 cases; its one random double-fault case is now four sets of 40. N cases are new. Z cases cover the crop-zone kits. W cases cover the water stop. B cases break a board or its cable. Results in sim/results.csv.
 - sim/live.cpp, hmi/server.py, hmi/index.html: the screens running on the simulated machine.
 Run the tests: cd sim; g++ -std=c++11 -O2 -Wall -Wno-misleading-indentation -I../core sim.cpp -o sim -pthread; ./sim
 Run the screens: cd hmi; python3 server.py --sim, then open http://localhost:8080
-Not done: the link to a real board, the programs of the own boards (../electronics), two years of logs, signed updates.
+Not done: the layer that moves values to and from the pins of a real board, two years of logs, signed updates.
 Process: weigh in water, titrate it with the machine's own acid, add acid to 91% of the need, air, A, B, C each by weight and EC, check strength (a weak batch gets more A, B and C together, EC stock for the last 3% at most), blend with plain water on the way out, test both valves, rinse.
 Crop areas, strengths and tank sizes now follow the 40 m2 crop plan. The first run used Version 1 areas and small tanks by mistake; all cases were rerun.
 Limits a person cannot switch off from the screen: one dosing pump at a time; stock and acid only into moving batch water; pH up only into flowing plain water; no concentrate without plain water; one light on at a time; crop stop limits; daily limit per zone; calibration at least every 30 days.
@@ -16,7 +17,7 @@ After the design review (22 December 2026): N-27 to N-37.
 Fine acid: a second small acid pump adds up to the last 9% of the acid to the flowing plain water, only above about 85 mg/L, where no pH up is used. It holds the outlet at pH 5.2 or above. It works only if the outlet pH probe agrees within 0.20 with the pH calculated for that mix, because it steers by the same probe that stops a bad delivery. Without that rule a probe reading 0.4 high let 106 L out below pH 4.95 in simulation.
 Other new rules: acid bottle weight watched all the time, air through stock tanks for 15 min and 5 min rest after a refill, no new batch when the box is above 50 C or the water below 3 C, days left for each stock.
 
-After the hazard study (22 December 2026): H-01 to H-09, and hazard/sweep.cpp breaks 133 things one at a time.
+After the hazard study (22 December 2026): H-01 to H-09, and hazard/sweep.cpp breaks 145 things one at a time.
 pH plan: each delivery now gets only as much pH up as its crop's goal needs, or fine acid, never both. The old fixed pH up overshot in soft water by up to 0.9 pH (PHREEQC). Cucumber is mixed at 1.5x instead of 3x, so more of its water has been aired and can take all its acid. It costs one extra batch a day.
 The simulated water chemistry is now fitted to PHREEQC. Before, it settled about 0.3 pH too high on average, so the crop tank pH figures reported before this date were too pessimistic for hard water.
 Crop, drain, mixing-loop and wand valves are motor ball valves (V-01 to V-05): 3 to 7 s to move, and they need a minute of power before they can close themselves. The program waits 9 s before any liquid moves, keeps the last valve powered until it can close, and remembers over a power cut which one was open. The batch pump waits for the mixing loop, and the wand gives water about 8 s after it is started. SV-01, CV-01 and FV-01 stay the fast kind, because each of them stops a danger. PT-01 is a plain pressure switch now. With the old program this valve failed 44 of the 80 cases.
@@ -25,3 +26,8 @@ Self-tests after every delivery: both zone shutoffs, the outlet stop relay K4 an
 Also new: H-10 to H-13. Cleaning cycle (wash, soak, four rinses, always to the drain, and a power cut in the middle still ends in rinsing), 8 L flush after three idle days, and a check number on the recipes.
 Water stop, new with the circuits of the own boards (W-01 to W-03): relay K5 cuts both house valves when the tray is wet, after 90 L without a pause, or after 30 minutes. A refill is 17 L in 2 minutes at 8 L/min; with a tap of 4 to 5 L/min it reaches 72 L in 18 minutes, because water also leaves while it fills. The house supply must give at least 5 L/min: at 4 L/min, 10 of the 85 older cases fail and at 3 L/min 45.
 Screen code: 4 to 8 digits, chosen by the owner at first use, stored as a salted hash in hmi/screen_code.json, locked again after 10 minutes, one minute of waiting after five wrong tries. To reset a forgotten code on the prototype, delete that file on the screen computer.
+
+With the board programs (22 December 2026): B-01 to B-14 and V-06, and one new alarm, "A circuit board does not answer", that names the board. While a board is silent its last good readings stay in use, no new batch starts, and without the pumps, the scales or the water tank's level the batch is held. No water comes in while nobody sees the water tank's level.
+Found by these cases and corrected in ndm3_core.h: when the stop button was pressed about a minute after a crop valve got power, the valve could close by itself, be opened a little again for a few seconds and then stay half open. The next delivery would have sent about half its water, 29 L in the simulation, to the wrong crop. It was in every version up to 3.4.0. A ball valve that lost its power early now always gets the full 65 s again (V-06).
+The two scales share one converter, so each weight is up to 1.6 s old. All cases pass with that delay; board WB-1 stays as it is.
+Relay K4 now has power only during a delivery, a drain run or a test, not all the time.

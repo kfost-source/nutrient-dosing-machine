@@ -1,5 +1,5 @@
 # Circuits of the own boards, Version 3, 22 December 2026
-Circuit boards that cannot be bought ready-made, or cost much more that way. All have schematics and layouts. No board is made and no program is written. A qualified person must review everything first.
+Circuit boards that cannot be bought ready-made, or cost much more that way. All have schematics and layouts. No board is made. Their programs are in ../controls/boards, tested on a PC only. A qualified person must review everything first.
 - NDM-V3_circuits.pdf: all schematics, 31 pages. Each board also has its own KiCad 9 project folder
 - In the folder of each finished board: the layout (.kicad_pcb), a PDF of every layer, a picture, the shape with its parts for the 3D model (.step), and fabrication/ with the files a board maker asks for: copper layers and drill files, order notes (material, copper, finish), parts list and places of the parts
 - check_results.txt: 118 checks of the circuits, all pass. layout_results.txt: 160 checks of the finished layouts, all pass. boards_cost.csv: cost of each board. boards_parts.csv: every part with its part number, land pattern and price
@@ -55,7 +55,7 @@ All 186 parts are on one side. Plugs stand upright, so the board fits behind the
 - Emergency stop: contacts and the bought safety relay SR-1 only. No program and no own board can close K1 or K2; the watchdogs can only open the chain
 - Watchdog: two different circuits, one in each stop channel, with separate supplies. They share only the pulse from the controller. Each lets go within 1 s; a resting watchdog lights the red lamp without any program
 - High-level switch: its contact carries the current of fill valve FV-01 itself. PLC-1 has two terminals for it
-- Outlet check: own processor, own probes, own fuse F2, own relay K4. Joined to the controller by light only. K4 stays on only while the processor pulses it 1,000 times a second, so a frozen program lets it drop
+- Outlet check: own processor, own probes, own fuse F2, own relay K4. Joined to the controller by light only. K4 stays on only while the processor pulses it 1,000 times a second, so a frozen program lets it drop, and only while the controller says what the series valve is for
 - Water stop, new: the same safety board opens relay K5, in series with both house valves, on a wet tray, after 90 L without a pause, or after 30 minutes
 - Pump timer, new: made of parts, not program. Stops the pumps for A, B, C, D and E after 160 to 217 s. The longest real dose in simulation is 96 s
 

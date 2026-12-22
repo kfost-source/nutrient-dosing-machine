@@ -14,9 +14,9 @@ enum Tank { T_A, T_B, T_C, T_ACID, T_EC, T_SPARE, T_BASE, NT };   // order of th
 enum State { IDLE, FILL, SRC_CHECK, TITRATE, ACID, AIR, DOSE_A, MIX_A, DOSE_B, MIX_B, DOSE_C, MIX_C, TRIM_EC, VERIFY, DELIVER, VALVE_TEST, RINSE_FILL, RINSE_OUT, DUMP, HOLD, SAFE, WAND, CAL, PARK, SAFETEST, FLUSH, CLEAN, NSTATE };
 enum Alarm { AL_NONE, AL_DOSE_FAIL, AL_STOCK_LOW, AL_VALVE_OPEN, AL_VALVE_CLOSED, AL_PH_DRIFT, AL_EC_IMPLAUSIBLE, AL_OVERDOSE, AL_OVERFILL, AL_LEAK, AL_DRY_RUN,
   AL_ZONE_LOST, AL_WATCHDOG, AL_POWER_RESTORED, AL_LOW_BATTERY, AL_ESTOP, AL_NO_WATER, AL_DAILY_LIMIT, AL_SCALE, AL_ACID_CHECK, AL_ALK_CHANGED, AL_DILUTION, AL_OUTLET,
-  AL_HOSE_OFF, AL_PUMP_WORN, AL_WAND_SPILL, AL_WAND_VALVE, AL_WRONG_TANK, AL_CAL_DUE, AL_CAL_BAD, AL_ZONE_LEAK, AL_ZONE_METER, AL_WEAK, AL_ACID_LEAK, AL_FINE_ACID, AL_TEMP, AL_OUT_PROBE, AL_BLEND, AL_WATER_LEVEL, AL_CELL, AL_STOP_TEST, AL_SOURCE, AL_SAFETY_DUE, AL_CLEAN_DUE, AL_RECIPE, AL_NOT_RINSED, AL_COUNT };
+  AL_HOSE_OFF, AL_PUMP_WORN, AL_WAND_SPILL, AL_WAND_VALVE, AL_WRONG_TANK, AL_CAL_DUE, AL_CAL_BAD, AL_ZONE_LEAK, AL_ZONE_METER, AL_WEAK, AL_ACID_LEAK, AL_FINE_ACID, AL_TEMP, AL_OUT_PROBE, AL_BLEND, AL_WATER_LEVEL, AL_CELL, AL_STOP_TEST, AL_SOURCE, AL_SAFETY_DUE, AL_CLEAN_DUE, AL_RECIPE, AL_NOT_RINSED, AL_BOARD, AL_COUNT };
 enum Level { LV_WARN = 1, LV_HIGH = 2, LV_CRIT = 3 };
-enum Refusal { RF_NONE, RF_BUSY, RF_HARD_WATER, RF_TOO_FULL, RF_LOCKED, RF_BAD };
+enum Refusal { RF_NONE, RF_BUSY, RF_HARD_WATER, RF_TOO_FULL, RF_LOCKED, RF_BAD, RF_NO_LEVEL };
 struct AlarmText { uint8_t level; const char* title; const char* cause; const char* fix; };
 inline const AlarmText& alarmText(int a) {
   static const AlarmText T[AL_COUNT] = { {0, "", "", ""},
@@ -64,11 +64,12 @@ inline const AlarmText& alarmText(int a) {
     {2, "Monthly safety test is due", "The high switch, tray sensor and stop button were last tested more than 30 days ago.", "Open Calibrate and follow the three steps. No new batch starts a week after the due date."},
     {1, "Cleaning is due", "The mixing tank and lines were last cleaned more than 30 days ago.", "Open Fill and clean, then Cleaning cycle. It takes about 35 minutes, mostly by itself."},
     {2, "A recipe or limit has changed by itself", "The stored crop settings do not match their check number.", "Do not press OK until you have checked every line on the Recipes page."},
-    {2, "Cleaner may still be inside", "The last rinse did not read like plain water.", "Run the cleaning cycle again with no cleaner."} };
+    {2, "Cleaner may still be inside", "The last rinse did not read like plain water.", "Run the cleaning cycle again with no cleaner."},
+    {2, "A circuit board does not answer", "The board shown stopped answering, or it found a fault in what it drives.", "Check its cable and plugs, then press OK. If it comes back, replace the board or the part it drives."} };
   return T[a < AL_COUNT ? a : 0]; }
 struct Inputs {   // physical units from the I/O layer
   float scale_kg, acid_kg, stock_L[NT], ph1, ph2, ec, temp, break_L, flowIn_Lpm, flowConc_Lpm, flowWater_Lpm, press_bar, ampsC, ampsW, volts, outPh, outEc, panelC;   // press_bar comes from a pressure switch: 0 when open, 3 when closed at 2.6 bar
-  bool highSwitch, leak, estopOK, reset, wandTrigger;
+  bool highSwitch, leak, estopOK, reset, wandTrigger; uint8_t boards;   // boards: one bit for each own board that does not answer or reports a fault: pumps, scales, level strips A, B, C and water tank
   struct Zone { bool online, leak;  float level_L, ec, ph, arrived_L; } zone[NZ]; };
 struct Outputs { bool source, inlet, fillValve, concValve, recirc, series, wand, drain, zone[NZ], dose[NP], air, horn, red, amber, green, heartbeat, light[NT], inside, testStop, stirA, stirBC, baseSel; float pumpC, pumpW, baseMlMin, fineMlMin; };
 struct Crop { float ec1x, ph, ecStop, sMax, area, tank_L; bool enabled, lowPh; uint8_t risk; };        // EC above source at 1x
@@ -96,14 +97,14 @@ class Controller {
   void newDay() { memset(todayL, 0, sizeof todayL); for (int i = 0; i < NT; i++) { avgUse[i] = avgUse[i] > 0 ? .6f * avgUse[i] + .4f * dayUse[i] : dayUse[i]; dayUse[i] = 0; } }
   float daysLeft(int tank, const Inputs& in) const { float u = fmaxf(avgUse[tank], dayUse[tank]) / 1000, m = tank < 3 ? cfg.stockMin_L : tank == T_ACID ? .15f : .05f; return u > .001f ? fmaxf(0, in.stock_L[tank] - m) / u : -1; }   // -1: not known yet
   void tick(uint32_t ms, Inputs in) { bool rs = in.reset; in.reset = rs && !rsWas; rsWas = rs;   // only a fresh press counts, so a stuck button cannot clear alarms
-    dt = now == 0 ? 0 : (ms - now) / 1000.f; now = ms; off();
-    in.ph1 = in.ph1 * calPh1.gain + calPh1.off; in.ph2 = in.ph2 * calPh2.gain + calPh2.off; ph = .5f * (in.ph1 + in.ph2); L = in.scale_kg; Lf = fabsf(L - Lf) > .5f ? L : Lf + (L - Lf) * fminf(1, dt / 4); phF += (ph - phF) * fminf(1, dt / 5); ecN = in.ec - 350 * powf(10, -phF); ecF += (ecN - ecF) * fminf(1, dt / 5);   // EC with the free acid's own share taken out
+    dt = now == 0 ? 0 : (ms - now) / 1000.f; now = ms; lostPower(); off();
+    in.ph1 = in.ph1 * calPh1.gain + calPh1.off; in.ph2 = in.ph2 * calPh2.gain + calPh2.off; ph = .5f * (in.ph1 + in.ph2); boards(in); L = in.scale_kg; Lf = fabsf(L - Lf) > .5f ? L : Lf + (L - Lf) * fminf(1, dt / 4); phF += (ph - phF) * fminf(1, dt / 5); ecN = in.ec - 350 * powf(10, -phF); ecF += (ecN - ecF) * fminf(1, dt / 5);   // EC with the free acid's own share taken out
     inSum += in.flowIn_Lpm * dt / 60; if (interlocks(in)) { indicators(in); return; }
     out.heartbeat = (ms / 250) & 1; run(in); keepBalls(); water(in); stirStock(); guard(in); tally(); indicators(in); }
   // ---- requests from the screen. Each is checked here; none can bypass an interlock ----
-  void acknowledge(int a) { if (a <= 0 || a >= AL_COUNT || alarmText(a).level == LV_CRIT) return; if (a == AL_ZONE_LOST || a == AL_STOCK_LOW || a == AL_LOW_BATTERY || a == AL_CAL_DUE || a == AL_PH_DRIFT) return; if (a == AL_ALK_CHANGED) alk = alkNow; if (a == AL_VALVE_CLOSED || a == AL_ZONE_LEAK || a == AL_ZONE_METER) memset(blocked, 0, sizeof blocked); if (a == AL_FINE_ACID) fineOff = false; if (a == AL_TEMP || a == AL_OUT_PROBE || a == AL_SAFETY_DUE || a == AL_CLEAN_DUE || a == AL_NOT_RINSED) return; if (a == AL_RECIPE) acceptRecipes(); if (a == AL_POWER_RESTORED) waitAck = false; active[a] = 0; strong = 0; if (st == HOLD) go(DUMP); }
+  void acknowledge(int a) { if (a <= 0 || a >= AL_COUNT || alarmText(a).level == LV_CRIT) return; if (a == AL_ZONE_LOST || a == AL_STOCK_LOW || a == AL_LOW_BATTERY || a == AL_CAL_DUE || a == AL_PH_DRIFT) return; if (a == AL_ALK_CHANGED) alk = alkNow; if (a == AL_VALVE_CLOSED || a == AL_ZONE_LEAK || a == AL_ZONE_METER) memset(blocked, 0, sizeof blocked); if (a == AL_FINE_ACID) fineOff = false; if (a == AL_TEMP || a == AL_OUT_PROBE || a == AL_SAFETY_DUE || a == AL_CLEAN_DUE || a == AL_NOT_RINSED) return; if (a == AL_BOARD && sick) return; if (a == AL_RECIPE) acceptRecipes(); if (a == AL_POWER_RESTORED) waitAck = false; active[a] = 0; strong = 0; if (st == HOLD) go(DUMP); }
   int wandRefill(int tank, int packs, const Inputs& in) { refusal = RF_NONE; if (tank < 0 || tank > T_C || packs < 1 || packs > 4) return refusal = RF_BAD; if (st != IDLE || waitAck) return refusal = RF_BUSY; if (locked[tank]) return refusal = RF_LOCKED; if (alk < 0 || alk > (tank == T_A ? .9f : 2.6f)) return refusal = RF_HARD_WATER;   // above about 45 mg/L the calcium in tank A would turn cloudy (PHREEQC)
-     if (in.stock_L[tank] + packs * cfg.pack_L > cfg.stockFull_L) return refusal = RF_TOO_FULL; wandTank = tank; wandGoal = packs * cfg.packWater_L; wandStart(in); return RF_NONE; }   // the salts take up room: 1.9 L of water on a pack makes 2.0 L of stock
+     if (sick) return refusal = RF_NO_LEVEL; if (in.stock_L[tank] + packs * cfg.pack_L > cfg.stockFull_L) return refusal = RF_TOO_FULL; wandTank = tank; wandGoal = packs * cfg.packWater_L; wandStart(in); return RF_NONE; }   // the salts take up room: 1.9 L of water on a pack makes 2.0 L of stock
   int wandRinse(const Inputs& in) { refusal = RF_NONE; if (st != IDLE || waitAck) return refusal = RF_BUSY; wandTank = -1; wandGoal = 12; wandStart(in); return RF_NONE; }
   void wandDone() { if (st == WAND) wandEnd(); }
   bool calStart() { if (st != IDLE && st != HOLD) return false; go(CAL); return true; }
@@ -144,7 +145,7 @@ class Controller {
   void indicators(const Inputs& in) { int lv = 0; for (int a = 1; a < AL_COUNT; a++) if (active[a] && alarmText(a).level > lv) lv = alarmText(a).level; out.red = lv >= 2; out.amber = lv == 1; out.green = lv == 0; out.horn = lv == 3 || (lv == 2 && (now / 1000) % 10 == 0);
     // one filler light at a time, so the light can only mean one tank: steady while filling, blinking when a refill is wanted
     out.inside = lv > 0 || st == WAND || st == CAL; if (st == WAND) { if (wandTank >= 0) out.light[wandTank] = true; return; } if (st == SAFE) return;
-    int w = -1; float worst = 1; const float need[NT] = {cfg.stockMin_L, cfg.stockMin_L, cfg.stockMin_L, .4f, .05f, -1, .1f}; for (int i = 0; i < NT; i++) if (need[i] > 0 && !locked[i] && in.stock_L[i] < need[i] && in.stock_L[i] / need[i] < worst) { worst = in.stock_L[i] / need[i]; w = i; } if (w >= 0) out.light[w] = (now / 500) & 1; }
+    int w = -1; float worst = 1; const float need[NT] = {cfg.stockMin_L, cfg.stockMin_L, cfg.stockMin_L, .4f, .05f, -1, .1f}; for (int i = 0; i < NT; i++) if (need[i] > 0 && !locked[i] && !unread(i) && in.stock_L[i] < need[i] && in.stock_L[i] / need[i] < worst) { worst = in.stock_L[i] / need[i]; w = i; } if (w >= 0) out.light[w] = (now / 500) & 1; }
   void guard(const Inputs& in) { guardAll(in); acidOn = out.dose[P_ACID] || out.dose[P_FINE]; }
   void guardAll(const Inputs& in) {   // the output image can never open a forbidden combination, whatever the state logic did
     int n = 0; for (int i = 0; i < NP; i++) n += out.dose[i]; if (n > 1) { memset(out.dose, 0, sizeof out.dose); out.baseMlMin = out.fineMlMin = 0; }
@@ -157,9 +158,15 @@ class Controller {
     if (out.concValve && !(path && out.pumpW > 0)) out.concValve = false;                                                      // concentrate never leaves without dilution water running
     if (out.wand && (out.fillValve || path || n)) out.wand = false; if (out.fillValve && L > cfg.maxBatch_L + .6f) out.fillValve = false; if (out.series && !path) out.series = st == VALVE_TEST; }
   bool anyZone() const { for (int i = 0; i < NZ; i++) if (out.zone[i]) return true; return false; }
+  // a board that is silent or ill. Its last good readings stay in use, so a dead scale is never taken for an empty tank, and nothing new is started. Without the pumps, the scales or the water tank's level nothing may go on
+  uint8_t sick = 0; float keep[6] = {0};
+  void boards(Inputs& in) { sick = in.boards; float* v[6] = {&in.scale_kg, &in.acid_kg, &in.stock_L[0], &in.stock_L[1], &in.stock_L[2], &in.break_L}; for (int i = 0; i < 6; i++) if (sick & (i < 2 ? 2 : 1 << i)) *v[i] = keep[i]; else keep[i] = *v[i]; if (sick & 2) in.stock_L[T_ACID] = keep[1] / 1.03f; }
+  bool unread(int tank) const { return sick & (tank < 3 ? 4 << tank : tank == T_ACID ? 2 : 0); }
+  bool boardStop() { if (!sick) { if (st != HOLD) active[AL_BOARD] = 0; return false; } int i = 0; while (!(sick >> i & 1)) i++; raise(AL_BOARD, i); if (st == WAND) { go(IDLE); return false; } if ((sick & 35) && st != IDLE && st != HOLD && st != SAFE && st != CAL && st != PARK && st != SAFETEST) { go(HOLD); off(); return true; } return false; }
   void water(const Inputs& in) {   // the small water tank refills itself; the source shutoff opens only while water is being used
     bool low = in.break_L < 3.1f; if (needWater || (st == IDLE && in.break_L < 2.4f) || (srcOn && low)) { srcOn = low || needWater; } else srcOn = false; if (in.break_L > 3.55f) srcOn = false; out.source = needWater || srcOn; out.inlet = srcOn; if (st == VALVE_TEST && tS > 30 && !active[AL_SOURCE]) { out.inlet = true; out.source = false; }   // SV-S proves itself: only the machine's own valve is open, so nothing may flow
     if (hold(11, st == VALVE_TEST && tS > 31.5f && in.flowIn_Lpm > .4f, 1)) raise(AL_SOURCE, 255);
+    if (sick & 32) out.source = out.inlet = srcOn = false;                                                    // no water in while nobody sees its level
     if (hold(8, out.inlet && out.source && in.flowIn_Lpm < .4f, 8)) { raise(AL_NO_WATER, 255); if (needWater) { go(HOLD); off(); } noSrc = true; } if (noSrc) { out.inlet = out.source = false; if (!active[AL_NO_WATER]) noSrc = false; }
     if (brRef < 0 || fabsf(in.break_L - brRef) > .3f) { brRef = in.break_L; bal = in.break_L; }                              // the level sensor moved, so it is alive
     bal += (in.flowIn_Lpm - in.flowWater_Lpm) * dt / 60; if (out.fillValve) { bal -= fmaxf(0, Lf - balL); } balL = Lf; bal += (in.break_L - bal) * dt / 1200; if (bal > 8) { bal = in.break_L; stop(AL_WATER_LEVEL, 255, SAFE); return; }
@@ -177,13 +184,13 @@ class Controller {
     if (in.reset) { if (active[AL_WATCHDOG]) { active[AL_WATCHDOG] = 0; waitAck = false; } if (active[AL_OUTLET]) { active[AL_OUTLET] = 0; outletTrip = false; if (st == HOLD) go(DUMP); } if (active[AL_WRONG_TANK]) { active[AL_WRONG_TANK] = 0; memset(locked, 0, sizeof locked); } if (active[AL_HOSE_OFF]) { active[AL_HOSE_OFF] = 0; memset(blocked, 0, sizeof blocked); } }
     if (hold(7, in.volts < cfg.lowVolt, 5)) raise(AL_LOW_BATTERY, 255); else if (in.volts > cfg.lowVolt + 1) active[AL_LOW_BATTERY] = 0;
     { float c = cfg.hotC; if (tempBad ? in.panelC > c - 5 || in.temp < 4 : in.panelC > c || in.temp < 3) { tempBad = true; raise(AL_TEMP, 255); } else { tempBad = false; active[AL_TEMP] = 0; } }
-    acidWatch(in); if (st == SAFE) return true;
+    if (boardStop()) return true; acidWatch(in); if (st == SAFE) return true;
     bool lost = false; for (int i = 0; i < NZ; i++) if (cfg.z[i].enabled && !in.zone[i].online) { lost = true; raise(AL_ZONE_LOST, i); } if (!lost) active[AL_ZONE_LOST] = 0;
     for (int i = 0; i < NZ; i++) if (cfg.z[i].enabled && in.zone[i].online && in.zone[i].leak) { raise(AL_ZONE_LEAK, i); blocked[i] = true; if (st == DELIVER && zone == i) { go(HOLD); off(); } }
     if (chkZone >= 0 && now - chkT > 90000) { int z = chkZone; chkZone = -1; float up = in.zone[z].level_L - chkL; if (in.zone[z].online && fabsf(up - chkSent) > .03f * chkSent + 1.8f) { raise(AL_ZONE_METER, z); blocked[z] = true; } }   // second check of every delivery: the tank's own level
     if (st != CAL) { phLocked = !(fabsf(in.ph1 - in.ph2) <= .30f); if (phLocked) raise(AL_PH_DRIFT, 255); else active[AL_PH_DRIFT] = 0; }
     const uint32_t due = 30UL * 86400000UL; if (now - calPh1.t > due || now - calPh2.t > due || now - calOut.t > due) raise(AL_CAL_DUE, 255); else active[AL_CAL_DUE] = 0;
-    const float need[NT] = {cfg.stockMin_L, cfg.stockMin_L, cfg.stockMin_L, .4f, .05f, -1, .1f}; int low = -1; for (int i = 0; i < NT; i++) if (need[i] > 0 && in.stock_L[i] < need[i] * (active[AL_STOCK_LOW] && alarmZone[AL_STOCK_LOW] == i ? 1.15f : 1.f) && (low < 0 || in.stock_L[i] / need[i] < in.stock_L[low] / need[low])) low = i; if (low >= 0) raise(AL_STOCK_LOW, low); else active[AL_STOCK_LOW] = 0; if (low >= 0) alarmZone[AL_STOCK_LOW] = (uint8_t)low;
+    const float need[NT] = {cfg.stockMin_L, cfg.stockMin_L, cfg.stockMin_L, .4f, .05f, -1, .1f}; int low = -1; for (int i = 0; i < NT; i++) if (need[i] > 0 && !unread(i) && in.stock_L[i] < need[i] * (active[AL_STOCK_LOW] && alarmZone[AL_STOCK_LOW] == i ? 1.15f : 1.f) && (low < 0 || in.stock_L[i] / need[i] < in.stock_L[low] / need[low])) low = i; if (low >= 0) raise(AL_STOCK_LOW, low); else active[AL_STOCK_LOW] = 0; if (low >= 0) alarmZone[AL_STOCK_LOW] = (uint8_t)low;
     return false; }
   int choose(const Inputs& in) { for (int k = 0; k < 3; k++) if (stirT[k] > 600) return -1; int best = -1; float bs = 0; for (int i = 0; i < NZ; i++) { const Crop& z = cfg.z[i]; if (!z.enabled || blocked[i]) continue; if (todayL[i] + cfg.minBatch_L * cfg.conc > 20 * z.area + 6) { if (in.zone[i].online && in.zone[i].level_L < .5f * z.tank_L) raise(AL_DAILY_LIMIT, i); continue; }
       for (int k = 0; k < 3; k++) if (locked[k] || in.stock_L[k] < cfg.stockMin_L) return -1; if (in.stock_L[T_ACID] < .15f) return -1;
@@ -192,6 +199,8 @@ class Controller {
   float mlEach() const { const Crop& z = cfg.z[zone]; return z.ec1x * strength * finalL / (cfg.ecPerMl[P_A] + cfg.ecPerMl[P_B] + cfg.ecPerMl[P_C]); }
   // The crop and drain valves are motor ball valves: about 7 s to move, and their capacitor needs a minute of power before it can close them. SV-01 closes at once and does the fast stopping.
   // No liquid moves until the wanted valve has had time to open and the last one to close
+  // A ball valve that lost its power early has either stayed open or used up its charge to close. Nobody can tell which, so it always gets the full time again
+  void lostPower() { if (vCur >= 0 && vOn > 0 && !(vCur == DRAIN ? out.drain : out.zone[vCur])) { if (vOn >= 65) vCur = -1; vOn = vMove = 0; } if (rvOn > 0 && !out.recirc) rvOn = rvOn < 65 ? .001f : 0; if (wvOn > 0 && !out.wand) wvOn = wvOn < 65 ? .001f : 0; }
   static const int DRAIN = NZ; int vCur = -1; float vOn = 0, vMove = 0; void ball(int v) { if (v == DRAIN) out.drain = true; else out.zone[v] = true; }
   int outlet() const { switch (st) { case DELIVER: return zone; case VALVE_TEST: return tS < 14 ? zone : -1; case DUMP: case RINSE_OUT: case FLUSH: return DRAIN; case CLEAN: return sub == 3 ? DRAIN : -1; default: return -1; } }
   bool valveReady() { int w = outlet(); if (vCur >= 0 && w != vCur) { if (vOn < 65) { ball(vCur); vOn += dt; return w < 0; } vCur = -1; vMove = 0; }
@@ -239,7 +248,7 @@ class Controller {
     if (topOff(in)) return; const Crop* z = zone >= 0 ? &cfg.z[zone] : 0;
     switch (st) {
       case IDLE: tS += dt; if (wvOn > 0) tS = 0; if (tS < 25) return; if (waitAck) return; if (restartCheck) { restartCheck = false; if (L > .6f) { xConc = .2f; useBase = false; sent = 0; go(DUMP); return; } }
-        if (now - safeT > 37UL * 86400000UL) return; if (active[AL_LOW_BATTERY] || active[AL_CAL_DUE] || active[AL_NO_WATER] || active[AL_LEAK] || active[AL_WRONG_TANK] || active[AL_TEMP] || phLocked) return; if (active[AL_RECIPE]) return; if (dirty) { if (active[AL_NOT_RINSED]) return; rinses = 0; go(CLEAN); sub = 3; return; } zone = choose(in); if (zone < 0) return;
+        if (now - safeT > 37UL * 86400000UL) return; if (active[AL_LOW_BATTERY] || active[AL_CAL_DUE] || active[AL_NO_WATER] || active[AL_LEAK] || active[AL_WRONG_TANK] || active[AL_TEMP] || phLocked) return; if (active[AL_RECIPE] || active[AL_BOARD]) return; if (dirty) { if (active[AL_NOT_RINSED]) return; rinses = 0; go(CLEAN); sub = 3; return; } zone = choose(in); if (zone < 0) return;
         if (now - lastRun > 72UL * 3600000UL) { sent = 0; go(FLUSH); return; } lastRun = now;                                          // three idle days: run the standing water to the drain first
         conc = cfg.z[zone].lowPh && alk > .3f ? cfg.concLow : cfg.conc; if (strength > .8f * conc) strength = .8f * conc;   // a crop that wants a low pH gets a weaker batch, so more of its water has been aired and can take all its acid
         if (finalL * strength / conc < cfg.minBatch_L) finalL = cfg.minBatch_L * conc / strength; batchL = finalL * strength / conc; if (batchL > cfg.maxBatch_L) { batchL = cfg.maxBatch_L; finalL = batchL * conc / strength; } xConc = strength / conc; saltPred = 0; retry = 0; acidMet = titMl = 0; baseUsed = fineUsed = fineT = 0; fixed_ = false; startL = L; in0 = inSum; br0 = in.break_L; go(FILL); return;
@@ -282,7 +291,7 @@ class Controller {
       case RINSE_OUT: out.drain = out.series = out.concValve = true; tS += dt; pumpWater(3, in, true); out.pumpC = .7f; if (useBase && in.flowWater_Lpm > 1.5f) { out.dose[P_BASE] = true; out.baseMlMin = fminf(cfg.baseMax, baseRate * in.flowWater_Lpm); } if (L < .25f) go(IDLE); if (tS > 180) stop(AL_VALVE_CLOSED, 255, HOLD); return;
       case DUMP: if (tS == 0) { xConc = .3f; setBase(); lastOk = 9; } blend(in, true); if (active[AL_DILUTION] || tS > 5) if (lastOk > 6) { stop(AL_DILUTION, 255, HOLD); return; }   // a rejected batch is watered down on its way to the drain
         if (hold(0, tS > 6 && out.concValve && dry(in.ampsC, in.flowConc_Lpm, 1), 6)) { stop(AL_DRY_RUN, 255, HOLD); return; } if (L < .25f) { dumped++; go(IDLE); } return;
-      case HOLD: { bool any = false; const int k[] = {AL_DOSE_FAIL, AL_EC_IMPLAUSIBLE, AL_NO_WATER, AL_DRY_RUN, AL_OVERDOSE, AL_SCALE, AL_ACID_CHECK, AL_ALK_CHANGED, AL_DILUTION, AL_OUTLET, AL_HOSE_OFF, AL_PH_DRIFT, AL_VALVE_CLOSED, AL_ZONE_LEAK, AL_WEAK, AL_BLEND, AL_CELL, AL_RECIPE}; for (int a : k) any |= active[a] != 0; if (!any && !waitAck) go(DUMP); return; }
+      case HOLD: { bool any = false; const int k[] = {AL_DOSE_FAIL, AL_EC_IMPLAUSIBLE, AL_NO_WATER, AL_DRY_RUN, AL_OVERDOSE, AL_SCALE, AL_ACID_CHECK, AL_ALK_CHANGED, AL_DILUTION, AL_OUTLET, AL_HOSE_OFF, AL_PH_DRIFT, AL_VALVE_CLOSED, AL_ZONE_LEAK, AL_WEAK, AL_BLEND, AL_CELL, AL_RECIPE, AL_BOARD}; for (int a : k) any |= active[a] != 0; if (!any && !waitAck) go(DUMP); return; }
       case WAND: { tS += dt; bool pull = in.wandTrigger; float d = in.flowWater_Lpm * dt / 60;
         if (!pull) { wPull = 0; wIdle += dt; if (wIdle > 2 && hold(4, in.flowWater_Lpm > .25f, 3)) { stop(AL_WAND_VALVE, 255, SAFE); return; } if (wIdle > 180) { wandEnd(); return; } } else wIdle = 0;
         wandL += d; if (pull) wPull += d; if (wandL >= wandGoal) { wandEnd(); return; }

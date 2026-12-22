@@ -21,8 +21,13 @@ study that is not published here.
 
 ## Before you build
 
-- **None of our own circuit boards has been made, tried or programmed.** All ten designs have a layout. An electronics engineer should
-  review them before anyone orders them.
+- **Don't use the controller program of versions 3.0.0 to 3.4.0.** If the stop button was pressed about a minute after a crop valve got power,
+  the valve could stay half open. In the simulation, the next delivery then sent 29 L to the wrong crop. This version corrects it.
+- **None of our own circuit boards has been made or tried.** All ten designs have a layout. An electronics engineer should review them
+  before anyone orders them.
+- **The board programs have only run in simulation.** They have never run on a real chip, and the part that ties them to the chips' pins is
+  still missing. Some notes in the circuit PDF and in the wiring diagram still say that these programs aren't written; they are now in
+  [`controls/boards/`](controls/boards/).
 - **Don't use the PLC-1 or OS-1 plans of versions 3.1.0 to 3.3.0.** These two boards are for production only. On PLC-1, two small output chips
   would have joined 24 V to 0 V. The 24 V plug of OS-1 also fitted the screen computer's 5 V socket, and a relay plug fitted the stop
   button's socket. This version corrects all three.
@@ -36,15 +41,14 @@ study that is not published here.
 - **The wiring needs review by a qualified person.** Fuse and wire sizes are first choices from calculated loads.
 - **A welder and a machinist should review the drawings** before work starts.
 - **Some sizes are assumed,** above all the motor valves. Measure the real parts first.
-- **The program has never run on a real board.** The link between the program and a real board's inputs and outputs is not written.
+- **The controller program has never run on a real controller either,** and its link to real inputs and outputs is not written.
 - **The house supply must give at least 5 L/min.** At 4 L/min, ten of the simulated cases fail.
 - **Strength is calculated by hand,** with simple beams and joints. Lifting one end of the full machine by a handle stays just under our own
   safety margin (2.8 against 3), so empty it first.
 - **The mixing recipe needs jar tests,** and the acid step needs a test with real water.
 - Of 144 requirements, 64 are met on paper, 49 need a physical test, 23 still have to be designed, 6 are not met and 2 were waived: see
   [`v3_requirements.csv`](v3_requirements.csv).
-- Two of the 133 simulated part faults do not end safely: a wand leak that needs two faults at once, and one delivery under way when the
-  house water suddenly changes.
+- One of the 145 simulated part faults does not end safely: a wand leak that needs two faults at once and spills about 3 L on the floor.
 
 ## Files
 
@@ -58,7 +62,7 @@ study that is not published here.
 | [`v3_stock_packs.csv`](v3_stock_packs.csv) | grams of each salt in a stock pack |
 | [`electronics/`](electronics/) | [schematics of our own ten boards in one PDF](electronics/NDM-V3_circuits.pdf), 31 pages, with the KiCad 9 projects, the reasons for each board, checks, parts and cost. Each board also has a PDF of its layers, a picture, a 3D shape and the files a board maker asks for |
 | [`diagrams/`](diagrams/) | [plumbing, power, controller wiring and crop kit](diagrams/NDM-V3_plumbing_and_wiring.pdf), with lists and a rule check |
-| [`controls/`](controls/) | controller program, simulated machine, 88 test lines and touchscreen |
+| [`controls/`](controls/) | controller program, [the programs of our own boards](controls/boards/), simulated machine, 103 test lines, 51 board tests and touchscreen |
 | [`hazard/`](hazard/) | part-by-part hazard study |
 | [`zone-kit/`](zone-kit/) | the kit that stands at each crop: sizes, cost, program, 13 test cases, 3D model |
 | [`calcs/`](calcs/) | calculations for cost, pressure and flow, pH, shelves, joints, handles and casters, with their results |
@@ -121,7 +125,12 @@ cd zone-kit
 g++ -std=c++11 -O2 -I. -I../controls/core -I../controls/sim zone_kit_sim.cpp -o kits -pthread && ./kits
 ```
 
-The hazard run takes a few minutes: see [`hazard/README.md`](hazard/README.md). `python3 diagrams/check.py` runs the wiring and plumbing
+```sh
+cd controls/boards
+g++ -std=c++11 -O2 -I../core -I../../zone-kit test_boards.cpp -o tb && ./tb
+```
+
+The hazard run takes a while: see [`hazard/README.md`](hazard/README.md). `python3 diagrams/check.py` runs the wiring and plumbing
 rules, `python3 electronics/check_boards.py` checks the circuits, and `python3 tools/check_numbers.py` compares the numbers in all the files.
 
 The touchscreen on the simulated machine also needs Python 3:

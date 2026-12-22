@@ -2,6 +2,38 @@
 
 No version has been built, tested on hardware or certified.
 
+## 3.5.0, 22 December 2026
+
+A mistake in the controller program is fixed, and our own boards have programs, in simulation.
+
+Corrected
+- **the controller program of 3.0.0, 3.1.0, 3.2.0, 3.3.0 and 3.4.0 had a mistake: if the stop button was pressed about a minute after a crop
+  valve got power, the valve could stay half open. In the simulation, the next delivery then sent 29 L to the wrong crop.** A valve that lost its
+  power early now always gets its full time again. Don't use the older controller program
+
+Added
+- the programs of our own boards, in [`v3/controls/boards/`](v3/controls/boards/), with 51 tests. Every simulated case now runs through them
+- an alarm that names a board that stops answering. A dead scale is no longer taken for an empty tank
+- 15 more simulated test lines, 103 in all, and all pass
+- 12 more simulated faults, for boards, a pump driver and their cables
+
+Changed
+- 144 of 145 simulated part faults end safely. The other needs two faults at once and spills about 3 L on the floor
+- one delivery under way when the house water suddenly turns harder now just stays inside the limits
+- the relay of the outlet check has power only during a delivery, a drain run or a test
+
+Known limits
+- no program has run on a real chip, and the part that ties the board programs to the chips' pins is still missing
+- no board has been made or tried, and an electronics engineer should review them all before anyone orders them
+- some notes in the circuit PDF and the wiring diagram still say that the board programs aren't written
+- the 3D model and pictures are the same as in 3.4.0, with the volume marks on the stock tanks too high (8 L is at 205 mm, not 262), a fourth
+  screw at the inside light, and some thin wires and three board parts left out
+- nothing has been built or run on hardware
+- strength figures are hand calculations
+- no seller has quoted
+- the sizes of the motor valves are assumed: measure the real parts first
+- the wiring needs review by a qualified person
+
 ## 3.4.0, 22 December 2026
 
 All ten of our own boards have a layout, and the 3D model and pictures show the current design.

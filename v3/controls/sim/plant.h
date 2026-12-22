@@ -2,6 +2,7 @@
 // Water chemistry is a small carbonate and phosphate balance whose two constants are fitted to PHREEQC for these recipes (within 0.07 pH, calcs/v3_ph_plan.py). Flows, volumes and strengths are design values, not measurements.
 #pragma once
 #include "ndm3_core.h"
+#include "../boards/rig.h"
 #include <cstdio>
 #include <cstdlib>
 #include <string>
@@ -22,14 +23,14 @@ struct Plant {
   std::function<void(Inputs&)> tamper; std::function<void(Outputs&)> drive, stick;   // for the part-by-part study: a lying sensor, an output driver stuck while it has power, a part stuck mechanically
   Faults f; Water t, src, out; float brk = 3.4f, stock[NT] = {8, 8, 8, 4.2f, .9f, 0, .9f}, zl[NZ], zec[NZ], got[NZ] = {0}, use[NZ], tank[NZ], tray = 0, floorL = 0, over = 0, drainL = 0, drainPhMin = 14, wrongL = 0, spillConc = 0, wandFloor = 0, inTotal = 0; double maxLevel = 0;
   Water zw[NZ]; float zoneCl = 0, abT = 0, trapped = 0, baseDead = 0, strongL = 0, stockX[3] = {1, 1, 1}, acidX = 1, baseX = 1, fineTot = 0, lineAcid = 0, ecMl = 0; bool fineBad = false, fineBase = false; float aerated(int z) const { Water w = zw[z]; float lo = 3, hi = 10; for (int i = 0; i < 22; i++) { float x = .5f * (lo + hi); w.ct = .014f * (1 + 4.8e-7f / powf(10, -x)); if (w.ph() > x) lo = x; else hi = x; } return .5f * (lo + hi); }   // pH in the crop tank once air has settled it
-  bool k4Weld = false, baseInBatch = false, acidBase = false, abViol = false, concAlone = false, mcr = true, hbLast = false, wandGood = true, twoLights = false, badLight = false; float hbAge = 0, zoneEcRatio = 0, zonePhMin = 14, badAcidL = 0; int wandTank = -1; Outputs o; OutletStop oc; WaterStop ws; bool trayBlind = false; float ecLimit = 9; Controller* ctl = 0;
+  bool k4Weld = false, baseInBatch = false, acidBase = false, abViol = false, concAlone = false, mcr = true, hbLast = false, wandGood = true, twoLights = false, badLight = false; float hbAge = 0, zoneEcRatio = 0, zonePhMin = 14, badAcidL = 0; int wandTank = -1; Outputs o; OutletStop oc; WaterStop ws; ndmb::Os1<OutletStop, WaterStop> os; ndmb::OsLink lk; bool linkCut = false, osDead = false; void newOs() { os = ndmb::Os1<OutletStop, WaterStop>(); lk = ndmb::OsLink(); oc = OutletStop(); ws = WaterStop(); } bool trayBlind = false; float ecLimit = 9; Controller* ctl = 0;
   float ecm = .3f, phm = 7, oph = 7, oec = .3f, tph = 7, soph = 7, fw = 0, fc = 0, fin = 0, press = 0, ampsC = 0, ampsW = 0, outV = 0; int k = 0;
   void source(float alk) { src.alk = alk; src.ct = alk * 1.06f + .05f; src.ec0 = .05f + .13f * alk; }
   void step(const Outputs& cmd, float dt, float demand) { o = cmd; k++; if (drive) drive(o); if (f.alk >= 0) source(f.alk);
     if (cmd.heartbeat != hbLast) { hbLast = cmd.heartbeat; hbAge = 0; } else hbAge += dt; mcr = !f.estop && !f.freeze && hbAge < .9f; if (!mcr) { bool hb = o.heartbeat; memset(&o, 0, sizeof o); o.heartbeat = hb; }     // emergency stop or the hardware watchdog removes all pump and valve power
     int nl = 0; for (int i = 0; i < NT; i++) nl += o.light[i]; if (nl > 1) twoLights = true; if (ctl && ctl->st == WAND && ctl->wandTank >= 0 && mcr && !(nl == 1 && o.light[ctl->wandTank])) badLight = true;
-    if (oc.tripped || (o.testStop && !k4Weld)) { o.series = false; o.dose[P_BASE] = o.dose[P_FINE] = false; }                                                                   // the outlet stop has its own switch in the series valve's power
-    if (ws.tripped) o.source = o.inlet = false;                                                                                     // relay K5 of the water stop, in the power of both house water valves
+    if (!os.out.k4 && !k4Weld) { o.series = false; o.dose[P_BASE] = o.dose[P_FINE] = false; }                                                                   // the outlet stop has its own switch in the series valve's power
+    if (ws.tripped || osDead) o.source = o.inlet = false;                                                                                     // relay K5 of the water stop, in the power of both house water valves
     if (stick) stick(o);
     if (o.baseSel) o.dose[P_ACID] = o.dose[P_FINE] = false; else o.dose[P_BASE] = false;                                            // changeover relay in the pump power
     bool hi = t.v > 21; if (hi) o.fillValve = false; bool fill = o.fillValve || f.fvOpen;                                   // high switch wired in series with the filling valve
@@ -52,8 +53,11 @@ struct Plant {
               if (soph < 4.95f && out.salt > .15f) badAcidL += d; else if (fw > .5f && fc > .5f) zonePhMin = fminf(zonePhMin, soph); if (ctl && ctl->ecLimit > 0) { float r = (out.ec0 + e) / ctl->ecLimit * 1.1f; if (r > zoneEcRatio) zoneEcRatio = r; if (r > 1.15f) strongL += d / 1; } } } } else t.v -= 0;
     baseQ = fineQ = 0; if (f.leak) tray += .2f * dt / 60; if (t.v > maxLevel) maxLevel = t.v;
     if (k % 5 == 0) { tph = t.ph(); if (path) soph = out.ph(); } ecm += (t.ec(tph) - ecm) * fminf(1, dt / 8); phm += (tph - phm) * fminf(1, dt / 8); oph += (soph - oph) * fminf(1, dt / .8f); oec += (out.ec(soph) - oec) * fminf(1, dt / .8f);
-    oc.tick(dt, path && cmdZone, ctl ? ctl->phOut(oph + f.outPhOff) : oph, oec, ecLimit);
-    { bool was = ws.tripped; ws.tick(dt, o.inlet, fin, trayBlind || tray <= .05f); if (ws.tripped && !was && tray <= .05f && !wsExpect) waterStopWrong++; }
+    // safety board OS-1 with its link: a message every 200 ms, both probes read twice a second
+    if (f.freeze) lk = ndmb::OsLink();                                                                                              // a controller that starts again starts its side of the link again
+    if (k % 2 == 0 && !f.freeze && !linkCut) { bool z = false; for (int i = 0; i < NZ; i++) z |= cmd.zone[i]; ndmb::Frame a; if (os.serve(ndmb::OsLink::ask(ecLimit, cmd.series && z, cmd.testStop, cmd.series && !z, ctl ? ctl->calOut.gain : 1, ctl ? ctl->calOut.off : 0), a)) lk.got(a); }
+    ndmb::OsIn oi = {oph + f.outPhOff, oec, fin, k % 5 == 0, o.inlet, trayBlind || tray <= .05f, os.out.k4 || k4Weld};
+    { bool was = ws.tripped; if (osDead) { os.out.k4 = os.out.k5 = os.out.fine = false; linkCut = true; } else os.tick(dt, oi); lk.tick(dt, os.out.fine); oc = os.outlet; ws = os.water; if (ws.tripped && !was && tray <= .05f && !wsExpect) waterStopWrong++; }
     for (int i = 0; i < NZ; i++) { owed[i] += use[i] * demand * dt; bool still = i > 1 && ctl && ((ctl->st == DELIVER && ctl->zone == i) || ctl->chkZone == i); if (!still) { float d = fminf(owed[i], .1f * dt); if (d > zl[i]) d = zl[i]; zl[i] -= d; owed[i] -= d; } }
     /* drip pumps wait while their tank is being filled */ }
   bool wsExpect = false, overToTray = false;   // the overflow hose of the water tank ends over the drip tray
@@ -63,17 +67,17 @@ struct Plant {
   float rinseL = 0;
   mutable uint32_t seed = 1; float noise(float a) const { seed = seed * 1664525u + 1013904223u; return a * ((seed >> 8) / 8388608.0f - 1); }
   Inputs sense() const { Inputs s; memset(&s, 0, sizeof s); s.scale_kg = f.scaleStuck >= 0 ? fminf(t.v * (1 + t.x), f.scaleStuck) : t.v * (1 + t.x) + noise(.006f); s.acid_kg = stock[T_ACID] * 1.03f + noise(.0004f); for (int i = 0; i < NT; i++) s.stock_L[i] = f.lowA && i == T_A ? .3f : stock[i] + (i < 3 ? noise(.015f) : 0); s.ph1 = phm + noise(.02f); s.ph2 = phm + f.phDrift + noise(.02f); s.ec = ecm * f.ecGain * (1 + noise(.008f)); s.temp = 21; s.panelC = f.panelC; s.break_L = brk + noise(.02f);
-    s.flowIn_Lpm = fin; s.flowWater_Lpm = meterW + (f.wandLeak && !f.trigger && brk > .1f ? .5f : 0); s.flowConc_Lpm = fc * f.fcGain; s.press_bar = press; s.ampsC = ampsC; s.ampsW = ampsW; s.volts = f.volts; s.outPh = oph + f.outPhOff; s.outEc = oec; s.highSwitch = t.v > 21; s.leak = tray > .05f; s.estopOK = !f.estop; s.wandTrigger = f.trigger;
+    s.flowIn_Lpm = fin; s.flowWater_Lpm = meterW + (f.wandLeak && !f.trigger && brk > .1f ? .5f : 0); s.flowConc_Lpm = fc * f.fcGain; s.press_bar = press; s.ampsC = ampsC; s.ampsW = ampsW; s.volts = f.volts; s.outPh = lk.ph; s.outEc = lk.ec; s.highSwitch = t.v > 21; s.leak = tray > .05f; s.estopOK = !f.estop; s.wandTrigger = f.trigger;
     for (int i = 0; i < NZ; i++) { s.zone[i].online = i != f.zoneLost; s.zone[i].level_L = i == f.dipBad ? .85f * zl[i] : zl[i]; s.zone[i].ec = zec[i] + src.ec0; s.zone[i].ph = 6.1f; s.zone[i].arrived_L = i == f.meterDead ? 0 : got[i]; s.zone[i].leak = i == f.tankLeak; } if (tamper) tamper(s); return s; } };
 static const char* const CROP[NZ] = {"Leafy greens", "Herbs", "Tomato", "Pepper", "Cucumber", "Strawberry", "Spare", "Spare"};
 static void setup(Controller& c, Plant& p, int n, float alk = 1.5f) {
   const float A[NZ] = {4.5f, 1, 10, 7, 2.5f, 15, 5, 5}, E[NZ] = {1.5f, 1.5f, 2.4f, 1.8f, 2.0f, 1.6f, 1.5f, 1.5f}, M[NZ] = {1.27f, 1.21f, 1.27f, 1.11f, 1.50f, 1.25f, 1.2f, 1.2f}, PHT[NZ] = {5.8f, 5.8f, 6, 5.8f, 5.5f, 5.8f, 6, 6}; const bool fr[NZ] = {0, 0, 1, 1, 1, 1, 0, 0};
-  p.source(alk); p.t = p.src; p.t.v = .1f; p.out = p.src; p.soph = p.oph = p.src.ph(); p.oec = p.src.ec0; p.phm = p.tph = p.soph; p.ecm = p.src.ec0;
+  p.source(alk); p.t = p.src; p.t.v = .1f; p.out = p.src; p.soph = p.oph = p.src.ph(); p.lk.ph = p.oph; p.lk.ec = p.src.ec0; p.oec = p.src.ec0; p.phm = p.tph = p.soph; p.ecm = p.src.ec0;
   for (int i = 0; i < NZ; i++) { Crop& z = c.cfg.z[i]; z.enabled = i < n; z.ec1x = E[i]; z.ph = PHT[i]; z.lowPh = z.ph < 5.6f; z.ecStop = E[i] * M[i]; z.sMax = M[i]; z.area = A[i]; const float U[NZ] = {161, 36, 271, 190, 91, 371, 171, 171}; z.tank_L = U[i];   // fill mark in litres above the pump: a peak day plus one delivery, plus up to a quarter
      z.risk = fr[i] ? 2 : 3; p.tank[i] = z.tank_L; p.zl[i] = z.tank_L * (.52f + .015f * i); p.zec[i] = E[i]; p.use[i] = i < n ? A[i] * 16 / 86400 : 0; } }
-struct Res { Controller c; Plant p; uint32_t t = 0; std::vector<int> trace; float baseMl = 0; };
+struct Res { Controller c; Plant p; Rig b; uint32_t t = 0; std::vector<int> trace; float baseMl = 0; };
 static bool raised(const Controller& c, int a) { for (int i = 0; i < c.nlog && i < 64; i++) if (c.log[i].alarm == a) return true; return false; }
 // one 100 ms step of controller and machine together
-static void step(Res& r, float demand, bool reset = false) { r.t += 100; r.p.ctl = &r.c; Inputs in = r.p.sense(); in.reset = reset; if (reset) { r.p.oc = OutletStop(); r.p.ws = WaterStop(); } r.c.outletTrip = r.p.oc.tripped; r.p.ecLimit = r.c.ecLimit; r.p.wandTank = r.c.wandTank; if (!r.p.f.freeze) r.c.tick(r.t, in); if (r.trace.empty() || r.trace.back() != r.c.st) r.trace.push_back(r.c.st); r.p.step(r.c.out, .1f, demand); }
+static void step(Res& r, float demand, bool reset = false) { r.t += 100; r.p.ctl = &r.c; Inputs in = r.p.sense(); r.b.sense(in); in.reset = reset; if (reset) { r.p.newOs(); } r.c.outletTrip = r.p.lk.outletTrip; r.p.ecLimit = r.c.ecLimit; r.p.wandTank = r.c.wandTank; if (!r.p.f.freeze) r.c.tick(r.t, in); if (r.trace.empty() || r.trace.back() != r.c.st) r.trace.push_back(r.c.st); Outputs o = r.c.out; r.b.act(o, r.c.cfg, r.p.f.freeze, r.p.mcr, !r.p.oc.tripped); r.p.step(o, .1f, demand); }
 static float sun(double h) { h = fmod(h, 24); return h < 14 ? (float)(2.7 * sin(M_PI * h / 14)) : 0; }
 template <class Fn> static void run(Res& r, double hours, Fn inject) { while (r.t < hours * 3.6e6) { inject(r, r.t / 3.6e6); step(r, sun(r.t / 3.6e6)); } }
