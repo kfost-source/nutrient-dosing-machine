@@ -2,6 +2,7 @@ PASS  SB-1: KiCad layout rules check: 0 errors, 4 notes on printed outlines
 PASS  SB-1: every connection of the schematic is there, and no other
 PASS  SB-1: size: 130 x 90 mm, 4 copper layers
 PASS  SB-1: screw holes: 4 of 3.2 mm
+PASS  SB-1: revision letter: A in the circuit diagram, in the order notes and printed on the board
 PASS  SB-1: all parts are on the top side: 186 parts
 PASS  SB-1: supply capacitor close to each DRV8825 type chip: farthest 4.2 mm
 PASS  SB-1: supply capacitor close to each BTN8982 type chip: farthest 5.2 mm
@@ -38,6 +39,7 @@ PASS  SP-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
 PASS  SP-1: every connection of the schematic is there, and no other
 PASS  SP-1: size: 100 x 62 mm, 2 copper layers
 PASS  SP-1: screw holes: 4 of 3.2 mm
+PASS  SP-1: revision letter: A in the circuit diagram, in the order notes and printed on the board
 PASS  SP-1: all parts are on the top side: 29 parts
 PASS  SP-1: battery plus to the first switch, 20 A: loses 1 mV and 17 mW, copper at most 7 C warmer, at most 0.00 A in one via
 PASS  SP-1: between the switches, 20 A: loses 2 mV and 35 mW, copper at most 18 C warmer, at most 0.00 A in one via
@@ -51,6 +53,7 @@ PASS  WB-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
 PASS  WB-1: every connection of the schematic is there, and no other
 PASS  WB-1: size: 75 x 50 mm, 4 copper layers
 PASS  WB-1: screw holes: 4 of 3.2 mm
+PASS  WB-1: revision letter: A in the circuit diagram, in the order notes and printed on the board
 PASS  WB-1: all parts are on the top side: 53 parts
 PASS  WB-1: supply capacitor close to each STM32 type chip: farthest 1.9 mm
 PASS  WB-1: supply capacitor close to each ADS1232 type chip: farthest 3.7 mm
@@ -63,6 +66,7 @@ PASS  LT: KiCad layout rules check: 0 errors, 0 notes on printed outlines
 PASS  LT: every connection of the schematic is there, and no other
 PASS  LT: size: 76 x 338 mm, 2 copper layers
 PASS  LT: screw holes: none, it is glued or potted
+PASS  LT: revision letter: A in the circuit diagram, in the order notes and printed on the board
 PASS  LT: all parts are on the top side: 31 parts
 PASS  LT: supply capacitor close to each STM32 type chip: farthest 2.5 mm
 PASS  LT: supply capacitor close to each FDC1004 type chip: farthest 1.9 mm
@@ -74,6 +78,7 @@ PASS  LT-W: KiCad layout rules check: 0 errors, 0 notes on printed outlines
 PASS  LT-W: every connection of the schematic is there, and no other
 PASS  LT-W: size: 76 x 160 mm, 2 copper layers
 PASS  LT-W: screw holes: none, it is glued or potted
+PASS  LT-W: revision letter: A in the circuit diagram, in the order notes and printed on the board
 PASS  LT-W: all parts are on the top side: 31 parts
 PASS  LT-W: supply capacitor close to each STM32 type chip: farthest 2.5 mm
 PASS  LT-W: supply capacitor close to each FDC1004 type chip: farthest 1.9 mm
@@ -85,6 +90,7 @@ PASS  LD-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
 PASS  LD-1: every connection of the schematic is there, and no other
 PASS  LD-1: size: 520 x 12 mm, 2 copper layers
 PASS  LD-1: screw holes: 4 of 3.2 mm
+PASS  LD-1: revision letter: A in the circuit diagram, in the order notes and printed on the board
 PASS  LD-1: all parts are on the top side: 29 parts
 PASS  LD-1: 24 V to the last plug, 0.18 A: loses 47 mV and 8 mW, copper at most 0 C warmer, at most 0.00 A in one via
 PASS  LD-1: each resistor: 0.12 W, about 79 C inside the chip with 55 C air (limit 150 C)
@@ -92,11 +98,13 @@ PASS  LR-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
 PASS  LR-1: every connection of the schematic is there, and no other
 PASS  LR-1: size: 32 x 6 mm, 2 copper layers
 PASS  LR-1: screw holes: none, it is glued or potted
+PASS  LR-1: revision letter: A in the circuit diagram, in the order notes and not printed, the board is too small
 PASS  LR-1: all parts are on the top side: 8 parts
 PASS  OS-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
 PASS  OS-1: every connection of the schematic is there, and no other
 PASS  OS-1: size: 150 x 88 mm, 4 copper layers
 PASS  OS-1: screw holes: 4 of 3.2 mm
+PASS  OS-1: revision letter: B in the circuit diagram, in the order notes and printed on the board
 PASS  OS-1: all parts are on the top side: 132 parts
 PASS  OS-1: supply capacitor close to each STM32 type chip: farthest 1.9 mm
 PASS  OS-1: supply capacitor close to each TPS54360 type chip: farthest 2.0 mm
@@ -116,6 +124,7 @@ PASS  PLC-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
 PASS  PLC-1: every connection of the schematic is there, and no other
 PASS  PLC-1: size: 300 x 88 mm, 4 copper layers
 PASS  PLC-1: screw holes: 4 of 3.2 mm
+PASS  PLC-1: revision letter: B in the circuit diagram, in the order notes and printed on the board
 PASS  PLC-1: all parts are on the top side: 289 parts
 PASS  PLC-1: supply capacitor close to each RP2350 type chip: farthest 2.2 mm
 PASS  PLC-1: supply capacitor close to each TPS54360 type chip: farthest 3.2 mm
@@ -142,6 +151,7 @@ PASS  NB-K: KiCad layout rules check: 0 errors, 0 notes on printed outlines
 PASS  NB-K: every connection of the schematic is there, and no other
 PASS  NB-K: size: 112 x 80 mm, 4 copper layers
 PASS  NB-K: screw holes: 4 of 3.2 mm
+PASS  NB-K: revision letter: A in the circuit diagram, in the order notes and printed on the board
 PASS  NB-K: all parts are on the top side: 110 parts
 PASS  NB-K: supply capacitor close to each STM32 type chip: farthest 1.9 mm
 PASS  NB-K: supply capacitor close to each ITS724 type chip: farthest 1.8 mm
@@ -158,4 +168,4 @@ PASS  NB-K: 3.3 V to the processor, 0.3 A: loses 10 mV and 3 mW, copper at most 
 PASS  NB-K: output chip: 0.35 W, about 71 C inside the chip with 55 C air (limit 150 C)
 PASS  NB-K: 3.3 V converter: 0.35 W, about 70 C inside the chip with 55 C air (limit 150 C)
 PASS  NB-K: 5 V supply: 0.4 W, about 79 C inside the chip with 55 C air (limit 150 C)
-160 checks, 0 failed
+170 checks, 0 failed

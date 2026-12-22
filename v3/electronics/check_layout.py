@@ -1,10 +1,10 @@
 """Tests the finished board layouts. Run with KiCad's own Python (needs numpy, scipy and pillow): python3 check_layout.py [board ...]
 It reads the .kicad_pcb file, cuts the copper of each power net into 0.1 mm squares and solves the current through them, vias included. Rules and arithmetic only: no board has been made or measured."""
-import pcbnew as K,sys,os,json,math,re,subprocess,tempfile
+import pcbnew as K,sys,os,json,math,re,glob,subprocess,tempfile
 import numpy as np, scipy.sparse as S, scipy.sparse.linalg as SL
 from PIL import Image,ImageDraw
 from scipy.ndimage import uniform_filter
-H=os.path.dirname(os.path.abspath(__file__)); RHO=2.1e-5 # ohm mm, copper at 60 C
+H=os.path.dirname(os.path.abspath(__file__)); REV=json.load(open(H+'/board_revisions.json')); RHO=2.1e-5 # ohm mm, copper at 60 C
 T={'F':.045,'I':.033,'B':.045}   # finished copper thickness, mm: outer 1 oz plated, inner 1 oz
 PLATE=.02; bad=0; out=[]
 def ok(n,c,ev=''):
@@ -91,6 +91,8 @@ def board(key):
     with tempfile.TemporaryDirectory() as t: subprocess.run(['kicad-cli','pcb','drc','--format','json','--schematic-parity','--severity-all','-o',t+'/d.json',f],capture_output=True); j=json.load(open(t+'/d.json'))
     j={q:j.get(q,[]) for q in('violations','unconnected_items','schematic_parity')}; er=[v for v in j['violations'] if v['severity']=='error']; ok(f'{k}: KiCad layout rules check',not er,f"0 errors, {len(j['violations'])} notes on printed outlines" if not er else [v['type'] for v in er][:5]); ok(f'{k}: every connection of the schematic is there, and no other',not j['unconnected_items'] and not j['schematic_parity'])
     ok(f'{k}: size',abs(sz[0]-d['size'][0])<.01 and abs(sz[1]-d['size'][1])<.01,'%g x %g mm, %d copper layers'%(*d['size'],b.GetCopperLayerCount())); hs=sorted((round(p.GetPosition().x/1e6-org[0],2),round(p.GetPosition().y/1e6-org[1],2)) for q in b.GetFootprints() if q.GetReference()[0]=='H' for p in q.Pads()); ok(f'{k}: screw holes',hs==sorted(d['holes']),'%d of 3.2 mm'%len(hs) if hs else 'none, it is glued or potted')
+    rv=REV[key]; want=rv['revision']; pr=[m for t in b.GetDrawings() if isinstance(t,K.PCB_TEXT) for m in re.findall(r'\brev\.? ?([A-Z])\b',t.GetText())]; sh={m for g in glob.glob(f'{H}/{key}/*.kicad_sch') for m in re.findall(r'\(rev "([^"]*)"\)',open(g,encoding='utf-8').read()[:4000])}; nt=re.findall(r'revision ([A-Z])\b',open(f'{H}/{key}/fabrication/{key}_order_notes.txt').read())
+    ok(f'{k}: revision letter',(pr==[want] if rv.get('printed',True) else pr==[]) and sh=={want} and nt==[want],f'{want} in the circuit diagram, in the order notes and '+('printed on the board' if rv.get('printed',True) else 'not printed, the board is too small') if sh=={want} and nt==[want] else f'wanted {want}: printed {pr}, diagram {sh}, order notes {nt}')
     cp=[x for x in b.GetFootprints() if x.GetReference()[0] not in'H']; low=[x.GetReference() for x in cp if x.IsFlipped()]; ok(f'{k}: all parts are on the top side',not low,f'{len(cp)} parts')
     pos=lambda p:(p.GetPosition().x/1e6,p.GetPosition().y/1e6); C=[(f.GetReference(),p.GetNetname(),pos(p)) for f in cp if f.GetReference()[0]=='C' for p in f.Pads()]
     for part,net,lim in d.get('caps',[]):

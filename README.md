@@ -20,13 +20,12 @@ fruit.
 > - **Don't use the controller programs on a real machine yet.** They were never built with the makers' real tools and never ran on a real
 >   controller. The programs of our own boards have only run on a simulated chip. The [building guide](v3/guides/building_guide.md) now covers all
 >   11 stages, but whoever builds the first machine needs someone who can read the programs and correct them at the bench.
-> - **Don't order the later controller board PLC-1 yet.** Its circuit is corrected, but the board still carries the printed name "rev A" by mistake,
->   so nobody could tell it from the old one. The first machine doesn't use this board.
 > - Nobody has built or used a machine with the guides. A welder, a machinist and a qualified electrician should look at the plans before work
 >   starts. Nothing is certified.
 >
 > **Correction to 3.1.0 through 3.10.0:** on the later controller board PLC-1, two chips answered at the same address and would have disturbed each
-> other. Version 3.11.0 leaves one of them out. Never use the older PLC-1 plans.
+> other. Version 3.11.0 leaves one of them out. Never use the older PLC-1 plans: the corrected board says "PLC-1 rev B". The first machine doesn't use
+> this board.
 >
 > **Correction to 3.0.0 through 3.9.0:** a pump for EC stock that never stops could make the machine take a healthy crop for a weak one and feed it
 > up to 14% too strong, in the simulation. After a power cut or a stop, the outlet check could also stop the next delivery for no reason. Version

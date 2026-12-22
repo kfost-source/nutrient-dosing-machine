@@ -1,13 +1,13 @@
 (export (version "E")
   (design
     (source "PLC-1_controller.kicad_sch")
-    (date "2026-12-22T22:36:30+0000")
+    (date "2026-12-22T23:10:38+0000")
     (tool "Eeschema 9.0.3+dfsg-1")
     (sheet (number "1") (name "/") (tstamps "/")
       (title_block
         (title "PLC-1 Controller board")
         (company "Nutrient Dosing Machine, Version 3")
-        (rev "A")
+        (rev "B")
         (date "2026-12-22")
         (source "PLC-1_controller.kicad_sch")
         (comment (number "1") (value ""))
@@ -23,7 +23,7 @@
       (title_block
         (title "PLC-1 Controller board")
         (company "Nutrient Dosing Machine, Version 3")
-        (rev "A")
+        (rev "B")
         (date "2026-12-22")
         (source "1_power.kicad_sch")
         (comment (number "1") (value "Power"))
@@ -39,7 +39,7 @@
       (title_block
         (title "PLC-1 Controller board")
         (company "Nutrient Dosing Machine, Version 3")
-        (rev "A")
+        (rev "B")
         (date "2026-12-22")
         (source "2_processor.kicad_sch")
         (comment (number "1") (value "Processor and memory"))
@@ -55,7 +55,7 @@
       (title_block
         (title "PLC-1 Controller board")
         (company "Nutrient Dosing Machine, Version 3")
-        (rev "A")
+        (rev "B")
         (date "2026-12-22")
         (source "3_outputs.kicad_sch")
         (comment (number "1") (value "Switched 24 V outputs"))
@@ -71,7 +71,7 @@
       (title_block
         (title "PLC-1 Controller board")
         (company "Nutrient Dosing Machine, Version 3")
-        (rev "A")
+        (rev "B")
         (date "2026-12-22")
         (source "4_terminals.kicad_sch")
         (comment (number "1") (value "Terminals of the outputs and check of the outputs"))
@@ -87,7 +87,7 @@
       (title_block
         (title "PLC-1 Controller board")
         (company "Nutrient Dosing Machine, Version 3")
-        (rev "A")
+        (rev "B")
         (date "2026-12-22")
         (source "5_inputs.kicad_sch")
         (comment (number "1") (value "Inputs"))
@@ -103,7 +103,7 @@
       (title_block
         (title "PLC-1 Controller board")
         (company "Nutrient Dosing Machine, Version 3")
-        (rev "A")
+        (rev "B")
         (date "2026-12-22")
         (source "6_data.kicad_sch")
         (comment (number "1") (value "Data lines"))

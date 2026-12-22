@@ -10,9 +10,12 @@ Corrected
 - **on PLC-1 in 3.1.0 to 3.10.0, the memory for saved totals and the clock answered at the same address and would have disturbed each other.**
   Revision B leaves that memory out and keeps the totals in the diary's memory chip. Never use the older PLC-1 plans
 
-Known mistake, not corrected yet
-- **don't order PLC-1 yet.** The corrected board still carries the printed name "rev A", in its layout, its picture and the files for the board
-  maker. Nobody could tell it from the old one
+Small fix, later on 22 December 2026
+- the corrected PLC-1 board said "rev A" in the first files of 3.11.0. It now says "rev B" on the board, in its layout, its picture and the files for
+  the board maker. Nothing else on the board changed
+- the circuit diagrams of PLC-1 and OS-1 also said A. Both are revision B, and now say so. The letter of every board is set in one place,
+  [`board_revisions.json`](v3/electronics/board_revisions.json), and a check compares it
+- five more checks of the circuits, 124 in all: the settings of the 24 V converters against the maker's data sheet
 
 Added
 - [the program of PLC-1](v3/controls/firmware/plc1/), with files ready to load. It is the same program as in the prototype, joined to our own board

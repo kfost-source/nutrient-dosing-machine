@@ -31,8 +31,7 @@ study that is not published here.
   program of the prototype is written.
 - **Never use the PLC-1 plans of versions 3.1.0 to 3.10.0.** On this later controller board, two chips answered at the same address and would have
   disturbed each other. Revision B leaves one of them out. The prototype uses bought controllers instead.
-- **Don't order PLC-1 yet, from this version either.** The corrected board still carries the printed name "rev A" by mistake, so nobody could tell
-  it from the old one. Its program has only run on a simulated chip.
+- **A qualified person must review PLC-1 before anyone orders it.** Its program has only run on a simulated chip. The board must say "PLC-1 rev B".
 - **The signature lock in PLC-1's processor is untried and can't be undone.** Lose its key, and no new program can ever go into that board. The
   USB number in its program is one for tests, so a machine that is sold needs its own.
 - **Don't use the controller programs of versions 3.0.0 to 3.9.0.** A stuck EC pump could make the machine take a healthy crop for a weak one and

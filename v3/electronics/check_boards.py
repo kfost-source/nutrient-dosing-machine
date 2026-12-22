@@ -137,4 +137,21 @@ rf=sorted((q[1],q[2]) for r in LD.refs('Conn_01x02') for q in [{int(k):v for k,v
 tp=[LR.on(r)['1'] for r in LR.refs('TestPoint')]; ok('LR-1: six LEDs in one row, the right way round',row(LR,'+24V_LD',next(n for n in tp if n!='+24V_LD'))==6)
 dry,wet=3.3*47/(47+10),3.3*10/20; ok('LS-T: dry, wet, cut and shorted read differently',wet<dry-.5 and dry<3.0,f'dry {dry:.1f} V, wet below {wet:.1f} V, cut 3.3 V, shorted 0 V')
 wn=24*(1/(1/10+1/15.3))/(4.7+1/(1/10+1/15.3)); ok('Wand trigger: 5 mA at most with both wires shorted, and still a clear signal',24/4.7<5.2 and wn*3.3/15.3>2.3,f'{24/4.7:.1f} mA, {wn*3.3/15.3:.1f} V')
+# ---- the 24 V converters against the maker's data sheet of the TPS54360B (feedback 0.8 V, 350 uA/V, 12 A/V, shortest on time 135 ns, current limit 4.5 A at least)
+import cmath
+def loop(vo,rc,cc,cp,co,rl,fs):
+    "crossover and phase margin of the control loop; half a period of delay is taken off to be on the safe side"
+    def T(f): s=2j*math.pi*f; zc=1/(1/28.6e6+1/(rc+1/(s*cc))+s*cp); zo=1/(1/rl+1/(.003+1/(s*co))); return .8/vo*350e-6*zc*12*zo
+    a,b_=10.,1e6
+    for _ in range(60):
+        f=math.sqrt(a*b_)
+        if abs(T(f))>1: a=f
+        else: b_=f
+    return a,180+math.degrees(cmath.phase(T(a)))-180*a/fs
+for k,b in B.items():
+    for u in [r for r,c in b.c.items() if c['v']=='TPS54360B']:
+        n=lambda f:b.by(u,f)[0]; fb,sw,cm,rt=n('FB'),n('SW'),n('COMP'),n('RT/CLK'); L=next(r for r in b.c if r[0]=='L' and sw in b.on(r).values()); vo_=next(x for x in b.on(L).values() if x!=sw); vo=.8*(1+R(b,vo_,fb)/R(b,fb,'GND')); fs=1e3*(101756/(R(b,rt,'GND')/1e3))**(1/1.008)
+        rr=next(r for r in b.c if r[0]=='R' and cm in b.on(r).values()); cz=next(x for x in b.on(rr).values() if x!=cm); cap=lambda p,q:sum(val(b.c[r]['v']) for r in b.c if r[0]=='C' and set(b.on(r).values())=={p,q}); l=val(b.c[L]['v']); rip=lambda vi:(vi-vo)*vo/(l*vi*fs); I=3 if vo>4 else 1
+        co=cap(vo_,'GND'); q=[loop(vo,val(b.c[rr]['v']),cap(cz,'GND'),cap(cm,'GND'),co*d,vo/i,fs) for d in(.5,.75,1) for i in(.05,I)]; t=vo/32/fs
+        ok(f'{k}: {b.c[L]["v"]} converter to {vo_}, settings against its data sheet',abs(vo/(5.1 if vo>4 else 3.3)-1)<.015 and 350e3<fs<450e3 and t>150e-9 and .15<rip(22) and I+rip(32)/2<4.5 and min(x[1] for x in q)>45 and max(x[0] for x in q)<fs/6,f'{vo:.2f} V, {fs/1e3:.0f} kHz, on for {t*1e9:.0f} ns at 32 V, ripple {rip(24):.2f} A, control loop crosses at {min(x[0] for x in q)/1e3:.0f} to {max(x[0] for x in q)/1e3:.0f} kHz with at least {min(x[1] for x in q):.0f} degrees in hand')
 print('%d checks, %d failed'%(len(out),bad)); open(H+'/check_results.txt','w').write('\n'.join(out)+'\n%d checks, %d failed\n'%(len(out),bad)); sys.exit(bad>0)

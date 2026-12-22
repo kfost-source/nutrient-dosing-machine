@@ -1,0 +1,12 @@
+{
+  "SP-1_input_guard": {"revision": "A", "changes": ""},
+  "SB-1_pump_board": {"revision": "A", "changes": ""},
+  "LD-1_light_board": {"revision": "A", "changes": ""},
+  "LR-1_refill_light": {"revision": "A", "changes": "", "printed": false},
+  "WB-1_scale_board": {"revision": "A", "changes": ""},
+  "LT_level_strip": {"revision": "A", "changes": ""},
+  "LT-W_level_strip_short": {"revision": "A", "changes": ""},
+  "NB-K_kit_board": {"revision": "A", "changes": ""},
+  "OS-1_safety_board": {"revision": "B", "changes": "B: input for the reset button added."},
+  "PLC-1_controller": {"revision": "B", "changes": "B: one memory chip taken out, because it answered at the address of the clock."}
+}

@@ -117,4 +117,9 @@ PASS  LD-1: each of the seven refill plugs has 24 V and its own switched return 
 PASS  LR-1: six LEDs in one row, the right way round
 PASS  LS-T: dry, wet, cut and shorted read differently: dry 2.7 V, wet below 1.6 V, cut 3.3 V, shorted 0 V
 PASS  Wand trigger: 5 mA at most with both wires shorted, and still a clear signal: 5.1 mA, 2.9 V
-119 checks, 0 failed
+PASS  PLC-1: 15uH converter to +3V3, settings against its data sheet: 3.33 V, 399 kHz, on for 261 ns at 32 V, ripple 0.48 A, control loop crosses at 20 to 39 kHz with at least 68 degrees in hand
+PASS  PLC-1: 10uH converter to +5V_PI, settings against its data sheet: 5.09 V, 399 kHz, on for 398 ns at 32 V, ripple 1.00 A, control loop crosses at 14 to 28 kHz with at least 70 degrees in hand
+PASS  OS-1: 15uH converter to +3V3, settings against its data sheet: 3.33 V, 399 kHz, on for 261 ns at 32 V, ripple 0.48 A, control loop crosses at 20 to 40 kHz with at least 67 degrees in hand
+PASS  SB-1: 15uH converter to +3V3, settings against its data sheet: 3.33 V, 399 kHz, on for 261 ns at 32 V, ripple 0.48 A, control loop crosses at 20 to 40 kHz with at least 67 degrees in hand
+PASS  NB-K: 15uH converter to +3V3, settings against its data sheet: 3.33 V, 399 kHz, on for 261 ns at 32 V, ripple 0.48 A, control loop crosses at 20 to 40 kHz with at least 67 degrees in hand
+124 checks, 0 failed

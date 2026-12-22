@@ -1,6 +1,6 @@
 """Writes KiCad 9 schematics from the design data in boards.py: every pin gets a short wire and a net name, so the circuit can be read block by block and checked by KiCad's own electrical rules check.
 Symbols come from KiCad's library (folder given by KICAD_SYMBOLS) and from ndm3.kicad_sym in this folder."""
-import re,os,uuid,math
+import re,os,uuid,math,json
 H=os.path.dirname(os.path.abspath(__file__)); LIBS=[H,os.environ.get('KICAD_SYMBOLS','/usr/share/kicad/symbols')]
 NS=uuid.UUID('6a0c4c4e-6e64-4d33-8000-000000000003'); uid=lambda *a:str(uuid.uuid5(NS,'/'.join(map(str,a))))
 def parse(s):
@@ -73,8 +73,9 @@ class Part:
         miss=[p['num']+'='+p['name'] for p in s.pins if p['num'] not in s.net]
         if miss: raise SystemExit(f'{ref} {sym} {value}: pins left open without saying so: {miss}')
         s.units=sorted({p['unit'] for p in s.pins if p['unit']}) or [1]
+REVISIONS=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'board_revisions.json')))   # the one place where a board's revision letter is set: drawings, print on the board and order notes all follow it
 class Board:
-    def __init__(s,key,title,rev='A'): s.key,s.title,s.rev,s.sheets,s.n=key,title,rev,[],{}; s.parts=[]
+    def __init__(s,key,title): s.key,s.title,s.rev,s.sheets,s.n=key,title,REVISIONS[key]['revision'],[],{}; s.parts=[]
     def sheet(s,name,title): s.sheets.append(dict(name=name,title=title,blocks=[])); return s
     def block(s,title,note=''): s.sheets[-1]['blocks'].append(dict(title=title,note=note,ics=[],rows=[])); return s
     def ref(s,p): s.n[p]=s.n.get(p,0)+1; return p+str(s.n[p])
@@ -194,5 +195,5 @@ def write(b,out,date='2026-12-22'):
         o.append(f'(sheet (at {f(x)} {f(y)}) (size 63.5 25.4) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.15) (type solid)) (fill (color 235 242 247 1)) (uuid "{sid}") (property "Sheetname" "{sh["title"]}" (at {f(x)} {f(y-.8)} 0) (effects (font (size 1.5 1.5)) (justify left bottom))) (property "Sheetfile" "{sh["name"]}.kicad_sch" (at {f(x)} {f(y+26.2)} 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "{proj}" (path "/{root}" (page "{i+2}")))))')
     intro=getattr(b,'intro','').split('\n'); tt=''.join(f'(text "{t}" (exclude_from_sim no) (at 25.4 {f(25.4+3.6*j)} 0) (effects (font (size {2.4 if j==0 else 1.6} {2.4 if j==0 else 1.6}){" (bold yes)" if j==0 else ""}) (justify left bottom)) (uuid "{uid(b.key,"intro",j)}"))' for j,t in enumerate([b.title]+intro))
     open(f'{out}/{proj}.kicad_sch','w',encoding='utf-8').write(f'(kicad_sch (version 20250114) (generator "ndm3") (generator_version "9.0") (uuid "{root}") (paper "A4") (title_block (title "{b.title}") (date "{date}") (rev "{b.rev}") (company "Nutrient Dosing Machine, Version 3")) (lib_symbols) {tt} '+'\n'.join(o)+' (sheet_instances (path "/" (page "1"))) (embedded_fonts no))')
-    import json; open(f'{out}/{proj}.kicad_pro','w').write(json.dumps({"board":{},"meta":{"filename":proj+".kicad_pro","version":3},"schematic":{"legacy_lib_dir":"","legacy_lib_list":[]},"sheets":[[root,"Root"]]+[[i,s['title']] for i,s in zip(ids,b.sheets)],"text_variables":{}},indent=1)+'\n')
+    if not os.path.exists(f'{out}/{proj}.kicad_pro'): open(f'{out}/{proj}.kicad_pro','w').write(json.dumps({"board":{},"meta":{"filename":proj+".kicad_pro","version":3},"schematic":{"legacy_lib_dir":"","legacy_lib_list":[]},"sheets":[[root,"Root"]]+[[i,s['title']] for i,s in zip(ids,b.sheets)],"text_variables":{}},indent=1)+'\n')
     open(f'{out}/sym-lib-table','w').write('(sym_lib_table (version 7) (lib (name "ndm3") (type "KiCad") (uri "${KIPRJMOD}/../ndm3.kicad_sym") (options "") (descr "Symbols that KiCad 9 does not have")))\n')

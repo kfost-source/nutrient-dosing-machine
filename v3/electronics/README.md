@@ -2,7 +2,8 @@
 Circuit boards that cannot be bought ready-made, or cost much more that way. All have schematics and layouts. No board is made. Their programs are in ../controls/boards, tested on a PC and on a simulated chip only. The program of the controller PLC-1 is in ../controls/firmware/plc1, tested the same way. A qualified person must review everything first.
 - NDM-V3_circuits.pdf: all schematics, 31 pages. Each board also has its own KiCad 9 project folder
 - In the folder of each finished board: the layout (.kicad_pcb), a PDF of every layer, a picture, the shape with its parts for the 3D model (.step), and fabrication/ with the files a board maker asks for: copper layers and drill files, order notes (material, copper, finish), parts list and places of the parts
-- check_results.txt: 119 checks of the circuits, all pass. layout_results.txt: 160 checks of the finished layouts, all pass. boards_cost.csv: cost of each board. boards_parts.csv: every part with its part number, land pattern and price
+- board_revisions.json: the revision letter of each board and what changed. It is set only here. The circuit diagrams, the print on the board and the order notes take it from this file, and check_layout.py compares all of them
+- check_results.txt: 124 checks of the circuits, all pass. layout_results.txt: 170 checks of the finished layouts, all pass. boards_cost.csv: cost of each board. boards_parts.csv: every part with its part number, land pattern and price
 
 ## Which boards, and why
 | Board | Used in | What it does | Could it be bought? |
@@ -61,7 +62,7 @@ All 186 parts are on one side. Plugs stand upright, so the board fits behind the
 - Pump timer, new: made of parts, not program. Stops the pumps for A, B, C, D and E after 160 to 217 s. The longest real dose in simulation is 96 s
 
 ## What was checked
-KiCad's electrical rules check on all ten circuits: no errors or warnings. Own checks on the netlists KiCad exported: every wire goes somewhere, land patterns, voltage ratings, separation of the safety paths, plugs that fit each other and the wiring lists in ../diagrams, and values recalculated (supplies, limits, timers, motor currents). One watchdog was simulated in ngspice with 512 combinations of part tolerances: it lets go after 0.62 to 0.91 s and never by mistake. The other one is calculated: 0.63 to 0.89 s.
+KiCad's electrical rules check on all ten circuits: no errors or warnings. Own checks on the netlists KiCad exported: every wire goes somewhere, land patterns, voltage ratings, separation of the safety paths, plugs that fit each other and the wiring lists in ../diagrams, and values recalculated (supplies, limits, timers, motor currents). The settings of the five 24 V converters were compared with the maker's data sheet: voltage, speed, shortest pulse, coil current and the stability of the control loop. One watchdog was simulated in ngspice with 512 combinations of part tolerances: it lets go after 0.62 to 0.91 s and never by mistake. The other one is calculated: 0.63 to 0.89 s.
 Layouts: KiCad's layout rules (0 errors on all ten), every connection against the schematic, sizes and holes, capacitors close to their chips, and the currents in the finished copper, solved from the layout itself. SP-1 at 20 A: copper at most 18 C warmer. Heat is calculated with assumed values for each chip, not measured.
 The checks found four mistakes before the first release: a watchdog that could hold on for seconds, a cut-off voltage above what the converter stands, two isolated sides joined by one name, and a data line chip that cannot reach the controller. All are corrected.
 

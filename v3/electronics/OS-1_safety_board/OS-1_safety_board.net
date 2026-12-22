@@ -1,13 +1,13 @@
 (export (version "E")
   (design
     (source "OS-1_safety_board.kicad_sch")
-    (date "2026-12-22T21:03:55+0000")
+    (date "2026-12-22T23:10:39+0000")
     (tool "Eeschema 9.0.3+dfsg-1")
     (sheet (number "1") (name "/") (tstamps "/")
       (title_block
         (title "OS-1 Safety board: outlet check, water stop, watchdog")
         (company "Nutrient Dosing Machine, Version 3")
-        (rev "A")
+        (rev "B")
         (date "2026-12-22")
         (source "OS-1_safety_board.kicad_sch")
         (comment (number "1") (value ""))
@@ -23,7 +23,7 @@
       (title_block
         (title "OS-1 Safety board: outlet check, water stop, watchdog")
         (company "Nutrient Dosing Machine, Version 3")
-        (rev "A")
+        (rev "B")
         (date "2026-12-22")
         (source "1_processor.kicad_sch")
         (comment (number "1") (value "Power, processor and probes"))
@@ -39,7 +39,7 @@
       (title_block
         (title "OS-1 Safety board: outlet check, water stop, watchdog")
         (company "Nutrient Dosing Machine, Version 3")
-        (rev "A")
+        (rev "B")
         (date "2026-12-22")
         (source "2_stops.kicad_sch")
         (comment (number "1") (value "Outlet stop and water stop"))
@@ -55,7 +55,7 @@
       (title_block
         (title "OS-1 Safety board: outlet check, water stop, watchdog")
         (company "Nutrient Dosing Machine, Version 3")
-        (rev "A")
+        (rev "B")
         (date "2026-12-22")
         (source "3_watchdog.kicad_sch")
         (comment (number "1") (value "Watchdog and link to the main controller"))
