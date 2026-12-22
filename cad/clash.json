@@ -1,0 +1,2391 @@
+{
+"parts": 577,
+"pairs_tested": 940,
+"hull_fallback": [],
+"hits": [
+[
+2478.8,
+"TK-A stock tank",
+"Outlet elbow A",
+"tank",
+"tankfit",
+"designed fit"
+],
+[
+2478.8,
+"TK-B stock tank",
+"Outlet elbow B",
+"tank",
+"tankfit",
+"designed fit"
+],
+[
+2478.8,
+"TK-C stock tank",
+"Outlet elbow C",
+"tank",
+"tankfit",
+"designed fit"
+],
+[
+1781.9,
+"Recirc leg 2",
+"T-02",
+"tube",
+"tubefit",
+"designed fit"
+],
+[
+1444.3,
+"TK-M mixing tank",
+"Return elbow",
+"tank",
+"tankfit",
+"designed fit"
+],
+[
+1142.1,
+"TK-M mixing tank",
+"MX-02 mixing eductor",
+"tank",
+"tankfit",
+"designed fit"
+],
+[
+1017.4,
+"P-01 ports",
+"Discharge elbow",
+"pump",
+"tubefit",
+"designed fit"
+],
+[
+972.2,
+"Enclosure standoff 450 880",
+"Cable transit",
+"fastener",
+"tubefit",
+"designed fit"
+],
+[
+681.1,
+"TK-M mixing tank",
+"LT-M level transmitter",
+"tank",
+"tankfit",
+"designed fit"
+],
+[
+642.1,
+"TK-M mixing tank",
+"Return grommet",
+"tank",
+"tankfit",
+"designed fit"
+],
+[
+595.4,
+"Recirc leg 1",
+"Fit RV in",
+"hose",
+"tubefit",
+"designed fit"
+],
+[
+549.3,
+"TK-M mixing tank",
+"Tank outlet bulkhead",
+"tank",
+"tankfit",
+"designed fit"
+],
+[
+529.8,
+"Suction A",
+"HV-A shutoff",
+"tube",
+"tubefit",
+"designed fit"
+],
+[
+529.8,
+"Suction B",
+"HV-B shutoff",
+"tube",
+"tubefit",
+"designed fit"
+],
+[
+529.8,
+"Suction C",
+"HV-C shutoff",
+"tube",
+"tubefit",
+"designed fit"
+],
+[
+453.6,
+"T-01",
+"Recirc leg 1",
+"tubefit",
+"hose",
+"designed fit"
+],
+[
+447.9,
+"TK-M mixing tank",
+"Fill air-gap funnel",
+"tank",
+"tankfit",
+"designed fit"
+],
+[
+445.5,
+"Discharge riser 1",
+"T-01",
+"tube",
+"tubefit",
+"designed fit"
+],
+[
+445.5,
+"T-01",
+"Discharge riser 2",
+"tubefit",
+"tube",
+"designed fit"
+],
+[
+417.6,
+"FT-02 delivery flow meter",
+"Delivery main",
+"tubefit",
+"tube",
+"designed fit"
+],
+[
+389.8,
+"Delivery main",
+"Manifold inlet fitting",
+"tube",
+"tubefit",
+"designed fit"
+],
+[
+362.0,
+"Fit RV out",
+"Recirc leg 2",
+"tubefit",
+"tube",
+"designed fit"
+],
+[
+359.1,
+"MF-01 manifold upper",
+"Manifold inlet fitting",
+"tubefit",
+"tubefit",
+"designed fit"
+],
+[
+345.7,
+"BH-02 inlet hose connector",
+"BF-01 backflow preventer",
+"tubefit",
+"tubefit",
+"designed fit"
+],
+[
+334.1,
+"MX-01 injection manifold",
+"Return to tank",
+"tubefit",
+"hose",
+"designed fit"
+],
+[
+313.1,
+"Flow cell feed",
+"Flow cell in",
+"tube",
+"tubefit",
+"designed fit"
+],
+[
+313.1,
+"Flow cell out",
+"Flow cell return",
+"tubefit",
+"tube",
+"designed fit"
+],
+[
+307.3,
+"Return elbow",
+"MX-02 mixing eductor",
+"tankfit",
+"tankfit",
+"designed fit"
+],
+[
+297.1,
+"MF-01 manifold upper",
+"PT-01 pressure transmitter",
+"tubefit",
+"tubefit",
+"designed fit"
+],
+[
+279.2,
+"Flow cell return",
+"Return grommet",
+"tube",
+"tankfit",
+"designed fit"
+],
+[
+271.6,
+"MX-01 injection manifold",
+"CV-A injection check valve",
+"tubefit",
+"tubefit",
+"designed fit"
+],
+[
+271.6,
+"MX-01 injection manifold",
+"CV-B injection check valve",
+"tubefit",
+"tubefit",
+"designed fit"
+],
+[
+271.6,
+"MX-01 injection manifold",
+"CV-C injection check valve",
+"tubefit",
+"tubefit",
+"designed fit"
+],
+[
+271.6,
+"MX-01 injection manifold",
+"CV-D injection check valve",
+"tubefit",
+"tubefit",
+"designed fit"
+],
+[
+271.6,
+"MX-01 injection manifold",
+"CV-S injection check valve",
+"tubefit",
+"tubefit",
+"designed fit"
+],
+[
+271.6,
+"MX-01 injection manifold",
+"CV-E injection check valve",
+"tubefit",
+"tubefit",
+"designed fit"
+],
+[
+271.6,
+"MX-01 injection manifold",
+"CV-U injection check valve",
+"tubefit",
+"tubefit",
+"designed fit"
+],
+[
+250.3,
+"TK-M mixing tank",
+"LSHH-M high-level switch",
+"tank",
+"tankfit",
+"designed fit"
+],
+[
+229.2,
+"W01 rear trunk",
+"Trunk clip 320",
+"loom",
+"fastener",
+"designed fit"
+],
+[
+199.5,
+"Caster pad 20 0",
+"Caster 1 bolt -40 -30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+199.5,
+"Caster pad 20 0",
+"Caster 1 bolt -40 30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+199.5,
+"Caster pad 20 0",
+"Caster 1 bolt 40 -30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+199.5,
+"Caster pad 20 0",
+"Caster 1 bolt 40 30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+199.5,
+"Caster pad 20 475",
+"Caster 2 bolt -40 -30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+199.5,
+"Caster pad 20 475",
+"Caster 2 bolt -40 30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+199.5,
+"Caster pad 20 475",
+"Caster 2 bolt 40 -30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+199.5,
+"Caster pad 20 475",
+"Caster 2 bolt 40 30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+199.5,
+"Caster pad 825 0",
+"Caster 3 bolt -40 -30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+199.5,
+"Caster pad 825 0",
+"Caster 3 bolt -40 30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+199.5,
+"Caster pad 825 0",
+"Caster 3 bolt 40 -30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+199.5,
+"Caster pad 825 0",
+"Caster 3 bolt 40 30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+199.5,
+"Caster pad 825 475",
+"Caster 4 bolt -40 -30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+199.5,
+"Caster pad 825 475",
+"Caster 4 bolt -40 30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+199.5,
+"Caster pad 825 475",
+"Caster 4 bolt 40 -30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+199.5,
+"Caster pad 825 475",
+"Caster 4 bolt 40 30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+195.7,
+"WF-01 sediment and carbon filter",
+"Inlet line 1",
+"tubefit",
+"hose",
+"designed fit"
+],
+[
+195.7,
+"WF-02 polishing filter",
+"Fill line",
+"tubefit",
+"hose",
+"designed fit"
+],
+[
+158.4,
+"W01 rear trunk",
+"W05 inlet valve",
+"loom",
+"cable",
+"designed fit"
+],
+[
+157.2,
+"WF-01 sediment and carbon filter",
+"Inlet line 2",
+"tubefit",
+"hose",
+"designed fit"
+],
+[
+157.2,
+"WF-02 polishing filter",
+"Inlet line 2",
+"tubefit",
+"hose",
+"designed fit"
+],
+[
+156.5,
+"Tank outlet bulkhead",
+"Suction hose P-01",
+"tankfit",
+"hose",
+"designed fit"
+],
+[
+156.5,
+"P-01 ports",
+"Suction hose P-01",
+"pump",
+"hose",
+"designed fit"
+],
+[
+153.5,
+"W01 rear trunk",
+"W06 FT-01",
+"loom",
+"cable",
+"designed fit"
+],
+[
+149.6,
+"Base rail front",
+"Caster 1 bolt -40 -30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+149.6,
+"Base rail front",
+"Caster 1 bolt 40 -30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+149.6,
+"Base rail front",
+"Caster 3 bolt -40 -30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+149.6,
+"Base rail front",
+"Caster 3 bolt 40 -30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+149.6,
+"Base rail rear",
+"Caster 2 bolt -40 30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+149.6,
+"Base rail rear",
+"Caster 2 bolt 40 30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+149.6,
+"Base rail rear",
+"Caster 4 bolt -40 30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+149.6,
+"Base rail rear",
+"Caster 4 bolt 40 30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+149.6,
+"Base cross 20",
+"Caster 1 bolt -40 30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+149.6,
+"Base cross 20",
+"Caster 2 bolt -40 -30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+149.6,
+"Base cross 905",
+"Caster 3 bolt 40 30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+149.6,
+"Base cross 905",
+"Caster 4 bolt 40 -30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+138.3,
+"P-01 motor",
+"W04 P-01",
+"pump",
+"cable",
+"designed fit"
+],
+[
+132.3,
+"PS-01 DC lead",
+"Gland 1",
+"cable",
+"tubefit",
+"designed fit"
+],
+[
+113.3,
+"FT-01 inlet flow meter",
+"Fit FT-01",
+"tubefit",
+"tubefit",
+"designed fit"
+],
+[
+109.8,
+"W01 rear trunk",
+"Trunk clip 480",
+"loom",
+"fastener",
+"designed fit"
+],
+[
+78.5,
+"CV-A injection check valve",
+"Discharge A",
+"tubefit",
+"tube",
+"designed fit"
+],
+[
+78.5,
+"CV-B injection check valve",
+"Discharge B",
+"tubefit",
+"tube",
+"designed fit"
+],
+[
+78.5,
+"CV-C injection check valve",
+"Discharge C",
+"tubefit",
+"tube",
+"designed fit"
+],
+[
+78.3,
+"Fit FT-01",
+"Inlet line 1",
+"tubefit",
+"hose",
+"designed fit"
+],
+[
+58.4,
+"Enclosure mounting plate",
+"Plate screw 215 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Enclosure mounting plate",
+"Plate screw 215 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Enclosure mounting plate",
+"Plate screw 560 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Enclosure mounting plate",
+"Plate screw 560 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Enclosure mounting plate",
+"Plate screw 905 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Enclosure mounting plate",
+"Plate screw 905 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Top deck",
+"Deck screw 300 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Top deck",
+"Deck screw 300 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Top deck",
+"Deck screw 430 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Top deck",
+"Deck screw 430 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Top deck",
+"Deck screw 560 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Top deck",
+"Deck screw 560 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Top deck",
+"Deck screw 690 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Top deck",
+"Deck screw 690 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Top deck",
+"Deck screw 800 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Top deck",
+"Deck screw 800 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Outlet panel",
+"Outlet screw 205 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Outlet panel",
+"Outlet screw 205 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Outlet panel",
+"Outlet screw 525 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Outlet panel",
+"Outlet screw 525 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Tank cradle plate",
+"Cradle screw 222 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Tank cradle plate",
+"Cradle screw 222 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Tank cradle plate",
+"Cradle screw 745 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+58.4,
+"Tank cradle plate",
+"Cradle screw 745 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+54.9,
+"W01 rear trunk",
+"W04 P-01",
+"loom",
+"cable",
+"designed fit"
+],
+[
+52.2,
+"ZV-01 body",
+"ZV-01 outlet",
+"valve",
+"tubefit",
+"designed fit"
+],
+[
+52.2,
+"ZV-02 body",
+"ZV-02 outlet",
+"valve",
+"tubefit",
+"designed fit"
+],
+[
+52.2,
+"ZV-03 body",
+"ZV-03 outlet",
+"valve",
+"tubefit",
+"designed fit"
+],
+[
+52.2,
+"ZV-04 body",
+"ZV-04 outlet",
+"valve",
+"tubefit",
+"designed fit"
+],
+[
+52.2,
+"ZV-05 body",
+"ZV-05 outlet",
+"valve",
+"tubefit",
+"designed fit"
+],
+[
+52.2,
+"ZV-06 body",
+"ZV-06 outlet",
+"valve",
+"tubefit",
+"designed fit"
+],
+[
+52.2,
+"ZV-07 body",
+"ZV-07 outlet",
+"valve",
+"tubefit",
+"designed fit"
+],
+[
+52.2,
+"ZV-08 body",
+"ZV-08 outlet",
+"valve",
+"tubefit",
+"designed fit"
+],
+[
+46.6,
+"Post rear 170",
+"Rear screw 0 287",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+46.6,
+"Post rear 170",
+"Rear screw 0 690",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+44.0,
+"Post rear 905",
+"Rear screw 6 287",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+44.0,
+"Post rear 905",
+"Rear screw 6 690",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+41.9,
+"Top rail front",
+"Plate screw 905 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+41.9,
+"Top rail rear",
+"Plate screw 905 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 0 287",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 0 690",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 0 917",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 1 287",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 1 690",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 1 917",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 2 287",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 2 690",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 2 917",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 3 287",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 3 690",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 3 917",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 4 287",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 4 690",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 4 917",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 5 287",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 5 690",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 5 917",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 6 287",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 6 690",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Rear skin",
+"Rear screw 6 917",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Nutrient pump dry box",
+"Dry box screw 222 572",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Nutrient pump dry box",
+"Dry box screw 222 678",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Nutrient pump dry box",
+"Dry box screw 382 572",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Nutrient pump dry box",
+"Dry box screw 382 678",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Nutrient pump dry box",
+"Dry box screw 568 572",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Nutrient pump dry box",
+"Dry box screw 568 678",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Nutrient pump dry box",
+"Dry box screw 728 572",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+38.9,
+"Nutrient pump dry box",
+"Dry box screw 728 678",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+37.0,
+"DIN rail 107",
+"TB 870-537 1",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+37.0,
+"DIN rail 107",
+"TB 870-537 2",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+36.1,
+"DIN rail 107",
+"TB AAP12 1",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+36.1,
+"DIN rail 107",
+"TB AAP12 2",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+36.1,
+"DIN rail 107",
+"TB AAP12 3",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+36.1,
+"DIN rail 107",
+"TB AAP12 4",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+36.1,
+"DIN rail 107",
+"TB AAP12 5",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+36.1,
+"DIN rail 107",
+"TB AAP12 6",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+31.7,
+"LT-A level transmitter",
+"W10 LT-A",
+"tubefit",
+"cable",
+"designed fit"
+],
+[
+31.7,
+"LT-B level transmitter",
+"W11 LT-B",
+"tubefit",
+"cable",
+"designed fit"
+],
+[
+31.7,
+"LT-C level transmitter",
+"W12 LT-C",
+"tubefit",
+"cable",
+"designed fit"
+],
+[
+31.7,
+"LT-M level transmitter",
+"W13 LT-M",
+"tankfit",
+"cable",
+"designed fit"
+],
+[
+31.7,
+"LSHH-M high-level switch",
+"W14 LSHH",
+"tankfit",
+"cable",
+"designed fit"
+],
+[
+31.7,
+"FT-02 delivery flow meter",
+"W15 FT-02",
+"tubefit",
+"cable",
+"designed fit"
+],
+[
+31.7,
+"AT-01A pH probe",
+"W07 pH A",
+"tubefit",
+"cable",
+"designed fit"
+],
+[
+31.7,
+"AT-01B pH probe",
+"W08 pH B",
+"tubefit",
+"cable",
+"designed fit"
+],
+[
+31.7,
+"AT-02 EC probe",
+"W09 EC",
+"tubefit",
+"cable",
+"designed fit"
+],
+[
+29.2,
+"Top rail front",
+"Deck screw 300 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Top rail front",
+"Deck screw 430 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Top rail front",
+"Deck screw 560 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Top rail front",
+"Deck screw 690 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Top rail front",
+"Deck screw 800 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Cradle rail front",
+"Cradle screw 222 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Cradle rail front",
+"Cradle screw 745 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Post front 170",
+"Plate screw 215 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Post front 170",
+"Plate screw 560 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Post front 905",
+"Outlet screw 205 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Post front 905",
+"Outlet screw 525 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Top rail rear",
+"Rear screw 0 917",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Top rail rear",
+"Rear screw 1 917",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Top rail rear",
+"Rear screw 2 917",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Top rail rear",
+"Rear screw 3 917",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Top rail rear",
+"Rear screw 4 917",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Top rail rear",
+"Rear screw 5 917",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Top rail rear",
+"Rear screw 6 917",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Top rail rear",
+"Deck screw 300 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Top rail rear",
+"Deck screw 430 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Top rail rear",
+"Deck screw 560 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Top rail rear",
+"Deck screw 690 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Top rail rear",
+"Deck screw 800 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Shelf rail rear",
+"Rear screw 1 287",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Shelf rail rear",
+"Rear screw 2 287",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Shelf rail rear",
+"Rear screw 3 287",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Shelf rail rear",
+"Rear screw 4 287",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Shelf rail rear",
+"Rear screw 5 287",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Cradle rail rear",
+"Rear screw 1 690",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Cradle rail rear",
+"Rear screw 2 690",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Cradle rail rear",
+"Rear screw 3 690",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Cradle rail rear",
+"Rear screw 4 690",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Cradle rail rear",
+"Rear screw 5 690",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Cradle rail rear",
+"Cradle screw 222 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Cradle rail rear",
+"Cradle screw 745 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Post rear 170",
+"Plate screw 215 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Post rear 170",
+"Plate screw 560 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Post rear 905",
+"Outlet screw 205 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+29.2,
+"Post rear 905",
+"Outlet screw 525 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+28.7,
+"FT-01 inlet flow meter",
+"W06 FT-01",
+"tubefit",
+"cable",
+"designed fit"
+],
+[
+25.8,
+"DIN rail 107",
+"TB 2002-3208 1",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+25.8,
+"DIN rail 107",
+"TB 2002-3208 2",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+25.8,
+"DIN rail 107",
+"TB 2002-3208 3",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+25.8,
+"DIN rail 107",
+"TB 2002-3208 4",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+25.8,
+"DIN rail 107",
+"TB 2002-3208 5",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+25.8,
+"DIN rail 107",
+"TB 2002-3208 6",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+25.8,
+"DIN rail 107",
+"TB 2002-3208 7",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+25.8,
+"DIN rail 107",
+"TB 2002-3208 8",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+25.8,
+"DIN rail 107",
+"TB 2002-3208 9",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+25.8,
+"DIN rail 107",
+"TB 2002-3208 10",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+25.8,
+"DIN rail 107",
+"TB 2002-3208 11",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+25.8,
+"DIN rail 107",
+"TB 2002-3208 12",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+25.8,
+"DIN rail 107",
+"TB 2002-3208 13",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+25.8,
+"DIN rail 107",
+"TB 2002-3208 14",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+25.8,
+"DIN rail 107",
+"TB 2002-3208 15",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+25.8,
+"DIN rail 107",
+"TB 2002-3208 16",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+20.1,
+"BT-D bottle",
+"BT-D dry break",
+"tank",
+"tubefit",
+"designed fit"
+],
+[
+20.1,
+"BT-E bottle",
+"BT-E dry break",
+"tank",
+"tubefit",
+"designed fit"
+],
+[
+20.1,
+"BT-S bottle",
+"BT-S dry break",
+"tank",
+"tubefit",
+"designed fit"
+],
+[
+20.1,
+"BT-U bottle",
+"BT-U dry break",
+"tank",
+"tubefit",
+"designed fit"
+],
+[
+19.6,
+"JB-02 sensor junction box",
+"W16 RV-01",
+"jb",
+"cable",
+"designed fit"
+],
+[
+18.8,
+"ZV-01 plug",
+"W20 ZV-01",
+"valve",
+"cable",
+"designed fit"
+],
+[
+18.8,
+"ZV-02 plug",
+"W21 ZV-02",
+"valve",
+"cable",
+"designed fit"
+],
+[
+18.8,
+"ZV-03 plug",
+"W22 ZV-03",
+"valve",
+"cable",
+"designed fit"
+],
+[
+18.8,
+"ZV-04 plug",
+"W23 ZV-04",
+"valve",
+"cable",
+"designed fit"
+],
+[
+18.8,
+"DV-01 plug",
+"W24 DV-01",
+"valve",
+"cable",
+"designed fit"
+],
+[
+18.8,
+"ZV-05 plug",
+"W25 ZV-05",
+"valve",
+"cable",
+"designed fit"
+],
+[
+18.8,
+"ZV-06 plug",
+"W26 ZV-06",
+"valve",
+"cable",
+"designed fit"
+],
+[
+18.8,
+"ZV-07 plug",
+"W27 ZV-07",
+"valve",
+"cable",
+"designed fit"
+],
+[
+18.8,
+"ZV-08 plug",
+"W28 ZV-08",
+"valve",
+"cable",
+"designed fit"
+],
+[
+18.2,
+"CV-D injection check valve",
+"Discharge D",
+"tubefit",
+"tube",
+"designed fit"
+],
+[
+18.2,
+"Cable transit",
+"W03 sensor trunk",
+"tubefit",
+"loom",
+"designed fit"
+],
+[
+16.8,
+"End cap 20 0 159",
+"Caster 1 bolt -40 -30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+16.8,
+"End cap 930 0 159",
+"Caster 3 bolt 40 -30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+16.8,
+"End cap 20 535 159",
+"Caster 2 bolt -40 30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+16.8,
+"End cap 930 535 159",
+"Caster 4 bolt 40 30",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+16.4,
+"CV-E injection check valve",
+"Discharge E",
+"tubefit",
+"tube",
+"designed fit"
+],
+[
+16.1,
+"Shelf rail rear",
+"Rear screw 6 287",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+16.1,
+"Cradle rail rear",
+"Rear screw 6 690",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+16.1,
+"CV-S injection check valve",
+"Discharge S",
+"tubefit",
+"tube",
+"designed fit"
+],
+[
+16.1,
+"CV-U injection check valve",
+"Discharge U",
+"tubefit",
+"tube",
+"designed fit"
+],
+[
+15.9,
+"PT-01 pressure transmitter",
+"W31 PT-01",
+"tubefit",
+"cable",
+"designed fit"
+],
+[
+15.9,
+"JB-02 sensor junction box",
+"W07 pH A",
+"jb",
+"cable",
+"designed fit"
+],
+[
+15.9,
+"JB-02 sensor junction box",
+"W08 pH B",
+"jb",
+"cable",
+"designed fit"
+],
+[
+15.9,
+"JB-02 sensor junction box",
+"W09 EC",
+"jb",
+"cable",
+"designed fit"
+],
+[
+15.9,
+"JB-02 sensor junction box",
+"W10 LT-A",
+"jb",
+"cable",
+"designed fit"
+],
+[
+15.9,
+"JB-02 sensor junction box",
+"W11 LT-B",
+"jb",
+"cable",
+"designed fit"
+],
+[
+15.9,
+"JB-02 sensor junction box",
+"W12 LT-C",
+"jb",
+"cable",
+"designed fit"
+],
+[
+15.9,
+"JB-02 sensor junction box",
+"W13 LT-M",
+"jb",
+"cable",
+"designed fit"
+],
+[
+15.9,
+"JB-02 sensor junction box",
+"W15 FT-02",
+"jb",
+"cable",
+"designed fit"
+],
+[
+15.2,
+"MF-01 manifold lower",
+"ZV-01 body",
+"tubefit",
+"valve",
+"designed fit"
+],
+[
+15.2,
+"MF-01 manifold lower",
+"ZV-02 body",
+"tubefit",
+"valve",
+"designed fit"
+],
+[
+15.2,
+"MF-01 manifold lower",
+"ZV-03 body",
+"tubefit",
+"valve",
+"designed fit"
+],
+[
+15.2,
+"MF-01 manifold lower",
+"ZV-04 body",
+"tubefit",
+"valve",
+"designed fit"
+],
+[
+15.2,
+"MF-01 manifold lower",
+"DV-01 body",
+"tubefit",
+"valve",
+"designed fit"
+],
+[
+15.2,
+"MF-01 manifold upper",
+"ZV-05 body",
+"tubefit",
+"valve",
+"designed fit"
+],
+[
+15.2,
+"MF-01 manifold upper",
+"ZV-06 body",
+"tubefit",
+"valve",
+"designed fit"
+],
+[
+15.2,
+"MF-01 manifold upper",
+"ZV-07 body",
+"tubefit",
+"valve",
+"designed fit"
+],
+[
+15.2,
+"MF-01 manifold upper",
+"ZV-08 body",
+"tubefit",
+"valve",
+"designed fit"
+],
+[
+15.2,
+"W01 rear trunk",
+"W14 LSHH",
+"loom",
+"cable",
+"designed fit"
+],
+[
+14.6,
+"Post front 170",
+"Plate screw 905 12",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+14.6,
+"Shelf rail rear",
+"Rear screw 0 287",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+14.6,
+"Cradle rail rear",
+"Rear screw 0 690",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+14.6,
+"Post rear 170",
+"Plate screw 905 547",
+"frame",
+"fastener",
+"designed fit"
+],
+[
+14.0,
+"W01 rear trunk",
+"Trunk clip 620",
+"loom",
+"fastener",
+"designed fit"
+],
+[
+12.5,
+"JB-01 valve junction box",
+"W20 ZV-01",
+"jb",
+"cable",
+"designed fit"
+],
+[
+12.5,
+"JB-01 valve junction box",
+"W21 ZV-02",
+"jb",
+"cable",
+"designed fit"
+],
+[
+12.5,
+"JB-01 valve junction box",
+"W22 ZV-03",
+"jb",
+"cable",
+"designed fit"
+],
+[
+12.5,
+"JB-01 valve junction box",
+"W23 ZV-04",
+"jb",
+"cable",
+"designed fit"
+],
+[
+12.5,
+"JB-01 valve junction box",
+"W24 DV-01",
+"jb",
+"cable",
+"designed fit"
+],
+[
+12.5,
+"JB-01 valve junction box",
+"W25 ZV-05",
+"jb",
+"cable",
+"designed fit"
+],
+[
+12.5,
+"JB-01 valve junction box",
+"W26 ZV-06",
+"jb",
+"cable",
+"designed fit"
+],
+[
+12.5,
+"JB-01 valve junction box",
+"W27 ZV-07",
+"jb",
+"cable",
+"designed fit"
+],
+[
+11.4,
+"JB-01 valve junction box",
+"W28 ZV-08",
+"jb",
+"cable",
+"designed fit"
+],
+[
+9.8,
+"RV-01 plug",
+"W16 RV-01",
+"valve",
+"cable",
+"designed fit"
+],
+[
+7.9,
+"LS-01 leak sensor",
+"W30 leak sensor",
+"tubefit",
+"cable",
+"designed fit"
+],
+[
+5.3,
+"DIN rail 107",
+"TB 281-532 1",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+5.3,
+"DIN rail 107",
+"TB 281-532 2",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+5.3,
+"DIN rail 107",
+"TB 281-532 3",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+5.3,
+"DIN rail 107",
+"TB 281-532 4",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+5.3,
+"DIN rail 107",
+"TB 281-532 5",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+5.3,
+"DIN rail 107",
+"TB 281-532 6",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+5.3,
+"DIN rail 107",
+"TB 281-532 7",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+5.3,
+"DIN rail 107",
+"TB 281-532 8",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+5.3,
+"DIN rail 107",
+"TB 281-532 9",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+5.3,
+"DIN rail 107",
+"TB 281-532 10",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+5.3,
+"DIN rail 107",
+"TB 281-532 11",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+5.3,
+"DIN rail 107",
+"TB 281-532 12",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+5.3,
+"DIN rail 107",
+"TB 281-532 13",
+"frame",
+"frame",
+"vendor DIN snap"
+],
+[
+5.3,
+"DIN rail 107",
+"TB 281-532 14",
+"frame",
+"frame",
+"vendor DIN snap"
+]
+]
+}

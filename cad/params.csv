@@ -1,0 +1,16 @@
+name,value,unit,note
+L_base,910,mm,base frame length (X 20 to 930)
+W,560,mm,frame width (door and rear skins add about 30)
+tube,25,mm,square tube 304 stainless
+wall,1.5,mm,tube wall
+caster_h,155,mm,Tente KP41BD125-325RX total height
+z_base,159,mm,underside of base rails (caster + 4 mm pad plate)
+z_tank,600,mm,underside of stock tank cones
+pitch,186,mm,stock tank pitch
+x_tankA,289,mm,centre of tank A
+z_mix,303,mm,underside of mixing tank
+z_enc,320,mm,underside of control enclosure
+z_top,930,mm,top of frame
+handle_z,985,mm,handle centre height
+tray_h,82,mm,drip tray depth
+wall_base,3.0,mm,base frame tube wall (threshold impact case)

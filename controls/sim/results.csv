@@ -1,0 +1,23 @@
+id,case,result,evidence
+S-01,Peak day with 6 zones,PASS,14 batches; 266 L of 2x or 3x solution; lowest zone tank at end 75%
+S-02,Peak day with all 8 outlets assigned,PASS,18 batches; lowest zone tank 75%
+F-01,Dosing pump fails or line has air,PASS,retried once; delivered batches 0
+F-02,Stock tank low,PASS,warning raised; batches before low 4
+F-03,Zone valve stuck open,PASS,level fell with everything closed; machine safe, 0.3 L left
+F-04,Inlet valve stuck open,PASS,highest level 21.0 L of 22.7 L; needs manual water shutoff
+F-05,Zone valve stuck closed,PASS,zone 3 blocked; 10 batches still reached other zones
+F-06,pH probe drift,PASS,pH dosing locked; batch held; acid used 0.0 mL
+F-07,EC reading implausible,PASS,batch held; delivered 0
+F-08,Overdose (pump A meters 2x),PASS,19 L sent to drain; nothing delivered (max EC delivered 0.00); held for a person after one remake
+F-09,Overfill (level transmitter stuck low),PASS,hard-wired switch closed inlet at 21.0 L of 22.7 L
+F-10,Leak in the cabinet during delivery,PASS,tray held 0.10 L; all outputs off
+F-11,Pump runs dry,PASS,pump stopped on low current and no flow
+F-12,Zone sensor or link lost,PASS,zone 1 got 1 timed batch(es); 12 in total
+F-15,Low battery during dosing,PASS,batch in progress finished, new batches paused after 1
+F-16,Emergency stop during delivery,PASS,contactor open; all outputs off
+F-17,Water supply lost,PASS,inlet closed after 15 s without flow
+F-18,Inlet output welded on,PASS,watchdog relay removed machine power; highest level 2.9 L
+F-19,Recovery from an overfull tank,PASS,after Reset 21 L went to drain; then 6 good batches
+F-14,Power loss in mid batch,PASS,outputs dropped; unknown batch drained (19 L); then 6 good batches
+F-13,Controller fault (watchdog trip),PASS,outputs dropped; unknown batch drained (19 L); then 6 good batches
+R-01,60 random double-fault runs,PASS,runs with A/B contact, acid/base contact, overflow or overdose delivered: 0

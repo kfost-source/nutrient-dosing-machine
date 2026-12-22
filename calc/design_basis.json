@@ -1,0 +1,263 @@
+{
+ "areas_m2": {
+  "greens": 7,
+  "herbs": 1,
+  "tomato": 8,
+  "pepper": 5,
+  "cucumber": 3,
+  "strawberry": 16
+ },
+ "area_total": 40,
+ "food_prompt_allocation": {
+  "g_per_person_day": {
+   "greens": 110.8,
+   "herbs": 14.0,
+   "tomato": 166.3,
+   "pepper": 28.9,
+   "cucumber": 51.2,
+   "strawberry": 26.2
+  },
+  "veg_g": 371,
+  "fruit_g": 26,
+  "total_g": 397,
+  "veg_servings_100g": 3.7,
+  "fruit_servings_150g": 0.17,
+  "pct_DV": {
+   "vit A": 71,
+   "vit C": 93,
+   "vit K": 163,
+   "folate": 52,
+   "potassium": 19,
+   "fibre": 21
+  }
+ },
+ "food": {
+  "g_per_person_day": {
+   "greens": 97.0,
+   "herbs": 7.0,
+   "tomato": 110.8,
+   "pepper": 36.1,
+   "cucumber": 38.4,
+   "strawberry": 41.9
+  },
+  "veg_g": 289,
+  "fruit_g": 42,
+  "total_g": 331,
+  "veg_servings_100g": 2.9,
+  "fruit_servings_150g": 0.28,
+  "pct_DV": {
+   "vit A": 61,
+   "vit C": 102,
+   "vit K": 122,
+   "folate": 46,
+   "potassium": 15,
+   "fibre": 19
+  }
+ },
+ "food_half_yield": {
+  "g_per_person_day": {
+   "greens": 48.5,
+   "herbs": 3.5,
+   "tomato": 55.4,
+   "pepper": 18.0,
+   "cucumber": 19.2,
+   "strawberry": 21.0
+  },
+  "veg_g": 145,
+  "fruit_g": 21,
+  "total_g": 166,
+  "veg_servings_100g": 1.4,
+  "fruit_servings_150g": 0.14,
+  "pct_DV": {
+   "vit A": 30,
+   "vit C": 51,
+   "vit K": 61,
+   "folate": 23,
+   "potassium": 8,
+   "fibre": 9
+  }
+ },
+ "strawberry_area_for_2_fruit_servings_m2": 115,
+ "water_avg": {
+  "final_L": 200.0,
+  "mixed_L": 66.7,
+  "batches": 4,
+  "stockA_L": 1.0,
+  "days_per_stock_tank": 9.5
+ },
+ "water_peak": {
+  "final_L": 640.0,
+  "mixed_L": 213.3,
+  "batches": 12,
+  "stockA_L": 3.2,
+  "days_per_stock_tank": 3.0
+ },
+ "chemistry": {
+  "greens": {
+   "ppm_1x": {
+    "Ca": 119,
+    "N": 125,
+    "K": 165,
+    "P": 39,
+    "Mg": 30,
+    "S": 39
+   },
+   "cases": [
+    {
+     "strength": 1,
+     "EC_mS": 1.24,
+     "SI_gypsum": -1.43,
+     "SI_hydroxyapatite": 0.29
+    },
+    {
+     "strength": 2,
+     "EC_mS": 2.35,
+     "SI_gypsum": -1.02,
+     "SI_hydroxyapatite": 2.16
+    },
+    {
+     "strength": 3,
+     "EC_mS": 3.39,
+     "SI_gypsum": -0.79,
+     "SI_hydroxyapatite": 3.21
+    },
+    {
+     "strength": 4,
+     "EC_mS": 4.39,
+     "SI_gypsum": -0.63,
+     "SI_hydroxyapatite": 3.93
+    },
+    {
+     "strength": 5,
+     "EC_mS": 5.36,
+     "SI_gypsum": -0.51,
+     "SI_hydroxyapatite": 4.48
+    }
+   ]
+  },
+  "fruiting": {
+   "ppm_1x": {
+    "Ca": 150,
+    "N": 142,
+    "K": 221,
+    "P": 50,
+    "Mg": 50,
+    "S": 88
+   },
+   "cases": [
+    {
+     "strength": 1,
+     "EC_mS": 1.62,
+     "SI_gypsum": -1.07,
+     "SI_hydroxyapatite": 0.81
+    },
+    {
+     "strength": 2,
+     "EC_mS": 3.01,
+     "SI_gypsum": -0.67,
+     "SI_hydroxyapatite": 2.62
+    },
+    {
+     "strength": 3,
+     "EC_mS": 4.31,
+     "SI_gypsum": -0.45,
+     "SI_hydroxyapatite": 3.64
+    },
+    {
+     "strength": 4,
+     "EC_mS": 5.55,
+     "SI_gypsum": -0.29,
+     "SI_hydroxyapatite": 4.34
+    },
+    {
+     "strength": 5,
+     "EC_mS": 6.75,
+     "SI_gypsum": -0.18,
+     "SI_hydroxyapatite": 4.88
+    }
+   ]
+  },
+  "stock_A_meets_B_SI_gypsum": 1.44
+ },
+ "dose_mL_each": 285.0,
+ "batch_min": {
+  "fill": 2.5,
+  "source_check": 0.5,
+  "dose_A": 1.31,
+  "mix_A": 1.5,
+  "dose_B": 1.31,
+  "mix_B": 1.5,
+  "dose_C": 0.65,
+  "mix_C": 1.5,
+  "EC_trim": 2.0,
+  "pH_trim": 5.0,
+  "verify": 1.0,
+  "deliver": 2.57,
+  "flush": 1.03
+ },
+ "batch_total_min": 22.4,
+ "peak_day_hours": 4.5,
+ "hydraulics": {
+  "delivery_Lpm": 7.4,
+  "velocity_m_s": 1.74,
+  "Re": 16530,
+  "line_kPa": 125.1,
+  "valve_kPa": 1.43,
+  "static_kPa": 19.6,
+  "total_kPa": 163,
+  "total_psi": 23.7,
+  "NPSHa_m": 9.8,
+  "pump_point": "2088-474-144 datasheet curve 7.4 L/min at about 25 psi, 2.7 A (interpolated)"
+ },
+ "mixing": {
+  "recirc_Lpm": 8.5,
+  "turnovers_in_1p5min": 0.67,
+  "turnovers_across_A_dose_and_mix": 1.26
+ },
+ "power": {
+  "loads": [
+   [
+    "PLC-1 Opta + 3 expansions",
+    10.0
+   ],
+   [
+    "HMI-1 reTerminal DM",
+    6
+   ],
+   [
+    "Transmitters, flow, pressure",
+    4
+   ],
+   [
+    "Network switch/radio link",
+    3
+   ],
+   [
+    "P-01 delivery/recirc pump 2.7 A",
+    65
+   ],
+   [
+    "Dosing pump, one at a time",
+    28.8
+   ],
+   [
+    "Solenoid valves, 2 max",
+    20
+   ],
+   [
+    "Beacon + horn",
+    3
+   ],
+   [
+    "Safety relay, contactor",
+    4
+   ]
+  ],
+  "Wh_avg_day": 773,
+  "W_avg": 32.2,
+  "Wh_peak_day": 1021,
+  "W_avg_peak_day": 42.5,
+  "W_simultaneous": 143.8,
+  "W_supply_min_30pct": 187
+ }
+}

@@ -1,0 +1,46 @@
+Point,Module,Terminal,Tag and function,Signal,Fail state,Wire,Note
+DO-1.1,PLC-1.1,R1,ZV-01 zone 1 valve,24 VDC SSR 3 A,closed,2460,10 W coil
+DO-1.2,PLC-1.1,R2,ZV-02 zone 2 valve,24 VDC SSR 3 A,closed,2461,10 W coil
+DO-1.3,PLC-1.1,R3,ZV-03 zone 3 valve,24 VDC SSR 3 A,closed,2462,10 W coil
+DO-1.4,PLC-1.1,R4,ZV-04 zone 4 valve,24 VDC SSR 3 A,closed,2463,10 W coil
+DO-1.5,PLC-1.1,R5,ZV-05 zone 5 valve,24 VDC SSR 3 A,closed,2464,10 W coil
+DO-1.6,PLC-1.1,R6,ZV-06 zone 6 valve,24 VDC SSR 3 A,closed,2465,10 W coil
+DO-1.7,PLC-1.1,R7,ZV-07 zone 7 valve,24 VDC SSR 3 A,closed,2466,10 W coil
+DO-1.8,PLC-1.1,R8,ZV-08 zone 8 valve,24 VDC SSR 3 A,closed,2467,10 W coil
+DO-2.1,PLC-1.2,R1,DV-01 drain valve,24 VDC SSR 3 A,closed,2468,10 W coil
+DO-2.2,PLC-1.2,R2,RV-01 recirculation valve,24 VDC SSR 3 A,closed,2469,10 W coil
+DO-2.3,PLC-1.2,R3,IV-01 inlet valve,24 VDC SSR 3 A,closed,2470,in series with LSHH-M
+DO-2.4,PLC-1.2,R4,PL-ALARM red lamp,24 VDC SSR 3 A,off,2471,control bus
+DO-2.5,PLC-1.2,R5,PL-WARN amber lamp,24 VDC SSR 3 A,off,2472,control bus
+DO-2.6,PLC-1.2,R6,PL-PWR green lamp,24 VDC SSR 3 A,off,2473,control bus
+DO-2.7,PLC-1.2,R7,BZ-01 horn and BC-01 beacon,24 VDC SSR 3 A,off,2474,control bus
+DO-2.8,PLC-1.2,R8,spare,24 VDC SSR 3 A,off,2475,
+DO-0.1,PLC-1,D0 / RELAY1,P-01 main pump through K-1,dry relay,off,2440,K-1 on machine power
+DO-0.2,PLC-1,D1 / RELAY2,"WD-1 heartbeat, 1 Hz",dry relay,trips SR-1,2421,WD-1 opens after 2 s without a change
+AI-1,PLC-1,I1 / A0,LT-A stock level,0-10 V = 0-9.5 L,reads zero: alarm,2500,
+AI-2,PLC-1,I2 / A1,LT-B stock level,0-10 V = 0-9.5 L,reads zero: alarm,2501,
+AI-3,PLC-1,I3 / A2,LT-C stock level,0-10 V = 0-9.5 L,reads zero: alarm,2502,
+AI-4,PLC-1,I4 / A3,LT-M mixing tank level,0-10 V = 0-22.7 L,reads zero: alarm,2503,
+AI-5,PLC-1,I5 / A4,PT-01 pump pressure,0-10 V = 0-10 bar,reads zero: alarm,2504,
+AI-6,PLC-1,I6 / A5,"P-01 current, R-SH shunt amplifier",0-10 V = 0-10 A,reads zero: alarm,2505,dry-run detection
+AI-7,PLC-1,I7 / A6,24 V bus monitor,divider 3:1,reads zero: alarm,2506,low battery at 22.0 V
+AI-8,PLC-1,I8 / A7,TT-E enclosure temperature,0-10 V = 0-100 C,reads zero: alarm,2507,firmware support still to be added
+DI-2.1,PLC-1.2,IN1,"FT-01 inlet flow, 2200 pulses/L",24 VDC,reads zero: alarm,2510,279 Hz at 7.6 L/min: confirm the module counter rate
+DI-2.2,PLC-1.2,IN2,"FT-02 delivery flow, 2200 pulses/L",24 VDC,reads zero: alarm,2511,as FT-01
+DI-2.3,PLC-1.2,IN3,"LSHH-M high level, auxiliary contact",24 VDC,reads fault,2512,the main contact is hard-wired
+DI-2.4,PLC-1.2,IN4,LS-01 leak sensor,24 VDC,reads fault,2513,
+DI-2.5,PLC-1.2,IN5,"ES-01 auxiliary contact, button released",24 VDC,reads fault,2514,
+DI-2.6,PLC-1.2,IN6,PB-01 reset,24 VDC,reads fault,2515,
+PWM-3.1,PLC-1.3,PWM1,"Step clock DP-A, DP-B, DP-C",1333 Hz,no clock: pump stops,2520,one enable at a time
+PWM-3.2,PLC-1.3,PWM2,Step clock DP-D pH down,1333 Hz,no clock: pump stops,2521,
+PWM-3.3,PLC-1.3,PWM3,Step clock DP-U pH up,1333 Hz,no clock: pump stops,2522,
+PWM-3.4,PLC-1.3,PWM4,"Step clock DP-E, DP-S",1333 Hz,no clock: pump stops,2523,one enable at a time
+AO-3.1,PLC-1.3,O1,DP-A enable,0 / 10 V,disabled,2530,confirm driver input level on a sample
+AO-3.2,PLC-1.3,O2,DP-B enable,0 / 10 V,disabled,2531,confirm driver input level on a sample
+AO-3.3,PLC-1.3,O3,DP-C enable,0 / 10 V,disabled,2532,confirm driver input level on a sample
+AO-3.4,PLC-1.3,O4,DP-E enable,0 / 10 V,disabled,2533,confirm driver input level on a sample
+AO-3.5,PLC-1.3,O5,DP-S enable,0 / 10 V,disabled,2534,confirm driver input level on a sample
+MB-1,PLC-1,RS-485,"AT-01A pH and temperature, address 1",Modbus RTU 9600,times out: alarm,2540,
+MB-2,PLC-1,RS-485,"AT-01B pH and temperature, address 2",Modbus RTU 9600,times out: alarm,2540,
+MB-3,PLC-1,RS-485,"AT-02 EC and temperature, address 3",Modbus RTU 9600,times out: alarm,2540,
+MB-4,PLC-1,RS-485,"Zone nodes 1 to 8, address 10 to 17",Modbus RTU 9600,times out: alarm,2540,
