@@ -2,14 +2,15 @@
 Reworked copy of Version 1's portable core, simulator and screens (MIT license, as the original). Checked in simulation only. It has never run on a real board.
 - core/ndm3_core.h: the controller. Portable C++11, no heap. Also holds OutletStop, the separate outlet check, and WaterStop, the limit on house water. Both are meant for the processor on safety board OS-1, each with its own relay.
 - sim/plant.h: simulated machine: volumes, flows, scale, simple carbonate and phosphate chemistry, faults. Flows and stock strengths are design estimates.
-- boards/: the programs of our own circuit boards, with their own README and 51 tests. Every case below runs through them.
-- sim/sim.cpp: 103 test lines. S, F and R are Version 1's 22 cases; its one random double-fault case is now four sets of 40. N cases are new. Z cases cover the crop-zone kits. W cases cover the water stop. B cases break a board or its cable. Results in sim/results.csv.
+- boards/: the programs of our own circuit boards, with their own README and 60 tests. Every case below runs through them.
+- sim/sim.cpp: 111 test lines. S, F and R are Version 1's 22 cases; its one random double-fault case is now four sets of 40. N cases are new. Z cases cover the crop-zone kits. W cases cover the water stop. B cases break a board or its cable. U cases are the first start. Results in sim/results.csv.
 - sim/live.cpp, hmi/server.py, hmi/index.html: the screens running on the simulated machine.
 Run the tests: cd sim; g++ -std=c++11 -O2 -Wall -Wno-misleading-indentation -I../core sim.cpp -o sim -pthread; ./sim
 Run the screens: cd hmi; python3 server.py --sim, then open http://localhost:8080
 Not done: the layer that moves values to and from the pins of a real board, two years of logs, signed updates.
 Process: weigh in water, titrate it with the machine's own acid, add acid to 91% of the need, air, A, B, C each by weight and EC, check strength (a weak batch gets more A, B and C together, EC stock for the last 3% at most), blend with plain water on the way out, test both valves, rinse.
 Crop areas, strengths and tank sizes now follow the 40 m2 crop plan. The first run used Version 1 areas and small tanks by mistake; all cases were rerun.
+First start (screen page Set up, 22 December 2026): a new machine makes nothing until seven steps are done: scales set with a known weight, small water tank, level strips set with 4 L of plain water in each stock tank, probes in the cups, pumps and tubes (every pump runs and is weighed, about an hour by itself), the house's water measured with the machine's own acid, and the safety test. The machine does about 1.3 h of it by itself in the simulation. The same page fills the tube of a new pump and sets a new scale or strip board. It also sends 10 L of plain water through one outlet to test hose, valve and meter. Outlets are switched on and off on the Recipes page, and an outlet without a kit can be given one batch from the Overview page.
 Limits a person cannot switch off from the screen: one dosing pump at a time; stock and acid only into moving batch water; pH up only into flowing plain water; no concentrate without plain water; one light on at a time; crop stop limits; daily limit per zone; calibration at least every 30 days.
 Stock packs: v3_stock_packs.csv gives the grams. One pack gets 1.9 L of water and makes 2.0 L of stock, because the salts take up room. With 2.0 L of water the stock came out 4 to 5% weak.
 Wand: tank A is refused above about 45 mg/L alkalinity (0.9 meq/L), because PHREEQC shows chalk forming there. B and C are allowed on any accepted water by calculation; a jar test must confirm it.
@@ -31,3 +32,12 @@ With the board programs (22 December 2026): B-01 to B-14 and V-06, and one new a
 Found by these cases and corrected in ndm3_core.h: when the stop button was pressed about a minute after a crop valve got power, the valve could close by itself, be opened a little again for a few seconds and then stay half open. The next delivery would have sent about half its water, 29 L in the simulation, to the wrong crop. It was in every version up to 3.4.0. A ball valve that lost its power early now always gets the full 65 s again (V-06).
 The two scales share one converter, so each weight is up to 1.6 s old. All cases pass with that delay; board WB-1 stays as it is.
 Relay K4 now has power only during a delivery, a drain run or a test, not all the time.
+
+Found while the building guide was planned, wrong in versions 3.0.0 to 3.6.0 and corrected here (U-01 to U-08):
+- A new machine could never start. Stock water was refused until the water had been measured, the water was measured only in a batch, and a batch needs stock. There was also no screen to set the scales or the level strips or to fill the tubes of the pumps.
+- A new machine counted as calibrated and tested. Now it asks for both first.
+- A power cut made it forget the calibration of the pH probes, the dates of calibration, safety test and cleaning, crops that were blocked by an alarm, and recipe changes. All of these are kept now. The test U-05 fails with the old code.
+- Its clock started again after 49.7 days without a power cut, so an overdue safety test would have looked fresh. It now counts seconds.
+- A stock tank that was emptied and rinsed read like a broken level strip, so it could not be refilled with the wand. It now reads zero.
+- The EC probes could not be calibrated, although alarms asked for it. They can now, in one solution.
+- Stock tanks can be pumped out by the first start only while they hold plain water, so A and B never meet undiluted.

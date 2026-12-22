@@ -10,7 +10,7 @@ based on it, under these licences:
 | **Documents and pictures**: the other files in `docs/`, `renders/`, and the README files | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) | give credit |
 
 The same split applies in [`v3/`](v3/): the 3D files, drawings, diagrams, circuits, lists and result data are design, every script and program is
-software, and the README files and pictures are documents.
+software, and the README files, guides and pictures are documents.
 
 **One file has another licence.** `v3/electronics/ndm3.kicad_sym` holds circuit symbols, some of them adapted from the KiCad libraries by the KiCad
 community. The whole file is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode): if you share a changed version of

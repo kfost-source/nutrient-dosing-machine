@@ -5,8 +5,8 @@ The page can only send the requests listed in ALLOWED, and the controller checks
 The link to a real controller board is not written yet for Version 3."""
 import argparse, hashlib, hmac, http.server, json, os, re, secrets, subprocess, threading, time
 H = os.path.dirname(os.path.abspath(__file__)); STATE = {'data': None, 't': 0}; LOCK = threading.Lock()
-ALLOWED = re.compile(r'^(ack \d{1,2}|reset|ec [1-8] [0-3]\.\d{1,2}|wand [0-2] [1-4]|rinse|wanddone|calstart|calread [0-2] [47]|caldone|clean|cleanstop|safestart|safedone|park|unpark)$')
-SIM_ONLY = re.compile(r'^(speed \d{1,3}|fault [a-z]{2,12}|clear|refill|safesim [0-2]|estop [01]|trigger [01]|water [0-2](\.\d{1,2})?)$')
+ALLOWED = re.compile(r'^(ack \d{1,2}|reset|ec [1-8] [0-3]\.\d{1,2}|wand [0-2] [1-4]|rinse|wanddone|calstart|calread [0-2] [47]|calec [01] (1\.41|2\.76)|caldone|clean|cleanstop|safestart|safedone|park|unpark|zone [1-8] [01]|setup|setupend|setwater|setpumps|setmeasure|setdrain|settank [0-2]|setscale [01] \d{1,2}(\.\d{1,2})?|prime [0-6]|outlet [1-9]|sendnow [1-8])$')
+SIM_ONLY = re.compile(r'^(speed \d{1,3}|fault [a-z]{2,12}|clear|refill|newmachine|safesim [0-2]|estop [01]|trigger [01]|water [0-2](\.\d{1,2})?)$')
 class Code:
     """Screen code of 4 to 8 digits against children and guests. There is no factory code: the owner picks one at the first use. Only a salted hash is stored."""
     def __init__(s, path): s.path, s.until, s.bad, s.wait = path, 0, 0, 0

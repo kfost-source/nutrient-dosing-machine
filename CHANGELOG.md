@@ -2,6 +2,37 @@
 
 No version has been built, tested on hardware or certified.
 
+## 3.7.0, 22 December 2026
+
+The controller mistakes known since 3.6.0 are fixed in simulation, and there is a building guide and a user guide.
+
+Corrected
+- **with the controller program of 3.0.0 to 3.6.0, a brand-new machine could never make its first batch.** Stock water was refused until the
+  water had been measured, and measuring it needed a batch. The screen now leads through the first setup
+- **with the same versions, a power cut made the machine forget its probe calibration, the dates of its safety tests, crops blocked by an alarm and
+  recipe changes.** It now keeps them
+- a new machine counted as calibrated and tested. Now it asks for both first
+- the conductivity probes could not be calibrated, although alarms asked for it. Now they can
+- an overdue safety test could look fresh after 49.7 days without a power cut
+- an emptied and rinsed stock tank read like a broken sensor, so it could not be refilled
+
+Added
+- a [building guide](v3/guides/building_guide.md) in 11 stages and a [user guide](v3/guides/user_guide.md) with all 47 messages, also as PDF
+- a Set up page on the screen: seven steps for a new machine, and service steps for a new pump, scale or level strip
+- a water test that sends 10 L of plain water through one outlet
+- 8 more simulated test lines, 111 in all, and 9 more board tests, 60 in all. All pass
+- two more dangers in the hazard study. 144 of 145 simulated part faults end safely, as before. The other needs two faults at once
+
+Known limits
+- **don't use the controller program on a real machine yet.** It has only run in simulation, and the part that connects it to a real controller
+  isn't written. The building guide can be followed only up to stage 9
+- nobody has built or used a machine with these guides. A welder, a machinist and a qualified electrician should look at the plans before work
+  starts
+- no board has been made or tried, and an electronics engineer should review them all before anyone orders them
+- cable sizes and paths are estimates, and strength figures are hand calculations
+- no seller has quoted
+- the sizes of the motor valves are assumed: measure the real parts first
+
 ## 3.6.0, 22 December 2026
 
 The known mistakes in the 3D model and pictures are fixed.

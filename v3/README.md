@@ -21,8 +21,14 @@ study that is not published here.
 
 ## Before you build
 
-- **Don't use the controller program on a real machine yet.** It has two known mistakes, in this version too. A brand-new machine can't make
-  its first batch, and a power cut makes it forget its probe calibration and the dates of its safety tests. A later version will fix both.
+- **Don't use the controller program on a real machine yet.** It has only run in simulation, and the part that connects it to a real
+  controller isn't written yet.
+- **Nobody has built or used a machine with the guides.** The [building guide](guides/building_guide.md) can be followed only up to stage 9,
+  because stage 10 needs that missing part.
+- **A welder, a machinist and a qualified electrician should look at the plans before work starts.** Fuse and wire sizes are first choices from
+  calculated loads.
+- **Don't use the controller program of versions 3.0.0 to 3.6.0.** A brand-new machine could never make its first batch, and a power cut made it
+  forget its probe calibration and the dates of its safety tests. Both are fixed in simulation.
 - **Never use the controller program of versions 3.0.0 to 3.4.0.** If the stop button was pressed about a minute after a crop valve got power,
   the valve could stay half open. In the simulation, the next delivery then sent 29 L to the wrong crop. This version corrects it.
 - **None of our own circuit boards has been made or tried.** All ten designs have a layout. An electronics engineer should review them
@@ -35,15 +41,12 @@ study that is not published here.
 - **Don't use the crop kit board of version 3.1.0 or 3.2.0.** Its pump plug also fitted a socket that is always live, so the watering pump
   could have run without a stop. Since 3.3.0 the plugs differ in size.
 - **Cable sizes and paths in the 3D model are estimates.** So are the volume marks on the stock tanks: check them with measured water.
-- **The wiring needs review by a qualified person.** Fuse and wire sizes are first choices from calculated loads.
-- **A welder and a machinist should review the drawings** before work starts.
 - **Some sizes are assumed,** above all the motor valves. Measure the real parts first.
-- **The controller program has never run on a real controller either,** and its link to real inputs and outputs is not written.
 - **The house supply must give at least 5 L/min.** At 4 L/min, ten of the simulated cases fail.
 - **Strength is calculated by hand,** with simple beams and joints. Lifting one end of the full machine by a handle stays just under our own
   safety margin (2.8 against 3), so empty it first.
 - **The mixing recipe needs jar tests,** and the acid step needs a test with real water.
-- Of 144 requirements, 64 are met on paper, 49 need a physical test, 23 still have to be designed, 6 are not met and 2 were waived: see
+- Of 144 requirements, 66 are met on paper, 50 need a physical test, 20 still have to be designed, 6 are not met and 2 were waived: see
   [`v3_requirements.csv`](v3_requirements.csv).
 - One of the 145 simulated part faults does not end safely: a wand leak that needs two faults at once and spills about 3 L on the floor.
 
@@ -51,6 +54,7 @@ study that is not published here.
 
 | File or folder | Contents |
 |---|---|
+| [`guides/`](guides/) | the [building guide](guides/building_guide.md) in 11 stages and the [user guide](guides/user_guide.md) with all 47 messages, also as PDF ([building](guides/building_guide.pdf), [use](guides/user_guide.pdf)) |
 | [`drawings/`](drawings/) | [88 build drawings in one PDF](drawings/NDM-V3_build_drawings.pdf), each sheet as SVG, each part as STEP, and the scripts that make and check them |
 | [`cad/layout-3/`](cad/layout-3/) | **the current 3D model:** the full model for FreeCAD, a lighter one as STEP, the scripts, and the check results |
 | [`v3_bom.csv`](v3_bom.csv) | every part with candidate, price and how sure the price is |
@@ -59,7 +63,7 @@ study that is not published here.
 | [`v3_stock_packs.csv`](v3_stock_packs.csv) | grams of each salt in a stock pack |
 | [`electronics/`](electronics/) | [schematics of our own ten boards in one PDF](electronics/NDM-V3_circuits.pdf), 31 pages, with the KiCad 9 projects, the reasons for each board, checks, parts and cost. Each board also has a PDF of its layers, a picture, a 3D shape and the files a board maker asks for |
 | [`diagrams/`](diagrams/) | [plumbing, power, controller wiring and crop kit](diagrams/NDM-V3_plumbing_and_wiring.pdf), with lists and a rule check |
-| [`controls/`](controls/) | controller program, [the programs of our own boards](controls/boards/), simulated machine, 103 test lines, 51 board tests and touchscreen |
+| [`controls/`](controls/) | controller program, [the programs of our own boards](controls/boards/), simulated machine, 111 test lines, 60 board tests and touchscreen |
 | [`hazard/`](hazard/) | part-by-part hazard study |
 | [`zone-kit/`](zone-kit/) | the kit that stands at each crop: sizes, cost, program, 13 test cases, 3D model |
 | [`calcs/`](calcs/) | calculations for cost, pressure and flow, pH, shelves, joints, handles and casters, with their results |
@@ -102,7 +106,7 @@ These sizes are assumed or come from a sister part. Buy the part and measure it 
 
 ## Not included in the parts list
 
-Battery or solar supply, stock salts, acid and other chemicals, pH and conductivity buffers, gloves and goggles, crop hoses, and the kits at the crop tanks (zone-kit/).
+Battery or solar supply, stock salts, acid and other chemicals, pH and conductivity buffers, two calibration weights (5 and 2 kg), gloves and goggles, crop hoses, and the kits at the crop tanks (zone-kit/).
 
 ## Names that differ
 
@@ -129,6 +133,7 @@ g++ -std=c++11 -O2 -I../core -I../../zone-kit test_boards.cpp -o tb && ./tb
 
 The hazard run takes a while: see [`hazard/README.md`](hazard/README.md). `python3 diagrams/check.py` runs the wiring and plumbing
 rules, `python3 electronics/check_boards.py` checks the circuits, and `python3 tools/check_numbers.py` compares the numbers in all the files.
+`python3 guides/check_guides.py` compares both guides with the drawings, parts list, program and screens.
 
 The touchscreen on the simulated machine also needs Python 3:
 

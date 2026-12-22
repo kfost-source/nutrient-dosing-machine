@@ -7,7 +7,7 @@ P1-05,"First brief: sends a slightly concentrated formula to a downstream tank, 
 P1-06,First brief: feeds a family of four off-grid (scope later set by the owner to fresh produce only),Not met,"Vegetables 99%, fruit 25% of the guideline from 40 m2; none of the fruit at half yield"
 P1-07,First brief: adjusts the recipe to what each tank asks for,Met on paper,"Zone level, pH, EC, temperature drive each batch, delivery strength and pH up"
 P1-08,"First brief: three black tanks A, B, C plus pH up, pH down and EC adjustment",Met on paper,All fitted. Version 2 had left pH up and the EC bottle out
-P1-09,"First brief: feedback, fault resistance, screen alerts",Needs a physical test,Reworked code passes 103 of 103 simulated cases, with the programs of our own boards in between; never run on a real board
+P1-09,"First brief: feedback, fault resistance, screen alerts",Needs a physical test,Reworked code passes 111 of 111 simulated cases, with the programs of our own boards in between; never run on a real board
 P1-10,"First brief: quality for 1,000 paying customers",Still to be designed,Production package starts after detailed design
 P1-11,First brief: open source,Met on paper,Licenses already chosen; supplier shapes must be replaced before CAD is published
 P1-12,First brief: Growing Pod sales with decentralized payment,Met on paper,Concept and threat model done in Version 1; no software
@@ -33,7 +33,7 @@ SRV-03,"Any pump, valve or probe in 15 minutes",Needs a physical test,5.5 to 14.
 SRV-04,Wet parts below or apart from electrical,Still to be designed,
 SRV-05,Isolate and drain with 5 mL or less spilled,Still to be designed,
 SRV-06,Parts cannot be connected wrongly,Still to be designed,
-SRV-07,"Guided calibration, 20 min machine, 4 min a zone",Still to be designed,Work top with five calibration cups is in the model and the calibration screen runs on the simulated machine; the times are not measured
+SRV-07,"Guided calibration, 20 min machine, 4 min a zone",Needs a physical test,"Work top with five cups; the screen leads through three pH and two EC probes and refuses a wrong buffer, simulated. The times are not measured, and the kits have no guided calibration yet"
 SRV-08,Two sources for wear and critical parts (target),Not met,8 single-source parts in Version 2
 SRV-09,"Acid bottle 4 to 4.5 L, 5 kg or less",Met on paper,Version 2 bottle; Version 1's 1 L would last 2.6 average days
 SRV-10,"Refill 10 min at a time, 30 min a week",Needs a physical test,"24 min estimated, cold weeks included"
@@ -140,6 +140,6 @@ MFG-01,5.5 h assembly and test (target),Not met,8.9 h
 MFG-02,Control plan for critical features,Still to be designed,
 REG-01,Clause-by-clause safety file,Still to be designed,
 REG-02,"Approved radio module, emissions plan",Still to be designed,
-DOC-01,First-time installer succeeds,Needs a physical test,Version 1 guides need rewriting for the new process
-DOC-02,"Hazard labels, place for goggles and gloves",Still to be designed,Care cabinet holds gloves and goggles; labels and guide to be written
-DOC-03,Harvest waiting time and disposal steps,Still to be designed,
+DOC-01,First-time installer succeeds,Needs a physical test,Building guide and user guide written (guides/). A new machine is set up in seven steps on the screen, simulated from an empty machine to the first day. Nobody has tried them
+DOC-02,"Hazard labels, place for goggles and gloves",Met on paper,Care cabinet holds gloves and goggles; the words and places of ten labels are in the user guide
+DOC-03,Harvest waiting time and disposal steps,Met on paper,In the user guide
