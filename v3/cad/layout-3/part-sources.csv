@@ -1,0 +1,36 @@
+part,how true it is,what it follows,source,terms and limits
+Dosing pumps DP-A to DP-E,real part: main sizes from the maker's data sheet,Kamoer KCM-B163 and KCM-B146 (KCM series): 74 x 64 x 88.2 mm; holes 47 x 47 mm; 43.5 mm cutout,Kamoer KCM data sheet (3WK082.pdf at funduinoshop.com),Modelled from published sizes; no maker CAD used. Roller and cover shape estimated from pictures
+Fine acid and pH up pumps DP-F and DP-U,stand-in at the catalog size,Boxer 9QX with stepper motor: head 40 x 62 x 21.5 mm,Clark 9QX catalog page (pdf.directindustry.com),Hole positions; motor length and tube ends are assumed
+Valves IV-01; CV-01; FV-01; SV-01,real part: sizes from the maker's drawing,GC Valves NS201YH16CPCG4: 68.8 x 56.1 x 102.6 mm; port center 14 mm up; DIN plug,AutomationDirect 2D drawing (cdn.automationdirect.com),Modelled from published sizes. IV-01 is now to be the NS211 sister model; its own drawing was not opened
+Motor ball valves ZV-1 to ZV-9; RV-01; WV-01,stand-in: size assumed,U.S. Solid 1/2 inch motor ball valve; 69 x 45 x 110 mm reserved,Size from 3D_MODEL_CHANGES.md,The seller gives no sizes. Measure one before the outlet panel is cut
+Water pumps P-01 and P-02,real part: main sizes from the data sheet,SHURflo 2088-474-144: 218 x 127 x 112 mm; ports 1/2-14 at 52 mm; feet 107 x 63 mm,SHURflo 2088 data sheet (Conrad),Modelled from published sizes. Ribs and switch details estimated from pictures
+Flow meters FT-01 to FT-03,real part: main sizes,Gems FT-110: 55 x 17 x 30 mm; 3/8 NPT,Gems Sensors FT-110 data sheet,Modelled from published sizes
+pH probes,real part: main sizes,Seeed S-pH-01: 160 mm long; 30 mm across; 3/4 NPT,Seeed Studio product drawing,Modelled from published sizes. The 140 x 63 x 42 mm transmitter box of each probe is not placed
+EC probes,real part: main sizes,Seeed 314990634: 133 mm long; 1/2 NPT; 75 mm x 12.7 mm tube,Seeed Studio product drawing,As for the pH probes
+Screen,real part: main sizes,Seeed reTerminal DM: 259.4 x 191 x 42.2 mm,Seeed Studio product page,The picture on it comes from the controller's own screen design with simulated values
+Power adapter PS-01,real part: main sizes,Mean Well GST360A24-C6P: 220 x 95 x 46 mm,Mean Well data sheets GST360A and GST280A (case drawing),Modelled from published sizes
+Emergency stop,real part: main sizes,Siemens 3SU1000-1HB20-0AA0: 40 mm head; 45.3 mm high; 22.3 mm hole,Siemens product data sheet,Modelled from published sizes
+Door latches,real part: main sizes,Southco E3-10-504-50: 47.5 x 37.5 x 22 mm; 22.5 mm hole; M22 x 1.5,Southco E3 drawing,The two key-lock heads are a believable version of the same latch; no key-lock part number has been picked
+Control box,real part: main sizes,Schneider NSYCRN64150: 600 x 400 x 150 mm,Schneider Electric product data sheet,Holes and door cutouts are ours
+Controller and output modules,real part: outline only,Arduino Opta and its expansions: 70 x 90 x 60 mm each,Arduino Opta data sheet,Terminal layout simplified
+Casters,real part: sizes from the maker's page,Blickle LX-POEV 125 stop-top: 125 x 37 mm wheel; 65 Shore A; 250 kg; 150 mm high; plate 100 x 85 mm; holes 80 x 60 mm,blickle.co.uk product page LX-POEV 125KAD-ST-SG,Its offset is 38 mm; 40 mm is used in the tilt check to stay on the safe side. Pedal shape estimated
+Stock tanks TK-A to TK-C and lids,real part: main sizes,Ace Roto-Mold A-SP002.5-RT: 178 x 374 x 356 mm; 5 inch lid,Tank seller's drawing of SPBM2.5-RT,Lid thread pitch and shape are typical for this lid size; not published
+Mixing tank TK-M,real part: outline only,Ace Roto-Mold A-SP0006-2P,Tank seller's product page,Corner radii and ribs estimated
+Screws; nuts; washers; rivet nuts,standard,ISO 7380-1; 4762; 10642; 4017; 4032; 7089 with ISO 68-1 threads at the coarse pitch,Published standard tables,Real helical threads on every one
+Pipe threads,standard,NPT to ASME B1.20.1: 1 in 16 taper; 60 degrees,Engineers Edge NPT table,Modelled at basic size
+Bottle and jug threads,standard,SPI 48-400: 47.1 mm across the thread; 6 threads per inch,ebottles.com neck finish table,One and a bit turns as on real 400 finishes
+Garden hose inlet,standard,3/4-11.5 NHR (GHT),ASME B1.20.7 table,none
+Lifting eyes,standard,DIN 580 M10,DIN 580 table,none
+Cable glands,standard threads; body is a stand-in,M12; M20; M25 x 1.5,EN 60423 thread sizes,Dome and ribs typical
+Push-fit fittings and outlets,standard threads; body is a stand-in,1/2 inch tube fittings in the style of John Guest; bulkhead hole 26.9 mm,John Guest PP1216W hole size,Body shape typical
+DIN rail; slotted duct; terminals,standard,35 x 7.5 mm rail to EN 60715,EN 60715,Terminal bodies typical
+Converter PS-02,real part: main sizes,Mean Well DDR-480B-24: 85.5 x 125.2 x 129.2 mm,Mean Well DDR-480 data sheet,Drawn turned sideways on a side bracket of our own; see the notes
+Relays; breaker; fuse block; surge module; safety relay; watchdog; network switch; buffer; box sensor,stand-in,Typical DIN rail sizes,none,No part numbers picked for the exact shapes
+Air pumps AP-01 to AP-03; air stones; air check valves,stand-in,Typical 24 V diaphragm air pump,none,No part number picked
+Water wand; trigger valve; hose; quick coupler; vacuum breaker VB-W,stand-in,Typical parts with 3/8 inch threads,none,No part numbers picked
+Mixing tank scale WT-01,stand-in: size assumed,Zemic L6D 50 kg single-point cell drawn as 130 x 30 x 22 mm,The size could not be read from the data sheet,Check against the drawing
+Acid scale cell; level strips; level switches; pressure switch; leak sensor,stand-in,Typical sizes,none,Check against the final parts
+Tray slides,stand-in,45 mm ball slides; 550 mm long; full extension,none,Pick stainless slides rated 55 kg a pair or more
+Acid cover and its key lock,own design with a stand-in lock,Fits over the acid cap; 19 mm cam lock with a 22 mm body in the style of CompX Fort,none,New part; not in the parts list yet
+Static mixer MX-03 and mixing jet MX-02,length from the maker; rest is a stand-in,Koflo 3/8-40C-4-6-2: 6.5 inch long; 3/8 NPT; six elements. Jet 31.8 x 76 mm,Seller's page (novatech-usa.com); 3D_MODEL_CHANGES.md,Pipe diameter from the 3/8 inch pipe standard
+Frame; panels; doors; trays; brackets; flow cells; manifolds; labels,own design,This machine,none,Ours

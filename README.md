@@ -1,24 +1,26 @@
 # Nutrient Dosing Machine
 
-![Version 3 of the Nutrient Dosing Machine, with its newest parts in orange](v3/pictures/NDM-V3_layout2_easier_to_run.png)
+![Version 3 of the Nutrient Dosing Machine](v3/pictures/layout-3/01-finished-outlet-end.jpg)
 
 A cart that fits through a door and acts as the central brain of a hydroponic garden. It mixes three nutrient concentrates (A, B and C),
 adjusts pH and strength, and feeds up to eight crop zones, each with its own recipe. It is sized for about 40 m² of vegetables, herbs and
 fruit.
 
-**Current version: 3.0.0-beta.1**, in [`v3/`](v3/). The original machine (PR-02) is version
+**Current version: 3.0.0-beta.2**, in [`v3/`](v3/). The original machine (PR-02) is version
 1.0.0: [see it as it was](https://github.com/kfost-source/nutrient-dosing-machine/tree/60a69491a74221d244316ca855be12d0e9bd1692). [What changed](CHANGELOG.md).
 
 > **Status: a design in progress, not a product. No version has been built.** Every result here is calculated or simulated. The controller
 > program has never run on a real board. Nothing is certified.
-> Version 3 still lacks 19 part numbers and its build drawings: see [what is still open](v3/README.md#what-is-still-open).
+> The sizes of the motor valves in the 3D model are assumed, and a second round of model changes is coming. Version 3 also lacks 19 part
+> numbers and its build drawings: see [what is still open](v3/README.md#what-is-still-open).
 
 ## At a glance
 
 | | Version 3 |
 |---|---|
-| Size | 979.5 × 604 × 1060.5 mm (38.6 × 23.8 × 41.8 in); the next model will be slightly larger |
-| Mass | about 128 kg empty, 188 kg full (calculated) |
+| Size | 997 × 609.5 × 1079.5 mm (39.3 × 24.0 × 42.5 in) |
+| Mass | 140.5 kg empty, 199.8 kg full (calculated) |
+| Stability | tips only past 18.7 degrees, at worst (calculated) |
 | Outlets | 8 crop zones, 6 in use, plus a drain |
 | Batch | up to 19 L mixed at three times strength, then blended with water on the way out: 57 L in about 35 minutes |
 | Power | 24 V DC, about 36 W on a peak day |
@@ -39,13 +41,20 @@ fruit.
 
 | | |
 |---|---|
-| ![Inside the machine, doors off, with parts new in Version 3 in orange](v3/pictures/NDM-V3_layout2_inside.png) | ![Cutaway of the kit that stands at each crop](v3/zone-kit/pictures/NDM-V3_zone_kit_cutaway.png) |
-| Inside, doors off. Orange parts are new in Version 3 | The kit at each crop, cut open |
+| ![From the screen end, with the water wand](v3/pictures/layout-3/02-finished-screen-end.jpg) | ![Doors and panels off](v3/pictures/layout-3/03-doors-and-panels-off.jpg) |
+| From the screen end, with the water wand | Doors and panels off |
+| ![Control box open](v3/pictures/layout-3/07-control-box.jpg) | ![Locked cover over the acid, with the three stock tanks behind it](v3/pictures/layout-3/09-acid-cover.jpg) |
+| Control box open | Locked cover over the acid, and the three stock tanks |
+| ![Motor valves for the crop zones](v3/pictures/layout-3/06-motor-valve.jpg) | ![Drip tray pulled out](v3/pictures/layout-3/10-drip-tray.jpg) |
+| Motor valves for the crop zones (their size is assumed) | Drip tray pulled out |
+| ![Rear, with the water inlet](v3/pictures/layout-3/11-rear.jpg) | ![Cutaway of the kit that stands at each crop](v3/zone-kit/pictures/NDM-V3_zone_kit_cutaway.png) |
+| Rear, with the water inlet | The kit at each crop, cut open |
 
 ![Plumbing of the machine](v3/diagrams/sheet1_plumbing.png)
 
-These are computer renders and drawings, not photographs. They show the current layout, in which bought parts are simple shapes. A more
-realistic model is under way, and its pictures will replace these. The values on the touchscreen are examples.
+These are computer renders made in Blender and drawings, not photographs. [More pictures](v3/pictures/layout-3/). Many bought parts follow the
+maker's published sizes. Others, the motor valves among them, are stand-ins:
+[this list](v3/cad/layout-3/part-sources.csv) says which. The values on the touchscreen are examples.
 
 ## What is in this repository
 

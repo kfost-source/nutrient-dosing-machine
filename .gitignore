@@ -16,3 +16,6 @@ v3/controls/hmi/screen_code.json
 v3/hazard/sweep
 v3/zone-kit/kits
 v3/cad/mesh/
+v3/cad/layout-3/mesh3/
+v3/cad/layout-3/cache/
+v3/cad/layout-3/cadout/
