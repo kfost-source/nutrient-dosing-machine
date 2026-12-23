@@ -111,6 +111,7 @@ maker's published sizes. Others, the motor valves among them, are stand-ins:
 | Folder | Contents |
 |---|---|
 | [`v3/`](v3/) | **Version 3, the current design:** building and user guides, build drawings, 3D model, parts list, circuits, requirements, diagrams, controller programs, hazard study and calculations |
+| [`v3-blender/`](v3-blender/) | Version 3 as a Blender 5.3 file, rebuilt from the published FreeCAD model, with two preview pictures. The liquids in the tanks aren't included |
 | [`PR-02.md`](PR-02.md) | the front page of the original machine, Version 1, with its pictures and turntable video |
 | `docs/`, `drawings/`, `controls/`, `cad/`, `electrical/`, `calc/`, `renders/`, `blender/` | the original machine, unchanged |
 
