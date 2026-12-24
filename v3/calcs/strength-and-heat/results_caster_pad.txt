@@ -1,0 +1,4 @@
+soft, 40 Shore A   faces free to slip   straight down   1716 N/mm   rocking, felt at the axle   170 N/mm (bolts ignored; tight bolts make it stiffer)
+soft, 40 Shore A   faces gripped        straight down  21211 N/mm   rocking, felt at the axle  2105 N/mm (bolts ignored; tight bolts make it stiffer)
+firm, 60 Shore A   faces free to slip   straight down   5091 N/mm   rocking, felt at the axle   505 N/mm (bolts ignored; tight bolts make it stiffer)
+firm, 60 Shore A   faces gripped        straight down  56599 N/mm   rocking, felt at the axle  5617 N/mm (bolts ignored; tight bolts make it stiffer)

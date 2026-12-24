@@ -15,7 +15,7 @@ Three people should look at this before work starts: a welder and a machinist at
 - "Screen end" is the end with the control box. "Outlet end" is the other one, with the nine hose outlets. "Front" is the side with the door and the drip tray.
 
 ## Safety while building
-- The empty machine weighs 162.5 kg. The frame alone is about 50 kg. Two people, and a hoist on the four lifting eyes for anything heavier. Never lift the full machine by a handle.
+- The empty machine weighs 162.5 kg. The frame alone is about 50 kg. Two people, and a hoist for anything heavier: straps under the base tubes, or the four lifting eyes with a spreader frame, so that each eye is pulled straight up. Use the eyes only on a frame with closed top tubes and welded bosses, not on folded channels. Never lift the full machine by a handle.
 - No power and no water until the stage says so. One person holds the plug.
 - Goggles and gloves for the acid, also for 1 N. Keep the pH up bottle and the acid apart: together they foam.
 - Deburr every edge that a hand can reach.
@@ -123,7 +123,7 @@ Work from the inside to the outside. Do not tighten tube fittings before the nex
 | Step | What to do | Sheets and parts |
 |---|---|---|
 | 7.1 | Put the enclosure mounting plate on the frame. Screw the box to it on its four standoffs. | 130, 174, EN-01 |
-| 7.2 | On the bench: lay the rails, ducts and parts on the back panel, then drill. The converter PS-02 stands upright on its side bracket, input terminals down, with 40 mm of free air above and below. | 156, 169, PS-02, EN-02 |
+| 7.2 | First cut two 92 x 92 mm openings and snap in filter fan SF-01 (box floor, blowing in) and outlet filter SF-02 (high on the side). Places: calcs/strength-and-heat/fixes-for-the-model.md. On the bench: lay the rails, ducts and parts on the back panel, then drill. The converter PS-02 stands upright on its side bracket, input terminals down, with 40 mm of free air above and below. | 156, 169, PS-02, EN-02 |
 | 7.3 | Fit breaker CB-1, input guard SP-1 on its two rail clips, the fuse block, safety relay SR-1, contactors K1 and K2, relays K3 and K4, sensor TT-P, terminals, and the controller with its modules (PLC). For the prototype also watchdog WD-1, the second controller OS-1, the two small 12 V converters PS-03 and PS-04 and the isolating hub. | electronics/, PS-03, PS-04, CB-1, SP-1, F1 to F11, SR-1, K1, K2, K3, K4, TT-P, WD-1, OS-1 |
 | 7.4 | Door: screen (HMI), stop button in its yellow cup and reset button (ES-01, S1), lamps H1, H2, H3, horn H4, main switch QS-1. | 175 |
 | 7.5 | Sun hood, light BC-01 on top, care cabinet behind the box with its two shelves. | 153 to 155, 157, BC-01 |
@@ -175,7 +175,7 @@ Use diagrams/ sheets 2 and 3, wire_list.csv for size and fuse, and signal_list.c
 | 9.3 | Off. Put in F1, limit 2 A. On. | Lights on the controller and on all boards. Screen starts. Prototype: PS-03 and PS-04 give 12 V before their wires go on. |
 | 9.4 | Off. Add F2 and F4. On. | Safety board and SR-1 have power. K1 and K2 stay open. |
 | 9.5 | Off. Take F1 out again. On. Press the stop button, release it, press reset. The controller has no power now and gives no pulse, so the watchdog must keep K1 and K2 open. | Bus 2 stays dead. The red lamp is on. |
-| 9.6 | Off. Put F1 back. Slide in the drip tray on its slides, fit deck, collars, filler plates and the refill lights bonded down all round, then rear skin and doors with their key latches, acid cover with its lock, work top with the five cups, handles. | Sheets 131, 132, 135 to 139, 140 to 145, 152, 162, 170 to 173, 305; TR-01, TR-02, FR, SK |
+| 9.6 | Off. Put F1 back. Lay the four threshold ramps RP-01 on the base plate. Slide in the drip tray on its slides, fit deck, collars, filler plates and the refill lights bonded down all round, then rear skin and doors with their key latches, acid cover with its lock, work top with the five cups, handles. | Sheets 131, 132, 135 to 139, 140 to 145, 152, 162, 170 to 173, 305; TR-01, TR-02, FR, SK |
 | 9.7 | Stick on the labels of the list in the user guide. | |
 
 **Check:** length at most 1,000 mm, width at most 610 mm. The tray stops about 460 mm out. Push sideways at the top with a spring scale, machine empty: it must stand at 250 N. Catch it with a strap while you try.
@@ -214,8 +214,8 @@ Write every result down. A machine that fails one of these goes back to the stag
 | Hose off | first batch to a crop kit: pull its hose off into a bucket | stops after about 1 L |
 | Outlet check | first batch into the drum below: put the outlet pH probe into the pH 4 cup | stops within 3 s |
 | Wand | let go of the trigger | closes at once, no drip |
-| Doorway | roll it over a 19 mm threshold, tanks full of water | nothing loosens |
-| Hot day | run it for two hours at 40 C | control box below 50 C |
+| Doorway | roll it over a 19 mm threshold on its ramps, tanks full of water | nothing loosens |
+| Hot day | run it for six hours at 40 C, with a thermometer at the top controller | below 50 C there |
 
 Then fill the stock as the user guide says. Lead the hose of outlet 8 into a clean drum of at least 60 L, switch outlet 8 on under **Recipes**, and press **Send one batch now** on the Overview page. It sends about 24 L. Do this three times, not to a crop. Measure strength and pH with a hand meter: strength within 5% of the goal, pH 5.0 or higher. Only then connect a crop.
 

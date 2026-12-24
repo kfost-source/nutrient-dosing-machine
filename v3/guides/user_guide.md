@@ -109,7 +109,7 @@ The machine does not start by itself. Press **OK** on the message. A half-made b
 1. Page Fill and clean, **Park to move it**. It works only when the mixing tank is empty.
 2. Close the house tap, take off the house hose, unplug the machine, empty the drip tray and push it in.
 3. Take off the crop hoses and the cable to the kits.
-4. Unlock all four casters. Two people, slowly, by the handles, and over thresholds straight on. Full, it weighs about 222 kg: move it with empty stock tanks if you can. Never on a slope or stairs, never lift it by a handle.
+4. Unlock all four casters. Two people, slowly, by the handles, and over thresholds straight on. For any step above 6 mm lay the four ramps from under the drip tray, two before it and two behind it, one pair in each wheel track. Full, it weighs about 222 kg: move it with empty stock tanks if you can. Never on a slope or stairs, never lift it by a handle.
 5. Lock all four casters, connect everything, press **End parking**.
 
 ## Winter or a long break

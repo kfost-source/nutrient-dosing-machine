@@ -1,0 +1,13 @@
+Match check of NDM-V3_machine.FCStd and NDM-V3_machine.blend
+
+Objects in FreeCAD / Blender: 2102 / 2102
+Only in FreeCAD: 0, only in Blender: 0
+Groups in FreeCAD / Blender: 39 / 39
+Different shapes in FreeCAD / Blender: 862 / 862, valid in FreeCAD: 862
+Objects that match in name, group, place, shape, color and data: 2102 of 2102
+Largest difference in place: 0.00007 mm
+Largest gap between a FreeCAD surface and its Blender mesh: 0.100 mm (half of the parts under 0.032 mm)
+Size in FreeCAD: 997.05 x 609.50 x 1079.50 mm
+Size in Blender: 997.05 x 609.50 x 1079.50 mm
+
+RESULT: MATCH

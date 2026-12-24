@@ -7,7 +7,7 @@ People|Child opens the acid bottle or starts a dose|Bottle inside the cabinet; t
 People|Child or animal falls into a crop drum|Lid ring and top plate open only with a special key; no other opening over 60 mm|Drawn in the kit's 3D model|5|1|Try it on a real drum; keep the key in the care cabinet
 People|Someone drinks from the wand or a crop hose|Wand gives plain water only, with air gap, vacuum breaker and check valve|Path check on the plumbing list|2|2|Label: not drinking water
 People|Machine tips when pushed at the top while empty|Casters 20 mm further out and a 14 kg steel plate in the base: tips at about 312 N, goal 250|Hand calculation|4|1|A real push test
-People|Machine stops hard at a doorway threshold|Soft 250 kg casters on rubber pads, factor 4.7 at the real weight|Hand calculation|3|2|Real threshold test
+People|Machine stops hard at a doorway threshold|Ramps for any step above 6 mm: factor 3.8 or more. On a bare 20 mm step only 1.5 to 2.8|Hand calculation|3|2|Real threshold test
 People|Tray pulled out full tips the machine|Drain valve empties it first; stops 460 mm out; factor 3.0 with a full tray|Hand calculation|3|1|A real pull-out test with a full tray
 People|Fingers caught by the sliding hood or tray|Slow hand movement only|Design|2|2|Finger gap of 25 mm or more at both
 People|Stored fertilizer burns with fuel or is mixed dry|Packs per tank, instructions|Design|4|1|Say on every pack: keep from fuel, heat and children; never mix A with B dry

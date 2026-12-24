@@ -2,6 +2,16 @@
 
 No version has been built, tested on hardware or certified.
 
+## Price check, 23 December 2026
+
+No part and no drawing changed, only prices in the parts list. The estimate goes from about $6,860 to about $7,170 each at 1,000 units, and from
+about $17,730 to about $18,190 for one prototype.
+
+- the two water pumps were counted at $80.29 each. The same seller asks $173.93 each in a box of 6, and three others ask about $239 for one
+- the two low-flow pumps were an estimate of $95. The maker asks 149 to 158 euros, before tax
+- the casters now follow the price of a stainless sister model with the same plate and height, $104.14 instead of $70.15
+- the wall adapter costs $106.40 at the seller of the converter, not $136.33
+
 ## 3.11.0, 22 December 2026
 
 The mistake on the later controller board PLC-1 is corrected, and its program is written. The first machine doesn't use this board.
