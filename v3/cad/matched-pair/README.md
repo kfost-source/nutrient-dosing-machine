@@ -9,9 +9,10 @@ has been built.
 |---|---|
 | `NDM-V3_machine.FCStd` | the machine for FreeCAD 26.3, with exact surfaces |
 | `NDM-V3_machine.blend` | the same machine for Blender 5.3, with materials, lights and six cameras |
+| `NDM-V3_machine_step.zip` | the same machine as a STEP file for Onshape and other CAD programs: all 2,101 parts, 39 groups and colors. It has no see-through materials and no picture on the touch screen |
 | `match_summary.txt` | the result of the comparison |
 | `match_report.csv` | the comparison of every part, one line each |
-| `1_make_freecad.py`, `2_make_blender.py`, `3_check_pair.py`, `pairlib.py` | the scripts that made and compared the files |
+| `1_make_freecad.py`, `2_make_blender.py`, `3_check_pair.py`, `4_make_step.py`, `pairlib.py` | the scripts that made and compared the files |
 
 ## What "match" means here
 
@@ -38,7 +39,14 @@ BL 3_check_pair.py blender
 FC 3_check_pair.py report
 ```
 
-If the report ends with NO MATCH because of a shape, run `FC 1_make_freecad.py again`, then steps 2, 4 and 5 again. The first pass normally
+For the STEP file, run these last. They need a screen, or `xvfb-run` in front. The check takes about ten minutes.
+
+```
+FC 4_make_step.py
+FC 4_make_step.py check
+```
+
+If the report ends with NO MATCH because of a shape, run `FC 1_make_freecad.py again`, then steps 2, 4 and 5 of the first list again. The first pass normally
 needs this about five times, because only the shapes with too large a gap get a finer mesh.
 
 Never edit one of the two files by hand. The next rebuild would overwrite the change, and until then the files would no longer match.
