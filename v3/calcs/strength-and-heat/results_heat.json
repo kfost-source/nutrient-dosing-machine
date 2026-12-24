@@ -1,0 +1,395 @@
+{
+ "electronics_W": [
+  24.3,
+  27.8,
+  31.9
+ ],
+ "converter_W_average_load_43W": [
+  7.3,
+  8.9,
+  10.7
+ ],
+ "converter_W_busy_100W": [
+  12.5,
+  13.9,
+  15.5
+ ],
+ "converter_W_peak_222W_minutes": [
+  23.8,
+  24.7,
+  25.8
+ ],
+ "total_W_average": [
+  32.9,
+  36.8,
+  41.2
+ ],
+ "as designed, room 25 C, average load": {
+  "air_mean_C": [
+   41.8,
+   44.6,
+   47.9
+  ],
+  "air_at_top_module_C": [
+   44.7,
+   48.5,
+   53.0
+  ],
+  "rise_mean_K": [
+   16.8,
+   19.6,
+   22.9
+  ],
+  "chance_top_over_50C": 0.29,
+  "hottest_room_for_top_50C": [
+   22.0,
+   26.5,
+   30.3
+  ]
+ },
+ "as designed, room 40 C, average load": {
+  "air_mean_C": [
+   56.1,
+   58.8,
+   62.0
+  ],
+  "air_at_top_module_C": [
+   59.0,
+   62.6,
+   66.9
+  ],
+  "rise_mean_K": [
+   16.1,
+   18.8,
+   22.0
+  ],
+  "chance_top_over_50C": 1.0,
+  "hottest_room_for_top_50C": [
+   23.1,
+   27.4,
+   31.0
+  ]
+ },
+ "as designed, room 40 C, busy hours (100 W)": {
+  "air_mean_C": [
+   58.2,
+   61.1,
+   64.4
+  ],
+  "air_at_top_module_C": [
+   61.4,
+   65.3,
+   69.9
+  ],
+  "rise_mean_K": [
+   18.2,
+   21.1,
+   24.4
+  ],
+  "chance_top_over_50C": 1.0,
+  "hottest_room_for_top_50C": [
+   20.1,
+   24.7,
+   28.6
+  ]
+ },
+ "as designed, outdoors 30 C, sun 600 W/m2 on door and side": {
+  "air_mean_C": [
+   57.1,
+   61.1,
+   65.7
+  ],
+  "air_at_top_module_C": [
+   61.8,
+   67.3,
+   73.9
+  ],
+  "rise_mean_K": [
+   27.1,
+   31.1,
+   35.7
+  ],
+  "chance_top_over_50C": 1.0,
+  "hottest_room_for_top_50C": [
+   6.1,
+   12.7,
+   18.2
+  ]
+ },
+ "as designed, outdoors 40 C, sun 600 W/m2": {
+  "air_mean_C": [
+   66.1,
+   70.0,
+   74.4
+  ],
+  "air_at_top_module_C": [
+   70.6,
+   75.9,
+   82.2
+  ],
+  "rise_mean_K": [
+   26.1,
+   30.0,
+   34.4
+  ],
+  "chance_top_over_50C": 1.0,
+  "hottest_room_for_top_50C": [
+   7.8,
+   14.1,
+   19.4
+  ]
+ },
+ "fix A: small fan stirring inside only, 40 C": {
+  "air_mean_C": [
+   53.9,
+   56.0,
+   58.4
+  ],
+  "air_at_top_module_C": [
+   54.4,
+   56.5,
+   59.0
+  ],
+  "rise_mean_K": [
+   13.9,
+   16.0,
+   18.4
+  ],
+  "chance_top_over_50C": 1.0,
+  "hottest_room_for_top_50C": [
+   31.0,
+   33.5,
+   35.6
+  ]
+ },
+ "fix B: converter moved out of the box, 40 C": {
+  "air_mean_C": [
+   52.5,
+   54.8,
+   57.5
+  ],
+  "air_at_top_module_C": [
+   54.7,
+   57.8,
+   61.4
+  ],
+  "rise_mean_K": [
+   12.5,
+   14.8,
+   17.5
+  ],
+  "chance_top_over_50C": 1.0,
+  "hottest_room_for_top_50C": [
+   28.6,
+   32.2,
+   35.3
+  ]
+ },
+ "fix A+B, 40 C": {
+  "air_mean_C": [
+   51.0,
+   52.8,
+   54.9
+  ],
+  "air_at_top_module_C": [
+   51.3,
+   53.2,
+   55.4
+  ],
+  "rise_mean_K": [
+   11.0,
+   12.8,
+   14.9
+  ],
+  "chance_top_over_50C": 1.0,
+  "hottest_room_for_top_50C": [
+   34.6,
+   36.8,
+   38.7
+  ]
+ },
+ "fix A+B and 40 mm more air behind the box, 40 C": {
+  "air_mean_C": [
+   50.1,
+   51.8,
+   53.7
+  ],
+  "air_at_top_module_C": [
+   50.4,
+   52.1,
+   54.1
+  ],
+  "rise_mean_K": [
+   10.1,
+   11.8,
+   13.7
+  ],
+  "chance_top_over_50C": 0.98,
+  "hottest_room_for_top_50C": [
+   35.9,
+   37.9,
+   39.6
+  ]
+ },
+ "fix C: filter fan 15 m3/h through the box, 40 C": {
+  "air_mean_C": [
+   45.2,
+   45.8,
+   46.4
+  ],
+  "air_at_top_module_C": [
+   45.7,
+   46.3,
+   47.1
+  ],
+  "rise_mean_K": [
+   5.2,
+   5.8,
+   6.4
+  ],
+  "chance_top_over_50C": 0.0,
+  "hottest_room_for_top_50C": [
+   42.9,
+   43.7,
+   44.3
+  ]
+ },
+ "fix B+C, 40 C": {
+  "air_mean_C": [
+   44.0,
+   44.6,
+   45.2
+  ],
+  "air_at_top_module_C": [
+   44.4,
+   45.0,
+   45.7
+  ],
+  "rise_mean_K": [
+   4.0,
+   4.6,
+   5.2
+  ],
+  "chance_top_over_50C": 0.0,
+  "hottest_room_for_top_50C": [
+   44.3,
+   45.0,
+   45.6
+  ]
+ },
+ "fix C, outdoors 40 C, sun 600 W/m2": {
+  "air_mean_C": [
+   49.3,
+   50.4,
+   51.7
+  ],
+  "air_at_top_module_C": [
+   50.2,
+   51.5,
+   52.9
+  ],
+  "rise_mean_K": [
+   9.3,
+   10.4,
+   11.7
+  ],
+  "chance_top_over_50C": 0.97,
+  "hottest_room_for_top_50C": [
+   37.1,
+   38.5,
+   39.8
+  ]
+ },
+ "fix C and a white sun shield, outdoors 40 C, sun 600 W/m2": {
+  "air_mean_C": [
+   45.6,
+   46.3,
+   47.0
+  ],
+  "air_at_top_module_C": [
+   46.2,
+   46.9,
+   47.6
+  ],
+  "rise_mean_K": [
+   5.6,
+   6.3,
+   7.0
+  ],
+  "chance_top_over_50C": 0.0,
+  "hottest_room_for_top_50C": [
+   42.4,
+   43.1,
+   43.8
+  ]
+ },
+ "production boards, 40 C (rough)": {
+  "air_mean_C": [
+   53.0,
+   55.1,
+   57.5
+  ],
+  "air_at_top_module_C": [
+   55.2,
+   58.1,
+   61.4
+  ],
+  "rise_mean_K": [
+   13.0,
+   15.1,
+   17.5
+  ],
+  "chance_top_over_50C": 1.0,
+  "hottest_room_for_top_50C": [
+   28.6,
+   31.9,
+   34.8
+  ]
+ },
+ "production boards, stirring fan, converter outside, 40 C (rough)": {
+  "air_mean_C": [
+   48.3,
+   49.8,
+   51.3
+  ],
+  "air_at_top_module_C": [
+   48.6,
+   50.1,
+   51.7
+  ],
+  "rise_mean_K": [
+   8.3,
+   9.8,
+   11.3
+  ],
+  "chance_top_over_50C": 0.53,
+  "hottest_room_for_top_50C": [
+   38.3,
+   39.9,
+   41.4
+  ]
+ },
+ "warm_up_minutes_to_63pct": [
+  105.9,
+  119.1,
+  134.2
+ ],
+ "share_of_rise_after_2h": [
+  0.6,
+  0.6,
+  0.7
+ ],
+ "UA_W_per_K": [
+  1.7,
+  2.0,
+  2.2
+ ],
+ "cross_check_60890_like": {
+  "area_m2": 0.504,
+  "rise_K": [
+   11.9,
+   13.3,
+   14.9
+  ]
+ }
+}

@@ -15,8 +15,10 @@ study that is not published here.
 - **Size:** 997.1 x 609.5 x 1,079.5 mm.
 - **Weight:** 162.5 kg empty, 221.9 kg full, calculated from the 3D model.
 - **Stability:** tips only past 19.9 degrees at worst. The empty machine takes about 312 N sideways at the top; the goal is 250 N.
-- **Cost:** about $6,860 each at 1,000 units and $17,730 for one prototype. These are estimates: see [Cost](#cost).
+- **Cost:** about $7,310 each at 1,000 units and $18,450 for one prototype. These are estimates: see [Cost](#cost).
 - **Drawings:** 88 build drawings, for a first prototype.
+- **Model behind the parts list:** the filter fan, closed top tubes and threshold ramp chosen in December 2026 are in the parts list,
+  requirements and guides, but not yet in the 3D model, drawings or weights above. Details: [fixes for the model](calcs/strength-and-heat/fixes-for-the-model.md).
 - **Circuits:** schematics for the ten circuit boards of our own, each with a finished layout.
 
 ## Before you build
@@ -75,6 +77,7 @@ study that is not published here.
 | [`guides/`](guides/) | the [building guide](guides/building_guide.md) in 11 stages and the [user guide](guides/user_guide.md) with all 47 messages, also as PDF ([building](guides/building_guide.pdf), [use](guides/user_guide.pdf)) |
 | [`drawings/`](drawings/) | [88 build drawings in one PDF](drawings/NDM-V3_build_drawings.pdf), each sheet as SVG, each part as STEP, and the scripts that make and check them |
 | [`cad/layout-3/`](cad/layout-3/) | **the current 3D model:** the full model for FreeCAD, a lighter one as STEP, the scripts, and the check results |
+| [`cad/matched-pair/`](cad/matched-pair/) | the same model as one FreeCAD file and one Blender file with the same parts, colors and names, and the comparison of the two |
 | [`v3_bom.csv`](v3_bom.csv) | every part with candidate, price and how sure the price is |
 | [`v3_parts.csv`](v3_parts.csv) | the choice made for each part of the machine, and what is open |
 | [`v3_requirements.csv`](v3_requirements.csv) | 144 requirements with the status of each |
@@ -98,8 +101,8 @@ published sizes, and the rest are stand-ins: [`part-sources.csv`](cad/layout-3/p
 
 ## Cost
 
-About $6,860 each at 1,000 units and $17,730 for one prototype. No seller has quoted. The first figure assumes a 28% volume discount on the
-parts that have a public price; without it the figure is about $8,220. The kits at the crops are extra, about $2,490 for six at volume.
+About $7,310 each at 1,000 units and $18,450 for one prototype. No seller has quoted. The first figure assumes a 28% volume discount on the
+parts that have a public price; without it the figure is about $8,830. The kits at the crops are extra, about $2,490 for six at volume.
 
 ## Measure before cutting
 

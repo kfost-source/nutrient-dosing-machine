@@ -1,0 +1,25 @@
+eye_web max uz 0.877
+  r<9 at nut                 max 510  99.5pct 473 at [ 174.6   91.3 1009. ]
+  web r 9-14                 max 432  99.5pct 338 at [ 189.7   90.2 1009. ]
+  web 14-40                  max 150  99.5pct 129 at [ 182.    80.6 1009. ]
+  joint to top rail y<32     max 953  99.5pct 176 at [169.9  25.  984. ]
+  rest of cross              max 82  99.5pct 77 at [193.7 133.6 984. ]
+eye_deck max uz 0.337
+  r<9 at nut                 max 207  99.5pct 193 at [ 181.2   89.7 1007.5]
+  web r 9-14                 max 134  99.5pct 110 at [ 179.8   85.9 1007.5]
+  web 14-40                  max 81  99.5pct 68 at [195.2  86.1 984. ]
+  joint to top rail y<32     max 648  99.5pct 140 at [169.9  25.  984. ]
+  rest of cross              max 43  99.5pct 39 at [ 193.7   51.5 1006.5]
+eye_plate max uz 0.286
+  r<9 at nut                 max 217  99.5pct 174 at [ 182.8   89.7 1001.5]
+  web r 9-14                 max 150  99.5pct 119 at [ 171.9   86.5 1007.5]
+  web 14-40                  max 150  99.5pct 102 at [ 171.9   84.9 1007.5]
+  joint to top rail y<32     max 625  99.5pct 121 at [169.9  25.  984. ]
+  rest of cross              max 53  99.5pct 46 at [ 193.4   42.3 1007.5]
+eye_tube max uz 0.113
+  r<9 at nut                 max 102  99.5pct 72 at [187.9  88.8 984. ]
+  web r 9-14                 max 87  99.5pct 44 at [172.6  93.3 986.5]
+  web 14-40                  max 38  99.5pct 30 at [172.5  84.2 987.5]
+  joint to top rail y<32     max 97  99.5pct 38 at [169.9  25.  984. ]
+  rest of cross              max 23  99.5pct 18 at [172.5  32.9 987.5]
+no deck help, steel allowed to yield: load N, lift mm [(500, 0.22), (1000, 0.5), (1500, 1.11)]

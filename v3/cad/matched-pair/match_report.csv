@@ -1,0 +1,2103 @@
+part,group,shape,place differs by mm,surface differs by mm at most,area differs by %,volume differs by %,colored area differs by %,match
+P0000 Base rail front,Frame,S000,0.00000,0.0508,-0.010,-0.083,0.014,yes
+P0001 Inner base rail front,Frame,S001,0.00000,0.0503,-0.011,-0.082,0.014,yes
+P0002 Shelf rail front,Frame,S002,0.00000,0.0366,-0.029,-0.114,0.039,yes
+P0003 Cradle rail front,Frame,S003,0.00000,0.0369,-0.029,-0.114,0.038,yes
+P0004 Top rail front,Frame,S004,0.00006,0.0391,-0.011,-0.014,0.014,yes
+P0005 Post front 170,Frame,S005,0.00000,0.0406,-0.026,-0.091,0.035,yes
+P0006 Post front 885,Frame,S006,0.00000,0.0405,-0.029,-0.095,0.038,yes
+P0007 Base rail rear,Frame,S007,0.00000,0.0508,-0.011,-0.083,0.014,yes
+P0008 Inner base rail rear,Frame,S008,0.00000,0.0508,-0.010,-0.083,0.014,yes
+P0009 Shelf rail rear,Frame,S009,0.00000,0.0404,-0.028,-0.128,0.038,yes
+P0010 Cradle rail rear,Frame,S010,0.00000,0.0405,-0.028,-0.128,0.037,yes
+P0011 Top rail rear,Frame,S011,0.00006,0.0399,-0.010,-0.013,0.013,yes
+P0012 Post rear 170,Frame,S012,0.00000,0.0406,-0.027,-0.107,0.036,yes
+P0013 Post rear 885,Frame,S013,0.00000,0.0406,-0.027,-0.108,0.036,yes
+P0014 Scale beam,Frame,S014,0.00000,0.0369,-0.028,-0.132,0.038,yes
+P0015 Cradle cross tube,Frame,S015,0.00000,0.0276,-0.033,-0.150,0.044,yes
+P0016 Cradle cross tube,Frame,S016,0.00000,0.0277,-0.035,-0.124,0.046,yes
+P0017 Base cross 20,Frame,S017,0.00000,0.0267,-0.036,-0.110,0.047,yes
+P0018 Base cross 20,Frame,S018,0.00000,0.0264,-0.027,-0.098,0.036,yes
+P0019 Base cross 20,Frame,S019,0.00000,0.0263,-0.035,-0.109,0.047,yes
+P0020 Base cross 170,Frame,S020,0.00000,0.0268,-0.035,-0.110,0.047,yes
+P0021 Base cross 170,Frame,S021,0.00000,0.0263,-0.026,-0.097,0.036,yes
+P0022 Base cross 170,Frame,S022,0.00000,0.0264,-0.035,-0.108,0.047,yes
+P0023 Base cross 380,Frame,S023,0.00000,0.0266,-0.036,-0.114,0.048,yes
+P0024 Base cross 380,Frame,S024,0.00000,0.0267,-0.027,-0.101,0.036,yes
+P0025 Base cross 380,Frame,S025,0.00000,0.0265,-0.036,-0.112,0.047,yes
+P0026 Base cross 620,Frame,S026,0.00000,0.0266,-0.037,-0.127,0.048,yes
+P0027 Base cross 620,Frame,S027,0.00000,0.0268,-0.027,-0.116,0.036,yes
+P0028 Base cross 620,Frame,S028,0.00000,0.0267,-0.037,-0.126,0.048,yes
+P0029 Base cross 885,Frame,S029,0.00000,0.0268,-0.036,-0.109,0.048,yes
+P0030 Base cross 885,Frame,S030,0.00000,0.0262,-0.027,-0.096,0.036,yes
+P0031 Base cross 885,Frame,S031,0.00000,0.0264,-0.036,-0.108,0.047,yes
+P0032 Top cross 170,Frame,S032,0.00006,0.0359,-0.011,-0.012,0.014,yes
+P0033 Top cross 885,Frame,S033,0.00006,0.0398,-0.008,-0.010,0.011,yes
+P0108 End plug,Frame,S038,0.00000,0.0254,-0.023,-0.042,0.030,yes
+P0109 End plug,Frame,S038,0.00000,0.0254,-0.023,-0.042,0.030,yes
+P0110 End plug,Frame,S038,0.00000,0.0254,-0.023,-0.042,0.030,yes
+P0111 End plug,Frame,S038,0.00000,0.0254,-0.023,-0.042,0.030,yes
+P0112 End plug,Frame,S038,0.00000,0.0254,-0.023,-0.042,0.030,yes
+P0113 End plug,Frame,S038,0.00000,0.0254,-0.023,-0.042,0.030,yes
+P0114 End plug,Frame,S038,0.00000,0.0254,-0.023,-0.042,0.030,yes
+P0115 End plug,Frame,S038,0.00000,0.0254,-0.023,-0.042,0.030,yes
+"P0116 Caster adapter plate, 10 mm steel",Frame,S039,0.00000,0.0564,-0.018,-0.006,0.027,yes
+"P0142 Caster adapter plate, 10 mm steel",Frame,S039,0.00001,0.0564,-0.018,-0.006,0.027,yes
+"P0168 Caster adapter plate, 10 mm steel",Frame,S039,0.00000,0.0564,-0.018,-0.006,0.027,yes
+"P0194 Caster adapter plate, 10 mm steel",Frame,S039,0.00001,0.0564,-0.018,-0.006,0.027,yes
+"P0220 Ballast plate, 5 mm steel",Frame,S053,0.00000,0.0505,-0.001,0.021,0.001,yes
+P0245 Tank shelf,Frame,S056,0.00000,0.0389,0.001,0.010,0.001,yes
+P0581 Tank cradle plate,Frame,S149,0.00000,0.0381,0.001,0.005,0.005,yes
+P0849 Cartridge shelf,Frame,S249,0.00000,0.0399,-0.001,0.002,0.002,yes
+P0034 Weld,Welds,S034,0.00000,0.0070,-0.034,-0.112,0.048,yes
+P0035 Weld,Welds,S034,0.00000,0.0070,-0.034,-0.112,0.048,yes
+P0036 Weld,Welds,S034,0.00000,0.0070,-0.034,-0.112,0.048,yes
+P0037 Weld,Welds,S034,0.00000,0.0070,-0.034,-0.112,0.048,yes
+P0038 Weld,Welds,S034,0.00000,0.0070,-0.034,-0.112,0.048,yes
+P0039 Weld,Welds,S034,0.00000,0.0070,-0.034,-0.112,0.048,yes
+P0040 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0041 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0042 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0043 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0044 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0045 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0046 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0047 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0048 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0049 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0050 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0051 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0052 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0053 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0054 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0055 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0056 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0057 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0058 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0059 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0060 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0061 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0062 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0063 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0064 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0065 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0066 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0067 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0068 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0069 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0070 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0071 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0072 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0073 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0074 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0075 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0076 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0077 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0078 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0079 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0080 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0081 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0082 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0083 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0084 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0085 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0086 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0087 Weld,Welds,S035,0.00000,0.0070,-0.034,-0.113,0.048,yes
+P0088 Weld,Welds,S036,0.00000,0.0070,-0.035,-0.114,0.050,yes
+P0089 Weld,Welds,S036,0.00000,0.0070,-0.035,-0.114,0.050,yes
+P0090 Weld,Welds,S036,0.00000,0.0070,-0.035,-0.114,0.050,yes
+P0091 Weld,Welds,S036,0.00000,0.0070,-0.035,-0.114,0.050,yes
+P0092 Weld,Welds,S036,0.00000,0.0070,-0.035,-0.114,0.050,yes
+P0093 Weld,Welds,S036,0.00000,0.0070,-0.035,-0.114,0.050,yes
+P0094 Weld,Welds,S036,0.00000,0.0070,-0.035,-0.114,0.050,yes
+P0095 Weld,Welds,S036,0.00000,0.0070,-0.035,-0.114,0.050,yes
+P0096 Weld,Welds,S036,0.00002,0.0070,-0.035,-0.114,0.050,yes
+P0097 Weld,Welds,S036,0.00002,0.0070,-0.035,-0.114,0.050,yes
+P0098 Weld,Welds,S036,0.00002,0.0070,-0.035,-0.114,0.050,yes
+P0099 Weld,Welds,S036,0.00002,0.0070,-0.035,-0.114,0.050,yes
+P0100 Weld,Welds,S037,0.00000,0.0070,-0.040,-0.117,0.057,yes
+P0101 Weld,Welds,S037,0.00000,0.0070,-0.040,-0.117,0.057,yes
+P0102 Weld,Welds,S037,0.00000,0.0070,-0.040,-0.117,0.057,yes
+P0103 Weld,Welds,S037,0.00000,0.0070,-0.040,-0.117,0.057,yes
+P0104 Weld,Welds,S037,0.00000,0.0070,-0.040,-0.117,0.057,yes
+P0105 Weld,Welds,S037,0.00000,0.0070,-0.040,-0.117,0.057,yes
+P0106 Weld,Welds,S037,0.00000,0.0070,-0.040,-0.117,0.057,yes
+P0107 Weld,Welds,S037,0.00000,0.0070,-0.040,-0.117,0.057,yes
+P0117 Caster rubber pad,Casters,S040,0.00000,0.0523,-0.006,0.016,0.012,yes
+P0118 Caster 1,Casters,S041,0.00000,0.0460,-0.004,-0.012,0.007,yes
+P0119 Caster 1,Casters,S042,0.00000,0.0646,-0.006,-0.011,0.019,yes
+P0120 Caster 1,Casters,S043,0.00001,0.0410,0.033,0.054,0.019,yes
+P0121 Caster 1,Casters,S044,0.00001,0.0989,0.000,0.015,0.026,yes
+P0122 Caster 1,Casters,S045,0.00001,0.0863,-0.204,-0.342,0.267,yes
+P0123 Caster 1,Casters,S046,0.00000,0.0464,-0.127,0.025,0.166,yes
+P0124 Caster 1,Casters,S047,0.00000,0.0317,-0.036,-0.039,0.051,yes
+P0125 Caster 1,Casters,S048,0.00001,0.0193,-0.139,-0.466,0.189,yes
+P0143 Caster rubber pad,Casters,S040,0.00000,0.0523,-0.006,0.016,0.012,yes
+P0144 Caster 2,Casters,S041,0.00000,0.0460,-0.004,-0.012,0.007,yes
+P0145 Caster 2,Casters,S042,0.00000,0.0646,-0.006,-0.011,0.019,yes
+P0146 Caster 2,Casters,S043,0.00002,0.0410,0.033,0.054,0.019,yes
+P0147 Caster 2,Casters,S044,0.00002,0.0989,0.000,0.015,0.026,yes
+P0148 Caster 2,Casters,S045,0.00000,0.0863,-0.204,-0.342,0.267,yes
+P0149 Caster 2,Casters,S046,0.00003,0.0464,-0.127,0.025,0.166,yes
+P0150 Caster 2,Casters,S047,0.00001,0.0317,-0.036,-0.039,0.051,yes
+P0151 Caster 2,Casters,S048,0.00000,0.0193,-0.139,-0.466,0.189,yes
+P0169 Caster rubber pad,Casters,S040,0.00000,0.0523,-0.006,0.016,0.012,yes
+P0170 Caster 3,Casters,S041,0.00000,0.0460,-0.004,-0.012,0.007,yes
+P0171 Caster 3,Casters,S042,0.00000,0.0646,-0.006,-0.011,0.019,yes
+P0172 Caster 3,Casters,S043,0.00001,0.0410,0.033,0.054,0.019,yes
+P0173 Caster 3,Casters,S044,0.00001,0.0989,0.000,0.015,0.026,yes
+P0174 Caster 3,Casters,S045,0.00004,0.0863,-0.204,-0.342,0.267,yes
+P0175 Caster 3,Casters,S046,0.00000,0.0464,-0.127,0.025,0.166,yes
+P0176 Caster 3,Casters,S047,0.00003,0.0317,-0.036,-0.039,0.051,yes
+P0177 Caster 3,Casters,S048,0.00000,0.0193,-0.139,-0.466,0.189,yes
+P0195 Caster rubber pad,Casters,S040,0.00000,0.0523,-0.006,0.016,0.012,yes
+P0196 Caster 4,Casters,S041,0.00000,0.0460,-0.004,-0.012,0.007,yes
+P0197 Caster 4,Casters,S042,0.00000,0.0646,-0.006,-0.011,0.019,yes
+P0198 Caster 4,Casters,S043,0.00003,0.0410,0.033,0.054,0.019,yes
+P0199 Caster 4,Casters,S044,0.00003,0.0989,0.000,0.015,0.026,yes
+P0200 Caster 4,Casters,S045,0.00004,0.0863,-0.204,-0.342,0.267,yes
+P0201 Caster 4,Casters,S046,0.00003,0.0464,-0.127,0.025,0.166,yes
+P0202 Caster 4,Casters,S047,0.00004,0.0317,-0.036,-0.039,0.051,yes
+P0203 Caster 4,Casters,S048,0.00000,0.0193,-0.139,-0.466,0.189,yes
+P0126 Caster bolt M8,Hardware,S049,0.00001,0.0343,-0.082,-0.067,0.139,yes
+P0127 Caster washer,Hardware,S050,0.00001,0.0830,-0.191,-0.281,0.239,yes
+P0128 Caster bolt M8,Hardware,S049,0.00001,0.0343,-0.082,-0.067,0.139,yes
+P0129 Caster washer,Hardware,S050,0.00001,0.0830,-0.191,-0.281,0.239,yes
+P0130 Caster bolt M8,Hardware,S049,0.00001,0.0343,-0.082,-0.067,0.139,yes
+P0131 Caster washer,Hardware,S050,0.00001,0.0830,-0.191,-0.281,0.239,yes
+P0132 Caster bolt M8,Hardware,S049,0.00001,0.0343,-0.082,-0.067,0.139,yes
+P0133 Caster washer,Hardware,S050,0.00001,0.0830,-0.191,-0.281,0.239,yes
+P0134 Countersunk screw M8,Hardware,S051,0.00000,0.0453,-0.051,-0.041,0.015,yes
+"P0135 Caster sleeve, tapped M8",Hardware,S052,0.00000,0.0772,-0.137,-0.040,0.171,yes
+P0136 Countersunk screw M8,Hardware,S051,0.00000,0.0453,-0.051,-0.041,0.015,yes
+"P0137 Caster sleeve, tapped M8",Hardware,S052,0.00000,0.0772,-0.137,-0.040,0.171,yes
+P0138 Countersunk screw M8,Hardware,S051,0.00000,0.0453,-0.051,-0.041,0.015,yes
+"P0139 Caster sleeve, tapped M8",Hardware,S052,0.00000,0.0772,-0.137,-0.040,0.171,yes
+P0140 Countersunk screw M8,Hardware,S051,0.00000,0.0453,-0.051,-0.041,0.015,yes
+"P0141 Caster sleeve, tapped M8",Hardware,S052,0.00000,0.0772,-0.137,-0.040,0.171,yes
+P0152 Caster bolt M8,Hardware,S049,0.00001,0.0343,-0.082,-0.067,0.139,yes
+P0153 Caster washer,Hardware,S050,0.00001,0.0830,-0.191,-0.281,0.239,yes
+P0154 Caster bolt M8,Hardware,S049,0.00001,0.0343,-0.082,-0.067,0.139,yes
+P0155 Caster washer,Hardware,S050,0.00001,0.0830,-0.191,-0.281,0.239,yes
+P0156 Caster bolt M8,Hardware,S049,0.00001,0.0343,-0.082,-0.067,0.139,yes
+P0157 Caster washer,Hardware,S050,0.00001,0.0830,-0.191,-0.281,0.239,yes
+P0158 Caster bolt M8,Hardware,S049,0.00001,0.0343,-0.082,-0.067,0.139,yes
+P0159 Caster washer,Hardware,S050,0.00001,0.0830,-0.191,-0.281,0.239,yes
+P0160 Countersunk screw M8,Hardware,S051,0.00000,0.0453,-0.051,-0.041,0.015,yes
+"P0161 Caster sleeve, tapped M8",Hardware,S052,0.00000,0.0772,-0.137,-0.040,0.171,yes
+P0162 Countersunk screw M8,Hardware,S051,0.00000,0.0453,-0.051,-0.041,0.015,yes
+"P0163 Caster sleeve, tapped M8",Hardware,S052,0.00000,0.0772,-0.137,-0.040,0.171,yes
+P0164 Countersunk screw M8,Hardware,S051,0.00000,0.0453,-0.051,-0.041,0.015,yes
+"P0165 Caster sleeve, tapped M8",Hardware,S052,0.00000,0.0772,-0.137,-0.040,0.171,yes
+P0166 Countersunk screw M8,Hardware,S051,0.00000,0.0453,-0.051,-0.041,0.015,yes
+"P0167 Caster sleeve, tapped M8",Hardware,S052,0.00000,0.0772,-0.137,-0.040,0.171,yes
+P0178 Caster bolt M8,Hardware,S049,0.00001,0.0343,-0.082,-0.067,0.139,yes
+P0179 Caster washer,Hardware,S050,0.00001,0.0830,-0.191,-0.281,0.239,yes
+P0180 Caster bolt M8,Hardware,S049,0.00001,0.0343,-0.082,-0.067,0.139,yes
+P0181 Caster washer,Hardware,S050,0.00001,0.0830,-0.191,-0.281,0.239,yes
+P0182 Caster bolt M8,Hardware,S049,0.00001,0.0343,-0.082,-0.067,0.139,yes
+P0183 Caster washer,Hardware,S050,0.00001,0.0830,-0.191,-0.281,0.239,yes
+P0184 Caster bolt M8,Hardware,S049,0.00001,0.0343,-0.082,-0.067,0.139,yes
+P0185 Caster washer,Hardware,S050,0.00001,0.0830,-0.191,-0.281,0.239,yes
+P0186 Countersunk screw M8,Hardware,S051,0.00000,0.0453,-0.051,-0.041,0.015,yes
+"P0187 Caster sleeve, tapped M8",Hardware,S052,0.00000,0.0772,-0.137,-0.040,0.171,yes
+P0188 Countersunk screw M8,Hardware,S051,0.00000,0.0453,-0.051,-0.041,0.015,yes
+"P0189 Caster sleeve, tapped M8",Hardware,S052,0.00000,0.0772,-0.137,-0.040,0.171,yes
+P0190 Countersunk screw M8,Hardware,S051,0.00000,0.0453,-0.051,-0.041,0.015,yes
+"P0191 Caster sleeve, tapped M8",Hardware,S052,0.00000,0.0772,-0.137,-0.040,0.171,yes
+P0192 Countersunk screw M8,Hardware,S051,0.00000,0.0453,-0.051,-0.041,0.015,yes
+"P0193 Caster sleeve, tapped M8",Hardware,S052,0.00000,0.0772,-0.137,-0.040,0.171,yes
+P0204 Caster bolt M8,Hardware,S049,0.00001,0.0343,-0.082,-0.067,0.139,yes
+P0205 Caster washer,Hardware,S050,0.00001,0.0830,-0.191,-0.281,0.239,yes
+P0206 Caster bolt M8,Hardware,S049,0.00001,0.0343,-0.082,-0.067,0.139,yes
+P0207 Caster washer,Hardware,S050,0.00001,0.0830,-0.191,-0.281,0.239,yes
+P0208 Caster bolt M8,Hardware,S049,0.00001,0.0343,-0.082,-0.067,0.139,yes
+P0209 Caster washer,Hardware,S050,0.00001,0.0830,-0.191,-0.281,0.239,yes
+P0210 Caster bolt M8,Hardware,S049,0.00001,0.0343,-0.082,-0.067,0.139,yes
+P0211 Caster washer,Hardware,S050,0.00001,0.0830,-0.191,-0.281,0.239,yes
+P0212 Countersunk screw M8,Hardware,S051,0.00000,0.0453,-0.051,-0.041,0.015,yes
+"P0213 Caster sleeve, tapped M8",Hardware,S052,0.00000,0.0772,-0.137,-0.040,0.171,yes
+P0214 Countersunk screw M8,Hardware,S051,0.00000,0.0453,-0.051,-0.041,0.015,yes
+"P0215 Caster sleeve, tapped M8",Hardware,S052,0.00000,0.0772,-0.137,-0.040,0.171,yes
+P0216 Countersunk screw M8,Hardware,S051,0.00000,0.0453,-0.051,-0.041,0.015,yes
+"P0217 Caster sleeve, tapped M8",Hardware,S052,0.00000,0.0772,-0.137,-0.040,0.171,yes
+P0218 Countersunk screw M8,Hardware,S051,0.00000,0.0453,-0.051,-0.041,0.015,yes
+"P0219 Caster sleeve, tapped M8",Hardware,S052,0.00000,0.0772,-0.137,-0.040,0.171,yes
+P0221 Screw M6x16,Hardware,S054,0.00000,0.0561,-0.364,-0.365,0.395,yes
+P0222 Rivet nut M6,Hardware,S055,0.00000,0.0654,-0.116,-0.375,0.179,yes
+P0223 Screw M6x16,Hardware,S054,0.00000,0.0561,-0.364,-0.365,0.395,yes
+P0224 Rivet nut M6,Hardware,S055,0.00000,0.0654,-0.116,-0.375,0.179,yes
+P0225 Screw M6x16,Hardware,S054,0.00000,0.0561,-0.364,-0.365,0.395,yes
+P0226 Rivet nut M6,Hardware,S055,0.00000,0.0654,-0.116,-0.375,0.179,yes
+P0227 Screw M6x16,Hardware,S054,0.00000,0.0561,-0.364,-0.365,0.395,yes
+P0228 Rivet nut M6,Hardware,S055,0.00000,0.0654,-0.116,-0.375,0.179,yes
+P0229 Screw M6x16,Hardware,S054,0.00000,0.0561,-0.364,-0.365,0.395,yes
+P0230 Rivet nut M6,Hardware,S055,0.00000,0.0654,-0.116,-0.375,0.179,yes
+P0231 Screw M6x16,Hardware,S054,0.00000,0.0561,-0.364,-0.365,0.395,yes
+P0232 Rivet nut M6,Hardware,S055,0.00000,0.0654,-0.116,-0.375,0.179,yes
+P0233 Screw M6x16,Hardware,S054,0.00000,0.0561,-0.364,-0.365,0.395,yes
+P0234 Rivet nut M6,Hardware,S055,0.00000,0.0654,-0.116,-0.375,0.179,yes
+P0235 Screw M6x16,Hardware,S054,0.00000,0.0561,-0.364,-0.365,0.395,yes
+P0236 Rivet nut M6,Hardware,S055,0.00000,0.0654,-0.116,-0.375,0.179,yes
+P0237 Screw M6x16,Hardware,S054,0.00000,0.0561,-0.364,-0.365,0.395,yes
+P0238 Rivet nut M6,Hardware,S055,0.00000,0.0654,-0.116,-0.375,0.179,yes
+P0239 Screw M6x16,Hardware,S054,0.00000,0.0561,-0.364,-0.365,0.395,yes
+P0240 Rivet nut M6,Hardware,S055,0.00000,0.0654,-0.116,-0.375,0.179,yes
+P0241 Screw M6x16,Hardware,S054,0.00000,0.0561,-0.364,-0.365,0.395,yes
+P0242 Rivet nut M6,Hardware,S055,0.00000,0.0654,-0.116,-0.375,0.179,yes
+P0243 Screw M6x16,Hardware,S054,0.00000,0.0561,-0.364,-0.365,0.395,yes
+P0244 Rivet nut M6,Hardware,S055,0.00000,0.0654,-0.116,-0.375,0.179,yes
+P0249 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0250 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0251 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0252 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0253 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0254 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0255 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0256 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0257 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0258 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0259 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0260 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0262 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0264 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0266 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0268 Rivet nut M5,Hardware,S061,0.00006,0.0547,-0.183,-0.449,0.250,yes
+P0270 Rivet nut M5,Hardware,S061,0.00006,0.0547,-0.183,-0.449,0.250,yes
+P0272 Rivet nut M5,Hardware,S061,0.00006,0.0547,-0.183,-0.449,0.250,yes
+P0274 Rivet nut M5,Hardware,S061,0.00006,0.0547,-0.183,-0.449,0.250,yes
+P0276 Rivet nut M5,Hardware,S061,0.00006,0.0547,-0.183,-0.449,0.250,yes
+P0277 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0278 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0279 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0280 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0281 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0282 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0283 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0284 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0285 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0286 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0287 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0288 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0290 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0292 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0294 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0296 Rivet nut M5,Hardware,S061,0.00006,0.0547,-0.183,-0.449,0.250,yes
+P0298 Rivet nut M5,Hardware,S061,0.00006,0.0547,-0.183,-0.449,0.250,yes
+P0300 Rivet nut M5,Hardware,S061,0.00006,0.0547,-0.183,-0.449,0.250,yes
+P0302 Rivet nut M5,Hardware,S061,0.00006,0.0547,-0.183,-0.449,0.250,yes
+P0304 Rivet nut M5,Hardware,S061,0.00006,0.0547,-0.183,-0.449,0.250,yes
+P0306 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0308 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0310 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0312 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0314 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0316 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0318 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0320 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0322 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0324 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0326 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0328 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0330 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0332 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0334 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0336 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0338 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0340 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0342 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0343 Countersunk screw M5,Hardware,S062,0.00002,0.0300,-0.336,-0.423,0.458,yes
+P0344 Countersunk screw M5,Hardware,S062,0.00002,0.0300,-0.336,-0.423,0.458,yes
+P0345 Countersunk screw M5,Hardware,S062,0.00002,0.0300,-0.336,-0.423,0.458,yes
+P0346 Countersunk screw M5,Hardware,S062,0.00002,0.0300,-0.336,-0.423,0.458,yes
+P0347 Countersunk screw M5,Hardware,S062,0.00001,0.0300,-0.336,-0.423,0.458,yes
+P0348 Countersunk screw M5,Hardware,S062,0.00001,0.0300,-0.336,-0.423,0.458,yes
+P0349 Countersunk screw M5,Hardware,S062,0.00001,0.0300,-0.336,-0.423,0.458,yes
+P0350 Countersunk screw M5,Hardware,S062,0.00001,0.0300,-0.336,-0.423,0.458,yes
+P0351 Countersunk screw M5,Hardware,S062,0.00001,0.0300,-0.336,-0.423,0.458,yes
+P0352 Countersunk screw M5,Hardware,S062,0.00001,0.0300,-0.336,-0.423,0.458,yes
+P0353 Countersunk screw M5,Hardware,S062,0.00002,0.0300,-0.336,-0.423,0.458,yes
+P0354 Countersunk screw M5,Hardware,S062,0.00002,0.0300,-0.336,-0.423,0.458,yes
+P0355 Countersunk screw M5,Hardware,S062,0.00002,0.0300,-0.336,-0.423,0.458,yes
+P0356 Countersunk screw M5,Hardware,S062,0.00002,0.0300,-0.336,-0.423,0.458,yes
+P0357 Countersunk screw M5,Hardware,S062,0.00001,0.0300,-0.336,-0.423,0.458,yes
+P0358 Countersunk screw M5,Hardware,S062,0.00001,0.0300,-0.336,-0.423,0.458,yes
+P0359 Countersunk screw M5,Hardware,S062,0.00001,0.0300,-0.336,-0.423,0.458,yes
+P0360 Countersunk screw M5,Hardware,S062,0.00001,0.0300,-0.336,-0.423,0.458,yes
+P0361 Countersunk screw M5,Hardware,S062,0.00001,0.0300,-0.336,-0.423,0.458,yes
+P0362 Countersunk screw M5,Hardware,S062,0.00001,0.0300,-0.336,-0.423,0.458,yes
+P0367 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0370 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0375 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0378 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0383 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0386 Rivet nut M5,Hardware,S061,0.00000,0.0547,-0.183,-0.449,0.250,yes
+P0391 Rivet nut M5,Hardware,S061,0.00006,0.0547,-0.183,-0.449,0.250,yes
+P0394 Rivet nut M5,Hardware,S061,0.00006,0.0547,-0.183,-0.449,0.250,yes
+P0399 Rivet nut M5,Hardware,S061,0.00006,0.0547,-0.183,-0.449,0.250,yes
+P0402 Rivet nut M5,Hardware,S061,0.00006,0.0547,-0.183,-0.449,0.250,yes
+P0451 Divider bracket,Hardware,S099,0.00000,0.0297,0.025,0.083,0.030,yes
+P0452 Countersunk screw M5,Hardware,S100,0.00005,0.0293,-0.286,-0.437,0.408,yes
+P0453 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P0454 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0455 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P0456 Countersunk screw M5,Hardware,S100,0.00005,0.0293,-0.286,-0.437,0.408,yes
+P0457 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P0458 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0459 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P0460 Divider bracket,Hardware,S099,0.00000,0.0297,0.025,0.083,0.030,yes
+P0461 Countersunk screw M5,Hardware,S100,0.00005,0.0293,-0.286,-0.437,0.408,yes
+P0462 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P0463 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0464 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P0465 Countersunk screw M5,Hardware,S100,0.00005,0.0293,-0.286,-0.437,0.408,yes
+P0466 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P0467 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0468 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P0469 Divider bracket,Hardware,S099,0.00000,0.0297,0.025,0.083,0.030,yes
+P0470 Countersunk screw M5,Hardware,S100,0.00005,0.0293,-0.286,-0.437,0.408,yes
+P0471 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P0472 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0473 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P0474 Countersunk screw M5,Hardware,S100,0.00005,0.0293,-0.286,-0.437,0.408,yes
+P0475 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P0476 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0477 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P0478 Divider bracket,Hardware,S099,0.00000,0.0297,0.025,0.083,0.030,yes
+P0479 Countersunk screw M5,Hardware,S100,0.00005,0.0293,-0.286,-0.437,0.408,yes
+P0480 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P0481 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0482 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P0483 Countersunk screw M5,Hardware,S100,0.00005,0.0293,-0.286,-0.437,0.408,yes
+P0484 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P0485 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0486 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P0541 Handle bolt M6,Hardware,S134,0.00006,0.0867,-0.334,-0.168,0.255,yes
+P0542 Handle nut M6,Hardware,S135,0.00004,0.0318,-0.123,0.011,0.161,yes
+P0543 Handle bolt M6,Hardware,S134,0.00006,0.0867,-0.334,-0.168,0.255,yes
+P0544 Handle nut M6,Hardware,S135,0.00004,0.0318,-0.123,0.011,0.161,yes
+P0548 Handle bolt M6,Hardware,S134,0.00006,0.0867,-0.334,-0.168,0.255,yes
+P0549 Handle nut M6,Hardware,S135,0.00004,0.0318,-0.123,0.011,0.161,yes
+P0550 Handle bolt M6,Hardware,S134,0.00006,0.0867,-0.334,-0.168,0.255,yes
+P0551 Handle nut M6,Hardware,S135,0.00004,0.0318,-0.123,0.011,0.161,yes
+P0557 Handle bolt M6,Hardware,S134,0.00006,0.0867,-0.334,-0.168,0.255,yes
+P0558 Handle nut M6,Hardware,S135,0.00004,0.0318,-0.123,0.011,0.161,yes
+P0559 Handle bolt M6,Hardware,S134,0.00006,0.0867,-0.334,-0.168,0.255,yes
+P0560 Handle nut M6,Hardware,S135,0.00004,0.0318,-0.123,0.011,0.161,yes
+P0564 Handle bolt M6,Hardware,S134,0.00006,0.0867,-0.334,-0.168,0.255,yes
+P0565 Handle nut M6,Hardware,S135,0.00004,0.0318,-0.123,0.011,0.161,yes
+P0566 Handle bolt M6,Hardware,S134,0.00006,0.0867,-0.334,-0.168,0.255,yes
+P0567 Handle nut M6,Hardware,S135,0.00004,0.0318,-0.123,0.011,0.161,yes
+P0569 Nut M10,Hardware,S144,0.00000,0.0208,-0.113,0.101,0.120,yes
+P0571 Nut M10,Hardware,S144,0.00000,0.0208,-0.113,0.101,0.120,yes
+P0573 Nut M10,Hardware,S144,0.00000,0.0208,-0.113,0.101,0.120,yes
+P0575 Nut M10,Hardware,S144,0.00000,0.0208,-0.113,0.101,0.120,yes
+P0631 Lid screw M4x12,Hardware,S187,0.00001,0.0724,-0.393,-0.468,0.307,yes
+P0632 Sealing washer M4,Hardware,S188,0.00000,0.0680,-0.304,-0.699,0.451,yes
+P0633 Sealing washer M4,Hardware,S189,0.00000,0.0688,-0.346,-0.615,0.487,yes
+P0634 Rivet nut M4,Hardware,S190,0.00000,0.0534,-0.182,-0.441,0.265,yes
+P0635 Lid screw M4x12,Hardware,S187,0.00001,0.0724,-0.393,-0.468,0.307,yes
+P0636 Sealing washer M4,Hardware,S188,0.00000,0.0680,-0.304,-0.699,0.451,yes
+P0637 Sealing washer M4,Hardware,S189,0.00000,0.0688,-0.346,-0.615,0.487,yes
+P0638 Rivet nut M4,Hardware,S190,0.00000,0.0534,-0.182,-0.441,0.265,yes
+P0639 Lid screw M4x12,Hardware,S187,0.00001,0.0724,-0.393,-0.468,0.307,yes
+P0640 Sealing washer M4,Hardware,S188,0.00000,0.0680,-0.304,-0.699,0.451,yes
+P0641 Sealing washer M4,Hardware,S189,0.00000,0.0688,-0.346,-0.615,0.487,yes
+P0642 Rivet nut M4,Hardware,S190,0.00000,0.0534,-0.182,-0.441,0.265,yes
+P0643 Lid screw M4x12,Hardware,S187,0.00001,0.0724,-0.393,-0.468,0.307,yes
+P0644 Sealing washer M4,Hardware,S188,0.00000,0.0680,-0.304,-0.699,0.451,yes
+P0645 Sealing washer M4,Hardware,S189,0.00000,0.0688,-0.346,-0.615,0.487,yes
+P0646 Rivet nut M4,Hardware,S190,0.00000,0.0534,-0.182,-0.441,0.265,yes
+P0647 Lid screw M4x12,Hardware,S187,0.00001,0.0724,-0.393,-0.468,0.307,yes
+P0648 Sealing washer M4,Hardware,S188,0.00000,0.0680,-0.304,-0.699,0.451,yes
+P0649 Sealing washer M4,Hardware,S189,0.00000,0.0688,-0.346,-0.615,0.487,yes
+P0650 Rivet nut M4,Hardware,S190,0.00000,0.0534,-0.182,-0.441,0.265,yes
+P0651 Lid screw M4x12,Hardware,S187,0.00001,0.0724,-0.393,-0.468,0.307,yes
+P0652 Sealing washer M4,Hardware,S188,0.00000,0.0680,-0.304,-0.699,0.451,yes
+P0653 Sealing washer M4,Hardware,S189,0.00000,0.0688,-0.346,-0.615,0.487,yes
+P0654 Rivet nut M4,Hardware,S190,0.00000,0.0534,-0.182,-0.441,0.265,yes
+P0655 Lid screw M4x12,Hardware,S187,0.00001,0.0724,-0.393,-0.468,0.307,yes
+P0656 Sealing washer M4,Hardware,S188,0.00000,0.0680,-0.304,-0.699,0.451,yes
+P0657 Sealing washer M4,Hardware,S189,0.00000,0.0688,-0.346,-0.615,0.487,yes
+P0658 Rivet nut M4,Hardware,S190,0.00000,0.0534,-0.182,-0.441,0.265,yes
+P0659 Lid screw M4x12,Hardware,S187,0.00001,0.0724,-0.393,-0.468,0.307,yes
+P0660 Sealing washer M4,Hardware,S188,0.00000,0.0680,-0.304,-0.699,0.451,yes
+P0661 Sealing washer M4,Hardware,S189,0.00000,0.0688,-0.346,-0.615,0.487,yes
+P0662 Rivet nut M4,Hardware,S190,0.00000,0.0534,-0.182,-0.441,0.265,yes
+P0663 Lid screw M4x12,Hardware,S187,0.00001,0.0724,-0.393,-0.468,0.307,yes
+P0664 Sealing washer M4,Hardware,S188,0.00000,0.0680,-0.304,-0.699,0.451,yes
+P0665 Sealing washer M4,Hardware,S189,0.00000,0.0688,-0.346,-0.615,0.487,yes
+P0666 Rivet nut M4,Hardware,S190,0.00000,0.0534,-0.182,-0.441,0.265,yes
+P0667 Lid screw M4x12,Hardware,S187,0.00001,0.0724,-0.393,-0.468,0.307,yes
+P0668 Sealing washer M4,Hardware,S188,0.00000,0.0680,-0.304,-0.699,0.451,yes
+P0669 Sealing washer M4,Hardware,S189,0.00000,0.0688,-0.346,-0.615,0.487,yes
+P0670 Rivet nut M4,Hardware,S190,0.00000,0.0534,-0.182,-0.441,0.265,yes
+P0671 Lid screw M4x12,Hardware,S187,0.00001,0.0724,-0.393,-0.468,0.307,yes
+P0672 Sealing washer M4,Hardware,S188,0.00000,0.0680,-0.304,-0.699,0.451,yes
+P0673 Sealing washer M4,Hardware,S189,0.00000,0.0688,-0.346,-0.615,0.487,yes
+P0674 Rivet nut M4,Hardware,S190,0.00000,0.0534,-0.182,-0.441,0.265,yes
+P0675 Lid screw M4x12,Hardware,S187,0.00001,0.0724,-0.393,-0.468,0.307,yes
+P0676 Sealing washer M4,Hardware,S188,0.00000,0.0680,-0.304,-0.699,0.451,yes
+P0677 Sealing washer M4,Hardware,S189,0.00000,0.0688,-0.346,-0.615,0.487,yes
+P0678 Rivet nut M4,Hardware,S190,0.00000,0.0534,-0.182,-0.441,0.265,yes
+P0679 Pressed standoff M3x8,Hardware,S191,0.00000,0.0250,-0.184,-0.535,0.245,yes
+P0680 Board screw M3x6,Hardware,S192,0.00001,0.0194,-0.254,-0.479,0.364,yes
+P0681 Pressed standoff M3x8,Hardware,S191,0.00000,0.0250,-0.184,-0.535,0.245,yes
+P0682 Board screw M3x6,Hardware,S192,0.00001,0.0194,-0.254,-0.479,0.364,yes
+P0683 Pressed standoff M3x8,Hardware,S191,0.00000,0.0250,-0.184,-0.535,0.245,yes
+P0684 Board screw M3x6,Hardware,S192,0.00001,0.0194,-0.254,-0.479,0.364,yes
+P0685 Pressed standoff M3x8,Hardware,S191,0.00000,0.0250,-0.184,-0.535,0.245,yes
+P0686 Board screw M3x6,Hardware,S192,0.00001,0.0194,-0.254,-0.479,0.364,yes
+P0899 Countersunk screw M6x20,Hardware,S286,0.00002,0.0722,-0.366,-0.360,0.342,yes
+P0900 Screw M6x45,Hardware,S287,0.00003,0.0398,-0.256,-0.052,0.035,yes
+P0901 Countersunk screw M6x20,Hardware,S286,0.00002,0.0722,-0.366,-0.360,0.342,yes
+P0902 Screw M6x45,Hardware,S287,0.00003,0.0398,-0.256,-0.052,0.035,yes
+P0919 Grommet return,Hardware,S298,0.00000,0.0588,-0.069,-0.128,0.110,yes
+P0920 Grommet fill,Hardware,S299,0.00000,0.0744,-0.133,-0.267,0.179,yes
+P0921 Grommet sample,Hardware,S300,0.00000,0.0573,-0.138,-0.243,0.189,yes
+P0922 Grommet air,Hardware,S301,0.00000,0.0546,-0.156,-0.265,0.201,yes
+P1044 Pump nut M5,Hardware,S366,0.00000,0.0313,-0.148,-0.077,0.222,yes
+P1045 Pump nut M5,Hardware,S366,0.00000,0.0313,-0.148,-0.077,0.222,yes
+P1046 Pump nut M5,Hardware,S366,0.00000,0.0313,-0.148,-0.077,0.222,yes
+P1047 Pump nut M5,Hardware,S366,0.00000,0.0313,-0.148,-0.077,0.222,yes
+P1048 Pump nut M5,Hardware,S366,0.00000,0.0313,-0.148,-0.077,0.222,yes
+P1049 Pump nut M5,Hardware,S366,0.00000,0.0313,-0.148,-0.077,0.222,yes
+P1050 Pump nut M5,Hardware,S366,0.00000,0.0313,-0.148,-0.077,0.222,yes
+P1051 Pump nut M5,Hardware,S366,0.00000,0.0313,-0.148,-0.077,0.222,yes
+P1052 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1053 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P1054 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1055 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P1056 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1057 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P1058 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1059 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P1061 Hose clip,Hardware,S368,0.00000,0.0642,-0.052,-0.086,0.090,yes
+P1062 Hose clip,Hardware,S368,0.00000,0.0642,-0.052,-0.086,0.090,yes
+P1064 Hose clip,Hardware,S368,0.00000,0.0642,-0.052,-0.086,0.090,yes
+P1088 MX-01 hanger plate,Hardware,S391,0.00000,0.0324,-0.009,0.022,0.014,yes
+P1089 Screw M5x10,Hardware,S392,0.00001,0.0296,-0.296,-0.462,0.410,yes
+P1090 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P1091 Spacer 5 mm,Hardware,S393,0.00001,0.0587,-0.148,-0.399,0.234,yes
+P1092 Screw M4x45,Hardware,S394,0.00000,0.0267,-0.166,-0.472,1.396,yes
+P1093 Nut M4,Hardware,S108,0.00001,0.0171,-0.145,0.111,0.174,yes
+P1094 MX-01 hanger plate,Hardware,S395,0.00000,0.0324,-0.009,0.022,0.014,yes
+P1095 Screw M5x10,Hardware,S392,0.00001,0.0296,-0.296,-0.462,0.410,yes
+P1096 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P1097 Spacer 5 mm,Hardware,S393,0.00001,0.0587,-0.148,-0.399,0.234,yes
+P1098 Screw M4x45,Hardware,S394,0.00000,0.0267,-0.166,-0.472,1.396,yes
+P1099 Nut M4,Hardware,S108,0.00001,0.0171,-0.145,0.111,0.174,yes
+P1163 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1164 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1165 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1166 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1181 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1182 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1183 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1184 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1220 Screw M6x45,Hardware,S287,0.00000,0.0398,-0.256,-0.052,0.035,yes
+P1221 Nut M6,Hardware,S444,0.00000,0.0181,-0.124,0.099,0.154,yes
+P1222 Spacer 2.5 mm,Hardware,S445,0.00000,0.0591,-0.109,-0.226,0.162,yes
+P1223 Screw M6x45,Hardware,S287,0.00000,0.0398,-0.256,-0.052,0.035,yes
+P1224 Nut M6,Hardware,S444,0.00000,0.0181,-0.124,0.099,0.154,yes
+P1225 Spacer 2.5 mm,Hardware,S445,0.00000,0.0591,-0.109,-0.226,0.162,yes
+P1226 Screw M6x45,Hardware,S287,0.00000,0.0398,-0.256,-0.052,0.035,yes
+P1227 Nut M6,Hardware,S444,0.00000,0.0181,-0.124,0.099,0.154,yes
+P1228 Spacer 2.5 mm,Hardware,S445,0.00000,0.0591,-0.109,-0.226,0.162,yes
+P1229 Screw M6x45,Hardware,S287,0.00000,0.0398,-0.256,-0.052,0.035,yes
+P1230 Nut M6,Hardware,S444,0.00000,0.0181,-0.124,0.099,0.154,yes
+P1231 Spacer 2.5 mm,Hardware,S445,0.00000,0.0591,-0.109,-0.226,0.162,yes
+P1240 Screw M6x45,Hardware,S287,0.00000,0.0398,-0.256,-0.052,0.035,yes
+P1241 Nut M6,Hardware,S444,0.00000,0.0181,-0.124,0.099,0.154,yes
+P1242 Spacer 2.5 mm,Hardware,S445,0.00000,0.0591,-0.109,-0.226,0.162,yes
+P1243 Screw M6x45,Hardware,S287,0.00003,0.0398,-0.256,-0.052,0.035,yes
+P1244 Nut M6,Hardware,S444,0.00003,0.0181,-0.124,0.099,0.154,yes
+P1245 Spacer 2.5 mm,Hardware,S445,0.00003,0.0591,-0.109,-0.226,0.162,yes
+P1246 Screw M6x45,Hardware,S287,0.00000,0.0398,-0.256,-0.052,0.035,yes
+P1247 Nut M6,Hardware,S444,0.00000,0.0181,-0.124,0.099,0.154,yes
+P1248 Spacer 2.5 mm,Hardware,S445,0.00000,0.0591,-0.109,-0.226,0.162,yes
+P1249 Screw M6x45,Hardware,S287,0.00003,0.0398,-0.256,-0.052,0.035,yes
+P1250 Nut M6,Hardware,S444,0.00003,0.0181,-0.124,0.099,0.154,yes
+P1251 Spacer 2.5 mm,Hardware,S445,0.00003,0.0591,-0.109,-0.226,0.162,yes
+P1470 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1471 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P1472 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1473 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P1497 Air tube grommet,Hardware,S505,0.00000,0.0973,-0.191,-0.248,0.233,yes
+P1498 Air tube grommet,Hardware,S505,0.00000,0.0973,-0.191,-0.248,0.233,yes
+P1511 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1512 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P1514 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1515 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P1516 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1517 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P1519 Screw M5x12,Hardware,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P1520 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P1601 Panel stud nut M8,Hardware,S590,0.00000,0.0207,-0.172,0.144,0.188,yes
+P1602 Panel stud nut M8,Hardware,S591,0.00000,0.0266,0.037,0.000,0.509,yes
+P1603 Panel stud nut M8,Hardware,S590,0.00000,0.0207,-0.172,0.144,0.188,yes
+P1604 Panel stud nut M8,Hardware,S591,0.00000,0.0266,0.037,0.000,0.509,yes
+P1605 Panel stud nut M8,Hardware,S590,0.00000,0.0207,-0.172,0.144,0.188,yes
+P1606 Panel stud nut M8,Hardware,S591,0.00000,0.0266,0.037,0.000,0.509,yes
+P1607 Panel stud nut M8,Hardware,S590,0.00000,0.0207,-0.172,0.144,0.188,yes
+P1608 Panel stud nut M8,Hardware,S591,0.00000,0.0266,0.037,0.000,0.509,yes
+P1709 Board screw M3x6,Hardware,S192,0.00000,0.0194,-0.254,-0.479,0.364,yes
+P1710 Board screw M3x6,Hardware,S192,0.00000,0.0194,-0.254,-0.479,0.364,yes
+P1711 Board screw M3x6,Hardware,S192,0.00000,0.0194,-0.254,-0.479,0.364,yes
+P1712 Board screw M3x6,Hardware,S192,0.00000,0.0194,-0.254,-0.479,0.364,yes
+P1713 Board screw M4x8,Hardware,S638,0.00000,0.0208,-0.456,-0.454,0.538,yes
+P1714 Nut M4,Hardware,S639,0.00000,0.0171,-0.145,0.111,0.174,yes
+P1715 Ring lug M4,Hardware,S640,0.00000,0.0672,-0.228,-0.384,0.291,yes
+P1717 Board screw M4x8,Hardware,S638,0.00000,0.0208,-0.456,-0.454,0.538,yes
+P1718 Nut M4,Hardware,S639,0.00000,0.0171,-0.145,0.111,0.174,yes
+P1719 Ring lug M4,Hardware,S640,0.00000,0.0672,-0.228,-0.384,0.291,yes
+P1721 Board screw M4x8,Hardware,S638,0.00000,0.0208,-0.456,-0.454,0.538,yes
+P1722 Nut M4,Hardware,S639,0.00000,0.0171,-0.145,0.111,0.174,yes
+P1723 Ring lug M4,Hardware,S640,0.00000,0.0672,-0.228,-0.384,0.291,yes
+P1725 Board screw M4x8,Hardware,S638,0.00001,0.0208,-0.456,-0.454,0.538,yes
+P1726 Nut M4,Hardware,S639,0.00001,0.0171,-0.145,0.111,0.174,yes
+P1727 Ring lug M4,Hardware,S640,0.00001,0.0672,-0.228,-0.384,0.291,yes
+P1803 Standoff screw M6,Hardware,S678,0.00000,0.0292,-0.196,-0.139,0.249,yes
+P1805 Standoff screw M6,Hardware,S678,0.00000,0.0292,-0.196,-0.139,0.249,yes
+P1807 Standoff screw M6,Hardware,S678,0.00000,0.0292,-0.196,-0.139,0.249,yes
+P1809 Standoff screw M6,Hardware,S678,0.00000,0.0292,-0.196,-0.139,0.249,yes
+P1814 Plate grommet,Hardware,S683,0.00000,0.0825,-0.076,-0.152,0.136,yes
+P1815 Plate grommet,Hardware,S684,0.00000,0.0831,-0.115,-0.148,0.150,yes
+P1816 Plate grommet,Hardware,S685,0.00000,0.0980,-0.180,-0.188,0.212,yes
+P1835 Lid screw M3x12,Hardware,S704,0.00004,0.0470,-0.210,-0.429,0.222,yes
+P1836 Board screw M3x6,Hardware,S192,0.00002,0.0194,-0.254,-0.479,0.364,yes
+P1837 Lid screw M3x12,Hardware,S704,0.00004,0.0470,-0.210,-0.429,0.222,yes
+P1838 Board screw M3x6,Hardware,S192,0.00002,0.0194,-0.254,-0.479,0.364,yes
+P1839 Lid screw M3x12,Hardware,S704,0.00004,0.0470,-0.210,-0.429,0.222,yes
+P1840 Board screw M3x6,Hardware,S192,0.00002,0.0194,-0.254,-0.479,0.364,yes
+P1841 Lid screw M3x12,Hardware,S704,0.00004,0.0470,-0.210,-0.429,0.222,yes
+P1842 Board screw M3x6,Hardware,S192,0.00002,0.0194,-0.254,-0.479,0.364,yes
+P1846 Box screw M4x16,Hardware,S708,0.00000,0.0366,-0.422,-0.434,0.224,yes
+P1847 Nut M4,Hardware,S108,0.00000,0.0171,-0.145,0.111,0.174,yes
+P1849 Box screw M4x16,Hardware,S708,0.00000,0.0366,-0.422,-0.434,0.224,yes
+P1850 Nut M4,Hardware,S108,0.00000,0.0171,-0.145,0.111,0.174,yes
+P1868 Light screw M3x30,Hardware,S724,0.00002,0.0211,-0.243,-0.444,0.330,yes
+P1869 Nut M3,Hardware,S725,0.00000,0.0167,-0.057,0.141,0.091,yes
+P1871 Light screw M3x10,Hardware,S727,0.00002,0.0317,0.422,-0.247,0.858,yes
+P1873 Light screw M3x30,Hardware,S724,0.00002,0.0211,-0.243,-0.444,0.330,yes
+P1874 Nut M3,Hardware,S725,0.00000,0.0167,-0.057,0.141,0.091,yes
+P1902 Screw M5x10,Hardware,S392,0.00000,0.0296,-0.296,-0.462,0.410,yes
+P1903 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P1904 Screw M5x10,Hardware,S392,0.00000,0.0296,-0.296,-0.462,0.410,yes
+P1905 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P1906 Screw M5x10,Hardware,S392,0.00000,0.0296,-0.296,-0.462,0.410,yes
+P1907 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P1908 Screw M5x10,Hardware,S392,0.00000,0.0296,-0.296,-0.462,0.410,yes
+P1909 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P1991 Screw M5x12,Hardware,S060,0.00001,0.0286,-0.283,-0.446,0.411,yes
+P1992 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P1993 Screw M5x12,Hardware,S060,0.00001,0.0286,-0.283,-0.446,0.411,yes
+P1994 Nut M5,Hardware,S101,0.00000,0.0158,-0.086,0.112,0.152,yes
+P0246 Enclosure mounting plate,Skins,S057,0.00000,0.0446,0.001,0.010,0.002,yes
+P0450 Bay divider,Skins,S098,0.00000,0.0407,0.001,0.010,0.002,yes
+P0247 Rear skin,Rear skin,S058,0.00000,0.0452,0.001,0.041,0.002,yes
+P0305 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0307 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0309 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0311 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0313 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0315 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0317 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0319 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0321 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0323 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0325 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0327 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0329 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0331 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0333 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0335 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0337 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0339 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0341 Screw M5x12,Rear skin,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0248 Top deck,Deck,S059,0.00000,0.0446,0.019,0.029,0.038,yes
+P0267 Screw M5x12,Deck,S060,0.00006,0.0286,-0.283,-0.446,0.411,yes
+P0269 Screw M5x12,Deck,S060,0.00006,0.0286,-0.283,-0.446,0.411,yes
+P0271 Screw M5x12,Deck,S060,0.00006,0.0286,-0.283,-0.446,0.411,yes
+P0273 Screw M5x12,Deck,S060,0.00006,0.0286,-0.283,-0.446,0.411,yes
+P0275 Screw M5x12,Deck,S060,0.00006,0.0286,-0.283,-0.446,0.411,yes
+P0295 Screw M5x12,Deck,S060,0.00006,0.0286,-0.283,-0.446,0.411,yes
+P0297 Screw M5x12,Deck,S060,0.00006,0.0286,-0.283,-0.446,0.411,yes
+P0299 Screw M5x12,Deck,S060,0.00006,0.0286,-0.283,-0.446,0.411,yes
+P0301 Screw M5x12,Deck,S060,0.00006,0.0286,-0.283,-0.446,0.411,yes
+P0303 Screw M5x12,Deck,S060,0.00006,0.0286,-0.283,-0.446,0.411,yes
+P0576 Beacon,Deck,S145,0.00006,0.0814,-0.026,-0.023,0.077,yes
+P0577 Beacon,Deck,S146,0.00006,0.0659,-0.091,-0.149,0.138,yes
+P0588 Fill collar A,Deck,S156,0.00006,0.0580,0.240,1.015,0.032,yes
+P0603 Fill collar B,Deck,S169,0.00006,0.0580,0.240,1.015,0.032,yes
+P0618 Fill collar C,Deck,S178,0.00006,0.0579,0.240,1.015,0.032,yes
+P0261 Screw M5x12,Outlet panel,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0263 Screw M5x12,Outlet panel,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0265 Screw M5x12,Outlet panel,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0289 Screw M5x12,Outlet panel,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0291 Screw M5x12,Outlet panel,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0293 Screw M5x12,Outlet panel,S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0440 Outlet panel,Outlet panel,S088,0.00000,0.0439,0.007,0.016,0.010,yes
+P0441 Outlet number,Outlet panel,S089,0.00000,0.0011,-0.000,-0.166,0.000,yes
+P0442 Outlet number,Outlet panel,S090,0.00002,0.0198,-0.098,-0.258,0.136,yes
+P0443 Outlet number,Outlet panel,S091,0.00001,0.0201,-0.164,-0.327,0.227,yes
+P0444 Outlet number,Outlet panel,S092,0.00000,0.0126,-0.032,-0.198,0.041,yes
+P0445 Outlet number,Outlet panel,S093,0.00001,0.0261,-0.089,-0.242,0.120,yes
+P0446 Outlet number,Outlet panel,S094,0.00005,0.0189,-0.091,-0.258,0.132,yes
+P0447 Outlet number,Outlet panel,S095,0.00000,0.0198,-0.156,-0.321,0.226,yes
+P0448 Outlet number,Outlet panel,S096,0.00001,0.0197,-0.019,-0.196,0.025,yes
+P0449 Outlet number,Outlet panel,S097,0.00001,0.0198,-0.147,-0.310,0.213,yes
+P0363 Front door hinge,Front door,S063,0.00000,0.0616,-0.054,-0.190,0.074,yes
+P0364 Front door hinge,Front door,S064,0.00000,0.0513,-0.037,-0.162,0.049,yes
+P0365 Hinge screw M5,Front door,S065,0.00000,0.0293,-0.306,-0.463,0.438,yes
+P0366 Screw M5x14,Front door,S066,0.00000,0.0938,-0.197,-0.472,0.159,yes
+P0368 Hinge screw M5,Front door,S065,0.00000,0.0293,-0.306,-0.463,0.438,yes
+P0369 Screw M5x14,Front door,S066,0.00000,0.0938,-0.197,-0.472,0.159,yes
+P0371 Front door hinge,Front door,S063,0.00000,0.0616,-0.054,-0.190,0.074,yes
+P0372 Front door hinge,Front door,S064,0.00000,0.0513,-0.037,-0.162,0.049,yes
+P0373 Hinge screw M5,Front door,S065,0.00000,0.0293,-0.306,-0.463,0.438,yes
+P0374 Screw M5x14,Front door,S066,0.00000,0.0938,-0.197,-0.472,0.159,yes
+P0376 Hinge screw M5,Front door,S065,0.00000,0.0293,-0.306,-0.463,0.438,yes
+P0377 Screw M5x14,Front door,S066,0.00000,0.0938,-0.197,-0.472,0.159,yes
+P0379 Front door hinge,Front door,S063,0.00000,0.0616,-0.054,-0.190,0.074,yes
+P0380 Front door hinge,Front door,S064,0.00000,0.0513,-0.037,-0.162,0.049,yes
+P0381 Hinge screw M5,Front door,S065,0.00000,0.0293,-0.306,-0.463,0.438,yes
+P0382 Screw M5x14,Front door,S066,0.00000,0.0938,-0.197,-0.472,0.159,yes
+P0384 Hinge screw M5,Front door,S065,0.00000,0.0293,-0.306,-0.463,0.438,yes
+P0385 Screw M5x14,Front door,S066,0.00000,0.0938,-0.197,-0.472,0.159,yes
+P0403 Front door frame,Front door,S068,0.00000,0.0397,-0.015,-0.012,0.020,yes
+P0404 Front door window,Front door,S069,0.00000,0.0455,-0.001,-0.007,0.001,yes
+P0405 Front door window seal,Front door,S070,0.00000,0.0497,-0.010,-0.022,0.014,yes
+P0406 Front door gasket,Front door,S071,0.00000,0.0357,-0.002,-0.017,0.003,yes
+P0407 Front door latch,Front door,S072,0.00000,0.0973,-0.034,-0.032,0.098,yes
+P0408 Front door latch,Front door,S073,0.00000,0.0331,-0.067,-0.088,0.099,yes
+P0409 Front door latch,Front door,S074,0.00000,0.0269,-0.110,-0.137,0.173,yes
+P0410 Front door latch,Front door,S075,0.00000,0.0301,0.030,0.161,0.048,yes
+P0411 Front door latch,Front door,S076,0.00000,0.0319,-0.181,-0.246,0.205,yes
+P0412 Front door latch,Front door,S077,0.00000,0.0292,-0.071,-0.083,0.094,yes
+P0413 Front door latch,Front door,S078,0.00000,0.0317,-0.076,-0.055,0.132,yes
+P0414 Front door key lock,Front door,S072,0.00000,0.0973,-0.034,-0.032,0.098,yes
+P0415 Front door key lock,Front door,S079,0.00000,0.0912,-0.059,-0.036,0.146,yes
+P0416 Front door key lock,Front door,S074,0.00000,0.0269,-0.110,-0.137,0.173,yes
+P0417 Front door key lock,Front door,S075,0.00000,0.0301,0.030,0.161,0.048,yes
+P0418 Front door key lock,Front door,S080,0.00000,0.0319,-0.181,-0.246,0.205,yes
+P0419 Front door key lock,Front door,S077,0.00000,0.0292,-0.071,-0.083,0.094,yes
+P0420 Front door key lock,Front door,S078,0.00000,0.0317,-0.076,-0.055,0.132,yes
+P0439 Name on door,Front door,S087,0.00003,0.0462,-0.091,-0.249,0.131,yes
+P0387 Service door hinge,Service door,S067,0.00000,0.0619,-0.054,-0.191,0.074,yes
+P0388 Service door hinge,Service door,S064,0.00000,0.0513,-0.037,-0.162,0.049,yes
+P0389 Hinge screw M5,Service door,S065,0.00000,0.0293,-0.306,-0.463,0.438,yes
+P0390 Screw M5x14,Service door,S066,0.00006,0.0938,-0.197,-0.472,0.159,yes
+P0392 Hinge screw M5,Service door,S065,0.00000,0.0293,-0.306,-0.463,0.438,yes
+P0393 Screw M5x14,Service door,S066,0.00006,0.0938,-0.197,-0.472,0.159,yes
+P0395 Service door hinge,Service door,S067,0.00000,0.0619,-0.054,-0.191,0.074,yes
+P0396 Service door hinge,Service door,S064,0.00000,0.0513,-0.037,-0.162,0.049,yes
+P0397 Hinge screw M5,Service door,S065,0.00000,0.0293,-0.306,-0.463,0.438,yes
+P0398 Screw M5x14,Service door,S066,0.00006,0.0938,-0.197,-0.472,0.159,yes
+P0400 Hinge screw M5,Service door,S065,0.00000,0.0293,-0.306,-0.463,0.438,yes
+P0401 Screw M5x14,Service door,S066,0.00006,0.0938,-0.197,-0.472,0.159,yes
+P0421 Service door frame,Service door,S081,0.00000,0.0399,-0.014,-0.011,0.019,yes
+P0422 Service door window,Service door,S082,0.00000,0.0458,-0.001,-0.007,0.001,yes
+P0423 Service door window seal,Service door,S083,0.00000,0.0498,-0.021,-0.033,0.025,yes
+P0424 Service door gasket,Service door,S084,0.00000,0.0343,-0.008,-0.024,0.009,yes
+P0425 Service door key lock,Service door,S072,0.00000,0.0973,-0.034,-0.032,0.098,yes
+P0426 Service door key lock,Service door,S079,0.00000,0.0912,-0.059,-0.036,0.146,yes
+P0427 Service door key lock,Service door,S074,0.00001,0.0269,-0.110,-0.137,0.173,yes
+P0428 Service door key lock,Service door,S075,0.00001,0.0301,0.030,0.161,0.048,yes
+P0429 Service door key lock,Service door,S085,0.00000,0.0319,-0.181,-0.246,0.205,yes
+P0430 Service door key lock,Service door,S077,0.00001,0.0292,-0.071,-0.083,0.094,yes
+P0431 Service door key lock,Service door,S078,0.00000,0.0317,-0.076,-0.055,0.132,yes
+P0432 Service door latch,Service door,S072,0.00000,0.0973,-0.034,-0.032,0.098,yes
+P0433 Service door latch,Service door,S073,0.00001,0.0331,-0.067,-0.088,0.099,yes
+P0434 Service door latch,Service door,S074,0.00001,0.0269,-0.110,-0.137,0.173,yes
+P0435 Service door latch,Service door,S075,0.00001,0.0301,0.030,0.161,0.048,yes
+P0436 Service door latch,Service door,S086,0.00000,0.0319,-0.181,-0.246,0.205,yes
+P0437 Service door latch,Service door,S077,0.00001,0.0292,-0.071,-0.083,0.094,yes
+P0438 Service door latch,Service door,S078,0.00000,0.0317,-0.076,-0.055,0.132,yes
+P0487 Drip tray pan,Drip tray (slides out),S102,0.00000,0.0678,-0.005,-0.036,0.007,yes
+P0488 Drip tray front,Drip tray (slides out),S103,0.00000,0.0395,-0.004,-0.000,0.005,yes
+"P0489 Tray front stud M5, welded",Drip tray (slides out),S104,0.00000,0.0375,-0.183,-0.265,0.600,yes
+P0490 Tray front spacer,Drip tray (slides out),S105,0.00000,0.0502,-0.114,-0.309,0.160,yes
+P0491 Dome nut M5,Drip tray (slides out),S106,0.00000,0.0255,-0.077,-0.167,0.112,yes
+"P0492 Tray front stud M5, welded",Drip tray (slides out),S104,0.00000,0.0375,-0.183,-0.265,0.600,yes
+P0493 Tray front spacer,Drip tray (slides out),S105,0.00000,0.0502,-0.114,-0.309,0.160,yes
+P0494 Dome nut M5,Drip tray (slides out),S106,0.00000,0.0255,-0.077,-0.167,0.112,yes
+"P0495 Tray front stud M5, welded",Drip tray (slides out),S104,0.00000,0.0375,-0.183,-0.265,0.600,yes
+P0496 Tray front spacer,Drip tray (slides out),S105,0.00000,0.0502,-0.114,-0.309,0.160,yes
+P0497 Dome nut M5,Drip tray (slides out),S106,0.00000,0.0255,-0.077,-0.167,0.112,yes
+"P0498 Tray front stud M5, welded",Drip tray (slides out),S104,0.00000,0.0375,-0.183,-0.265,0.600,yes
+P0499 Tray front spacer,Drip tray (slides out),S105,0.00000,0.0502,-0.114,-0.309,0.160,yes
+P0500 Dome nut M5,Drip tray (slides out),S106,0.00000,0.0255,-0.077,-0.167,0.112,yes
+"P0501 Tray slide stud M4, welded",Drip tray (slides out),S107,0.00000,0.0075,-0.500,-0.322,0.550,yes
+P0502 Slide nut M4,Drip tray (slides out),S108,0.00000,0.0171,-0.145,0.111,0.174,yes
+"P0503 Tray slide stud M4, welded",Drip tray (slides out),S107,0.00000,0.0075,-0.500,-0.322,0.550,yes
+P0504 Slide nut M4,Drip tray (slides out),S108,0.00000,0.0171,-0.145,0.111,0.174,yes
+"P0505 Tray slide stud M4, welded",Drip tray (slides out),S107,0.00000,0.0075,-0.500,-0.322,0.550,yes
+P0506 Slide nut M4,Drip tray (slides out),S108,0.00000,0.0171,-0.145,0.111,0.174,yes
+"P0507 Tray slide stud M4, welded",Drip tray (slides out),S107,0.00000,0.0075,-0.500,-0.322,0.550,yes
+P0508 Slide nut M4,Drip tray (slides out),S108,0.00001,0.0171,-0.145,0.111,0.174,yes
+"P0509 Tray slide stud M4, welded",Drip tray (slides out),S107,0.00000,0.0075,-0.500,-0.322,0.550,yes
+P0510 Slide nut M4,Drip tray (slides out),S108,0.00001,0.0171,-0.145,0.111,0.174,yes
+"P0511 Tray slide stud M4, welded",Drip tray (slides out),S107,0.00000,0.0075,-0.500,-0.322,0.550,yes
+P0512 Slide nut M4,Drip tray (slides out),S108,0.00001,0.0171,-0.145,0.111,0.174,yes
+P0513 Tray drain fitting,Drip tray (slides out),S109,0.00000,0.0772,-0.081,-0.156,0.117,yes
+P0514 Tray drain fitting,Drip tray (slides out),S110,0.00000,0.0207,-0.056,0.083,0.076,yes
+P0515 Tray drain fitting,Drip tray (slides out),S111,0.00000,0.0558,-0.064,-0.026,0.116,yes
+P0516 Tray handle,Drip tray (slides out),S112,0.00000,0.0870,-0.211,-0.556,0.285,yes
+P0517 Handle screw M5,Drip tray (slides out),S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+P0518 Handle screw M5,Drip tray (slides out),S060,0.00000,0.0286,-0.283,-0.446,0.411,yes
+"P0519 Tray slide, 550 mm",Drip tray (slides out),S113,0.00004,0.0128,-0.008,-0.016,0.011,yes
+"P0520 Tray slide, 550 mm",Drip tray (slides out),S114,0.00004,0.0128,-0.006,0.011,0.009,yes
+"P0521 Tray slide, 550 mm",Drip tray (slides out),S115,0.00004,0.0399,-0.009,-0.041,0.012,yes
+"P0522 Tray slide, 550 mm",Drip tray (slides out),S113,0.00005,0.0128,-0.008,-0.016,0.011,yes
+"P0523 Tray slide, 550 mm",Drip tray (slides out),S116,0.00005,0.0128,-0.006,0.011,0.009,yes
+"P0524 Tray slide, 550 mm",Drip tray (slides out),S117,0.00005,0.0391,-0.009,-0.041,0.012,yes
+P0526 Tray stop lug,Drip tray (slides out),S119,0.00000,0.0110,-0.032,-0.015,0.045,yes
+P0529 Tray stop lug,Drip tray (slides out),S122,0.00000,0.0110,-0.033,-0.015,0.046,yes
+P0531 Tray drain valve,Drip tray (slides out),S124,0.00000,0.0373,-0.106,-0.258,0.159,yes
+P0532 Tray drain valve,Drip tray (slides out),S125,0.00000,0.0226,-0.151,-0.216,0.204,yes
+P0533 Tray drain valve,Drip tray (slides out),S126,0.00000,0.0256,-0.249,-0.449,0.351,yes
+P0534 Tray drain valve,Drip tray (slides out),S127,0.00000,0.0197,-0.060,-0.195,0.076,yes
+P0535 Leak sensor,Drip tray (slides out),S128,0.00001,0.0966,-0.120,-0.197,0.194,yes
+P0525 Tray end stop,Drip tray,S118,0.00000,0.0110,-0.038,-0.029,0.052,yes
+P0527 Tray rear bumper,Drip tray,S120,0.00000,0.0646,-0.021,-0.119,0.043,yes
+P0528 Tray end stop,Drip tray,S121,0.00000,0.0110,-0.037,-0.029,0.051,yes
+P0530 Tray rear bumper,Drip tray,S123,0.00000,0.0645,-0.021,-0.119,0.043,yes
+P0536 Push handle outlet end,Handles,S129,0.00000,0.0479,0.012,0.103,0.051,yes
+P0537 Handle grip outlet end,Handles,S130,0.00002,0.0793,-0.021,0.067,0.071,yes
+P0538 Handle flange,Handles,S131,0.00000,0.0306,0.006,0.025,0.020,yes
+P0539 Handle weld,Handles,S132,0.00006,0.0862,-0.015,-0.070,0.036,yes
+P0540 Handle backing plate,Handles,S133,0.00000,0.0226,-0.014,-0.003,0.018,yes
+P0545 Handle flange,Handles,S136,0.00000,0.0300,0.007,0.026,0.020,yes
+P0546 Handle weld,Handles,S132,0.00006,0.0862,-0.015,-0.070,0.036,yes
+P0547 Handle backing plate,Handles,S137,0.00000,0.0226,-0.014,-0.003,0.019,yes
+P0552 Push handle screen end,Handles,S138,0.00000,0.0254,-0.031,0.011,0.086,yes
+P0553 Handle grip screen end,Handles,S130,0.00002,0.0793,-0.021,0.067,0.071,yes
+P0554 Handle flange,Handles,S139,0.00000,0.0306,0.006,0.025,0.019,yes
+P0555 Handle weld,Handles,S132,0.00006,0.0862,-0.015,-0.070,0.036,yes
+P0556 Handle backing plate,Handles,S140,0.00000,0.0228,-0.014,-0.009,0.018,yes
+P0561 Handle flange,Handles,S141,0.00000,0.0303,0.006,0.026,0.019,yes
+P0562 Handle weld,Handles,S132,0.00006,0.0862,-0.015,-0.070,0.036,yes
+P0563 Handle backing plate,Handles,S142,0.00000,0.0227,-0.014,-0.009,0.018,yes
+P0568 Lift eye DIN 580 M10,Handles,S143,0.00006,0.0947,-0.174,-0.351,0.259,yes
+P0570 Lift eye DIN 580 M10,Handles,S143,0.00006,0.0947,-0.174,-0.351,0.259,yes
+P0572 Lift eye DIN 580 M10,Handles,S143,0.00006,0.0947,-0.174,-0.351,0.259,yes
+P0574 Lift eye DIN 580 M10,Handles,S143,0.00006,0.0947,-0.174,-0.351,0.259,yes
+P0578 Stirring paddle,Calibration,S147,0.00000,0.0808,-0.063,-0.202,0.090,yes
+P0579 Paddle clip,Calibration,S148,0.00000,0.0609,-0.055,-0.049,0.090,yes
+P0580 Paddle clip,Calibration,S148,0.00000,0.0609,-0.055,-0.049,0.090,yes
+P0582 TK-A stock tank,Stock tanks,S150,0.00000,0.0557,0.006,0.034,0.003,yes
+P0583 TK-A lid,Stock tanks,S151,0.00001,0.0858,0.033,0.002,0.013,yes
+P0585 TK-A keyed filler plate,Stock tanks,S153,0.00006,0.0471,-0.006,0.001,0.045,yes
+P0589 Outlet elbow A,Stock tanks,S157,0.00000,0.0615,-0.055,-0.091,0.087,yes
+P0590 HV-A shutoff,Stock tanks,S158,0.00000,0.0574,-0.078,-0.211,0.096,yes
+P0591 HV-A shutoff,Stock tanks,S159,0.00000,0.0414,-0.128,-0.227,0.175,yes
+P0592 HV-A shutoff,Stock tanks,S160,0.00001,0.0291,-0.249,-0.938,0.357,yes
+P0593 LT-A level strip,Stock tanks,S161,0.00003,0.0472,-0.002,-0.056,0.004,yes
+P0594 LT-A level strip,Stock tanks,S162,0.00003,0.0126,-0.003,0.003,0.003,yes
+P0595 LT-A level strip,Stock tanks,S163,0.00001,0.0016,0.049,0.167,0.038,yes
+P0596 LT-A level strip,Stock tanks,S164,0.00004,0.0014,0.025,0.140,0.016,yes
+P0597 TK-B stock tank,Stock tanks,S150,0.00000,0.0557,0.006,0.034,0.003,yes
+P0598 TK-B lid,Stock tanks,S151,0.00001,0.0858,0.033,0.002,0.013,yes
+P0600 TK-B keyed filler plate,Stock tanks,S166,0.00006,0.0540,-0.050,-0.051,0.094,yes
+P0604 Outlet elbow B,Stock tanks,S170,0.00000,0.0616,-0.055,-0.091,0.088,yes
+P0605 HV-B shutoff,Stock tanks,S158,0.00000,0.0574,-0.078,-0.211,0.096,yes
+P0606 HV-B shutoff,Stock tanks,S171,0.00000,0.0414,-0.128,-0.227,0.175,yes
+P0607 HV-B shutoff,Stock tanks,S160,0.00001,0.0291,-0.249,-0.938,0.357,yes
+P0608 LT-B level strip,Stock tanks,S161,0.00003,0.0472,-0.002,-0.056,0.004,yes
+P0609 LT-B level strip,Stock tanks,S162,0.00003,0.0126,-0.003,0.003,0.003,yes
+P0610 LT-B level strip,Stock tanks,S172,0.00001,0.0110,-0.009,0.109,0.025,yes
+P0611 LT-B level strip,Stock tanks,S173,0.00001,0.0110,0.003,0.119,0.009,yes
+P0612 TK-C stock tank,Stock tanks,S150,0.00000,0.0557,0.006,0.034,0.003,yes
+P0613 TK-C lid,Stock tanks,S151,0.00001,0.0858,0.033,0.002,0.013,yes
+P0615 TK-C keyed filler plate,Stock tanks,S175,0.00006,0.0540,-0.048,-0.032,0.092,yes
+P0619 Outlet elbow C,Stock tanks,S179,0.00000,0.0618,-0.055,-0.091,0.087,yes
+P0620 HV-C shutoff,Stock tanks,S158,0.00000,0.0574,-0.078,-0.211,0.096,yes
+P0621 HV-C shutoff,Stock tanks,S180,0.00000,0.0414,-0.128,-0.227,0.175,yes
+P0622 HV-C shutoff,Stock tanks,S160,0.00001,0.0291,-0.249,-0.938,0.357,yes
+P0623 LT-C level strip,Stock tanks,S161,0.00003,0.0472,-0.002,-0.056,0.004,yes
+P0624 LT-C level strip,Stock tanks,S162,0.00003,0.0126,-0.003,0.003,0.003,yes
+P0625 LT-C level strip,Stock tanks,S181,0.00002,0.0180,-0.057,0.064,0.101,yes
+P0626 LT-C level strip,Stock tanks,S182,0.00002,0.0180,-0.019,0.098,0.044,yes
+P0584 TK-A lid badge,Labels,S152,0.00000,0.0918,0.002,0.000,0.055,yes
+P0586 TK-A lid letter,Labels,S154,0.00002,0.0171,-0.026,-0.188,0.035,yes
+P0587 TK-A volume marks,Labels,S155,0.00000,0.0227,-0.115,-0.177,0.155,yes
+P0599 TK-B lid badge,Labels,S165,0.00000,0.0307,-0.027,-0.027,0.036,yes
+P0601 TK-B lid letter,Labels,S167,0.00002,0.0289,-0.063,-0.237,0.094,yes
+P0602 TK-B volume marks,Labels,S168,0.00000,0.0226,-0.114,-0.173,0.154,yes
+P0614 TK-C lid badge,Labels,S174,0.00000,0.0311,-0.027,-0.030,0.043,yes
+P0616 TK-C lid letter,Labels,S176,0.00002,0.0291,-0.067,-0.232,0.135,yes
+P0617 TK-C volume marks,Labels,S177,0.00000,0.0230,-0.120,-0.179,0.160,yes
+P0688 SB-1 pump and light board print,Labels,S194,0.00000,0.0040,0.472,2.868,0.432,yes
+P0737 Tag DP-A,Labels,S228,0.00000,0.0125,-0.030,-0.131,0.041,yes
+P0738 Tag DP-A,Labels,S229,0.00002,0.0164,-0.066,0.054,0.107,yes
+P0761 Tag DP-B,Labels,S228,0.00000,0.0125,-0.030,-0.131,0.041,yes
+P0762 Tag DP-B,Labels,S232,0.00002,0.0164,-0.097,0.027,0.139,yes
+P0785 Tag DP-C,Labels,S228,0.00000,0.0125,-0.030,-0.131,0.041,yes
+P0786 Tag DP-C,Labels,S235,0.00002,0.0175,-0.156,-0.032,0.223,yes
+P0855 BT-D cap text,Labels,S255,0.00005,0.0196,-0.015,0.105,0.026,yes
+P0856 Acid label,Labels,S256,0.00001,0.0202,-0.002,0.269,0.003,yes
+P0857 Acid label,Labels,S257,0.00000,0.0025,0.000,0.134,0.000,yes
+P0858 Acid label,Labels,S258,0.00000,0.0025,0.001,0.134,0.000,yes
+P0859 Acid label,Labels,S259,0.00000,0.0057,-0.078,0.029,0.104,yes
+P0860 Acid label,Labels,S260,0.00004,0.0276,-0.077,0.058,0.137,yes
+P0861 Acid label,Labels,S261,0.00005,0.0239,-0.079,0.048,0.122,yes
+P0862 Acid label,Labels,S262,0.00002,0.0224,-0.093,0.026,0.140,yes
+P0863 Acid label,Labels,S256,0.00002,0.0202,-0.002,0.269,0.003,yes
+P0864 Acid label,Labels,S257,0.00003,0.0025,0.000,0.134,0.000,yes
+P0865 Acid label,Labels,S258,0.00001,0.0025,0.001,0.134,0.000,yes
+P0866 Acid label,Labels,S259,0.00000,0.0057,-0.078,0.029,0.104,yes
+P0867 Acid label,Labels,S260,0.00003,0.0276,-0.077,0.058,0.137,yes
+P0868 Acid label,Labels,S261,0.00003,0.0239,-0.079,0.048,0.122,yes
+P0869 Acid label,Labels,S262,0.00003,0.0224,-0.093,0.026,0.140,yes
+P0873 BT-E cap text,Labels,S266,0.00003,0.0197,-0.048,0.057,0.079,yes
+P0875 BT-E label,Labels,S268,0.00000,0.0492,-0.016,0.153,0.035,yes
+P0879 BT-U cap text,Labels,S271,0.00004,0.0254,-0.003,0.109,0.012,yes
+P0881 BT-U label,Labels,S272,0.00000,0.0492,-0.016,0.153,0.035,yes
+P0885 BT-S cap text,Labels,S274,0.00006,0.0216,-0.047,0.067,0.084,yes
+P0887 BT-S label,Labels,S275,0.00000,0.0492,-0.016,0.153,0.035,yes
+P0918 TK-M volume marks,Labels,S297,0.00000,0.0393,-0.098,-0.158,0.132,yes
+P1195 Tag AT-01A,Labels,S428,0.00000,0.0127,-0.043,-0.148,0.053,yes
+P1196 Tag AT-01A,Labels,S429,0.00001,0.0119,-0.006,0.101,0.031,yes
+P1197 Tag AT-01B,Labels,S428,0.00000,0.0127,-0.043,-0.148,0.053,yes
+P1198 Tag AT-01B,Labels,S430,0.00003,0.0119,-0.026,0.082,0.053,yes
+P1199 Tag AT-02,Labels,S428,0.00000,0.0127,-0.043,-0.148,0.053,yes
+P1200 Tag AT-02,Labels,S431,0.00002,0.0188,-0.083,0.023,0.127,yes
+P1201 Tag AT-03,Labels,S428,0.00000,0.0127,-0.043,-0.148,0.053,yes
+P1202 Tag AT-03,Labels,S432,0.00001,0.0119,-0.048,0.055,0.085,yes
+P1203 Tag AT-04,Labels,S428,0.00000,0.0127,-0.043,-0.148,0.053,yes
+P1204 Tag AT-04,Labels,S433,0.00002,0.0188,-0.072,0.037,0.110,yes
+P1274 ZV-1 tag,Labels,S458,0.00004,0.0127,-0.052,-0.158,0.064,yes
+P1275 ZV-1 tag,Labels,S459,0.00001,0.0010,0.029,0.138,0.021,yes
+P1292 ZV-2 tag,Labels,S458,0.00004,0.0127,-0.052,-0.158,0.064,yes
+P1293 ZV-2 tag,Labels,S461,0.00003,0.0136,-0.009,0.099,0.035,yes
+P1310 ZV-3 tag,Labels,S458,0.00004,0.0127,-0.052,-0.158,0.064,yes
+P1311 ZV-3 tag,Labels,S463,0.00002,0.0120,-0.039,0.065,0.073,yes
+P1328 ZV-4 tag,Labels,S458,0.00004,0.0127,-0.052,-0.158,0.064,yes
+P1329 ZV-4 tag,Labels,S465,0.00001,0.0118,0.017,0.131,0.004,yes
+P1346 ZV-5 tag,Labels,S458,0.00004,0.0127,-0.052,-0.158,0.064,yes
+P1347 ZV-5 tag,Labels,S468,0.00001,0.0168,-0.088,0.029,0.134,yes
+P1364 ZV-6 tag,Labels,S458,0.00004,0.0127,-0.052,-0.158,0.064,yes
+P1365 ZV-6 tag,Labels,S470,0.00002,0.0167,-0.058,0.055,0.104,yes
+P1382 ZV-7 tag,Labels,S458,0.00004,0.0127,-0.052,-0.158,0.064,yes
+P1383 ZV-7 tag,Labels,S472,0.00003,0.0127,0.061,0.147,0.047,yes
+P1400 ZV-8 tag,Labels,S458,0.00004,0.0127,-0.052,-0.158,0.064,yes
+P1401 ZV-8 tag,Labels,S474,0.00001,0.0127,-0.046,0.066,0.081,yes
+P1418 ZV-9 tag,Labels,S458,0.00004,0.0127,-0.052,-0.158,0.064,yes
+P1419 ZV-9 tag,Labels,S476,0.00001,0.0159,-0.062,0.048,0.105,yes
+P1446 WV-01 tag,Labels,S477,0.00001,0.0127,-0.048,-0.154,0.061,yes
+P1447 WV-01 tag,Labels,S478,0.00002,0.0137,-0.060,0.049,0.119,yes
+P1572 Lamp label,Labels,S566,0.00004,0.0170,-0.004,0.121,0.024,yes
+P1576 Lamp label,Labels,S569,0.00004,0.0191,-0.090,0.027,0.132,yes
+P1580 Lamp label,Labels,S572,0.00004,0.0187,-0.052,0.067,0.074,yes
+P1591 Main switch label,Labels,S580,0.00002,0.0282,-0.063,0.069,0.114,yes
+P1599 Reset label,Labels,S588,0.00003,0.0170,-0.050,0.076,0.074,yes
+P1616 PLC name,Labels,S598,0.00004,0.0178,-0.076,0.044,0.126,yes
+P1623 PLC name,Labels,S600,0.00002,0.0203,-0.179,-0.047,0.254,yes
+P1630 PLC name,Labels,S600,0.00002,0.0203,-0.179,-0.047,0.254,yes
+P1637 PLC name,Labels,S600,0.00002,0.0203,-0.179,-0.047,0.254,yes
+P1644 PLC name,Labels,S600,0.00002,0.0203,-0.179,-0.047,0.254,yes
+P1651 PLC name,Labels,S601,0.00002,0.0203,-0.174,-0.055,0.249,yes
+P1700 OS-1 name,Labels,S633,0.00004,0.0178,-0.159,-0.031,0.234,yes
+P1701 OS-1 name,Labels,S634,0.00003,0.0173,-0.048,0.060,0.083,yes
+P1708 SP-1 input guard print,Labels,S637,0.00000,0.0043,0.529,2.906,0.483,yes
+P1818 Rating plate,Labels,S687,0.00000,0.0109,-0.004,0.130,0.005,yes
+P1819 Rating plate,Labels,S688,0.00000,0.0212,-0.042,0.353,0.090,yes
+P1820 Rating plate,Labels,S689,0.00001,0.0162,-0.034,0.345,0.069,yes
+P1821 Rating plate,Labels,S690,0.00000,0.0157,-0.074,0.258,0.125,yes
+P1834 WB-1 box label,Labels,S703,0.00001,0.0284,-0.079,0.055,0.139,yes
+P1844 WB-1 scale board print,Labels,S706,0.00000,0.0038,0.588,2.900,0.532,yes
+P1866 LD-1 inside light board print,Labels,S722,0.00000,0.0032,0.549,2.886,0.509,yes
+P1915 Care cabinet label,Labels,S746,0.00001,0.0259,-0.071,-0.119,0.095,yes
+P0627 DB-01 tray,Dosing pumps,S183,0.00000,0.0438,-0.004,-0.022,0.004,yes
+P0628 DB-01 lid,Dosing pumps,S184,0.00000,0.0304,0.003,0.042,0.004,yes
+P0629 DB-02 dry box,Dosing pumps,S185,0.00000,0.0785,-0.002,-0.000,0.002,yes
+P0630 DB-01 lid seal,Dosing pumps,S186,0.00000,0.0400,0.032,0.103,0.042,yes
+P0687 SB-1 pump and light board,Dosing pumps,S193,0.00001,0.0456,-0.010,-0.019,0.203,yes
+P0689 Plug J4,Dosing pumps,S195,0.00001,0.0072,-0.017,-0.016,0.023,yes
+P0690 Plug J5,Dosing pumps,S195,0.00000,0.0072,-0.017,-0.016,0.023,yes
+P0691 Plug J6,Dosing pumps,S195,0.00003,0.0072,-0.017,-0.016,0.023,yes
+P0692 Plug J7,Dosing pumps,S195,0.00001,0.0072,-0.017,-0.016,0.023,yes
+P0693 Plug J8,Dosing pumps,S195,0.00001,0.0072,-0.017,-0.016,0.023,yes
+P0694 Plug J9,Dosing pumps,S195,0.00001,0.0072,-0.017,-0.016,0.023,yes
+P0695 Plug J10,Dosing pumps,S195,0.00000,0.0072,-0.017,-0.016,0.023,yes
+P0696 Plug J11,Dosing pumps,S196,0.00002,0.0078,-0.017,-0.021,0.023,yes
+P0697 Plug J12,Dosing pumps,S197,0.00001,0.0072,-0.013,-0.016,0.019,yes
+P0698 Plug J3,Dosing pumps,S198,0.00001,0.0072,-0.015,-0.016,0.021,yes
+P0699 Plug J1,Dosing pumps,S199,0.00001,0.0072,-0.016,-0.016,0.022,yes
+P0700 Plug J13,Dosing pumps,S200,0.00005,0.0072,-0.013,-0.016,0.019,yes
+P0715 DB-01 cable entry,Dosing pumps,S215,0.00000,0.0848,-0.028,-0.024,0.080,yes
+P0716 DB-02 cable entry,Dosing pumps,S216,0.00000,0.0941,-0.121,-0.294,0.192,yes
+P0717 DP-A,Dosing pumps,S217,0.00001,0.0885,-0.022,0.014,0.033,yes
+P0718 DP-A,Dosing pumps,S218,0.00001,0.0429,-0.015,0.029,0.022,yes
+P0719 DP-A,Dosing pumps,S219,0.00000,0.0723,-0.036,-0.033,0.085,yes
+P0720 DP-A,Dosing pumps,S220,0.00001,0.0567,-0.252,-0.913,0.365,yes
+P0721 DP-A,Dosing pumps,S221,0.00001,0.0480,-0.123,-0.313,0.174,yes
+P0722 DP-A,Dosing pumps,S221,0.00004,0.0480,-0.123,-0.313,0.174,yes
+P0723 DP-A,Dosing pumps,S221,0.00004,0.0480,-0.123,-0.313,0.174,yes
+P0724 DP-A,Dosing pumps,S222,0.00000,0.0578,-0.083,-0.083,0.127,yes
+P0725 DP-A,Dosing pumps,S222,0.00000,0.0578,-0.083,-0.083,0.127,yes
+P0726 DP-A,Dosing pumps,S223,0.00000,0.0396,-0.149,-0.366,0.240,yes
+P0727 DP-A,Dosing pumps,S224,0.00000,0.0470,-0.210,-0.429,0.222,yes
+P0728 DP-A,Dosing pumps,S223,0.00000,0.0396,-0.149,-0.366,0.240,yes
+P0729 DP-A,Dosing pumps,S224,0.00000,0.0470,-0.210,-0.429,0.222,yes
+P0730 DP-A,Dosing pumps,S223,0.00002,0.0396,-0.149,-0.366,0.240,yes
+P0731 DP-A,Dosing pumps,S224,0.00002,0.0470,-0.210,-0.429,0.222,yes
+P0732 DP-A,Dosing pumps,S223,0.00002,0.0396,-0.149,-0.366,0.240,yes
+P0733 DP-A,Dosing pumps,S224,0.00002,0.0470,-0.210,-0.429,0.222,yes
+P0734 DP-A,Dosing pumps,S225,0.00000,0.0496,-0.012,-0.002,0.017,yes
+P0735 DP-A,Dosing pumps,S226,0.00000,0.0067,0.000,0.006,0.001,yes
+P0736 DP-A,Dosing pumps,S227,0.00000,0.0099,-0.028,-0.035,0.037,yes
+P0741 DP-B,Dosing pumps,S217,0.00001,0.0885,-0.022,0.014,0.033,yes
+P0742 DP-B,Dosing pumps,S218,0.00001,0.0429,-0.015,0.029,0.022,yes
+P0743 DP-B,Dosing pumps,S219,0.00000,0.0723,-0.036,-0.033,0.085,yes
+P0744 DP-B,Dosing pumps,S220,0.00001,0.0567,-0.252,-0.913,0.365,yes
+P0745 DP-B,Dosing pumps,S221,0.00001,0.0480,-0.123,-0.313,0.174,yes
+P0746 DP-B,Dosing pumps,S221,0.00004,0.0480,-0.123,-0.313,0.174,yes
+P0747 DP-B,Dosing pumps,S221,0.00004,0.0480,-0.123,-0.313,0.174,yes
+P0748 DP-B,Dosing pumps,S222,0.00000,0.0578,-0.083,-0.083,0.127,yes
+P0749 DP-B,Dosing pumps,S222,0.00000,0.0578,-0.083,-0.083,0.127,yes
+P0750 DP-B,Dosing pumps,S223,0.00000,0.0396,-0.149,-0.366,0.240,yes
+P0751 DP-B,Dosing pumps,S224,0.00000,0.0470,-0.210,-0.429,0.222,yes
+P0752 DP-B,Dosing pumps,S223,0.00000,0.0396,-0.149,-0.366,0.240,yes
+P0753 DP-B,Dosing pumps,S224,0.00000,0.0470,-0.210,-0.429,0.222,yes
+P0754 DP-B,Dosing pumps,S223,0.00000,0.0396,-0.149,-0.366,0.240,yes
+P0755 DP-B,Dosing pumps,S224,0.00000,0.0470,-0.210,-0.429,0.222,yes
+P0756 DP-B,Dosing pumps,S223,0.00000,0.0396,-0.149,-0.366,0.240,yes
+P0757 DP-B,Dosing pumps,S224,0.00000,0.0470,-0.210,-0.429,0.222,yes
+P0758 DP-B,Dosing pumps,S225,0.00000,0.0496,-0.012,-0.002,0.017,yes
+P0759 DP-B,Dosing pumps,S226,0.00000,0.0067,0.000,0.006,0.001,yes
+P0760 DP-B,Dosing pumps,S227,0.00000,0.0099,-0.028,-0.035,0.037,yes
+P0765 DP-C,Dosing pumps,S217,0.00001,0.0885,-0.022,0.014,0.033,yes
+P0766 DP-C,Dosing pumps,S218,0.00001,0.0429,-0.015,0.029,0.022,yes
+P0767 DP-C,Dosing pumps,S219,0.00000,0.0723,-0.036,-0.033,0.085,yes
+P0768 DP-C,Dosing pumps,S220,0.00001,0.0567,-0.252,-0.913,0.365,yes
+P0769 DP-C,Dosing pumps,S221,0.00001,0.0480,-0.123,-0.313,0.174,yes
+P0770 DP-C,Dosing pumps,S221,0.00004,0.0480,-0.123,-0.313,0.174,yes
+P0771 DP-C,Dosing pumps,S221,0.00004,0.0480,-0.123,-0.313,0.174,yes
+P0772 DP-C,Dosing pumps,S222,0.00000,0.0578,-0.083,-0.083,0.127,yes
+P0773 DP-C,Dosing pumps,S222,0.00000,0.0578,-0.083,-0.083,0.127,yes
+P0774 DP-C,Dosing pumps,S223,0.00000,0.0396,-0.149,-0.366,0.240,yes
+P0775 DP-C,Dosing pumps,S224,0.00000,0.0470,-0.210,-0.429,0.222,yes
+P0776 DP-C,Dosing pumps,S223,0.00000,0.0396,-0.149,-0.366,0.240,yes
+P0777 DP-C,Dosing pumps,S224,0.00000,0.0470,-0.210,-0.429,0.222,yes
+P0778 DP-C,Dosing pumps,S223,0.00000,0.0396,-0.149,-0.366,0.240,yes
+P0779 DP-C,Dosing pumps,S224,0.00000,0.0470,-0.210,-0.429,0.222,yes
+P0780 DP-C,Dosing pumps,S223,0.00000,0.0396,-0.149,-0.366,0.240,yes
+P0781 DP-C,Dosing pumps,S224,0.00000,0.0470,-0.210,-0.429,0.222,yes
+P0782 DP-C,Dosing pumps,S225,0.00000,0.0496,-0.012,-0.002,0.017,yes
+P0783 DP-C,Dosing pumps,S226,0.00000,0.0067,0.000,0.006,0.001,yes
+P0784 DP-C,Dosing pumps,S227,0.00000,0.0099,-0.028,-0.035,0.037,yes
+P0789 DP-D,Dosing pumps,S217,0.00001,0.0885,-0.022,0.014,0.033,yes
+P0790 DP-D,Dosing pumps,S218,0.00001,0.0429,-0.015,0.029,0.022,yes
+P0791 DP-D,Dosing pumps,S219,0.00000,0.0723,-0.036,-0.033,0.085,yes
+P0792 DP-D,Dosing pumps,S238,0.00000,0.0609,-0.316,-1.165,0.442,yes
+P0793 DP-D,Dosing pumps,S221,0.00001,0.0480,-0.123,-0.313,0.174,yes
+P0794 DP-D,Dosing pumps,S221,0.00003,0.0480,-0.123,-0.313,0.174,yes
+P0795 DP-D,Dosing pumps,S221,0.00003,0.0480,-0.123,-0.313,0.174,yes
+P0796 DP-D,Dosing pumps,S222,0.00000,0.0578,-0.083,-0.083,0.127,yes
+P0797 DP-D,Dosing pumps,S222,0.00000,0.0578,-0.083,-0.083,0.127,yes
+P0798 DP-D,Dosing pumps,S223,0.00001,0.0396,-0.149,-0.366,0.240,yes
+P0799 DP-D,Dosing pumps,S224,0.00004,0.0470,-0.210,-0.429,0.222,yes
+P0800 DP-D,Dosing pumps,S223,0.00001,0.0396,-0.149,-0.366,0.240,yes
+P0801 DP-D,Dosing pumps,S224,0.00004,0.0470,-0.210,-0.429,0.222,yes
+P0802 DP-D,Dosing pumps,S223,0.00001,0.0396,-0.149,-0.366,0.240,yes
+P0803 DP-D,Dosing pumps,S224,0.00004,0.0470,-0.210,-0.429,0.222,yes
+P0804 DP-D,Dosing pumps,S223,0.00001,0.0396,-0.149,-0.366,0.240,yes
+P0805 DP-D,Dosing pumps,S224,0.00004,0.0470,-0.210,-0.429,0.222,yes
+P0806 DP-D,Dosing pumps,S225,0.00000,0.0496,-0.012,-0.002,0.017,yes
+P0807 DP-D,Dosing pumps,S226,0.00000,0.0067,0.000,0.006,0.001,yes
+P0808 DP-D,Dosing pumps,S227,0.00000,0.0099,-0.028,-0.035,0.037,yes
+P0809 DP-F,Dosing pumps,S239,0.00000,0.0357,-0.028,-0.012,0.038,yes
+P0810 DP-F,Dosing pumps,S240,0.00000,0.0430,-0.042,-0.078,0.066,yes
+P0811 DP-F,Dosing pumps,S241,0.00000,0.0483,-0.122,-0.193,0.167,yes
+P0812 DP-F,Dosing pumps,S242,0.00000,0.0294,-0.027,-0.032,0.036,yes
+P0813 DP-F,Dosing pumps,S243,0.00000,0.0205,-0.081,-0.146,0.111,yes
+P0814 DP-F,Dosing pumps,S244,0.00000,0.0207,-0.081,-0.146,0.110,yes
+P0815 DP-F,Dosing pumps,S245,0.00000,0.0137,-0.312,-0.552,0.423,yes
+P0816 DP-F,Dosing pumps,S246,0.00000,0.0137,-0.312,-0.552,0.423,yes
+P0817 DP-F,Dosing pumps,S247,0.00000,0.0135,-0.312,-0.552,0.423,yes
+P0818 DP-F,Dosing pumps,S248,0.00000,0.0135,-0.312,-0.552,0.423,yes
+P0819 DP-E,Dosing pumps,S217,0.00001,0.0885,-0.022,0.014,0.033,yes
+P0820 DP-E,Dosing pumps,S218,0.00001,0.0429,-0.015,0.029,0.022,yes
+P0821 DP-E,Dosing pumps,S219,0.00000,0.0723,-0.036,-0.033,0.085,yes
+P0822 DP-E,Dosing pumps,S238,0.00000,0.0609,-0.316,-1.165,0.442,yes
+P0823 DP-E,Dosing pumps,S221,0.00001,0.0480,-0.123,-0.313,0.174,yes
+P0824 DP-E,Dosing pumps,S221,0.00003,0.0480,-0.123,-0.313,0.174,yes
+P0825 DP-E,Dosing pumps,S221,0.00003,0.0480,-0.123,-0.313,0.174,yes
+P0826 DP-E,Dosing pumps,S222,0.00000,0.0578,-0.083,-0.083,0.127,yes
+P0827 DP-E,Dosing pumps,S222,0.00000,0.0578,-0.083,-0.083,0.127,yes
+P0828 DP-E,Dosing pumps,S223,0.00002,0.0396,-0.149,-0.366,0.240,yes
+P0829 DP-E,Dosing pumps,S224,0.00004,0.0470,-0.210,-0.429,0.222,yes
+P0830 DP-E,Dosing pumps,S223,0.00002,0.0396,-0.149,-0.366,0.240,yes
+P0831 DP-E,Dosing pumps,S224,0.00004,0.0470,-0.210,-0.429,0.222,yes
+P0832 DP-E,Dosing pumps,S223,0.00001,0.0396,-0.149,-0.366,0.240,yes
+P0833 DP-E,Dosing pumps,S224,0.00004,0.0470,-0.210,-0.429,0.222,yes
+P0834 DP-E,Dosing pumps,S223,0.00001,0.0396,-0.149,-0.366,0.240,yes
+P0835 DP-E,Dosing pumps,S224,0.00004,0.0470,-0.210,-0.429,0.222,yes
+P0836 DP-E,Dosing pumps,S225,0.00000,0.0496,-0.012,-0.002,0.017,yes
+P0837 DP-E,Dosing pumps,S226,0.00000,0.0067,0.000,0.006,0.001,yes
+P0838 DP-E,Dosing pumps,S227,0.00000,0.0099,-0.028,-0.035,0.037,yes
+P0839 DP-U,Dosing pumps,S239,0.00000,0.0357,-0.028,-0.012,0.038,yes
+P0840 DP-U,Dosing pumps,S240,0.00000,0.0430,-0.042,-0.078,0.066,yes
+P0841 DP-U,Dosing pumps,S241,0.00000,0.0483,-0.122,-0.193,0.167,yes
+P0842 DP-U,Dosing pumps,S242,0.00000,0.0294,-0.027,-0.032,0.036,yes
+P0843 DP-U,Dosing pumps,S243,0.00000,0.0205,-0.081,-0.146,0.111,yes
+P0844 DP-U,Dosing pumps,S244,0.00000,0.0207,-0.081,-0.146,0.110,yes
+P0845 DP-U,Dosing pumps,S245,0.00000,0.0137,-0.312,-0.552,0.423,yes
+P0846 DP-U,Dosing pumps,S246,0.00000,0.0137,-0.312,-0.552,0.423,yes
+P0847 DP-U,Dosing pumps,S247,0.00000,0.0135,-0.312,-0.552,0.423,yes
+P0848 DP-U,Dosing pumps,S248,0.00000,0.0135,-0.312,-0.552,0.423,yes
+P1510 DB-01 hanger,Dosing pumps,S515,0.00000,0.0174,-0.013,-0.027,0.018,yes
+P1513 DB-01 hanger,Dosing pumps,S516,0.00000,0.0174,-0.012,-0.017,0.017,yes
+P1518 DB-02 hanger,Dosing pumps,S517,0.00000,0.0175,-0.013,-0.056,0.017,yes
+P1521 DB-02 hanger,Dosing pumps,S518,0.00000,0.0177,-0.013,-0.073,0.018,yes
+P0701 Lead DP-U,Cables,S201,0.00000,0.0405,-0.143,-0.512,0.192,yes
+P0702 Lead DP-D,Cables,S202,0.00000,0.0414,-0.140,-0.506,0.189,yes
+P0703 Lead DP-F,Cables,S203,0.00000,0.0413,-0.140,-0.506,0.190,yes
+P0704 Lead DP-E,Cables,S204,0.00000,0.0398,-0.147,-0.519,0.198,yes
+P0705 Lead F1 and B1,Cables,S205,0.00000,0.0408,-0.139,-0.504,0.189,yes
+P0706 Lead LD-1,Cables,S206,0.00000,0.0413,-0.142,-0.511,0.192,yes
+P0707 Lead F7 and K3,Cables,S207,0.00000,0.0407,-0.147,-0.519,0.198,yes
+P0708 Lead F6,Cables,S208,0.00000,0.0409,-0.147,-0.518,0.199,yes
+P0709 Lead P-02,Cables,S209,0.00000,0.0400,-0.153,-0.527,0.205,yes
+P0710 Lead F5,Cables,S210,0.00000,0.0389,-0.151,-0.523,0.204,yes
+P0711 Lead P-01,Cables,S211,0.00000,0.0418,-0.157,-0.533,0.211,yes
+P0712 Lead DP-A,Cables,S212,0.00000,0.0367,-0.173,-0.543,0.235,yes
+P0713 Lead DP-B,Cables,S213,0.00000,0.0354,-0.136,-0.493,0.186,yes
+P0714 Lead DP-C,Cables,S214,0.00000,0.0388,-0.128,-0.487,0.173,yes
+"P1716 Wire CB-1 to SP-1, +",Cables,S641,0.00000,0.0324,-0.152,-0.507,0.206,yes
+P1720 Wire battery 0 V to SP-1,Cables,S642,0.00000,0.0344,-0.160,-0.518,0.216,yes
+"P1724 Wire SP-1 to PS-02, +",Cables,S643,0.00000,0.0299,-0.129,-0.483,0.175,yes
+"P1728 Wire SP-1 to PS-02, 0 V",Cables,S644,0.00000,0.0370,-0.142,-0.504,0.190,yes
+P1822 Supply cable to main switch,Cables,S691,0.00000,0.0473,-0.147,-0.493,0.203,yes
+P1823 Supply cable to breaker,Cables,S692,0.00000,0.0762,-0.151,-0.519,0.210,yes
+P1824 PS-02 wire,Cables,S693,0.00000,0.0382,-0.160,-0.531,0.220,yes
+P1825 PS-02 wire,Cables,S694,0.00000,0.0383,-0.146,-0.505,0.203,yes
+P1826 PS-02 wire,Cables,S695,0.00000,0.0382,-0.157,-0.525,0.213,yes
+P1827 PS-02 wire,Cables,S696,0.00000,0.0381,-0.152,-0.517,0.211,yes
+P1828 PS-02 wire,Cables,S697,0.00000,0.0408,-0.130,-0.487,0.178,yes
+P1829 PS-02 wire,Cables,S698,0.00000,0.0409,-0.136,-0.500,0.185,yes
+P1830 PS-02 wire,Cables,S699,0.00000,0.0408,-0.133,-0.491,0.181,yes
+P1831 PS-02 wire,Cables,S700,0.00000,0.0408,-0.132,-0.490,0.180,yes
+P1933 Probe box cable,Cables,S761,0.00000,0.0369,-0.186,-0.547,0.260,yes
+P1934 Probe box cable,Cables,S762,0.00000,0.0370,-0.192,-0.557,0.265,yes
+P1944 Probe box cable,Cables,S764,0.00000,0.0369,-0.188,-0.550,0.262,yes
+P1945 Probe box cable,Cables,S765,0.00000,0.0369,-0.197,-0.566,0.270,yes
+P1955 Probe box cable,Cables,S767,0.00000,0.0506,-0.163,-0.531,0.223,yes
+P1956 Probe box cable,Cables,S768,0.00000,0.0429,-0.158,-0.524,0.219,yes
+P1966 Probe box cable,Cables,S770,0.00000,0.0506,-0.165,-0.534,0.225,yes
+P1967 Probe box cable,Cables,S771,0.00000,0.0428,-0.156,-0.521,0.218,yes
+P1977 Probe box cable,Cables,S773,0.00000,0.0394,-0.125,-0.476,0.171,yes
+P1978 Probe box cable,Cables,S774,0.00000,0.0394,-0.125,-0.476,0.171,yes
+P1979 W04 probe loom,Cables,S775,0.00000,0.0914,-0.159,-0.528,0.214,yes
+P1997 W01 loom,Cables,S789,0.00000,0.0920,-0.090,-0.342,0.144,yes
+P1998 W03 loom,Cables,S790,0.00000,0.0981,-0.150,-0.525,0.208,yes
+P1999 W02 valve loom,Cables,S791,0.00000,0.0272,-0.125,-0.480,0.167,yes
+P2000 Cable ZV-1,Cables,S792,0.00000,0.0668,-0.154,-0.528,0.208,yes
+P2001 Cable ZV-2,Cables,S793,0.00000,0.0671,-0.161,-0.542,0.215,yes
+P2002 Cable ZV-3,Cables,S794,0.00000,0.0668,-0.155,-0.528,0.208,yes
+P2003 Cable ZV-4,Cables,S795,0.00000,0.0666,-0.147,-0.513,0.201,yes
+P2004 Cable ZV-5,Cables,S796,0.00000,0.0666,-0.147,-0.513,0.201,yes
+P2005 Cable ZV-6,Cables,S797,0.00000,0.0477,-0.169,-0.539,0.229,yes
+P2006 Cable ZV-7,Cables,S798,0.00000,0.0478,-0.177,-0.555,0.237,yes
+P2007 Cable ZV-8,Cables,S799,0.00000,0.0479,-0.177,-0.555,0.237,yes
+P2008 Cable ZV-9,Cables,S800,0.00000,0.0478,-0.169,-0.539,0.229,yes
+P2009 Level strip plug,Cables,S801,0.00002,0.0027,-0.066,-0.147,0.083,yes
+P2010 Level strip plug,Cables,S802,0.00002,0.0042,-0.180,-0.579,0.235,yes
+P2011 Level strip plug,Cables,S803,0.00002,0.0044,-0.164,-0.555,0.218,yes
+P2012 Level strip plug,Cables,S804,0.00002,0.0042,-0.164,-0.555,0.218,yes
+P2013 Level strip plug,Cables,S805,0.00002,0.0042,-0.180,-0.579,0.235,yes
+P2014 Cable LT-A,Cables,S806,0.00000,0.0405,-0.138,-0.508,0.185,yes
+P2015 Level strip plug,Cables,S801,0.00005,0.0027,-0.066,-0.147,0.083,yes
+P2016 Level strip plug,Cables,S802,0.00005,0.0042,-0.180,-0.579,0.235,yes
+P2017 Level strip plug,Cables,S803,0.00005,0.0044,-0.164,-0.555,0.218,yes
+P2018 Level strip plug,Cables,S804,0.00005,0.0042,-0.164,-0.555,0.218,yes
+P2019 Level strip plug,Cables,S805,0.00005,0.0042,-0.180,-0.579,0.235,yes
+P2020 Level strip plug,Cables,S801,0.00004,0.0027,-0.066,-0.147,0.083,yes
+P2021 Level strip plug,Cables,S802,0.00004,0.0042,-0.180,-0.579,0.235,yes
+P2022 Level strip plug,Cables,S803,0.00004,0.0044,-0.164,-0.555,0.218,yes
+P2023 Level strip plug,Cables,S804,0.00004,0.0042,-0.164,-0.555,0.218,yes
+P2024 Level strip plug,Cables,S805,0.00004,0.0042,-0.180,-0.579,0.235,yes
+P2025 Cable LT-A to LT-B,Cables,S807,0.00000,0.0413,-0.162,-0.542,0.218,yes
+P2026 Level strip plug,Cables,S801,0.00002,0.0027,-0.066,-0.147,0.083,yes
+P2027 Level strip plug,Cables,S802,0.00002,0.0042,-0.180,-0.579,0.235,yes
+P2028 Level strip plug,Cables,S803,0.00002,0.0044,-0.164,-0.555,0.218,yes
+P2029 Level strip plug,Cables,S804,0.00002,0.0042,-0.164,-0.555,0.218,yes
+P2030 Level strip plug,Cables,S805,0.00002,0.0042,-0.180,-0.579,0.235,yes
+P2031 Level strip plug,Cables,S801,0.00005,0.0027,-0.066,-0.147,0.083,yes
+P2032 Level strip plug,Cables,S802,0.00005,0.0042,-0.180,-0.579,0.235,yes
+P2033 Level strip plug,Cables,S803,0.00005,0.0044,-0.164,-0.555,0.218,yes
+P2034 Level strip plug,Cables,S804,0.00005,0.0042,-0.164,-0.555,0.218,yes
+P2035 Level strip plug,Cables,S805,0.00005,0.0042,-0.180,-0.579,0.235,yes
+P2036 Cable LT-B to LT-C,Cables,S808,0.00000,0.0412,-0.162,-0.542,0.217,yes
+P2037 Level strip plug,Cables,S801,0.00001,0.0027,-0.066,-0.147,0.083,yes
+P2038 Level strip plug,Cables,S802,0.00001,0.0042,-0.180,-0.579,0.235,yes
+P2039 Level strip plug,Cables,S803,0.00001,0.0044,-0.164,-0.555,0.218,yes
+P2040 Level strip plug,Cables,S804,0.00001,0.0042,-0.164,-0.555,0.218,yes
+P2041 Level strip plug,Cables,S805,0.00001,0.0042,-0.180,-0.579,0.235,yes
+P2042 Cable LT-W,Cables,S809,0.00000,0.0395,-0.131,-0.490,0.178,yes
+P2044 Cable LD-1,Cables,S811,0.00000,0.0561,-0.156,-0.528,0.214,yes
+"P2045 Refill light wire, lower end",Cables,S812,0.00000,0.0163,-0.181,-0.575,0.247,yes
+"P2046 Refill light wire, lower end",Cables,S813,0.00000,0.0162,-0.168,-0.543,0.233,yes
+"P2048 Refill light wire, lower end",Cables,S815,0.00000,0.0165,-0.165,-0.546,0.231,yes
+"P2049 Refill light wire, lower end",Cables,S816,0.00000,0.0164,-0.196,-0.597,0.261,yes
+"P2051 Refill light wire, lower end",Cables,S817,0.00000,0.0165,-0.190,-0.592,0.256,yes
+"P2052 Refill light wire, lower end",Cables,S818,0.00000,0.0163,-0.164,-0.533,0.229,yes
+"P2054 Refill light wire, lower end",Cables,S819,0.00000,0.0165,-0.183,-0.584,0.249,yes
+"P2055 Refill light wire, lower end",Cables,S820,0.00000,0.0165,-0.161,-0.529,0.226,yes
+"P2057 Refill light wire, lower end",Cables,S821,0.00000,0.0164,-0.185,-0.587,0.251,yes
+"P2058 Refill light wire, lower end",Cables,S822,0.00000,0.0163,-0.172,-0.545,0.237,yes
+"P2060 Refill light wire, lower end",Cables,S823,0.00000,0.0165,-0.158,-0.531,0.224,yes
+"P2061 Refill light wire, lower end",Cables,S824,0.00000,0.0163,-0.192,-0.586,0.257,yes
+"P2063 Refill light wire, lower end",Cables,S825,0.00000,0.0165,-0.183,-0.575,0.249,yes
+"P2064 Refill light wire, lower end",Cables,S826,0.00000,0.0165,-0.171,-0.546,0.236,yes
+"P2066 Refill light wires, bundled",Cables,S827,0.00000,0.0664,-0.128,-0.489,0.173,yes
+P2067 Refill light wire,Cables,S828,0.00000,0.0169,-0.158,-0.544,0.212,yes
+P2068 Refill light wire,Cables,S829,0.00000,0.0161,-0.143,-0.513,0.196,yes
+P2069 Refill light wire,Cables,S830,0.00000,0.0173,-0.158,-0.543,0.212,yes
+P2070 Refill light wire,Cables,S831,0.00000,0.0164,-0.138,-0.503,0.191,yes
+P2071 Refill light wire,Cables,S832,0.00000,0.0168,-0.160,-0.549,0.214,yes
+P2072 Refill light wire,Cables,S833,0.00000,0.0159,-0.138,-0.501,0.191,yes
+P2073 Refill light wire,Cables,S834,0.00000,0.0162,-0.124,-0.482,0.171,yes
+P2074 Refill light wire,Cables,S835,0.00000,0.0151,-0.136,-0.512,0.183,yes
+P2075 Refill light wire,Cables,S836,0.00000,0.0148,-0.127,-0.492,0.175,yes
+P2076 Refill light wire,Cables,S837,0.00000,0.0150,-0.118,-0.469,0.166,yes
+P2077 Refill light wire,Cables,S838,0.00000,0.0157,-0.129,-0.499,0.177,yes
+P2078 Refill light wire,Cables,S839,0.00000,0.0150,-0.139,-0.504,0.186,yes
+P2079 Refill light wire,Cables,S840,0.00000,0.0156,-0.124,-0.485,0.171,yes
+P2080 Refill light wire,Cables,S841,0.00000,0.0158,-0.149,-0.537,0.195,yes
+P2081 Cable IV-01,Cables,S842,0.00000,0.0181,-0.143,-0.487,0.191,yes
+P2082 Cable CV-01,Cables,S843,0.00000,0.0579,-0.141,-0.509,0.188,yes
+P2083 Cable FV-01,Cables,S844,0.00000,0.0622,-0.133,-0.491,0.180,yes
+P2084 Cable RV-01,Cables,S845,0.00000,0.0425,-0.157,-0.518,0.212,yes
+P2085 Cable SV-01,Cables,S846,0.00000,0.0343,-0.175,-0.533,0.237,yes
+P2086 Cable WV-01,Cables,S847,0.00000,0.0460,-0.149,-0.512,0.209,yes
+P2087 Cable AT-01A,Cables,S848,0.00000,0.0508,-0.153,-0.520,0.215,yes
+P2088 Cable AT-01B,Cables,S849,0.00000,0.0610,-0.159,-0.533,0.216,yes
+P2089 Cable AT-02,Cables,S850,0.00000,0.0622,-0.145,-0.514,0.197,yes
+P2090 Cable AT-03,Cables,S851,0.00000,0.0689,-0.139,-0.509,0.187,yes
+P2091 Cable AT-04,Cables,S852,0.00000,0.0647,-0.137,-0.505,0.184,yes
+P2092 Cable P-01,Cables,S853,0.00000,0.0712,-0.138,-0.502,0.187,yes
+P2093 Cable P-02,Cables,S854,0.00000,0.0713,-0.145,-0.512,0.196,yes
+P2094 Cable B1 to WB-1,Cables,S855,0.00000,0.0435,-0.155,-0.519,0.214,yes
+P2095 Cable WT-02,Cables,S856,0.00000,0.0438,-0.155,-0.520,0.214,yes
+P2096 Cable WT-01,Cables,S857,0.00000,0.0438,-0.155,-0.520,0.214,yes
+P2097 Cable DB-02 to DB-01,Cables,S858,0.00000,0.0428,-0.156,-0.526,0.225,yes
+P2098 Cable DB-02 to DB-01,Cables,S859,0.00000,0.0432,-0.156,-0.527,0.220,yes
+P2099 Cable DB-02 to DB-01,Cables,S860,0.00000,0.0431,-0.163,-0.539,0.228,yes
+P2100 Cable DB-02 to DB-01,Cables,S861,0.00000,0.0482,-0.163,-0.541,0.226,yes
+P0739 L-SA,Tubing,S230,0.00000,0.0693,-0.151,-0.521,0.211,yes
+P0740 L-DA,Tubing,S231,0.00000,0.0479,-0.138,-0.492,0.193,yes
+P0763 L-SB,Tubing,S233,0.00000,0.0739,-0.154,-0.523,0.212,yes
+P0764 L-DB,Tubing,S234,0.00000,0.0480,-0.139,-0.503,0.195,yes
+P0787 L-SC,Tubing,S236,0.00000,0.0732,-0.157,-0.537,0.214,yes
+P0788 L-DC,Tubing,S237,0.00000,0.0480,-0.145,-0.506,0.209,yes
+P0889 L-SD,Tubing,S276,0.00000,0.0120,-0.148,-0.478,0.199,yes
+P0891 L-SF,Tubing,S278,0.00000,0.0514,-0.174,-0.542,0.234,yes
+P0892 L-DF fine acid to dilution water,Tubing,S279,0.00000,0.0662,-0.138,-0.499,0.187,yes
+P0893 L-SE,Tubing,S280,0.00000,0.0399,-0.197,-0.586,0.269,yes
+P0894 L-SU,Tubing,S281,0.00000,0.0399,-0.192,-0.574,0.261,yes
+P0895 L-DD,Tubing,S282,0.00000,0.0662,-0.145,-0.516,0.196,yes
+P0896 L-DE,Tubing,S283,0.00000,0.0661,-0.156,-0.541,0.211,yes
+P0897 L-DU pH up to dilution water,Tubing,S284,0.00000,0.0657,-0.132,-0.487,0.179,yes
+P1060 L-01 batch to P-01,Tubing,S367,0.00000,0.0631,-0.033,-0.007,0.113,yes
+P1063 L-09 water to P-02,Tubing,S369,0.00000,0.0754,-0.064,-0.049,0.120,yes
+P1066 L-02 P-01 riser,Tubing,S371,0.00000,0.0894,-0.128,-0.498,0.180,yes
+P1079 L-04 recirculation,Tubing,S382,0.00000,0.0202,-0.086,-0.195,0.123,yes
+P1123 L-03 concentrate,Tubing,S399,0.00000,0.0902,-0.131,-0.493,0.185,yes
+P1126 L-11 water to mixing tank a,Tubing,S402,0.00000,0.0696,-0.104,-0.212,0.158,yes
+P1147 L-11 water to mixing tank b,Tubing,S404,0.00000,0.0904,-0.127,-0.253,0.189,yes
+P1148 L-10 dilution water a,Tubing,S405,0.00000,0.0626,-0.140,-0.460,0.202,yes
+P1153 L-10 dilution water,Tubing,S407,0.00000,0.0855,-0.114,-0.209,0.173,yes
+P1209 L-06 cell feed,Tubing,S438,0.00000,0.0992,-0.138,-0.502,0.189,yes
+P1210 L-06 cell return,Tubing,S439,0.00000,0.0718,-0.139,-0.506,0.198,yes
+P1211 L-12 outlet to series valve,Tubing,S440,0.00000,0.0862,-0.106,-0.188,0.157,yes
+P1449 L-14 wand feed,Tubing,S479,0.00000,0.0701,-0.108,-0.182,0.167,yes
+P1454 L-14 wand riser,Tubing,S481,0.00000,0.0786,-0.107,-0.183,0.158,yes
+P1493 L-A3 air to stock A,Tubing,S501,0.00000,0.0629,-0.134,-0.498,0.182,yes
+P1494 L-A2 air to stock C,Tubing,S502,0.00000,0.0622,-0.142,-0.509,0.192,yes
+P1496 L-A2 air to stock B,Tubing,S504,0.00000,0.0620,-0.156,-0.538,0.210,yes
+P1500 Air drop tube A,Tubing,S507,0.00000,0.0469,-0.119,-0.474,0.164,yes
+P1503 Air drop tube B,Tubing,S510,0.00000,0.0470,-0.123,-0.483,0.167,yes
+P1506 Air drop tube C,Tubing,S512,0.00000,0.0466,-0.125,-0.494,0.169,yes
+P1508 L-13 air,Tubing,S513,0.00000,0.0611,-0.153,-0.523,0.209,yes
+P0850 Acid scale plate,Adjustment bottles,S250,0.00000,0.0448,-0.004,-0.011,0.004,yes
+P0851 WT-02 load cell,Adjustment bottles,S251,0.00000,0.0212,-0.024,0.089,0.031,yes
+P0852 WT-02 load cell,Adjustment bottles,S252,0.00000,0.0317,-0.185,-0.546,0.258,yes
+"P0853 BT-D pH down jug, 4.4 L",Adjustment bottles,S253,0.00000,0.0553,-0.007,0.013,0.018,yes
+P0854 BT-D cap,Adjustment bottles,S254,0.00006,0.0881,-0.013,-0.014,0.057,yes
+P0870 BT-D dry break,Adjustment bottles,S263,0.00000,0.0539,-0.039,-0.066,0.104,yes
+P0871 BT-E bottle,Adjustment bottles,S264,0.00000,0.0382,-0.005,-0.017,0.037,yes
+P0872 BT-E cap,Adjustment bottles,S265,0.00001,0.0849,-0.005,-0.013,0.044,yes
+P0874 BT-E cup,Adjustment bottles,S267,0.00000,0.0486,0.018,0.076,0.012,yes
+P0876 BT-E dry break,Adjustment bottles,S269,0.00000,0.0589,-0.112,-0.238,0.145,yes
+P0877 BT-U bottle,Adjustment bottles,S264,0.00000,0.0382,-0.005,-0.017,0.037,yes
+P0878 BT-U cap,Adjustment bottles,S270,0.00001,0.0870,-0.005,-0.013,0.044,yes
+P0880 BT-U cup,Adjustment bottles,S267,0.00000,0.0486,0.018,0.076,0.012,yes
+P0882 BT-U dry break,Adjustment bottles,S269,0.00000,0.0589,-0.112,-0.238,0.145,yes
+P0883 BT-S bottle,Adjustment bottles,S264,0.00000,0.0382,-0.005,-0.017,0.037,yes
+P0884 BT-S cap,Adjustment bottles,S273,0.00001,0.0880,-0.005,-0.013,0.044,yes
+P0886 BT-S cup,Adjustment bottles,S267,0.00000,0.0486,0.018,0.076,0.012,yes
+P0888 BT-S dry break,Adjustment bottles,S269,0.00000,0.0589,-0.112,-0.238,0.145,yes
+P0890 L-SF suction tee,Fittings,S277,0.00000,0.0356,-0.148,-0.506,0.198,yes
+P0935 Rinse ball push-fit joiner,Fittings,S314,0.00000,0.0635,-0.075,-0.131,0.104,yes
+P0936 Rinse ball push-fit joiner,Fittings,S315,0.00000,0.0713,-0.253,-0.343,0.344,yes
+P0937 Rinse ball push-fit joiner,Fittings,S316,0.00000,0.0718,-0.258,-0.452,0.344,yes
+P1075 RV-01 push-fit adaptor,Fittings,S380,0.00000,0.0694,-0.085,-0.048,0.109,yes
+P1076 RV-01 push-fit adaptor,Fittings,S381,0.00001,0.0826,-0.072,-0.200,0.096,yes
+P1077 RV-01 push-fit adaptor,Fittings,S380,0.00000,0.0694,-0.085,-0.048,0.109,yes
+P1078 RV-01 push-fit adaptor,Fittings,S381,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1080 MX-01 inlet elbow,Fittings,S383,0.00000,0.0725,-0.090,-0.074,0.144,yes
+P1081 MX-01 injection manifold,Fittings,S384,0.00000,0.0472,-0.040,0.054,0.054,yes
+P1082 MX-01 outlet elbow,Fittings,S385,0.00000,0.0711,-0.078,-0.061,0.128,yes
+P1083 CV-A injection check valve,Fittings,S386,0.00001,0.0349,-0.118,-0.263,0.165,yes
+P1084 CV-B injection check valve,Fittings,S387,0.00001,0.0349,-0.118,-0.263,0.165,yes
+P1085 CV-C injection check valve,Fittings,S388,0.00001,0.0349,-0.118,-0.263,0.165,yes
+P1086 CV-D injection check valve,Fittings,S389,0.00001,0.0338,-0.124,-0.247,0.173,yes
+P1087 CV-E injection check valve,Fittings,S390,0.00001,0.0338,-0.124,-0.247,0.173,yes
+P1100 CT concentrate tee,Fittings,S396,0.00000,0.0726,-0.052,-0.077,0.085,yes
+P1101 CT adaptor,Fittings,S397,0.00000,0.0563,-0.041,0.070,0.056,yes
+P1121 CV-01 push-fit adaptor,Fittings,S398,0.00001,0.0694,-0.070,-0.034,0.121,yes
+P1122 CV-01 push-fit adaptor,Fittings,S381,0.00001,0.0826,-0.072,-0.200,0.096,yes
+P1124 CK-C check valve,Fittings,S400,0.00000,0.0999,-0.068,-0.041,0.095,yes
+P1125 CK-C check valve,Fittings,S401,0.00000,0.0695,-0.081,-0.215,0.161,yes
+P1143 FV-01 push-fit adaptor,Fittings,S398,0.00001,0.0694,-0.070,-0.034,0.121,yes
+P1144 FV-01 push-fit adaptor,Fittings,S381,0.00001,0.0826,-0.072,-0.200,0.096,yes
+P1145 FV-01 push-fit elbow,Fittings,S403,0.00001,0.0694,-0.099,-0.118,0.161,yes
+P1146 FV-01 push-fit elbow,Fittings,S381,0.00001,0.0826,-0.072,-0.200,0.096,yes
+P1154 CV-F injection check valve,Fittings,S389,0.00000,0.0338,-0.124,-0.247,0.173,yes
+P1155 CV-U injection check valve,Fittings,S408,0.00000,0.0337,-0.124,-0.247,0.173,yes
+P1207 FC-01 inlet elbow,Fittings,S436,0.00000,0.0736,-0.104,-0.151,0.172,yes
+P1208 FC-01 outlet fitting,Fittings,S437,0.00000,0.0485,-0.042,-0.049,0.053,yes
+P1266 ZV-1 push-fit adaptor,Fittings,S380,0.00003,0.0694,-0.085,-0.048,0.109,yes
+P1267 ZV-1 push-fit adaptor,Fittings,S381,0.00001,0.0826,-0.072,-0.200,0.096,yes
+P1284 ZV-2 push-fit adaptor,Fittings,S380,0.00003,0.0694,-0.085,-0.048,0.109,yes
+P1285 ZV-2 push-fit adaptor,Fittings,S381,0.00001,0.0826,-0.072,-0.200,0.096,yes
+P1302 ZV-3 push-fit adaptor,Fittings,S380,0.00003,0.0694,-0.085,-0.048,0.109,yes
+P1303 ZV-3 push-fit adaptor,Fittings,S381,0.00001,0.0826,-0.072,-0.200,0.096,yes
+P1320 ZV-4 push-fit adaptor,Fittings,S380,0.00003,0.0694,-0.085,-0.048,0.109,yes
+P1321 ZV-4 push-fit adaptor,Fittings,S381,0.00001,0.0826,-0.072,-0.200,0.096,yes
+P1338 ZV-5 push-fit adaptor,Fittings,S380,0.00003,0.0694,-0.085,-0.048,0.109,yes
+P1339 ZV-5 push-fit adaptor,Fittings,S381,0.00001,0.0826,-0.072,-0.200,0.096,yes
+P1356 ZV-6 push-fit adaptor,Fittings,S380,0.00003,0.0694,-0.085,-0.048,0.109,yes
+P1357 ZV-6 push-fit adaptor,Fittings,S381,0.00001,0.0826,-0.072,-0.200,0.096,yes
+P1374 ZV-7 push-fit adaptor,Fittings,S380,0.00003,0.0694,-0.085,-0.048,0.109,yes
+P1375 ZV-7 push-fit adaptor,Fittings,S381,0.00001,0.0826,-0.072,-0.200,0.096,yes
+P1392 ZV-8 push-fit adaptor,Fittings,S380,0.00003,0.0694,-0.085,-0.048,0.109,yes
+P1393 ZV-8 push-fit adaptor,Fittings,S381,0.00001,0.0826,-0.072,-0.200,0.096,yes
+P1410 ZV-9 push-fit adaptor,Fittings,S380,0.00003,0.0694,-0.085,-0.048,0.109,yes
+P1411 ZV-9 push-fit adaptor,Fittings,S381,0.00001,0.0826,-0.072,-0.200,0.096,yes
+P1436 SV-01 push-fit elbow,Fittings,S403,0.00004,0.0694,-0.099,-0.118,0.161,yes
+P1437 SV-01 push-fit elbow,Fittings,S381,0.00001,0.0826,-0.072,-0.200,0.096,yes
+P1450 WV-01 push-fit elbow,Fittings,S480,0.00000,0.0694,-0.104,-0.112,0.145,yes
+P1451 WV-01 push-fit elbow,Fittings,S381,0.00001,0.0826,-0.072,-0.200,0.096,yes
+P1452 WV-01 push-fit adaptor,Fittings,S380,0.00000,0.0694,-0.085,-0.048,0.109,yes
+P1453 WV-01 push-fit adaptor,Fittings,S381,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P0898 WT-01 weighing plate,Scale,S285,0.00000,0.0940,-0.004,0.017,0.006,yes
+"P0903 WT-01 single-point load cell, 50 kg",Scale,S288,0.00004,0.0326,-0.011,0.053,0.013,yes
+"P0904 WT-01 single-point load cell, 50 kg",Scale,S289,0.00004,0.0161,-0.017,-0.017,0.022,yes
+"P0905 WT-01 single-point load cell, 50 kg",Scale,S290,0.00004,0.0158,-0.013,0.029,0.018,yes
+"P0906 WT-01 single-point load cell, 50 kg",Scale,S291,0.00004,0.0497,-0.094,-0.060,0.137,yes
+"P0907 WT-01 single-point load cell, 50 kg",Scale,S292,0.00004,0.0324,-0.187,-0.556,0.255,yes
+P0908 WT-01 overload stop,Scale,S293,0.00002,0.0960,-0.113,-0.254,0.177,yes
+P0909 WT-01 overload stop,Scale,S294,0.00002,0.0988,-0.163,-0.279,0.224,yes
+P0910 WT-01 overload stop,Scale,S293,0.00002,0.0960,-0.113,-0.254,0.177,yes
+P0911 WT-01 overload stop,Scale,S294,0.00002,0.0988,-0.163,-0.279,0.224,yes
+P0912 WT-01 overload stop,Scale,S293,0.00004,0.0960,-0.113,-0.254,0.177,yes
+P0913 WT-01 overload stop,Scale,S294,0.00004,0.0988,-0.163,-0.279,0.224,yes
+P0914 WT-01 overload stop,Scale,S293,0.00004,0.0960,-0.113,-0.254,0.177,yes
+P0915 WT-01 overload stop,Scale,S294,0.00004,0.0988,-0.163,-0.279,0.224,yes
+P1832 WB-1 box,Scale,S701,0.00000,0.0669,-0.011,-0.051,0.015,yes
+P1833 WB-1 box lid,Scale,S702,0.00000,0.0389,-0.015,-0.023,0.019,yes
+P1843 WB-1 scale board,Scale,S705,0.00001,0.0125,0.005,0.020,0.485,yes
+P1845 Box spacer,Scale,S707,0.00000,0.0589,-0.163,-0.365,0.228,yes
+P1848 Box spacer,Scale,S707,0.00000,0.0589,-0.163,-0.365,0.228,yes
+P1851 Cable gland M12,Scale,S709,0.00000,0.0711,-0.062,-0.099,0.099,yes
+P1852 Cable gland M12,Scale,S709,0.00000,0.0711,-0.062,-0.099,0.099,yes
+P1853 Cable gland M12,Scale,S709,0.00000,0.0711,-0.062,-0.099,0.099,yes
+P0916 TK-M mixing tank,Mixing tank,S295,0.00000,0.0777,0.004,0.027,0.002,yes
+P0917 TK-M cap,Mixing tank,S296,0.00004,0.0811,0.015,-0.015,0.033,yes
+P0923 BH-01 outlet bulkhead,Mixing tank,S302,0.00003,0.0527,-0.053,-0.067,0.101,yes
+P0924 BH-01 outlet bulkhead,Mixing tank,S303,0.00000,0.0304,0.007,0.073,0.028,yes
+P0925 BH-01 outlet bulkhead,Mixing tank,S304,0.00003,0.0400,-0.039,0.058,0.206,yes
+P0926 LSHH-M level switch,Mixing tank,S305,0.00000,0.0993,-0.093,-0.104,0.134,yes
+P0927 LSHH-M level switch,Mixing tank,S306,0.00000,0.0193,-0.142,-0.454,0.196,yes
+P0928 LSHH-M level switch,Mixing tank,S307,0.00000,0.0365,-0.110,-0.160,0.150,yes
+P0929 LSHH-M level switch,Mixing tank,S308,0.00000,0.0777,-0.203,-0.412,0.248,yes
+P0930 MX-02 mixing jet and return,Mixing tank,S309,0.00000,0.0349,-0.087,-0.093,0.131,yes
+P0931 MX-02 mixing jet and return,Mixing tank,S310,0.00000,0.0208,-0.166,-0.070,0.247,yes
+P0932 MX-02 mixing jet and return,Mixing tank,S311,0.00000,0.0606,-0.026,-0.003,0.070,yes
+P0933 Air sparger,Aeration,S312,0.00000,0.0504,-0.133,-0.408,0.177,yes
+P1474 AP-01 air pump,Aeration,S497,0.00003,0.0613,-0.038,-0.028,0.058,yes
+P1475 AP-01 air pump,Aeration,S498,0.00003,0.0311,-0.117,-0.233,0.189,yes
+P1476 AP-01 air pump,Aeration,S499,0.00003,0.0364,-0.184,-0.371,0.264,yes
+P1477 AP-01 air pump,Aeration,S499,0.00003,0.0364,-0.184,-0.371,0.264,yes
+P1478 AP-01 air pump,Aeration,S499,0.00000,0.0364,-0.184,-0.371,0.264,yes
+P1479 AP-01 air pump,Aeration,S499,0.00000,0.0364,-0.184,-0.371,0.264,yes
+P1480 AP-03 air pump,Aeration,S497,0.00003,0.0613,-0.038,-0.028,0.058,yes
+P1481 AP-03 air pump,Aeration,S498,0.00003,0.0311,-0.117,-0.233,0.189,yes
+P1482 AP-03 air pump,Aeration,S499,0.00000,0.0364,-0.184,-0.371,0.264,yes
+P1483 AP-03 air pump,Aeration,S499,0.00000,0.0364,-0.184,-0.371,0.264,yes
+P1484 AP-03 air pump,Aeration,S499,0.00000,0.0364,-0.184,-0.371,0.264,yes
+P1485 AP-03 air pump,Aeration,S499,0.00000,0.0364,-0.184,-0.371,0.264,yes
+P1486 AP-02 air pump,Aeration,S497,0.00003,0.0613,-0.038,-0.028,0.058,yes
+P1487 AP-02 air pump,Aeration,S498,0.00003,0.0311,-0.117,-0.233,0.189,yes
+P1488 AP-02 air pump,Aeration,S499,0.00000,0.0364,-0.184,-0.371,0.264,yes
+P1489 AP-02 air pump,Aeration,S499,0.00000,0.0364,-0.184,-0.371,0.264,yes
+P1490 AP-02 air pump,Aeration,S499,0.00000,0.0364,-0.184,-0.371,0.264,yes
+P1491 AP-02 air pump,Aeration,S499,0.00000,0.0364,-0.184,-0.371,0.264,yes
+P1492 AP-02 and AP-03 bracket,Aeration,S500,0.00000,0.0232,-0.004,0.034,0.006,yes
+P1495 L-A2 tee,Aeration,S503,0.00000,0.0309,-0.115,-0.259,0.156,yes
+P1499 Air inlet and check valve A,Aeration,S506,0.00000,0.0279,-0.089,-0.242,0.126,yes
+P1501 Air stone A,Aeration,S508,0.00000,0.0388,-0.126,-0.263,0.176,yes
+P1502 Air inlet and check valve B,Aeration,S509,0.00000,0.0283,-0.089,-0.242,0.126,yes
+P1504 Air stone B,Aeration,S508,0.00000,0.0388,-0.126,-0.263,0.176,yes
+P1505 Air inlet and check valve C,Aeration,S511,0.00000,0.0283,-0.089,-0.242,0.126,yes
+P1507 Air stone C,Aeration,S508,0.00000,0.0388,-0.126,-0.263,0.176,yes
+P1509 AP-01 bracket,Aeration,S514,0.00000,0.0334,-0.005,0.032,0.007,yes
+P0934 Rinse ball,Cleaning,S313,0.00000,0.0357,-0.031,-0.040,0.144,yes
+"P0938 BH-02 hose inlet, 3/4 GHT",Water inlet,S317,0.00000,0.0450,0.001,-0.055,0.092,yes
+"P0939 BH-02 hose inlet, 3/4 GHT",Water inlet,S318,0.00001,0.0304,0.028,0.091,0.067,yes
+"P0940 BH-02 hose inlet, 3/4 GHT",Water inlet,S319,0.00000,0.0642,-0.241,-0.301,0.296,yes
+P0941 Inlet elbow,Water inlet,S320,0.00000,0.0336,-0.016,0.027,0.064,yes
+P0942 ST-01 strainer,Water inlet,S321,0.00000,0.0747,-0.009,0.001,0.029,yes
+P0943 ST-01 strainer,Water inlet,S322,0.00000,0.0702,-0.025,-0.038,0.051,yes
+P0944 ST-01 strainer,Water inlet,S323,0.00000,0.0571,-0.035,-0.077,0.072,yes
+P0945 ST-01 strainer,Water inlet,S324,0.00000,0.0762,-0.027,-0.063,0.046,yes
+P0946 ST-01 outlet nipple,Water inlet,S325,0.00001,0.0307,-0.062,-0.026,0.110,yes
+P0963 FT-01 water meter,Water inlet,S336,0.00002,0.0309,-0.006,0.077,0.088,yes
+P0964 FT-01 water meter,Water inlet,S337,0.00002,0.0187,-0.061,-0.080,0.081,yes
+P0965 FT-01 water meter,Water inlet,S338,0.00002,0.0345,-0.187,-0.555,0.257,yes
+P0966 FT-01 coupling,Water inlet,S339,0.00001,0.0658,-0.043,0.162,0.068,yes
+P0967 Fill spout,Water inlet,S340,0.00000,0.0699,-0.145,-0.423,0.207,yes
+P1102 FT-02 concentrate meter,Water inlet,S336,0.00000,0.0309,-0.006,0.077,0.088,yes
+P1103 FT-02 concentrate meter,Water inlet,S337,0.00000,0.0187,-0.061,-0.080,0.081,yes
+P1104 FT-02 concentrate meter,Water inlet,S338,0.00000,0.0345,-0.187,-0.555,0.257,yes
+P1149 FT-03 water meter,Water inlet,S336,0.00000,0.0309,-0.006,0.077,0.088,yes
+P1150 FT-03 water meter,Water inlet,S337,0.00000,0.0187,-0.061,-0.080,0.081,yes
+P1151 FT-03 coupling,Water inlet,S406,0.00000,0.0656,-0.045,0.201,0.075,yes
+P1152 FT-03 coupling,Water inlet,S406,0.00000,0.0656,-0.045,0.201,0.075,yes
+P0947 IV-01,Valves,S326,0.00001,0.0639,-0.047,-0.028,0.087,yes
+P0948 IV-01,Valves,S327,0.00001,0.0282,-0.022,-0.023,0.032,yes
+P0949 IV-01,Valves,S328,0.00001,0.0783,-0.014,0.002,0.025,yes
+P0950 IV-01,Valves,S329,0.00002,0.0296,-0.217,-0.247,0.271,yes
+P0951 IV-01,Valves,S330,0.00002,0.0179,-0.125,0.072,0.197,yes
+P0952 IV-01,Valves,S329,0.00002,0.0296,-0.217,-0.247,0.271,yes
+P0953 IV-01,Valves,S330,0.00002,0.0179,-0.125,0.072,0.197,yes
+P0954 IV-01,Valves,S329,0.00002,0.0296,-0.217,-0.247,0.271,yes
+P0955 IV-01,Valves,S330,0.00002,0.0179,-0.125,0.072,0.197,yes
+P0956 IV-01,Valves,S329,0.00002,0.0296,-0.217,-0.247,0.271,yes
+P0957 IV-01,Valves,S330,0.00002,0.0179,-0.125,0.072,0.197,yes
+P0958 IV-01,Valves,S331,0.00001,0.0813,-0.040,-0.056,0.064,yes
+P0959 IV-01,Valves,S332,0.00001,0.0204,-0.049,-0.072,0.073,yes
+P0960 IV-01,Valves,S333,0.00001,0.0324,-0.040,-0.027,0.053,yes
+P0961 IV-01,Valves,S334,0.00004,0.0176,-0.277,-0.448,0.372,yes
+P0962 IV-01 plug gland,Valves,S335,0.00004,0.0720,-0.064,-0.083,0.086,yes
+P1067 RV-01 motor ball valve,Valves,S372,0.00000,0.0556,-0.036,0.007,0.047,yes
+P1068 RV-01 motor ball valve,Valves,S373,0.00000,0.0483,-0.026,-0.019,0.036,yes
+P1069 RV-01 motor ball valve,Valves,S374,0.00000,0.0129,-0.314,-0.513,0.430,yes
+P1070 RV-01 motor ball valve,Valves,S375,0.00000,0.0568,-0.230,-0.383,0.319,yes
+P1071 RV-01 motor ball valve,Valves,S376,0.00000,0.0622,-0.174,-0.553,0.247,yes
+P1072 RV-01 motor ball valve,Valves,S377,0.00000,0.0106,-0.007,0.018,0.010,yes
+P1073 RV-01 motor ball valve,Valves,S378,0.00002,0.0172,-0.046,0.330,0.085,yes
+P1074 RV-01 motor ball valve,Valves,S379,0.00003,0.0057,0.029,0.350,0.031,yes
+P1105 CV-01,Valves,S326,0.00000,0.0639,-0.047,-0.028,0.087,yes
+P1106 CV-01,Valves,S327,0.00000,0.0282,-0.022,-0.023,0.032,yes
+P1107 CV-01,Valves,S328,0.00000,0.0783,-0.014,0.002,0.025,yes
+P1108 CV-01,Valves,S329,0.00002,0.0296,-0.217,-0.247,0.271,yes
+P1109 CV-01,Valves,S330,0.00002,0.0179,-0.125,0.072,0.197,yes
+P1110 CV-01,Valves,S329,0.00002,0.0296,-0.217,-0.247,0.271,yes
+P1111 CV-01,Valves,S330,0.00002,0.0179,-0.125,0.072,0.197,yes
+P1112 CV-01,Valves,S329,0.00001,0.0296,-0.217,-0.247,0.271,yes
+P1113 CV-01,Valves,S330,0.00001,0.0179,-0.125,0.072,0.197,yes
+P1114 CV-01,Valves,S329,0.00001,0.0296,-0.217,-0.247,0.271,yes
+P1115 CV-01,Valves,S330,0.00001,0.0179,-0.125,0.072,0.197,yes
+P1116 CV-01,Valves,S331,0.00000,0.0813,-0.040,-0.056,0.064,yes
+P1117 CV-01,Valves,S332,0.00000,0.0204,-0.049,-0.072,0.073,yes
+P1118 CV-01,Valves,S333,0.00000,0.0324,-0.040,-0.027,0.053,yes
+P1119 CV-01,Valves,S334,0.00001,0.0176,-0.277,-0.448,0.372,yes
+P1120 CV-01 plug gland,Valves,S335,0.00002,0.0720,-0.064,-0.083,0.086,yes
+P1127 FV-01,Valves,S326,0.00000,0.0639,-0.047,-0.028,0.087,yes
+P1128 FV-01,Valves,S327,0.00000,0.0282,-0.022,-0.023,0.032,yes
+P1129 FV-01,Valves,S328,0.00000,0.0783,-0.014,0.002,0.025,yes
+P1130 FV-01,Valves,S329,0.00002,0.0296,-0.217,-0.247,0.271,yes
+P1131 FV-01,Valves,S330,0.00002,0.0179,-0.125,0.072,0.197,yes
+P1132 FV-01,Valves,S329,0.00001,0.0296,-0.217,-0.247,0.271,yes
+P1133 FV-01,Valves,S330,0.00001,0.0179,-0.125,0.072,0.197,yes
+P1134 FV-01,Valves,S329,0.00002,0.0296,-0.217,-0.247,0.271,yes
+P1135 FV-01,Valves,S330,0.00002,0.0179,-0.125,0.072,0.197,yes
+P1136 FV-01,Valves,S329,0.00002,0.0296,-0.217,-0.247,0.271,yes
+P1137 FV-01,Valves,S330,0.00002,0.0179,-0.125,0.072,0.197,yes
+P1138 FV-01,Valves,S331,0.00000,0.0813,-0.040,-0.056,0.064,yes
+P1139 FV-01,Valves,S332,0.00000,0.0204,-0.049,-0.072,0.073,yes
+P1140 FV-01,Valves,S333,0.00000,0.0324,-0.040,-0.027,0.053,yes
+P1141 FV-01,Valves,S334,0.00002,0.0176,-0.277,-0.448,0.372,yes
+P1142 FV-01 plug gland,Valves,S335,0.00002,0.0720,-0.064,-0.083,0.086,yes
+P1258 ZV-1 motor ball valve,Valves,S372,0.00004,0.0556,-0.036,0.007,0.047,yes
+P1259 ZV-1 motor ball valve,Valves,S373,0.00004,0.0483,-0.026,-0.019,0.036,yes
+P1260 ZV-1 motor ball valve,Valves,S374,0.00004,0.0129,-0.314,-0.513,0.430,yes
+P1261 ZV-1 motor ball valve,Valves,S375,0.00004,0.0568,-0.230,-0.383,0.319,yes
+P1262 ZV-1 motor ball valve,Valves,S376,0.00004,0.0622,-0.174,-0.553,0.247,yes
+P1263 ZV-1 motor ball valve,Valves,S377,0.00004,0.0106,-0.007,0.018,0.010,yes
+P1264 ZV-1 motor ball valve,Valves,S378,0.00003,0.0172,-0.046,0.330,0.085,yes
+P1265 ZV-1 motor ball valve,Valves,S379,0.00005,0.0057,0.029,0.350,0.031,yes
+P1276 ZV-2 motor ball valve,Valves,S372,0.00004,0.0556,-0.036,0.007,0.047,yes
+P1277 ZV-2 motor ball valve,Valves,S373,0.00004,0.0483,-0.026,-0.019,0.036,yes
+P1278 ZV-2 motor ball valve,Valves,S374,0.00004,0.0129,-0.314,-0.513,0.430,yes
+P1279 ZV-2 motor ball valve,Valves,S375,0.00004,0.0568,-0.230,-0.383,0.319,yes
+P1280 ZV-2 motor ball valve,Valves,S376,0.00004,0.0622,-0.174,-0.553,0.247,yes
+P1281 ZV-2 motor ball valve,Valves,S377,0.00004,0.0106,-0.007,0.018,0.010,yes
+P1282 ZV-2 motor ball valve,Valves,S378,0.00003,0.0172,-0.046,0.330,0.085,yes
+P1283 ZV-2 motor ball valve,Valves,S379,0.00005,0.0057,0.029,0.350,0.031,yes
+P1294 ZV-3 motor ball valve,Valves,S372,0.00004,0.0556,-0.036,0.007,0.047,yes
+P1295 ZV-3 motor ball valve,Valves,S373,0.00004,0.0483,-0.026,-0.019,0.036,yes
+P1296 ZV-3 motor ball valve,Valves,S374,0.00004,0.0129,-0.314,-0.513,0.430,yes
+P1297 ZV-3 motor ball valve,Valves,S375,0.00004,0.0568,-0.230,-0.383,0.319,yes
+P1298 ZV-3 motor ball valve,Valves,S376,0.00004,0.0622,-0.174,-0.553,0.247,yes
+P1299 ZV-3 motor ball valve,Valves,S377,0.00004,0.0106,-0.007,0.018,0.010,yes
+P1300 ZV-3 motor ball valve,Valves,S378,0.00003,0.0172,-0.046,0.330,0.085,yes
+P1301 ZV-3 motor ball valve,Valves,S379,0.00005,0.0057,0.029,0.350,0.031,yes
+P1312 ZV-4 motor ball valve,Valves,S372,0.00004,0.0556,-0.036,0.007,0.047,yes
+P1313 ZV-4 motor ball valve,Valves,S373,0.00004,0.0483,-0.026,-0.019,0.036,yes
+P1314 ZV-4 motor ball valve,Valves,S374,0.00004,0.0129,-0.314,-0.513,0.430,yes
+P1315 ZV-4 motor ball valve,Valves,S375,0.00004,0.0568,-0.230,-0.383,0.319,yes
+P1316 ZV-4 motor ball valve,Valves,S376,0.00004,0.0622,-0.174,-0.553,0.247,yes
+P1317 ZV-4 motor ball valve,Valves,S377,0.00004,0.0106,-0.007,0.018,0.010,yes
+P1318 ZV-4 motor ball valve,Valves,S378,0.00003,0.0172,-0.046,0.330,0.085,yes
+P1319 ZV-4 motor ball valve,Valves,S379,0.00005,0.0057,0.029,0.350,0.031,yes
+P1330 ZV-5 motor ball valve,Valves,S372,0.00004,0.0556,-0.036,0.007,0.047,yes
+P1331 ZV-5 motor ball valve,Valves,S373,0.00004,0.0483,-0.026,-0.019,0.036,yes
+P1332 ZV-5 motor ball valve,Valves,S374,0.00004,0.0129,-0.314,-0.513,0.430,yes
+P1333 ZV-5 motor ball valve,Valves,S375,0.00004,0.0568,-0.230,-0.383,0.319,yes
+P1334 ZV-5 motor ball valve,Valves,S376,0.00004,0.0622,-0.174,-0.553,0.247,yes
+P1335 ZV-5 motor ball valve,Valves,S377,0.00004,0.0106,-0.007,0.018,0.010,yes
+P1336 ZV-5 motor ball valve,Valves,S378,0.00003,0.0172,-0.046,0.330,0.085,yes
+P1337 ZV-5 motor ball valve,Valves,S379,0.00005,0.0057,0.029,0.350,0.031,yes
+P1348 ZV-6 motor ball valve,Valves,S372,0.00004,0.0556,-0.036,0.007,0.047,yes
+P1349 ZV-6 motor ball valve,Valves,S373,0.00004,0.0483,-0.026,-0.019,0.036,yes
+P1350 ZV-6 motor ball valve,Valves,S374,0.00004,0.0129,-0.314,-0.513,0.430,yes
+P1351 ZV-6 motor ball valve,Valves,S375,0.00004,0.0568,-0.230,-0.383,0.319,yes
+P1352 ZV-6 motor ball valve,Valves,S376,0.00004,0.0622,-0.174,-0.553,0.247,yes
+P1353 ZV-6 motor ball valve,Valves,S377,0.00004,0.0106,-0.007,0.018,0.010,yes
+P1354 ZV-6 motor ball valve,Valves,S378,0.00004,0.0172,-0.046,0.330,0.085,yes
+P1355 ZV-6 motor ball valve,Valves,S379,0.00005,0.0057,0.029,0.350,0.031,yes
+P1366 ZV-7 motor ball valve,Valves,S372,0.00004,0.0556,-0.036,0.007,0.047,yes
+P1367 ZV-7 motor ball valve,Valves,S373,0.00004,0.0483,-0.026,-0.019,0.036,yes
+P1368 ZV-7 motor ball valve,Valves,S374,0.00004,0.0129,-0.314,-0.513,0.430,yes
+P1369 ZV-7 motor ball valve,Valves,S375,0.00004,0.0568,-0.230,-0.383,0.319,yes
+P1370 ZV-7 motor ball valve,Valves,S376,0.00004,0.0622,-0.174,-0.553,0.247,yes
+P1371 ZV-7 motor ball valve,Valves,S377,0.00004,0.0106,-0.007,0.018,0.010,yes
+P1372 ZV-7 motor ball valve,Valves,S378,0.00004,0.0172,-0.046,0.330,0.085,yes
+P1373 ZV-7 motor ball valve,Valves,S379,0.00005,0.0057,0.029,0.350,0.031,yes
+P1384 ZV-8 motor ball valve,Valves,S372,0.00004,0.0556,-0.036,0.007,0.047,yes
+P1385 ZV-8 motor ball valve,Valves,S373,0.00004,0.0483,-0.026,-0.019,0.036,yes
+P1386 ZV-8 motor ball valve,Valves,S374,0.00004,0.0129,-0.314,-0.513,0.430,yes
+P1387 ZV-8 motor ball valve,Valves,S375,0.00004,0.0568,-0.230,-0.383,0.319,yes
+P1388 ZV-8 motor ball valve,Valves,S376,0.00004,0.0622,-0.174,-0.553,0.247,yes
+P1389 ZV-8 motor ball valve,Valves,S377,0.00004,0.0106,-0.007,0.018,0.010,yes
+P1390 ZV-8 motor ball valve,Valves,S378,0.00004,0.0172,-0.046,0.330,0.085,yes
+P1391 ZV-8 motor ball valve,Valves,S379,0.00005,0.0057,0.029,0.350,0.031,yes
+P1402 ZV-9 motor ball valve,Valves,S372,0.00004,0.0556,-0.036,0.007,0.047,yes
+P1403 ZV-9 motor ball valve,Valves,S373,0.00004,0.0483,-0.026,-0.019,0.036,yes
+P1404 ZV-9 motor ball valve,Valves,S374,0.00004,0.0129,-0.314,-0.513,0.430,yes
+P1405 ZV-9 motor ball valve,Valves,S375,0.00004,0.0568,-0.230,-0.383,0.319,yes
+P1406 ZV-9 motor ball valve,Valves,S376,0.00004,0.0622,-0.174,-0.553,0.247,yes
+P1407 ZV-9 motor ball valve,Valves,S377,0.00004,0.0106,-0.007,0.018,0.010,yes
+P1408 ZV-9 motor ball valve,Valves,S378,0.00004,0.0172,-0.046,0.330,0.085,yes
+P1409 ZV-9 motor ball valve,Valves,S379,0.00005,0.0057,0.029,0.350,0.031,yes
+P1420 SV-01,Valves,S326,0.00000,0.0639,-0.047,-0.028,0.087,yes
+P1421 SV-01,Valves,S327,0.00000,0.0282,-0.022,-0.023,0.032,yes
+P1422 SV-01,Valves,S328,0.00000,0.0783,-0.014,0.002,0.025,yes
+P1423 SV-01,Valves,S329,0.00002,0.0296,-0.217,-0.247,0.271,yes
+P1424 SV-01,Valves,S330,0.00002,0.0179,-0.125,0.072,0.197,yes
+P1425 SV-01,Valves,S329,0.00001,0.0296,-0.217,-0.247,0.271,yes
+P1426 SV-01,Valves,S330,0.00001,0.0179,-0.125,0.072,0.197,yes
+P1427 SV-01,Valves,S329,0.00002,0.0296,-0.217,-0.247,0.271,yes
+P1428 SV-01,Valves,S330,0.00002,0.0179,-0.125,0.072,0.197,yes
+P1429 SV-01,Valves,S329,0.00001,0.0296,-0.217,-0.247,0.271,yes
+P1430 SV-01,Valves,S330,0.00001,0.0179,-0.125,0.072,0.197,yes
+P1431 SV-01,Valves,S331,0.00000,0.0813,-0.040,-0.056,0.064,yes
+P1432 SV-01,Valves,S332,0.00000,0.0204,-0.049,-0.072,0.073,yes
+P1433 SV-01,Valves,S333,0.00000,0.0324,-0.040,-0.027,0.053,yes
+P1434 SV-01,Valves,S334,0.00004,0.0176,-0.277,-0.448,0.372,yes
+P1435 SV-01 plug gland,Valves,S335,0.00004,0.0720,-0.064,-0.083,0.086,yes
+P1438 WV-01 motor ball valve,Valves,S372,0.00000,0.0556,-0.036,0.007,0.047,yes
+P1439 WV-01 motor ball valve,Valves,S373,0.00000,0.0483,-0.026,-0.019,0.036,yes
+P1440 WV-01 motor ball valve,Valves,S374,0.00000,0.0129,-0.314,-0.513,0.430,yes
+P1441 WV-01 motor ball valve,Valves,S375,0.00000,0.0568,-0.230,-0.383,0.319,yes
+P1442 WV-01 motor ball valve,Valves,S376,0.00000,0.0622,-0.174,-0.553,0.247,yes
+P1443 WV-01 motor ball valve,Valves,S377,0.00000,0.0106,-0.007,0.018,0.010,yes
+P1444 WV-01 motor ball valve,Valves,S378,0.00002,0.0172,-0.046,0.330,0.085,yes
+P1445 WV-01 motor ball valve,Valves,S379,0.00003,0.0057,0.029,0.350,0.031,yes
+P0968 TK-W break tank,Break tank,S341,0.00000,0.0511,-0.009,-0.027,0.012,yes
+P0969 Break tank rim,Break tank,S342,0.00000,0.0545,-0.074,-0.211,0.097,yes
+P0970 LT-W level strip,Break tank,S343,0.00004,0.0107,-0.001,-0.055,0.002,yes
+P0971 LT-W level strip,Break tank,S344,0.00004,0.0126,0.000,0.004,0.000,yes
+P0972 LT-W level strip,Break tank,S345,0.00005,0.0140,0.012,0.145,0.034,yes
+P0973 TK-W outlet,Break tank,S346,0.00000,0.0531,-0.070,-0.097,0.109,yes
+P0974 TK-W outlet,Break tank,S347,0.00000,0.0399,-0.048,0.174,0.165,yes
+P0975 P-01,Pumps,S348,0.00001,0.0398,-0.006,-0.001,0.040,yes
+P0976 P-01,Pumps,S349,0.00003,0.0304,-0.015,-0.064,0.026,yes
+P0977 P-01,Pumps,S350,0.00000,0.0309,-0.010,-0.009,0.033,yes
+P0978 P-01,Pumps,S351,0.00000,0.0586,-0.048,-0.065,0.078,yes
+P0979 P-01,Pumps,S352,0.00000,0.0978,0.080,0.069,0.035,yes
+P0980 P-01,Pumps,S353,0.00000,0.0683,-0.031,-0.024,0.042,yes
+P0981 P-01,Pumps,S354,0.00000,0.0431,-0.010,0.018,0.013,yes
+P0982 P-01,Pumps,S355,0.00000,0.0563,-0.112,-0.245,0.158,yes
+P0983 P-01,Pumps,S356,0.00001,0.0286,-0.284,-0.447,0.412,yes
+P0984 P-01,Pumps,S357,0.00000,0.0674,-0.265,-0.564,0.351,yes
+P0985 P-01,Pumps,S355,0.00000,0.0563,-0.112,-0.245,0.158,yes
+P0986 P-01,Pumps,S356,0.00001,0.0286,-0.284,-0.447,0.412,yes
+P0987 P-01,Pumps,S357,0.00000,0.0674,-0.265,-0.564,0.351,yes
+P0988 P-01,Pumps,S355,0.00000,0.0563,-0.112,-0.245,0.158,yes
+P0989 P-01,Pumps,S356,0.00001,0.0286,-0.284,-0.447,0.412,yes
+P0990 P-01,Pumps,S357,0.00000,0.0674,-0.265,-0.564,0.351,yes
+P0991 P-01,Pumps,S355,0.00000,0.0563,-0.112,-0.245,0.158,yes
+P0992 P-01,Pumps,S356,0.00001,0.0286,-0.284,-0.447,0.412,yes
+P0993 P-01,Pumps,S357,0.00000,0.0674,-0.265,-0.564,0.351,yes
+P0994 P-01,Pumps,S358,0.00000,0.0098,0.053,0.030,0.811,yes
+P0995 P-01,Pumps,S330,0.00000,0.0179,-0.125,0.072,0.197,yes
+P0996 P-01,Pumps,S358,0.00000,0.0098,0.053,0.030,0.811,yes
+P0997 P-01,Pumps,S330,0.00000,0.0179,-0.125,0.072,0.197,yes
+P0998 P-01,Pumps,S358,0.00001,0.0098,0.053,0.030,0.811,yes
+P0999 P-01,Pumps,S330,0.00001,0.0179,-0.125,0.072,0.197,yes
+P1000 P-01,Pumps,S358,0.00001,0.0098,0.053,0.030,0.811,yes
+P1001 P-01,Pumps,S330,0.00001,0.0179,-0.125,0.072,0.197,yes
+P1002 P-01,Pumps,S358,0.00000,0.0098,0.053,0.030,0.811,yes
+P1003 P-01,Pumps,S330,0.00000,0.0179,-0.125,0.072,0.197,yes
+P1004 P-01,Pumps,S359,0.00000,0.0363,-0.151,-0.520,0.208,yes
+P1005 P-01,Pumps,S360,0.00000,0.0375,-0.156,-0.531,0.215,yes
+P1006 P-01 suction adaptor,Pumps,S361,0.00000,0.0523,-0.051,0.076,0.075,yes
+P1007 P-02,Pumps,S348,0.00001,0.0398,-0.006,-0.001,0.040,yes
+P1008 P-02,Pumps,S349,0.00003,0.0304,-0.015,-0.064,0.026,yes
+P1009 P-02,Pumps,S350,0.00000,0.0309,-0.010,-0.009,0.033,yes
+P1010 P-02,Pumps,S351,0.00000,0.0586,-0.048,-0.065,0.078,yes
+P1011 P-02,Pumps,S352,0.00000,0.0978,0.080,0.069,0.035,yes
+P1012 P-02,Pumps,S353,0.00000,0.0683,-0.031,-0.024,0.042,yes
+P1013 P-02,Pumps,S354,0.00000,0.0431,-0.010,0.018,0.013,yes
+P1014 P-02,Pumps,S355,0.00000,0.0563,-0.112,-0.245,0.158,yes
+P1015 P-02,Pumps,S356,0.00001,0.0286,-0.284,-0.447,0.412,yes
+P1016 P-02,Pumps,S357,0.00000,0.0674,-0.265,-0.564,0.351,yes
+P1017 P-02,Pumps,S355,0.00000,0.0563,-0.112,-0.245,0.158,yes
+P1018 P-02,Pumps,S356,0.00001,0.0286,-0.284,-0.447,0.412,yes
+P1019 P-02,Pumps,S357,0.00000,0.0674,-0.265,-0.564,0.351,yes
+P1020 P-02,Pumps,S355,0.00000,0.0563,-0.112,-0.245,0.158,yes
+P1021 P-02,Pumps,S356,0.00001,0.0286,-0.284,-0.447,0.412,yes
+P1022 P-02,Pumps,S357,0.00000,0.0674,-0.265,-0.564,0.351,yes
+P1023 P-02,Pumps,S355,0.00000,0.0563,-0.112,-0.245,0.158,yes
+P1024 P-02,Pumps,S356,0.00001,0.0286,-0.284,-0.447,0.412,yes
+P1025 P-02,Pumps,S357,0.00000,0.0674,-0.265,-0.564,0.351,yes
+P1026 P-02,Pumps,S358,0.00000,0.0098,0.053,0.030,0.811,yes
+P1027 P-02,Pumps,S330,0.00000,0.0179,-0.125,0.072,0.197,yes
+P1028 P-02,Pumps,S358,0.00000,0.0098,0.053,0.030,0.811,yes
+P1029 P-02,Pumps,S330,0.00000,0.0179,-0.125,0.072,0.197,yes
+P1030 P-02,Pumps,S358,0.00001,0.0098,0.053,0.030,0.811,yes
+P1031 P-02,Pumps,S330,0.00001,0.0179,-0.125,0.072,0.197,yes
+P1032 P-02,Pumps,S358,0.00001,0.0098,0.053,0.030,0.811,yes
+P1033 P-02,Pumps,S330,0.00001,0.0179,-0.125,0.072,0.197,yes
+P1034 P-02,Pumps,S358,0.00000,0.0098,0.053,0.030,0.811,yes
+P1035 P-02,Pumps,S330,0.00000,0.0179,-0.125,0.072,0.197,yes
+P1036 P-02,Pumps,S359,0.00000,0.0363,-0.151,-0.520,0.208,yes
+P1037 P-02,Pumps,S360,0.00000,0.0375,-0.156,-0.531,0.215,yes
+P1038 P-02 suction adaptor,Pumps,S361,0.00000,0.0523,-0.051,0.076,0.075,yes
+P1039 P-01 discharge adaptor,Pumps,S362,0.00000,0.0291,-0.027,0.156,0.033,yes
+P1040 P-02 discharge adaptor,Pumps,S362,0.00000,0.0291,-0.027,0.156,0.033,yes
+P1041 P-01 discharge elbow,Pumps,S363,0.00000,0.0726,-0.092,-0.085,0.149,yes
+P1042 P-02 discharge tee,Pumps,S364,0.00000,0.0725,-0.048,-0.071,0.080,yes
+P1043 P-02 rack,Pumps,S365,0.00000,0.0442,-0.006,-0.002,0.005,yes
+P1065 P-02 suction elbow,Pumps,S370,0.00000,0.0726,-0.087,-0.063,0.138,yes
+P1156 MX-03 inlet tee,Outlet check,S396,0.00000,0.0726,-0.052,-0.077,0.085,yes
+"P1157 MX-03 static mixer, 6.5 in",Outlet check,S409,0.00001,0.0345,-0.083,-0.097,0.126,yes
+"P1158 MX-03 static mixer, 6.5 in",Outlet check,S410,0.00001,0.0557,-0.097,0.119,0.105,yes
+"P1159 MX-03 static mixer, 6.5 in",Outlet check,S411,0.00000,0.0209,-0.040,-0.015,0.080,yes
+"P1160 MX-03 static mixer, 6.5 in",Outlet check,S412,0.00001,0.0209,-0.042,-0.024,0.083,yes
+"P1161 MX-03 static mixer, 6.5 in",Outlet check,S413,0.00000,0.0645,0.000,0.499,0.003,yes
+"P1162 MX-03 static mixer, 6.5 in",Outlet check,S414,0.00001,0.0641,-0.001,0.497,0.004,yes
+P1185 OC-01 outlet check cell,Outlet check,S425,0.00000,0.0501,-0.024,0.037,0.033,yes
+P1205 OC-01 inlet fitting,Outlet check,S434,0.00000,0.0730,-0.035,-0.025,0.044,yes
+P1206 OC-01 outlet fitting,Outlet check,S435,0.00000,0.0506,-0.037,0.001,0.053,yes
+P1167 FC-01 batch flow cell,Sensors,S415,0.00000,0.0506,-0.021,0.035,0.029,yes
+P1168 FC-01 batch flow cell foot,Sensors,S416,0.00000,0.0240,-0.013,-0.009,0.019,yes
+P1169 FC-01 batch flow cell foot,Sensors,S417,0.00000,0.0215,-0.015,-0.015,0.021,yes
+P1170 FC-01 pH probe,Sensors,S418,0.00000,0.0640,-0.004,-0.036,0.074,yes
+P1171 FC-01 pH probe,Sensors,S419,0.00000,0.0276,-0.313,-0.652,0.453,yes
+P1172 FC-01 pH probe,Sensors,S420,0.00000,0.0925,-0.062,-0.120,0.136,yes
+P1173 FC-01 pH probe,Sensors,S421,0.00000,0.0458,-0.129,-0.449,0.187,yes
+P1174 FC-01 pH probe,Sensors,S418,0.00000,0.0640,-0.004,-0.036,0.074,yes
+P1175 FC-01 pH probe,Sensors,S419,0.00000,0.0276,-0.313,-0.652,0.453,yes
+P1176 FC-01 pH probe,Sensors,S420,0.00000,0.0925,-0.062,-0.120,0.136,yes
+P1177 FC-01 pH probe,Sensors,S421,0.00000,0.0458,-0.129,-0.449,0.187,yes
+P1178 FC-01 EC probe,Sensors,S422,0.00000,0.0806,-0.017,-0.130,0.077,yes
+P1179 FC-01 EC probe,Sensors,S423,0.00000,0.0536,-0.036,-0.014,0.073,yes
+P1180 FC-01 EC probe,Sensors,S424,0.00000,0.0471,-0.125,-0.327,0.178,yes
+P1186 OC-01 outlet check cell foot,Sensors,S426,0.00000,0.0198,-0.012,-0.009,0.018,yes
+P1187 OC-01 outlet check cell foot,Sensors,S427,0.00000,0.0221,-0.014,-0.016,0.020,yes
+P1188 OC-01 pH probe,Sensors,S418,0.00000,0.0640,-0.004,-0.036,0.074,yes
+P1189 OC-01 pH probe,Sensors,S419,0.00000,0.0276,-0.313,-0.652,0.453,yes
+P1190 OC-01 pH probe,Sensors,S420,0.00000,0.0925,-0.062,-0.120,0.136,yes
+P1191 OC-01 pH probe,Sensors,S421,0.00000,0.0458,-0.129,-0.449,0.187,yes
+P1192 OC-01 EC probe,Sensors,S422,0.00000,0.0806,-0.017,-0.130,0.077,yes
+P1193 OC-01 EC probe,Sensors,S423,0.00000,0.0536,-0.036,-0.014,0.073,yes
+P1194 OC-01 EC probe,Sensors,S424,0.00000,0.0471,-0.125,-0.327,0.178,yes
+P1255 PT-01 pressure switch,Sensors,S450,0.00002,0.0838,-0.059,-0.164,0.094,yes
+P1256 PT-01 pressure switch,Sensors,S451,0.00002,0.0237,-0.058,-0.058,0.076,yes
+P1257 PT-01 pressure switch,Sensors,S452,0.00002,0.0340,-0.176,-0.525,0.248,yes
+P1924 Probe box AT-01A,Sensors,S753,0.00000,0.0322,-0.025,-0.026,0.034,yes
+P1925 Probe box AT-01A,Sensors,S754,0.00000,0.0320,-0.030,-0.042,0.040,yes
+P1926 Probe box AT-01A,Sensors,S755,0.00000,0.0198,-0.003,-0.104,0.004,yes
+P1927 Probe box AT-01A,Sensors,S756,0.00000,0.0133,-0.397,-0.761,0.516,yes
+P1928 Probe box AT-01A,Sensors,S757,0.00000,0.0207,-0.004,0.129,0.006,yes
+P1929 Probe box AT-01A,Sensors,S758,0.00001,0.0229,-0.047,0.076,0.080,yes
+P1930 Probe box AT-01A,Sensors,S759,0.00001,0.0163,-0.091,0.017,0.135,yes
+P1931 Probe box AT-01A,Sensors,S760,0.00000,0.0778,-0.181,-0.601,0.250,yes
+P1932 Probe box AT-01A,Sensors,S760,0.00000,0.0778,-0.181,-0.601,0.250,yes
+P1935 Probe box AT-01B,Sensors,S753,0.00000,0.0322,-0.025,-0.026,0.034,yes
+P1936 Probe box AT-01B,Sensors,S754,0.00000,0.0320,-0.030,-0.042,0.040,yes
+P1937 Probe box AT-01B,Sensors,S755,0.00000,0.0198,-0.003,-0.104,0.004,yes
+P1938 Probe box AT-01B,Sensors,S756,0.00000,0.0133,-0.397,-0.761,0.516,yes
+P1939 Probe box AT-01B,Sensors,S757,0.00000,0.0207,-0.004,0.129,0.006,yes
+P1940 Probe box AT-01B,Sensors,S763,0.00001,0.0229,-0.060,0.065,0.096,yes
+P1941 Probe box AT-01B,Sensors,S759,0.00001,0.0163,-0.091,0.017,0.135,yes
+P1942 Probe box AT-01B,Sensors,S760,0.00000,0.0778,-0.181,-0.601,0.250,yes
+P1943 Probe box AT-01B,Sensors,S760,0.00000,0.0778,-0.181,-0.601,0.250,yes
+P1946 Probe box AT-02,Sensors,S753,0.00000,0.0322,-0.025,-0.026,0.034,yes
+P1947 Probe box AT-02,Sensors,S754,0.00000,0.0320,-0.030,-0.042,0.040,yes
+P1948 Probe box AT-02,Sensors,S755,0.00000,0.0198,-0.003,-0.104,0.004,yes
+P1949 Probe box AT-02,Sensors,S756,0.00000,0.0133,-0.397,-0.761,0.516,yes
+P1950 Probe box AT-02,Sensors,S757,0.00000,0.0207,-0.004,0.129,0.006,yes
+P1951 Probe box AT-02,Sensors,S766,0.00001,0.0189,-0.086,0.032,0.129,yes
+P1952 Probe box AT-02,Sensors,S759,0.00001,0.0163,-0.091,0.017,0.135,yes
+P1953 Probe box AT-02,Sensors,S760,0.00000,0.0778,-0.181,-0.601,0.250,yes
+P1954 Probe box AT-02,Sensors,S760,0.00000,0.0778,-0.181,-0.601,0.250,yes
+P1957 Probe box AT-03,Sensors,S753,0.00000,0.0322,-0.025,-0.026,0.034,yes
+P1958 Probe box AT-03,Sensors,S754,0.00000,0.0320,-0.030,-0.042,0.040,yes
+P1959 Probe box AT-03,Sensors,S755,0.00000,0.0198,-0.003,-0.104,0.004,yes
+P1960 Probe box AT-03,Sensors,S756,0.00000,0.0133,-0.397,-0.761,0.516,yes
+P1961 Probe box AT-03,Sensors,S757,0.00000,0.0207,-0.004,0.129,0.006,yes
+P1962 Probe box AT-03,Sensors,S769,0.00001,0.0190,-0.126,-0.003,0.176,yes
+P1963 Probe box AT-03,Sensors,S759,0.00001,0.0163,-0.091,0.017,0.135,yes
+P1964 Probe box AT-03,Sensors,S760,0.00000,0.0778,-0.181,-0.601,0.250,yes
+P1965 Probe box AT-03,Sensors,S760,0.00000,0.0778,-0.181,-0.601,0.250,yes
+P1968 Probe box AT-04,Sensors,S753,0.00001,0.0322,-0.025,-0.026,0.034,yes
+P1969 Probe box AT-04,Sensors,S754,0.00001,0.0320,-0.030,-0.042,0.040,yes
+P1970 Probe box AT-04,Sensors,S755,0.00001,0.0198,-0.003,-0.104,0.004,yes
+P1971 Probe box AT-04,Sensors,S756,0.00001,0.0133,-0.397,-0.761,0.516,yes
+P1972 Probe box AT-04,Sensors,S757,0.00001,0.0207,-0.004,0.129,0.006,yes
+P1973 Probe box AT-04,Sensors,S772,0.00002,0.0178,-0.061,0.067,0.091,yes
+P1974 Probe box AT-04,Sensors,S759,0.00002,0.0163,-0.091,0.017,0.135,yes
+P1975 Probe box AT-04,Sensors,S760,0.00000,0.0778,-0.181,-0.601,0.250,yes
+P1976 Probe box AT-04,Sensors,S760,0.00000,0.0778,-0.181,-0.601,0.250,yes
+P1980 Probe box tray,Sensors,S776,0.00000,0.0421,-0.006,0.033,0.008,yes
+P1981 Probe box pad,Sensors,S777,0.00000,0.0226,-0.046,-0.096,0.060,yes
+P1982 Probe box pad,Sensors,S778,0.00000,0.0227,-0.046,-0.096,0.060,yes
+P1983 Probe box pad,Sensors,S779,0.00000,0.0226,-0.046,-0.096,0.060,yes
+P1984 Probe box pad,Sensors,S780,0.00000,0.0226,-0.046,-0.096,0.060,yes
+P1985 Probe box pad,Sensors,S781,0.00000,0.0228,-0.048,-0.101,0.063,yes
+P1986 Probe box pad,Sensors,S782,0.00000,0.0228,-0.048,-0.101,0.063,yes
+P1987 Probe box pad,Sensors,S783,0.00000,0.0228,-0.045,-0.096,0.060,yes
+P1988 Probe box pad,Sensors,S784,0.00000,0.0228,-0.045,-0.096,0.060,yes
+P1989 Probe box splash cover,Sensors,S785,0.00000,0.0473,-0.003,-0.005,0.004,yes
+P1990 Probe box shelf,Sensors,S786,0.00000,0.0497,0.002,0.029,0.002,yes
+P1995 Probe box strap,Sensors,S787,0.00000,0.0446,-0.024,-0.058,0.030,yes
+P1996 Probe box strap,Sensors,S788,0.00000,0.0446,-0.014,-0.044,0.021,yes
+P1212 MF-01 lower manifold,Outlets,S441,0.00004,0.0909,-0.027,0.072,0.036,yes
+P1213 Manifold nipple,Outlets,S442,0.00000,0.0308,-0.118,0.048,0.177,yes
+P1214 Manifold nipple,Outlets,S442,0.00000,0.0308,-0.118,0.048,0.177,yes
+P1215 Manifold nipple,Outlets,S442,0.00000,0.0308,-0.118,0.048,0.177,yes
+P1216 Manifold nipple,Outlets,S442,0.00000,0.0308,-0.118,0.048,0.177,yes
+P1217 Manifold nipple,Outlets,S442,0.00000,0.0308,-0.118,0.048,0.177,yes
+P1218 Manifold end plug,Outlets,S443,0.00000,0.0721,-0.092,-0.235,0.129,yes
+P1219 Manifold end plug,Outlets,S443,0.00000,0.0721,-0.092,-0.235,0.129,yes
+P1232 MF-01 upper manifold,Outlets,S446,0.00004,0.0909,-0.026,0.069,0.034,yes
+P1233 Manifold nipple,Outlets,S442,0.00000,0.0308,-0.118,0.048,0.177,yes
+P1234 Manifold nipple,Outlets,S442,0.00000,0.0308,-0.118,0.048,0.177,yes
+P1235 Manifold nipple,Outlets,S442,0.00000,0.0308,-0.118,0.048,0.177,yes
+P1236 Manifold nipple,Outlets,S442,0.00000,0.0308,-0.118,0.048,0.177,yes
+P1237 Manifold nipple,Outlets,S447,0.00000,0.0209,-0.059,-0.080,0.103,yes
+P1238 Manifold end plug,Outlets,S443,0.00000,0.0721,-0.092,-0.235,0.129,yes
+P1239 Manifold end plug,Outlets,S443,0.00000,0.0721,-0.092,-0.235,0.129,yes
+P1252 MF-01 jumper,Outlets,S448,0.00000,0.0321,-0.112,-0.374,0.161,yes
+P1253 Jumper union,Outlets,S449,0.00000,0.0191,-0.047,-0.024,0.070,yes
+P1254 Jumper union,Outlets,S449,0.00000,0.0191,-0.047,-0.024,0.070,yes
+P1268 ZV-1 outlet bulkhead,Outlets,S453,0.00000,0.0396,0.092,0.047,0.012,yes
+P1269 ZV-1 outlet bulkhead,Outlets,S454,0.00003,0.0306,0.022,0.106,0.023,yes
+P1270 ZV-1 outlet bulkhead,Outlets,S455,0.00000,0.0331,-0.187,-0.153,0.242,yes
+P1271 ZV-1 outlet bulkhead,Outlets,S456,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1272 ZV-1 outlet bulkhead,Outlets,S456,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1273 ZV-1 tube,Outlets,S457,0.00000,0.0290,-0.123,-0.382,0.168,yes
+P1286 ZV-2 outlet bulkhead,Outlets,S453,0.00000,0.0396,0.092,0.047,0.012,yes
+P1287 ZV-2 outlet bulkhead,Outlets,S454,0.00003,0.0306,0.022,0.106,0.023,yes
+P1288 ZV-2 outlet bulkhead,Outlets,S455,0.00000,0.0331,-0.187,-0.153,0.242,yes
+P1289 ZV-2 outlet bulkhead,Outlets,S456,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1290 ZV-2 outlet bulkhead,Outlets,S456,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1291 ZV-2 tube,Outlets,S460,0.00000,0.0286,-0.124,-0.367,0.170,yes
+P1304 ZV-3 outlet bulkhead,Outlets,S453,0.00000,0.0396,0.092,0.047,0.012,yes
+P1305 ZV-3 outlet bulkhead,Outlets,S454,0.00003,0.0306,0.022,0.106,0.023,yes
+P1306 ZV-3 outlet bulkhead,Outlets,S455,0.00000,0.0331,-0.187,-0.153,0.242,yes
+P1307 ZV-3 outlet bulkhead,Outlets,S456,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1308 ZV-3 outlet bulkhead,Outlets,S456,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1309 ZV-3 tube,Outlets,S462,0.00000,0.0286,-0.124,-0.367,0.170,yes
+P1322 ZV-4 outlet bulkhead,Outlets,S453,0.00000,0.0396,0.092,0.047,0.012,yes
+P1323 ZV-4 outlet bulkhead,Outlets,S454,0.00003,0.0306,0.022,0.106,0.023,yes
+P1324 ZV-4 outlet bulkhead,Outlets,S455,0.00000,0.0331,-0.187,-0.153,0.242,yes
+P1325 ZV-4 outlet bulkhead,Outlets,S456,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1326 ZV-4 outlet bulkhead,Outlets,S456,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1327 ZV-4 tube,Outlets,S464,0.00000,0.0290,-0.124,-0.385,0.170,yes
+P1340 ZV-5 outlet bulkhead,Outlets,S453,0.00000,0.0396,0.092,0.047,0.012,yes
+P1341 ZV-5 outlet bulkhead,Outlets,S454,0.00003,0.0306,0.022,0.106,0.023,yes
+P1342 ZV-5 outlet bulkhead,Outlets,S455,0.00000,0.0331,-0.187,-0.153,0.242,yes
+P1343 ZV-5 outlet bulkhead,Outlets,S466,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1344 ZV-5 outlet bulkhead,Outlets,S466,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1345 ZV-5 tube,Outlets,S467,0.00000,0.0290,-0.124,-0.385,0.170,yes
+P1358 ZV-6 outlet bulkhead,Outlets,S453,0.00000,0.0396,0.092,0.047,0.012,yes
+P1359 ZV-6 outlet bulkhead,Outlets,S454,0.00003,0.0306,0.022,0.106,0.023,yes
+P1360 ZV-6 outlet bulkhead,Outlets,S455,0.00000,0.0331,-0.187,-0.153,0.242,yes
+P1361 ZV-6 outlet bulkhead,Outlets,S456,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1362 ZV-6 outlet bulkhead,Outlets,S456,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1363 ZV-6 tube,Outlets,S469,0.00000,0.0289,-0.123,-0.402,0.169,yes
+P1376 ZV-7 outlet bulkhead,Outlets,S453,0.00000,0.0396,0.092,0.047,0.012,yes
+P1377 ZV-7 outlet bulkhead,Outlets,S454,0.00003,0.0306,0.022,0.106,0.023,yes
+P1378 ZV-7 outlet bulkhead,Outlets,S455,0.00000,0.0331,-0.187,-0.153,0.242,yes
+P1379 ZV-7 outlet bulkhead,Outlets,S456,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1380 ZV-7 outlet bulkhead,Outlets,S456,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1381 ZV-7 tube,Outlets,S471,0.00000,0.0287,-0.125,-0.387,0.170,yes
+P1394 ZV-8 outlet bulkhead,Outlets,S453,0.00000,0.0396,0.092,0.047,0.012,yes
+P1395 ZV-8 outlet bulkhead,Outlets,S454,0.00003,0.0306,0.022,0.106,0.023,yes
+P1396 ZV-8 outlet bulkhead,Outlets,S455,0.00000,0.0331,-0.187,-0.153,0.242,yes
+P1397 ZV-8 outlet bulkhead,Outlets,S456,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1398 ZV-8 outlet bulkhead,Outlets,S456,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1399 ZV-8 tube,Outlets,S473,0.00000,0.0287,-0.125,-0.387,0.170,yes
+P1412 ZV-9 outlet bulkhead,Outlets,S453,0.00000,0.0396,0.092,0.047,0.012,yes
+P1413 ZV-9 outlet bulkhead,Outlets,S454,0.00003,0.0306,0.022,0.106,0.023,yes
+P1414 ZV-9 outlet bulkhead,Outlets,S455,0.00000,0.0331,-0.187,-0.153,0.242,yes
+P1415 ZV-9 outlet bulkhead,Outlets,S456,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1416 ZV-9 outlet bulkhead,Outlets,S456,0.00000,0.0826,-0.072,-0.200,0.096,yes
+P1417 ZV-9 tube,Outlets,S475,0.00000,0.0290,-0.124,-0.405,0.170,yes
+P1448 WT tee,Water wand,S364,0.00000,0.0725,-0.048,-0.071,0.080,yes
+P1455 VB-W vacuum breaker,Water wand,S482,0.00000,0.0840,-0.047,-0.009,0.073,yes
+P1456 VB-W vacuum breaker,Water wand,S483,0.00000,0.0863,-0.088,-0.118,0.166,yes
+P1457 CV-W check valve and coupler,Water wand,S484,0.00001,0.0932,-0.093,-0.073,0.153,yes
+P1458 CV-W check valve and coupler,Water wand,S485,0.00000,0.0239,-0.047,0.047,0.064,yes
+"P1459 Wand hose, 1.5 m",Water wand,S486,0.00000,0.0786,-0.163,-0.545,0.246,yes
+P1460 Wand,Water wand,S487,0.00000,0.0432,-0.033,-0.011,0.087,yes
+P1461 Wand,Water wand,S488,0.00000,0.0361,-0.047,-0.046,0.065,yes
+P1462 Wand,Water wand,S489,0.00000,0.0371,-0.126,-0.466,0.169,yes
+P1463 Wand,Water wand,S490,0.00000,0.0806,-0.089,-0.254,0.152,yes
+P1464 Wand,Water wand,S491,0.00000,0.0594,-0.103,-0.131,0.151,yes
+"P1465 Wand trigger valve, closes by spring",Water wand,S492,0.00000,0.0787,-0.033,0.020,0.053,yes
+"P1466 Wand trigger valve, closes by spring",Water wand,S493,0.00000,0.0138,-0.214,-0.466,0.291,yes
+P1467 Wand clip,Water wand,S494,0.00000,0.0569,-0.084,-0.177,0.115,yes
+P1468 Wand clip,Water wand,S495,0.00000,0.0240,-0.037,-0.032,0.049,yes
+P1469 Wand clip,Water wand,S496,0.00000,0.0259,-0.030,-0.083,0.041,yes
+P1522 PS-01 adapter GST360A24,Power,S519,0.00000,0.0556,-0.031,-0.026,0.040,yes
+P1523 PS-01 adapter GST360A24,Power,S520,0.00000,0.0083,-0.039,-0.023,0.053,yes
+P1524 PS-01 adapter GST360A24,Power,S521,0.00001,0.0136,-0.411,-0.578,0.557,yes
+P1525 PS-01 adapter GST360A24,Power,S522,0.00000,0.0207,-0.007,-0.061,0.010,yes
+P1526 PS-01 adapter GST360A24,Power,S523,0.00001,0.0552,-0.120,-0.294,0.170,yes
+P1527 PS-01 tray,Power,S524,0.00000,0.0677,-0.004,-0.005,0.005,yes
+P1528 PS-01 foot pad,Power,S525,0.00000,0.0261,-0.026,-0.036,0.035,yes
+P1529 PS-01 foot pad,Power,S526,0.00000,0.0257,-0.025,-0.036,0.034,yes
+P1530 PS-01 strap,Power,S527,0.00000,0.0303,-0.019,-0.038,0.029,yes
+P1531 PS-01 strap,Power,S528,0.00000,0.0302,-0.015,-0.031,0.026,yes
+P1532 PS-01 tray spacer,Power,S529,0.00000,0.0568,-0.134,-0.271,0.187,yes
+P1533 PS-01 tray spacer,Power,S529,0.00000,0.0568,-0.134,-0.271,0.187,yes
+P1534 PS-01 lead,Power,S530,0.00000,0.0565,-0.140,-0.497,0.195,yes
+P1535 IEC plug,Power,S531,0.00001,0.0552,-0.058,-0.090,0.084,yes
+"P1536 Mains cord, coiled",Power,S532,0.00000,0.0485,-0.148,-0.519,0.215,yes
+P1537 Wall plug,Power,S533,0.00001,0.0523,-0.077,-0.120,0.106,yes
+P1538 Wall plug,Power,S534,0.00001,0.0178,-0.090,-0.319,0.122,yes
+P1539 Cord hook,Power,S535,0.00000,0.0579,-0.168,-0.529,0.228,yes
+P1540 Cord hook,Power,S536,0.00000,0.0948,-0.136,-0.186,0.188,yes
+P1541 Enclosure,Control box,S537,0.00000,0.0443,-0.001,-0.052,0.001,yes
+P1542 Enclosure door,Control box,S538,0.00000,0.0530,0.003,-0.063,0.006,yes
+P1543 Enclosure door gasket,Control box,S539,0.00000,0.0283,-0.011,-0.000,0.016,yes
+"P1544 Door lock, 3 mm double bar",Control box,S540,0.00000,0.0982,-0.042,-0.034,0.102,yes
+"P1545 Door lock, 3 mm double bar",Control box,S541,0.00000,0.0246,-0.049,-0.115,0.066,yes
+"P1546 Door lock, 3 mm double bar",Control box,S540,0.00000,0.0982,-0.042,-0.034,0.102,yes
+"P1547 Door lock, 3 mm double bar",Control box,S541,0.00000,0.0246,-0.049,-0.115,0.066,yes
+P1548 HMI reTerminal DM,Control box,S542,0.00002,0.0548,-0.009,-0.021,0.012,yes
+P1549 HMI reTerminal DM,Control box,S543,0.00002,0.0258,-0.002,-0.126,0.003,yes
+P1550 HMI reTerminal DM,Control box,S544,0.00001,0.0125,-0.000,0.136,0.000,yes
+P1551 HMI reTerminal DM,Control box,S545,0.00002,0.0388,-0.008,-0.003,0.010,yes
+P1552 HMI reTerminal DM,Control box,S546,0.00002,0.0303,-0.022,-0.066,0.028,yes
+P1553 HMI reTerminal DM,Control box,S547,0.00001,0.0061,-0.415,-0.444,0.558,yes
+P1554 HMI reTerminal DM,Control box,S548,0.00001,0.0059,-0.406,-0.433,0.549,yes
+P1555 HMI reTerminal DM,Control box,S549,0.00001,0.0059,-0.401,-0.427,0.544,yes
+P1556 HMI reTerminal DM,Control box,S550,0.00001,0.0151,-0.049,-0.036,0.067,yes
+P1557 HMI reTerminal DM,Control box,S551,0.00001,0.0150,-0.049,-0.036,0.067,yes
+P1558 HMI reTerminal DM,Control box,S552,0.00001,0.0150,-0.049,-0.036,0.067,yes
+P1559 HMI reTerminal DM,Control box,S553,0.00001,0.0151,-0.049,-0.036,0.067,yes
+P1560 E-stop recess cup,Control box,S554,0.00001,0.0995,0.013,0.016,0.036,yes
+"P1561 E-stop, Siemens 3SU1000-1HB20-0AA0",Control box,S555,0.00001,0.0613,0.018,0.050,0.018,yes
+"P1562 E-stop, Siemens 3SU1000-1HB20-0AA0",Control box,S556,0.00000,0.0284,-0.077,-0.116,0.113,yes
+"P1563 E-stop, Siemens 3SU1000-1HB20-0AA0",Control box,S557,0.00001,0.0170,-0.159,-0.194,0.226,yes
+"P1564 E-stop, Siemens 3SU1000-1HB20-0AA0",Control box,S558,0.00000,0.0608,-0.004,0.040,0.049,yes
+"P1565 E-stop, Siemens 3SU1000-1HB20-0AA0",Control box,S559,0.00000,0.0984,-0.091,-0.157,0.148,yes
+"P1566 E-stop, Siemens 3SU1000-1HB20-0AA0",Control box,S560,0.00000,0.0192,-0.095,-0.329,0.123,yes
+"P1567 E-stop, Siemens 3SU1000-1HB20-0AA0",Control box,S561,0.00000,0.0304,-0.051,-0.066,0.065,yes
+"P1568 E-stop, Siemens 3SU1000-1HB20-0AA0",Control box,S562,0.00000,0.0257,-0.020,-0.010,0.027,yes
+P1569 Lamp ALARM,Control box,S563,0.00000,0.0947,-0.048,-0.044,0.101,yes
+P1570 Lamp ALARM,Control box,S564,0.00000,0.0320,-0.054,-0.198,0.077,yes
+P1571 Lamp ALARM,Control box,S565,0.00000,0.0938,-0.032,-0.180,0.131,yes
+P1573 Lamp CHECK,Control box,S563,0.00000,0.0947,-0.048,-0.044,0.101,yes
+P1574 Lamp CHECK,Control box,S567,0.00000,0.0320,-0.054,-0.198,0.077,yes
+P1575 Lamp CHECK,Control box,S568,0.00000,0.0938,-0.032,-0.180,0.131,yes
+P1577 Lamp READY,Control box,S563,0.00000,0.0947,-0.048,-0.044,0.101,yes
+P1578 Lamp READY,Control box,S570,0.00000,0.0319,-0.054,-0.198,0.077,yes
+P1579 Lamp READY,Control box,S571,0.00000,0.0938,-0.032,-0.180,0.131,yes
+P1581 QS-1 main switch,Control box,S573,0.00001,0.0534,-0.022,-0.027,0.032,yes
+P1582 QS-1 main switch,Control box,S574,0.00000,0.0749,-0.031,-0.053,0.074,yes
+P1583 QS-1 main switch,Control box,S575,0.00001,0.0207,-0.346,-0.307,0.447,yes
+P1584 QS-1 main switch,Control box,S576,0.00001,0.0359,-0.186,0.102,0.235,yes
+P1585 QS-1 main switch,Control box,S577,0.00000,0.0396,-0.395,-0.470,0.309,yes
+P1586 QS-1 main switch,Control box,S577,0.00000,0.0396,-0.395,-0.470,0.309,yes
+P1587 QS-1 main switch,Control box,S577,0.00000,0.0396,-0.395,-0.470,0.309,yes
+P1588 QS-1 main switch,Control box,S577,0.00000,0.0396,-0.395,-0.470,0.309,yes
+P1589 QS-1 main switch,Control box,S578,0.00002,0.0180,-0.071,0.045,0.117,yes
+P1590 QS-1 main switch,Control box,S579,0.00001,0.0180,-0.169,-0.034,0.234,yes
+"P1592 H4 horn, 26 mm",Control box,S581,0.00000,0.0826,-0.085,-0.159,0.120,yes
+"P1593 H4 horn, 26 mm",Control box,S582,0.00000,0.0227,-0.086,-0.100,0.111,yes
+"P1594 H4 horn, 26 mm",Control box,S583,0.00000,0.0204,-0.138,-0.021,0.199,yes
+P1595 Reset button,Control box,S584,0.00000,0.0947,-0.040,-0.039,0.095,yes
+P1596 Reset button,Control box,S585,0.00000,0.0403,-0.120,-0.192,0.170,yes
+P1597 Reset button,Control box,S586,0.00000,0.0306,0.004,-0.035,0.041,yes
+P1598 Reset button,Control box,S587,0.00001,0.0142,-0.100,-0.149,0.124,yes
+P1600 Back panel,Control box,S589,0.00000,0.0326,-0.001,0.008,0.001,yes
+P1609 DIN rail 35 mm,Control box,S592,0.00003,0.0054,-0.019,-0.084,0.025,yes
+P1610 DIN rail 35 mm,Control box,S592,0.00003,0.0054,-0.019,-0.084,0.025,yes
+P1611 DIN rail 35 mm,Control box,S593,0.00003,0.0053,-0.019,-0.084,0.024,yes
+P1612 DIN rail 35 mm,Control box,S594,0.00002,0.0053,-0.020,-0.084,0.025,yes
+P1613 DIN rail 35 mm,Control box,S595,0.00003,0.0053,-0.019,-0.084,0.025,yes
+P1614 PLC-1 Arduino Opta,Control box,S596,0.00001,0.0116,-0.010,-0.001,0.014,yes
+P1615 PLC terminal screws,Control box,S597,0.00001,0.0077,-0.292,-0.393,0.406,yes
+P1617 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1618 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1619 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1620 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1621 PLC-1.1 Opta expansion,Control box,S596,0.00001,0.0116,-0.010,-0.001,0.014,yes
+P1622 PLC terminal screws,Control box,S597,0.00001,0.0077,-0.292,-0.393,0.406,yes
+P1624 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1625 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1626 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1627 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1628 PLC-1.2 Opta expansion,Control box,S596,0.00001,0.0116,-0.010,-0.001,0.014,yes
+P1629 PLC terminal screws,Control box,S597,0.00001,0.0077,-0.292,-0.393,0.406,yes
+P1631 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1632 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1633 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1634 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1635 PLC-1.3 Opta expansion,Control box,S596,0.00001,0.0116,-0.010,-0.001,0.014,yes
+P1636 PLC terminal screws,Control box,S597,0.00001,0.0077,-0.292,-0.393,0.406,yes
+P1638 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1639 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1640 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1641 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1642 PLC-1.4 Opta expansion,Control box,S596,0.00001,0.0116,-0.010,-0.001,0.014,yes
+P1643 PLC terminal screws,Control box,S597,0.00001,0.0077,-0.292,-0.393,0.406,yes
+P1645 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1646 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1647 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1648 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1649 PLC-1.5 Opta expansion,Control box,S596,0.00001,0.0116,-0.010,-0.001,0.014,yes
+P1650 PLC terminal screws,Control box,S597,0.00001,0.0077,-0.292,-0.393,0.406,yes
+P1652 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1653 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1654 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1655 PLC light,Control box,S599,0.00000,0.0042,-0.325,-0.217,0.472,yes
+P1656 CB-1 breaker,Control box,S602,0.00000,0.0328,-0.010,-0.009,0.013,yes
+P1657 CB-1 breaker face,Control box,S603,0.00000,0.0329,-0.026,-0.008,0.036,yes
+P1658 CB-1 breaker screws,Control box,S604,0.00000,0.0080,-0.345,-0.222,0.482,yes
+P1659 SR-1 safety relay,Control box,S605,0.00000,0.0329,-0.010,-0.010,0.012,yes
+P1660 SR-1 safety relay face,Control box,S606,0.00000,0.0326,-0.023,-0.007,0.031,yes
+P1661 SR-1 safety relay screws,Control box,S607,0.00000,0.0080,-0.340,-0.220,0.477,yes
+P1662 WD-1 watchdog relay,Control box,S608,0.00000,0.0327,-0.009,-0.001,0.012,yes
+P1663 WD-1 watchdog relay face,Control box,S609,0.00000,0.0329,-0.023,-0.006,0.031,yes
+P1664 WD-1 watchdog relay screws,Control box,S610,0.00000,0.0081,-0.343,-0.223,0.480,yes
+P1665 K-3 changeover relay,Control box,S611,0.00000,0.0174,-0.010,-0.001,0.013,yes
+P1666 K-3 changeover relay face,Control box,S612,0.00000,0.0324,-0.028,-0.014,0.039,yes
+P1667 K-3 changeover relay screws,Control box,S613,0.00000,0.0082,-0.389,-0.438,0.526,yes
+P1668 K-4 relay,Control box,S614,0.00000,0.0175,-0.010,-0.013,0.014,yes
+P1669 K-4 relay face,Control box,S615,0.00000,0.0324,-0.029,-0.015,0.040,yes
+P1670 K-4 relay screws,Control box,S616,0.00000,0.0081,-0.389,-0.438,0.526,yes
+P1671 TE-1 box temperature sensor,Control box,S617,0.00000,0.0328,-0.011,-0.008,0.014,yes
+P1672 TE-1 box temperature sensor face,Control box,S618,0.00000,0.0322,-0.031,-0.027,0.040,yes
+P1673 TE-1 box temperature sensor screws,Control box,S619,0.00000,0.0081,-0.338,-0.215,0.475,yes
+P1674 K-1 contactor,Control box,S620,0.00001,0.0365,-0.020,0.002,0.026,yes
+P1675 K-1 contactor,Control box,S621,0.00001,0.0341,-0.344,-0.552,0.446,yes
+P1676 K-1 contactor,Control box,S622,0.00001,0.0051,-0.029,-0.031,0.042,yes
+P1677 K-1 contactor,Control box,S623,0.00001,0.0011,0.042,0.162,0.042,yes
+P1678 K-1 contactor,Control box,S624,0.00000,0.0010,0.073,0.422,0.073,yes
+P1679 K-1 contactor,Control box,S625,0.00001,0.0048,-0.121,0.197,0.205,yes
+P1680 K-1 contactor,Control box,S626,0.00001,0.0041,-0.009,0.321,0.065,yes
+P1681 K-1 contactor,Control box,S627,0.00001,0.0134,-0.014,0.368,0.045,yes
+P1682 K-1 contactor,Control box,S628,0.00003,0.0134,-0.119,0.288,0.176,yes
+P1683 K-1 contactor,Control box,S629,0.00003,0.0039,0.163,0.561,0.144,yes
+P1684 K-1 contactor,Control box,S630,0.00003,0.0082,-0.195,0.159,0.308,yes
+P1685 K-1 contactor,Control box,S631,0.00003,0.0136,-0.103,0.309,0.160,yes
+P1686 K-2 contactor,Control box,S620,0.00001,0.0365,-0.020,0.002,0.026,yes
+P1687 K-2 contactor,Control box,S621,0.00001,0.0341,-0.344,-0.552,0.446,yes
+P1688 K-2 contactor,Control box,S622,0.00001,0.0051,-0.029,-0.031,0.042,yes
+P1689 K-2 contactor,Control box,S632,0.00001,0.0167,-0.026,0.093,0.056,yes
+P1690 K-2 contactor,Control box,S624,0.00000,0.0010,0.073,0.422,0.073,yes
+P1691 K-2 contactor,Control box,S625,0.00001,0.0048,-0.121,0.197,0.205,yes
+P1692 K-2 contactor,Control box,S626,0.00001,0.0041,-0.009,0.321,0.065,yes
+P1693 K-2 contactor,Control box,S627,0.00001,0.0134,-0.014,0.368,0.045,yes
+P1694 K-2 contactor,Control box,S628,0.00003,0.0134,-0.119,0.288,0.176,yes
+P1695 K-2 contactor,Control box,S629,0.00003,0.0039,0.163,0.561,0.144,yes
+P1696 K-2 contactor,Control box,S630,0.00003,0.0082,-0.195,0.159,0.308,yes
+P1697 K-2 contactor,Control box,S631,0.00003,0.0136,-0.103,0.309,0.160,yes
+P1698 OS-1 outlet check controller,Control box,S596,0.00001,0.0116,-0.010,-0.001,0.014,yes
+P1699 OS-1 terminal screws,Control box,S597,0.00001,0.0077,-0.292,-0.393,0.406,yes
+P1702 OS-1 light,Control box,S599,0.00001,0.0042,-0.325,-0.217,0.472,yes
+P1703 OS-1 light,Control box,S599,0.00001,0.0042,-0.325,-0.217,0.472,yes
+P1704 OS-1 light,Control box,S599,0.00001,0.0042,-0.325,-0.217,0.472,yes
+P1705 OS-1 light,Control box,S599,0.00001,0.0042,-0.325,-0.217,0.472,yes
+P1706 SP-1 rail holder,Control box,S635,0.00000,0.0372,-0.013,-0.013,0.018,yes
+P1707 SP-1 input guard,Control box,S636,0.00001,0.0618,-0.009,-0.066,0.114,yes
+P1729 PS-02 converter Mean Well DDR-480B-24,Control box,S645,0.00001,0.0322,-0.010,0.000,0.011,yes
+P1730 PS-02 converter Mean Well DDR-480B-24,Control box,S646,0.00001,0.0122,-0.014,0.015,0.021,yes
+P1731 PS-02 converter Mean Well DDR-480B-24,Control box,S647,0.00002,0.0152,-0.012,0.021,0.018,yes
+P1732 PS-02 converter Mean Well DDR-480B-24,Control box,S648,0.00004,0.0259,-0.119,0.012,0.168,yes
+P1733 PS-02 converter Mean Well DDR-480B-24,Control box,S649,0.00002,0.0202,-0.088,0.026,0.129,yes
+P1734 PS-02 converter Mean Well DDR-480B-24,Control box,S650,0.00002,0.0191,-0.073,0.052,0.097,yes
+P1735 PS-02 converter Mean Well DDR-480B-24,Control box,S651,0.00000,0.0073,-0.326,-0.219,0.462,yes
+P1736 PS-02 side bracket,Control box,S652,0.00001,0.0164,-0.006,-0.049,0.007,yes
+"P1737 F-1 fuse block, 12 blade fuses",Control box,S653,0.00001,0.0315,-0.016,-0.009,0.022,yes
+"P1738 F-1 fuse block, 12 blade fuses",Control box,S654,0.00000,0.0134,-0.053,-0.056,0.070,yes
+"P1739 F-1 fuse block, 12 blade fuses",Control box,S655,0.00000,0.0134,-0.053,-0.056,0.070,yes
+"P1740 F-1 fuse block, 12 blade fuses",Control box,S656,0.00000,0.0135,-0.056,-0.058,0.073,yes
+"P1741 F-1 fuse block, 12 blade fuses",Control box,S657,0.00000,0.0135,-0.056,-0.058,0.073,yes
+"P1742 F-1 fuse block, 12 blade fuses",Control box,S658,0.00000,0.0137,-0.054,-0.057,0.071,yes
+"P1743 F-1 fuse block, 12 blade fuses",Control box,S659,0.00000,0.0138,-0.054,-0.057,0.071,yes
+"P1744 F-1 fuse block, 12 blade fuses",Control box,S660,0.00000,0.0135,-0.050,-0.028,0.067,yes
+"P1745 F-1 fuse block, 12 blade fuses",Control box,S661,0.00000,0.0136,-0.050,-0.028,0.067,yes
+"P1746 F-1 fuse block, 12 blade fuses",Control box,S662,0.00000,0.0136,-0.046,-0.025,0.063,yes
+"P1747 F-1 fuse block, 12 blade fuses",Control box,S663,0.00001,0.0135,-0.046,-0.025,0.063,yes
+"P1748 F-1 fuse block, 12 blade fuses",Control box,S664,0.00000,0.0136,-0.048,-0.027,0.065,yes
+"P1749 F-1 fuse block, 12 blade fuses",Control box,S665,0.00001,0.0137,-0.048,-0.027,0.065,yes
+"P1750 F-1 fuse block, 12 blade fuses",Control box,S666,0.00001,0.0263,-0.204,-0.119,0.254,yes
+"P1751 F-1 fuse block, 12 blade fuses",Control box,S667,0.00001,0.0551,-0.013,-0.055,0.017,yes
+P1752 Terminal,Control box,S668,0.00000,0.0115,-0.012,-0.016,0.016,yes
+P1753 Terminal,Control box,S668,0.00002,0.0115,-0.012,-0.016,0.016,yes
+P1754 Terminal,Control box,S668,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1755 Terminal,Control box,S668,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1756 Terminal,Control box,S669,0.00002,0.0115,-0.012,-0.016,0.016,yes
+P1757 Terminal,Control box,S669,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1758 Terminal,Control box,S670,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1759 Terminal,Control box,S670,0.00002,0.0115,-0.012,-0.016,0.016,yes
+P1760 Terminal,Control box,S671,0.00000,0.0115,-0.012,-0.016,0.016,yes
+P1761 Terminal,Control box,S671,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1762 Terminal,Control box,S671,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1763 Terminal,Control box,S670,0.00000,0.0115,-0.012,-0.016,0.016,yes
+P1764 Terminal,Control box,S670,0.00002,0.0115,-0.012,-0.016,0.016,yes
+P1765 Terminal,Control box,S670,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1766 Terminal,Control box,S670,0.00000,0.0115,-0.012,-0.016,0.016,yes
+P1767 Terminal,Control box,S670,0.00002,0.0115,-0.012,-0.016,0.016,yes
+P1768 Terminal,Control box,S670,0.00003,0.0115,-0.012,-0.016,0.016,yes
+P1769 Terminal,Control box,S670,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1770 Terminal,Control box,S670,0.00002,0.0115,-0.012,-0.016,0.016,yes
+P1771 Terminal,Control box,S670,0.00000,0.0115,-0.012,-0.016,0.016,yes
+P1772 Terminal,Control box,S670,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1773 Terminal,Control box,S670,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1774 Terminal,Control box,S670,0.00000,0.0115,-0.012,-0.016,0.016,yes
+P1775 Terminal,Control box,S670,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1776 Terminal,Control box,S670,0.00002,0.0115,-0.012,-0.016,0.016,yes
+P1777 Terminal,Control box,S670,0.00000,0.0115,-0.012,-0.016,0.016,yes
+P1778 Terminal,Control box,S670,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1779 Terminal,Control box,S670,0.00002,0.0115,-0.012,-0.016,0.016,yes
+P1780 Terminal,Control box,S670,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1781 Terminal,Control box,S670,0.00002,0.0115,-0.012,-0.016,0.016,yes
+P1782 Terminal,Control box,S670,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1783 Terminal,Control box,S670,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1784 Terminal,Control box,S670,0.00002,0.0115,-0.012,-0.016,0.016,yes
+P1785 Terminal,Control box,S670,0.00000,0.0115,-0.012,-0.016,0.016,yes
+P1786 Terminal,Control box,S670,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1787 Terminal,Control box,S670,0.00002,0.0115,-0.012,-0.016,0.016,yes
+P1788 Terminal,Control box,S670,0.00003,0.0115,-0.012,-0.016,0.016,yes
+P1789 Terminal,Control box,S670,0.00002,0.0115,-0.012,-0.016,0.016,yes
+P1790 Terminal,Control box,S670,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1791 Terminal,Control box,S670,0.00000,0.0115,-0.012,-0.016,0.016,yes
+P1792 Terminal,Control box,S670,0.00002,0.0115,-0.012,-0.016,0.016,yes
+P1793 Terminal,Control box,S670,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1794 Terminal,Control box,S670,0.00001,0.0115,-0.012,-0.016,0.016,yes
+P1795 Terminal,Control box,S670,0.00000,0.0115,-0.012,-0.016,0.016,yes
+P1796 Slotted duct 60 x 28,Control box,S672,0.00002,0.0173,-0.016,-0.017,0.021,yes
+P1797 Slotted duct 60 x 28,Control box,S672,0.00002,0.0173,-0.016,-0.017,0.021,yes
+P1798 Slotted duct 60 x 28,Control box,S673,0.00001,0.0103,-0.016,-0.016,0.021,yes
+P1799 Slotted duct 60 x 25,Control box,S674,0.00002,0.0147,-0.016,-0.027,0.022,yes
+"P1800 Sun hood, slides out over the screen",Control box,S675,0.00000,0.0329,-0.004,0.003,0.006,yes
+P1801 Sun hood pull,Control box,S676,0.00000,0.0242,-0.069,-0.103,0.094,yes
+P1802 Wall standoff,Control box,S677,0.00000,0.0553,-0.099,-0.206,0.139,yes
+P1804 Wall standoff,Control box,S677,0.00000,0.0553,-0.099,-0.206,0.139,yes
+P1806 Wall standoff,Control box,S677,0.00000,0.0553,-0.099,-0.206,0.139,yes
+P1808 Wall standoff,Control box,S677,0.00000,0.0553,-0.099,-0.206,0.139,yes
+P1810 Cable gland M25,Control box,S679,0.00000,0.0923,-0.003,0.011,0.037,yes
+P1811 Cable gland M25,Control box,S680,0.00002,0.0303,0.040,0.140,0.082,yes
+P1812 Cable gland M20,Control box,S681,0.00000,0.0688,-0.047,0.023,0.064,yes
+P1813 Cable gland M20,Control box,S682,0.00002,0.0209,-0.015,0.128,0.028,yes
+P1817 Power gland M20,Control box,S686,0.00000,0.0683,-0.046,0.022,0.066,yes
+P2101 Touchscreen picture,Control box,picture,0.00002,,,,,yes
+P1854 Work top mat,Work top,S710,0.00000,0.0536,0.007,-0.022,0.019,yes
+P1855 Calibration cup pH 4,Work top,S711,0.00006,0.0642,0.008,0.043,0.037,yes
+P1856 Cup label,Work top,S712,0.00002,0.0182,-0.034,-0.088,0.043,yes
+P1857 Calibration cup pH 7,Work top,S713,0.00006,0.0642,0.008,0.043,0.037,yes
+P1858 Cup label,Work top,S714,0.00002,0.0182,-0.022,-0.077,0.030,yes
+P1859 Calibration cup EC,Work top,S715,0.00006,0.0642,0.008,0.043,0.037,yes
+P1860 Cup label,Work top,S716,0.00002,0.0204,-0.095,-0.140,0.138,yes
+P1861 Calibration cup RINSE,Work top,S717,0.00006,0.0642,0.008,0.043,0.037,yes
+P1862 Cup label,Work top,S718,0.00002,0.0250,-0.067,-0.100,0.102,yes
+P1863 Calibration cup STORE,Work top,S719,0.00006,0.0642,0.008,0.043,0.037,yes
+P1864 Cup label,Work top,S720,0.00003,0.0280,-0.121,-0.158,0.172,yes
+P1865 LD-1 inside light board,Lights,S721,0.00000,0.0387,-0.000,0.024,0.077,yes
+P1867 Light spacer,Lights,S723,0.00000,0.0162,-0.144,-0.445,0.194,yes
+P1870 Light spacer,Lights,S726,0.00000,0.0162,-0.214,-0.475,0.286,yes
+P1872 Light spacer,Lights,S723,0.00000,0.0162,-0.144,-0.445,0.194,yes
+P1875 Refill light,Lights,S728,0.00006,0.0084,0.004,0.026,0.000,yes
+P1876 Refill light,Lights,S729,0.00006,0.0064,0.004,0.001,0.002,yes
+P1877 Refill light,Lights,S728,0.00006,0.0084,0.004,0.026,0.000,yes
+P1878 Refill light,Lights,S729,0.00006,0.0064,0.004,0.001,0.002,yes
+P1879 Refill light,Lights,S728,0.00006,0.0084,0.004,0.026,0.000,yes
+P1880 Refill light,Lights,S729,0.00006,0.0064,0.004,0.001,0.002,yes
+P1881 Refill light,Lights,S728,0.00006,0.0084,0.004,0.026,0.000,yes
+P1882 Refill light,Lights,S729,0.00006,0.0064,0.004,0.001,0.002,yes
+P1883 Refill light,Lights,S728,0.00006,0.0084,0.004,0.026,0.000,yes
+P1884 Refill light,Lights,S729,0.00006,0.0064,0.004,0.001,0.002,yes
+P1885 Refill light,Lights,S728,0.00006,0.0084,0.004,0.026,0.000,yes
+P1886 Refill light,Lights,S729,0.00006,0.0064,0.004,0.001,0.002,yes
+P1887 Refill light,Lights,S728,0.00006,0.0084,0.004,0.026,0.000,yes
+P1888 Refill light,Lights,S729,0.00006,0.0064,0.004,0.001,0.002,yes
+P2043 Plug LD-1,Lights,S810,0.00004,0.0055,-0.024,-0.012,0.030,yes
+P2047 Refill light plug,Lights,S814,0.00001,0.0024,-0.059,-0.088,0.075,yes
+P2050 Refill light plug,Lights,S814,0.00001,0.0024,-0.059,-0.088,0.075,yes
+P2053 Refill light plug,Lights,S814,0.00001,0.0024,-0.059,-0.088,0.075,yes
+P2056 Refill light plug,Lights,S814,0.00001,0.0024,-0.059,-0.088,0.075,yes
+P2059 Refill light plug,Lights,S814,0.00001,0.0024,-0.059,-0.088,0.075,yes
+P2062 Refill light plug,Lights,S814,0.00001,0.0024,-0.059,-0.088,0.075,yes
+P2065 Refill light plug,Lights,S814,0.00001,0.0024,-0.059,-0.088,0.075,yes
+"P1889 Acid cover, key locked",Acid cover,S730,0.00000,0.0581,-0.011,-0.036,0.015,yes
+P1890 Acid cover hinge,Acid cover,S731,0.00006,0.0173,-0.094,-0.275,0.127,yes
+P1891 Acid cover hinge,Acid cover,S732,0.00006,0.0096,-0.013,0.024,0.020,yes
+P1892 Acid cover hinge,Acid cover,S731,0.00006,0.0173,-0.094,-0.275,0.127,yes
+P1893 Acid cover hinge,Acid cover,S732,0.00006,0.0096,-0.013,0.024,0.020,yes
+P1894 Acid cover key lock,Acid cover,S733,0.00000,0.0974,-0.220,-0.239,0.284,yes
+P1895 Acid cover key lock,Acid cover,S734,0.00003,0.0853,-0.335,-0.135,0.197,yes
+P1896 Acid cover key lock,Acid cover,S735,0.00007,0.0290,0.024,0.114,0.034,yes
+P1897 Acid cover key lock,Acid cover,S736,0.00000,0.0226,-0.077,-0.116,0.102,yes
+P1898 Acid cover label,Acid cover,S737,0.00000,0.0203,-0.013,-0.196,0.017,yes
+P1899 Acid cover label,Acid cover,S738,0.00007,0.0275,-0.093,0.043,0.134,yes
+P1900 Acid cover label,Acid cover,S739,0.00007,0.0264,-0.077,0.043,0.109,yes
+P1901 Acid cover label,Acid cover,S740,0.00007,0.0175,-0.032,0.096,0.063,yes
+P1910 Care cabinet,Care cabinet,S741,0.00000,0.0380,-0.003,-0.016,0.004,yes
+P1911 Care cabinet door,Care cabinet,S742,0.00000,0.0362,-0.008,-0.024,0.011,yes
+P1912 Care cabinet shelf,Care cabinet,S743,0.00000,0.0132,-0.004,0.066,0.006,yes
+P1913 Care cabinet shelf,Care cabinet,S744,0.00000,0.0387,-0.004,0.066,0.006,yes
+P1914 Care cabinet knob,Care cabinet,S745,0.00000,0.0903,-0.085,-0.149,0.122,yes
+P1916 Care cabinet hinge,Care cabinet,S747,0.00004,0.0181,-0.157,-0.496,0.209,yes
+P1917 Care cabinet hinge,Care cabinet,S747,0.00004,0.0181,-0.157,-0.496,0.209,yes
+P1918 Buffer bottle pH4,Care cabinet,S748,0.00001,0.0531,-0.050,-0.102,0.081,yes
+P1919 Buffer bottle pH4,Care cabinet,S749,0.00002,0.0985,-0.038,-0.013,0.097,yes
+P1920 Buffer bottle pH7,Care cabinet,S748,0.00001,0.0531,-0.050,-0.102,0.081,yes
+P1921 Buffer bottle pH7,Care cabinet,S750,0.00002,0.0985,-0.038,-0.013,0.097,yes
+P1922 Glove box,Care cabinet,S751,0.00000,0.0394,-0.010,-0.005,0.013,yes
+P1923 Goggles and brushes,Care cabinet,S752,0.00000,0.0424,-0.028,-0.035,0.048,yes
