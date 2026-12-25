@@ -2,6 +2,16 @@
 
 No version has been built, tested on hardware or certified.
 
+## Circuit boards, 24 December 2026
+
+**Do not order any of our own boards yet.** A review found faults in seven of them. The corrected boards are in [`v3/electronics/next-revision/`](v3/electronics/next-revision/). No engineer has checked them, and the 3D models still show the older ones.
+
+- SB-1: the current of the water pumps is measured by a resistor and an amplifier, not by the driver chip
+- WB-1, LT, LT-W, NB-K, OS-1 and PLC-1: the LM2936 supply chips get the output resistance their maker asks for
+- NB-K, OS-1 and PLC-1: a faster isolator for the probe line, and 3 mm between the isolated sides
+- SP-1, corrected in place: guard chip LTC4368-1 instead of LTC4368-2
+- the program of SB-1 fits the new board, and also stops the pumps when it cannot read their current or when the board is too hot
+
 ## Price check, 23 December 2026
 
 No part and no drawing changed, only prices in the parts list. The estimate goes from about $6,860 to about $7,170 each at 1,000 units, and from

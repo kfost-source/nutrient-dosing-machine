@@ -1,0 +1,39 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-24T02:02:37+0000",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/9f24351b-9d58-59a1-baaa-b580e1e1b21a",
+            "violations": []
+        },
+        {
+            "path": "/Power, processor and data line/",
+            "uuid_path": "/9f24351b-9d58-59a1-baaa-b580e1e1b21a/c76c227b-fb57-539a-9f18-a890cb2300dc",
+            "violations": []
+        },
+        {
+            "path": "/Dosing pumps/",
+            "uuid_path": "/9f24351b-9d58-59a1-baaa-b580e1e1b21a/8d0229bd-011b-56ad-a25a-dd8f624f1282",
+            "violations": []
+        },
+        {
+            "path": "/Dosing pumps for acid and pH up/",
+            "uuid_path": "/9f24351b-9d58-59a1-baaa-b580e1e1b21a/2b8fd8ab-9730-5c63-939d-4348b610afa7",
+            "violations": []
+        },
+        {
+            "path": "/Batch pump, water pump and lights/",
+            "uuid_path": "/9f24351b-9d58-59a1-baaa-b580e1e1b21a/ccb111c0-dad2-5f9f-afb4-7e0e181dfe41",
+            "violations": []
+        }
+    ],
+    "source": "SB-1_pump_board.kicad_sch"
+}

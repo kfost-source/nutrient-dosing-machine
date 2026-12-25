@@ -1,0 +1,23 @@
+Quantity,Value,Buy as,Land pattern,Places
+4,100nF,"any, 100nF X7R 0603",C_0603_1608Metric,C4 C6 C7 C9
+1,100nF 50V,"any, 100nF 50V X7R 0603",C_0603_1608Metric,C1
+1,1uF,"any, 1uF X7R 0603",C_0603_1608Metric,C8
+1,1uF,"any, 1uF X7R 0805",C_0805_2012Metric,C5
+1,47uF 10V,"any, 47uF 10V X7R 1210",C_1210_3225Metric,C2
+1,SM712,Semtech SM712.TCT,SOT-23,D3
+1,SMAJ33A,SMAJ33A,D_SMA,D1
+1,green,"any, green LED 0603",LED_0603_1608Metric,D2
+2,address,copper only,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,JP1 JP2
+1,"24 V, 0 V, B1",JST SM04B-GHS-TB,JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal,J1
+1,"24 V, 0 V, B1 to the next strip",JST SM04B-GHS-TB,JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal,J2
+1,end of line,copper only,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,JP3
+1,programming,"any, 1x5 pin header 1.27 mm",PinHeader_1x05_P1.27mm_Vertical,J3
+5,10k,"any, 10k 1% 0603",R_0603_1608Metric,R1 R3 R4 R5 R6
+2,4.7k,"any, 4.7k 1% 0603",R_0603_1608Metric,R8 R9
+1,1,"any, 1 1% 0603",R_0603_1608Metric,R101
+1,120,"any, 120 1% 1206",R_1206_3216Metric,R7
+1,1k,"any, 1k 1% 0603",R_0603_1608Metric,R2
+1,FDC1004,TI FDC1004DGSR,VSSOP-10_3x3mm_P0.5mm,U4
+1,LM2936-3.3,TI LM2936MP-3.3,SOT-223-3_TabPin2,U1
+1,STM32C011F6P6,ST STM32C011F6P6,TSSOP-20_4.4x6.5mm_P0.65mm,U2
+1,THVD1450,TI THVD1450DR,SOIC-8_3.9x4.9mm_P1.27mm,U3

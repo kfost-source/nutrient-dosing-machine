@@ -1,0 +1,9 @@
+full lip 3 mm up wheel 400 N/mm | wheel load 1301 N | 45.9 MPa shelf rail factor 4.47
+full lip 3 mm down wheel 400 N/mm | wheel load 1325 N | 44.4 MPa shelf rail factor 4.61
+full lip 3 mm up wheel 600 N/mm | wheel load 1387 N | 49.0 MPa shelf rail factor 4.19
+full lip 3 mm down wheel 600 N/mm | wheel load 1550 N | 53.9 MPa shelf rail factor 3.8
+empty lip 3 mm up wheel 400 N/mm | wheel load 1072 N | 37.3 MPa shelf rail factor 5.49
+empty lip 3 mm down wheel 400 N/mm | wheel load 1099 N | 36.8 MPa shelf rail factor 5.57
+empty lip 3 mm up wheel 600 N/mm | wheel load 1181 N | 40.7 MPa shelf rail factor 5.04
+empty lip 3 mm down wheel 600 N/mm | wheel load 1291 N | 43.3 MPa post factor 4.74
+slope 7.9 deg; push to hold one axle on it, full 150 N, empty 110 N; bend at its foot, full, 0.5 m/s: +324 N per wheel

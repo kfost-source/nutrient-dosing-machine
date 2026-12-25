@@ -1,0 +1,34 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-24T02:02:35+0000",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/5a01c19e-cb0d-5ac9-b30c-da28e56f664a",
+            "violations": []
+        },
+        {
+            "path": "/Power, processor and probes/",
+            "uuid_path": "/5a01c19e-cb0d-5ac9-b30c-da28e56f664a/f38567d4-9b47-528d-9105-1a34f377d69e",
+            "violations": []
+        },
+        {
+            "path": "/Outlet stop and water stop/",
+            "uuid_path": "/5a01c19e-cb0d-5ac9-b30c-da28e56f664a/0297d181-4d31-56c9-9ae2-496180295653",
+            "violations": []
+        },
+        {
+            "path": "/Watchdog and link to the main controller/",
+            "uuid_path": "/5a01c19e-cb0d-5ac9-b30c-da28e56f664a/2f1bdee9-c0db-5954-8dea-a66c713ecfaa",
+            "violations": []
+        }
+    ],
+    "source": "OS-1_safety_board.kicad_sch"
+}

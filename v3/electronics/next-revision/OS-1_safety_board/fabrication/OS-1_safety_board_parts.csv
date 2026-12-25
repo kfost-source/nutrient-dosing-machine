@@ -1,0 +1,68 @@
+Quantity,Value,Buy as,Land pattern,Places
+16,100nF,"any, 100nF X7R 0603",C_0603_1608Metric,C9 C11 C12 C13 C18 C20 C21 C23 C24 C31 C32 C34 C35 C36 C101 C102
+4,100nF 50V,"any, 100nF 50V X7R 0603",C_0603_1608Metric,C3 C4 C16 C27
+3,4.7uF 50V,"any, 4.7uF 50V X7R 1210",C_1210_3225Metric,C1 C2 C14
+2,1uF,"any, 1uF X7R 0603",C_0603_1608Metric,C19 C22
+2,22uF 16V,"any, 22uF 16V X7R 1210",C_1210_3225Metric,C5 C6
+2,47uF 10V,"any, 47uF 10V X7R 1210",C_1210_3225Metric,C17 C28
+1,100pF,"any, 100pF X7R 0603",C_0603_1608Metric,C25
+1,10nF,"any, 10nF X7R 0603",C_0603_1608Metric,C26
+1,10uF 25V,"any, 10uF 25V X7R 1210",C_1210_3225Metric,C15
+1,2.2uF 25V,"any, 2.2uF 25V X7R 1206",C_1206_3216Metric,C33
+1,22nF,"any, 22nF X7R 0603",C_0603_1608Metric,C7
+1,4.7uF,"any, 4.7uF X7R 0805",C_0805_2012Metric,C10
+1,4.7uF 25V,"any, 4.7uF 25V X7R 1206",C_1206_3216Metric,C30
+1,47pF,"any, 47pF X7R 0603",C_0603_1608Metric,C8
+6,S1M,S1M,D_SMA,D7 D9 D10 D11 D12 D13
+2,BAT54S,"any, BAT54S",SOT-23,D6 D8
+2,SS14,SS14,D_SMA,D14 D15
+1,B360,B360,D_SMC,D2
+1,SM712,Semtech SM712.TCT,SOT-23,D5
+1,SMCJ33A,SMCJ33A,D_SMC,D1
+1,green,"any, green LED 0603",LED_0603_1608Metric,D3
+1,red,"any, red LED 0603",LED_0603_1608Metric,D4
+1,AT-03,"Phoenix MC 1,5/5-G-3,5 (1844249)","PhoenixContact_MC_1,5_5-G-3.5_1x05_P3.50mm_Horizontal",J3
+1,AT-04,"Phoenix MC 1,5/5-G-3,5 (1844249)","PhoenixContact_MC_1,5_5-G-3.5_1x05_P3.50mm_Horizontal",J4
+1,"F2 24 V, 0 V","Phoenix MC 1,5/2-G-3,5 (1844210)","PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal",J1
+1,"FT-01 pulse and LS-T, from PLC-1","Phoenix MC 1,5/3-G-3,5 (1844223)","PhoenixContact_MC_1,5_3-G-3.5_1x03_P3.50mm_Horizontal",J7
+1,"K4 coil, K4 contact seen","Phoenix MC 1,5/4-G-3,5 (1844236)","PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal",J5
+1,PLC-1 link,"Phoenix MC 1,5/10-G-3,5 (1844294)","PhoenixContact_MC_1,5_10-G-3.5_1x10_P3.50mm_Horizontal",J10
+1,"S0 to SR-1, two channels","Phoenix MSTBVA 2,5/4-G-5,08 (1755752)","PhoenixContact_MSTBVA_2,5_4-G-5,08_1x04_P5.08mm_Vertical",J8
+1,"S1 reset, straight from the button","Phoenix MC 1,5/2-G-3,5 (1844210)","PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal",J11
+1,"SV-S and IV-01: in from PLC-1, out to the valve","Phoenix MC 1,5/6-G-3,5 (1844252)","PhoenixContact_MC_1,5_6-G-3.5_1x06_P3.50mm_Horizontal",J6
+1,end of line,copper only,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,JP1
+1,programming,"any, 1x5 pin header 1.27 mm",PinHeader_1x05_P1.27mm_Vertical,J2
+1,red lamp H1,"Phoenix MC 1,5/2-G-3,5 (1844210)","PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal",J9
+3,G6S-2 DC24,Omron G6S-2 DC24,Relay_DPDT_Omron_G6S-2,K1 K2 K3
+1,15uH,"APV APH1040-150 or like, 15 uH 4 A",L_APV_APH1040,L1
+1,B2412S-2WR3,Mornsun B2412S-2WR3 or Traco TBA 2-2412,Converter_DCDC_TRACO_TBA2-xxxx_Single_THT,PS1
+4,BSS138,BSS138,SOT-23,Q1 Q2 Q3 Q5
+1,BSS84,BSS84,SOT-23,Q4
+11,100k,"any, 100k 1% 0603",R_0603_1608Metric,R8 R20 R21 R23 R24 R26 R28 R29 R32 R38 R48
+6,10k,"any, 10k 1% 0603",R_0603_1608Metric,R2 R5 R14 R15 R31 R39
+5,390,"any, 390 1% 0603",R_0603_1608Metric,R40 R41 R42 R44 R45
+5,8.2k,"any, 8.2k 1% 0603",R_0603_1608Metric,R9 R22 R25 R27 R49
+2,1,"any, 1 1% 0603",R_0603_1608Metric,R101 R102
+2,1k,"any, 1k 1% 0603",R_0603_1608Metric,R6 R7
+2,4.7k 0.25W,"any, 4.7k 1206",R_1206_3216Metric,R46 R47
+2,680,"any, 680 1% 0603",R_0603_1608Metric,R18 R19
+1,100,"any, 100 1% 0603",R_0603_1608Metric,R35
+1,120,"any, 120 1% 1206",R_1206_3216Metric,R17
+1,2.2k,"any, 2.2k 1% 0603",R_0603_1608Metric,R43
+1,200k,"any, 200k 1% 0603",R_0603_1608Metric,R37
+1,243k,"any, 243k 1% 0603",R_0603_1608Metric,R3
+1,31.6k,"any, 31.6k 1% 0603",R_0603_1608Metric,R1
+1,316k,"any, 316k 1% 0603",R_0603_1608Metric,R36
+1,332k,"any, 332k 1% 0603",R_0603_1608Metric,R30
+1,4.7k,"any, 4.7k 1% 0603",R_0603_1608Metric,R33
+1,47k,"any, 47k 1% 0603",R_0603_1608Metric,R34
+1,6.19k,"any, 6.19k 1% 0603",R_0603_1608Metric,R4
+2,TLP293-4,Toshiba TLP293-4(GB),SOIC-16_4.55x10.3mm_P1.27mm,U9 U10
+1,74HC123,Nexperia 74HC123PW,TSSOP-16_4.4x5mm_P0.65mm,U7
+1,ISO7762F,TI ISO7762FDBQR,SSOP-16_3.9x4.9mm_P0.635mm,U3
+1,LM2936-3.3,TI LM2936MP-3.3,SOT-223-3_TabPin2,U5
+1,LM2936-5.0,TI LM2936MP-5.0,SOT-223-3_TabPin2,U6
+1,LMV331,TI LMV331IDBVR,SOT-23-5,U8
+1,STM32C031C6T6,ST STM32C031C6T6,LQFP-48_7x7mm_P0.5mm,U2
+1,THVD1450,TI THVD1450DR,SOIC-8_3.9x4.9mm_P1.27mm,U4
+1,TPS54360B,TI TPS54360BDDAR,TI_SO-PowerPAD-8_ThermalVias,U1

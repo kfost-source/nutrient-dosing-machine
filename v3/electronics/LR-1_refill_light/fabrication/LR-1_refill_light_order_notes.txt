@@ -1,4 +1,4 @@
-LR-1_refill_light, revision A. Prototype, not tested. Have a qualified person review it before ordering.
+LR-1_refill_light, revision A. NOT CHECKED BY AN ENGINEER YET. NOT READY TO ORDER. Drawn and checked by computer only, never made or tested.
 2 copper layers, outline about 32 x 6 mm, all parts on the top side.
 Material: FR-4, 1.6 mm thick, copper 35 um outside, white solder mask. Seven per machine: order them as a panel. TP1 and TP2 are wire holes, not parts.
 Finish: lead-free tin or gold, fit for soldering. Smallest track and gap: see the job file in the zip.

@@ -1,4 +1,4 @@
-LT_level_strip, revision A. Prototype, not tested. Have a qualified person review it before ordering.
+LT_level_strip, revision A. DO NOT ORDER THIS REVISION. It has a known fault: the LM2936 supply chips lack the 0.3 to 8 ohm their maker asks for at the output capacitor, so the supply can swing. The corrected revision is in electronics/next-revision. NOT CHECKED BY AN ENGINEER YET. NOT READY TO ORDER. Drawn and checked by computer only, never made or tested.
 2 copper layers, outline about 76 x 338 mm, all parts on the top side.
 Material: polyimide film circuit, two copper layers of 18 to 35 um with at least 0.1 mm of film between them, cover film on both sides, adhesive tape on the bottom under the 30 mm wide strip, FR-4 stiffener 0.8 mm on the bottom under the 46 x 34 mm head. J3 is not fitted.
 Finish: lead-free tin or gold, fit for soldering. Smallest track and gap: see the job file in the zip.

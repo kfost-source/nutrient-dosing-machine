@@ -26,11 +26,11 @@ inline bool readAnswer(const Frame& f, uint8_t adr, uint8_t fn, uint16_t* r, int
 inline uint32_t join(uint16_t hi, uint16_t lo) { return (uint32_t)hi << 16 | lo; }
 // ------------------------------------------------------------------ SB-1: pumps and lights
 enum { DP_A, DP_B, DP_C, DP_D, DP_E, DP_U, DP_F, NDP };                                     // same order as in ndm3_core.h
-enum { SF_SILENT = 1, SF_RULE = 2, SF_LONG = 4, SF_OVER1 = 8, SF_OVER2 = 16, SF_DRIVER = 32, SF_TIMER = 64, SF_POWER = 128, SF_LIGHT = 256 };
+enum { SF_SILENT = 1, SF_RULE = 2, SF_LONG = 4, SF_OVER1 = 8, SF_OVER2 = 16, SF_DRIVER = 32, SF_TIMER = 64, SF_POWER = 128, SF_LIGHT = 256, SF_HOT = 512 };
 struct PumpSet { float mlRev; uint8_t micro; uint16_t rpmMax; float rampS; float longest; };   // mL for one turn: to be measured on every machine. micro: steps in one full step
 static const PumpSet PUMP[NDP] = {{1.60f, 8, 220, .12f, 150}, {1.60f, 8, 220, .12f, 150}, {1.60f, 8, 220, .12f, 150}, {.40f, 8, 180, .10f, 150}, {.40f, 8, 180, .10f, 150}, {.05f, 32, 150, .10f, 900}, {.05f, 32, 150, .10f, 900}};
 static const uint8_t SELECT[NDP] = {0, 1, 2, 6, 3, 4, 5};                                   // input of the 1-of-8 chip for each pump
-struct Sb1In { float ampsC, ampsW, vF5, vF6, vF7, vFine, vBase, vAcid; bool driverFault, timerTripped; };   // driverFault: line DRV_FAULT is low
+struct Sb1In { float ampsC, ampsW, vF5, vF6, vF7, vFine, vBase, vAcid; bool driverFault, timerTripped; float tBoard; };   // driverFault: line DRV_FAULT is low
 struct Sb1Out { uint8_t select, micro; bool doseEn, inhC, inhW; float stepHz, dutyC, dutyW; uint8_t lights; };
 class Sb1 {
  public:
@@ -41,13 +41,14 @@ class Sb1 {
   void tick(float dt, const Sb1In& in) { silent += dt; bool live = seen && silent < .5f; if (!live) { memset(w, 0, sizeof w); set(SF_SILENT, seen); } else set(SF_SILENT, false); last = in;
     // water pumps: soft start in 0.3 s, off at once, off for good when the current stays over the limit until the order goes to zero
     float gC = w[3] > 1000 ? 0 : w[3] / 1000.f, gW = w[4] > 1000 ? 0 : w[4] / 1000.f; guardAmps(in.ampsC, gC, overC, SF_OVER1, dt); guardAmps(in.ampsW, gW, overW, SF_OVER2, dt);
+    if (in.tBoard > 95) hot += dt; else if (in.tBoard < 80) { hot = 0; set(SF_HOT, false); } if (hot > 2) set(SF_HOT, true); if (faults & SF_HOT) gC = gW = 0;      // the board itself is too hot: every pump rests until it has cooled down
     out.dutyC = gC <= 0 ? 0 : fminf(gC, out.dutyC + dt / .3f); out.dutyW = gW <= 0 ? 0 : fminf(gW, out.dutyW + dt / .3f); out.inhC = out.dutyC > 0; out.inhW = out.dutyW > 0;
     // dosing pumps: the wiring lets only one turn. The program changes pumps only while the drivers are off.
     int want = w[1] >= 1 && w[1] <= NDP ? w[1] - 1 : -1; float q = w[2] * .01f / 60; if (w[1] > NDP) set(SF_RULE, true); if (w[1] == 0) { set(SF_RULE, false); set(SF_LONG, false); set(SF_DRIVER, false); set(SF_TIMER, false); }
     set(SF_POWER, false); if (want >= 0) { bool toBatch = want <= DP_E; if (toBatch ? gC <= 0 : gW <= 0) { want = -1; set(SF_RULE, true); }      // stock and acid only with the batch pump running, pH up and fine acid only with the water pump running
       else if (volts(want, in) < 15) { want = -1; set(SF_POWER, true); } }
     if (in.timerTripped) set(SF_TIMER, true); if (in.driverFault && out.doseEn) fault += dt; else fault = 0; if (fault > .05f) set(SF_DRIVER, true);
-    if (faults & (SF_LONG | SF_DRIVER | SF_TIMER)) want = -1;
+    if (faults & (SF_LONG | SF_DRIVER | SF_TIMER | SF_HOT)) want = -1;
     if (want != cur) { hz = 0; out.doseEn = false; rest += dt; if (rest >= .005f) { cur = want; run = 0; rest = 0; debt = 0; if (cur >= 0) { out.select = SELECT[cur]; out.micro = PUMP[cur].micro; } } }
     else if (cur >= 0) { rest += out.doseEn ? 0 : dt; if (!out.doseEn && rest >= .005f) { out.doseEn = true; rest = 0; } else if (out.doseEn) { const PumpSet& p = PUMP[cur]; float top = p.rpmMax / 60.f * 200 * p.micro, perMl = 200 * p.micro / p.mlRev, goal = fminf(top, q * perMl * (debt > .002f * q ? 1.08f : 1)); hz = fminf(goal, hz + top * dt / p.rampS); debt = fmaxf(0, fminf(q, debt + q * dt - hz * dt / perMl));   // what the soft start left out is caught up at 8% more speed
       ml[cur] += hz * dt / (200 * p.micro) * p.mlRev; run += dt; if (run > p.longest) set(SF_LONG, true); } }
@@ -55,7 +56,7 @@ class Sb1 {
     uint8_t l = w[5] & 0x7F, one = 0; if (l && !(l & (l - 1))) one = l; set(SF_LIGHT, l && !one); out.lights = one | (w[5] & 0x80); }   // one refill light at a time, or none; bit 7 is the inside light
   int turning() const { return hz > 0 ? cur : -1; }
  private:
-  uint16_t w[NW]; Sb1In last; bool seen = false; float silent = 1e9f, overC = 0, overW = 0, fault = 0, rest = 0, run = 0, hz = 0, debt = 0; int cur = -1;
+  uint16_t w[NW]; Sb1In last; bool seen = false; float silent = 1e9f, overC = 0, overW = 0, hot = 0, fault = 0, rest = 0, run = 0, hz = 0, debt = 0; int cur = -1;
   void set(uint16_t f, bool on) { if (on) faults |= f; else faults &= ~f; }
   static float volts(int p, const Sb1In& in) { return p <= DP_C || p == DP_E ? in.vF7 : p == DP_D ? in.vAcid : p == DP_U ? in.vBase : in.vFine; }
   void guardAmps(float a, float& g, float& t, uint16_t f, float dt) { if (g <= 0) { t = 0; set(f, false); } else { t = a > 6 ? t + dt : 0; if (t > .2f) set(f, true); } if (faults & f) g = 0; }
@@ -134,7 +135,7 @@ class B1Master {
   void gotSb(const Frame& f) { uint16_t r[10]; if (!readAnswer(f, 1, 0x17, r, 10)) { errors++; return; } good[0]++; lost[0] = 0; d.sbFaults = r[0]; d.dosePump = r[1] - 1; d.doseMicroL = join(r[2], r[3]); d.ampsC = r[4] * .001f; d.ampsW = r[5] * .001f; }
   void gotWb(const Frame& f) { uint16_t r[8]; if (!readAnswer(f, 10, 0x17, r, 8)) { errors++; return; } good[1]++; if (!wbAny || r[5] != cT || r[6] != cA) lost[1] = 0; wbAny = true; cT = r[5]; cA = r[6]; d.wbFaults = r[0]; if (opB == 10 || opB == 11) opGot(r[7]); d.tankKg = Wb1::kgOf(r + 1) * 1e-4f; d.acidKg = Wb1::kgOf(r + 3) * 1e-4f; }   // an answer whose counters stand still is as good as none
   uint32_t seen(int board) const { return good[board]; }                                      // answers taken so far: when it stands still after a question, ask once more
-  uint8_t sick() const { uint8_t b = 0; if (!d.sb || (d.sbFaults & (SF_LONG | SF_OVER1 | SF_OVER2 | SF_DRIVER | SF_TIMER))) b |= 1; if (!d.wb || (d.wbFaults & ~WF_CAL)) b |= 2; for (int i = 0; i < 4; i++) if (!d.lt[i] && !(lost[2 + i] < 4 && (d.ltFaults[i] & LF_CAL) && !(d.ltFaults[i] & LF_CHIP))) b |= 4 << i; return b; }
+  uint8_t sick() const { uint8_t b = 0; if (!d.sb || (d.sbFaults & (SF_LONG | SF_OVER1 | SF_OVER2 | SF_DRIVER | SF_TIMER | SF_HOT))) b |= 1; if (!d.wb || (d.wbFaults & ~WF_CAL)) b |= 2; for (int i = 0; i < 4; i++) if (!d.lt[i] && !(lost[2 + i] < 4 && (d.ltFaults[i] & LF_CAL) && !(d.ltFaults[i] & LF_CHIP))) b |= 4 << i; return b; }
   // boards that answer but were never calibrated: 1 tank scale, 2 acid scale, 4 to 32 level strips A, B, C, water tank
   uint8_t uncal() const { uint8_t b = d.wb ? d.wbFaults >> 3 & 3 : 0; for (int i = 0; i < 4; i++) if (lost[2 + i] < 4 && (d.ltFaults[i] & LF_CAL)) b |= 4 << i; return b; }
   void gotLt(int i, const Frame& f) { uint16_t r[4]; if (!readAnswer(f, 20 + i, 4, r, 4) && !readAnswer(f, 20 + i, 0x17, r, 4)) { errors++; return; } if (opB == 20 + i) opGot(r[3]); good[2 + i]++; lost[2 + i] = 0; d.ltFaults[i] = r[0]; d.stripMm[i] = r[1] * .1f; }

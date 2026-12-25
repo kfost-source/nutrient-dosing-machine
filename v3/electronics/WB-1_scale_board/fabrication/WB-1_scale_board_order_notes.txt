@@ -1,4 +1,4 @@
-WB-1_scale_board, revision A. Prototype, not tested. Have a qualified person review it before ordering.
+WB-1_scale_board, revision A. DO NOT ORDER THIS REVISION. It has a known fault: the LM2936 supply chips lack the 0.3 to 8 ohm their maker asks for at the output capacitor, so the supply can swing. The corrected revision is in electronics/next-revision. NOT CHECKED BY AN ENGINEER YET. NOT READY TO ORDER. Drawn and checked by computer only, never made or tested.
 4 copper layers, outline about 75 x 50 mm, all parts on the top side.
 Material: FR-4, 1.6 mm thick, copper 35 um outside, 18 to 35 um inside.
 Finish: lead-free tin or gold, fit for soldering. Smallest track and gap: see the job file in the zip.

@@ -22,6 +22,7 @@ inline void function(int p, int f) { REG(IO_BANK0 + 8 * p + 4) = f; }
 inline void high(int p, bool on) { REG(SIO + (p < 32 ? (on ? SIO_GPIO_OUT_SET : SIO_GPIO_OUT_CLR) : (on ? SIO_GPIO_HI_OUT_SET : SIO_GPIO_HI_OUT_CLR))) = 1u << (p & 31); }
 inline bool in(int p) { return REG(SIO + (p < 32 ? SIO_GPIO_IN : SIO_GPIO_HI_IN)) >> (p & 31) & 1; }
 inline void output(int p, bool on = false) { high(p, on); REG(SIO + (p < 32 ? SIO_GPIO_OE_SET : SIO_GPIO_HI_OE_SET)) = 1u << (p & 31); function(p, F_SIO); pad(p, 1u << 4 | 1u << 1 | 1u << 6); }
+inline void strong(int p) { pad(p, 3u << 4 | 1u << 1 | 1u << 6); }                          // 12 mA in place of 4, for a pin that feeds lamps in light couplers
 inline void input(int p, bool pullUp = false) { REG(SIO + (p < 32 ? SIO_GPIO_OE_CLR : SIO_GPIO_HI_OE_CLR)) = 1u << (p & 31); function(p, F_SIO); pad(p, 1u << 6 | 1u << 1 | 1u << 7 | (pullUp ? 1u << 3 : 0)); }
 inline void special(int p, int f, bool pullUp = false) { function(p, f); pad(p, 1u << 6 | 1u << 4 | 1u << 1 | (pullUp ? 1u << 3 : 0)); }
 inline void analog(int p) { function(p, F_NONE); pad(p, 1u << 7); }

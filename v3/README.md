@@ -51,7 +51,7 @@ study that is not published here.
   forget its probe calibration and the dates of its safety tests. Both are fixed in simulation.
 - **Never use the controller program of versions 3.0.0 to 3.4.0.** If the stop button was pressed about a minute after a crop valve got power,
   the valve could stay half open. In the simulation, the next delivery then sent 29 L to the wrong crop. This version corrects it.
-- **None of our own circuit boards has been made or tried.** All ten designs have a layout. An electronics engineer should review them
+- **None of our own circuit boards has been made or tried.** All ten designs have a layout. **Do not order any yet:** seven in [`electronics/`](electronics/) still have faults that a review found on 24 December 2026; the corrected ones are in [`electronics/next-revision/`](electronics/next-revision/), not yet checked by an engineer. An electronics engineer should review them
   before anyone orders them.
 - **Versions 3.1.0 to 3.3.0 had more mistakes on these two boards.** PLC-1 and OS-1 are for production only. On PLC-1, two small output chips
   would have joined 24 V to 0 V. The 24 V plug of OS-1 also fitted the screen computer's 5 V socket, and a relay plug fitted the stop

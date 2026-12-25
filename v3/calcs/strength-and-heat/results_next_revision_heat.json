@@ -1,0 +1,201 @@
+{
+ "heat": {
+  "filter fan, 40 C, average load": {
+   "top_controller_C": [
+    45.3,
+    45.9,
+    46.6
+   ],
+   "chance_over_50C": 0.0
+  },
+  "filter fan, 40 C, busy hours (100 W)": {
+   "top_controller_C": [
+    46.1,
+    46.7,
+    47.3
+   ],
+   "chance_over_50C": 0.0
+  },
+  "filter fan, 40 C, adapter back in the cart": {
+   "top_controller_C": [
+    45.7,
+    46.4,
+    47.1
+   ],
+   "chance_over_50C": 0.0
+  },
+  "filter fan, half the air (dirty filter), 40 C": {
+   "top_controller_C": [
+    47.8,
+    48.8,
+    49.9
+   ],
+   "chance_over_50C": 0.03
+  },
+  "filter fan stopped, 40 C": {
+   "top_controller_C": [
+    57.9,
+    61.4,
+    65.6
+   ],
+   "chance_over_50C": 1.0
+  },
+  "filter fan, outdoors 40 C, sun 600 W/m2": {
+   "top_controller_C": [
+    49.8,
+    51.1,
+    52.5
+   ],
+   "chance_over_50C": 0.91
+  },
+  "filter fan and white sun shield, outdoors 40 C, sun 600 W/m2": {
+   "top_controller_C": [
+    45.9,
+    46.5,
+    47.2
+   ],
+   "chance_over_50C": 0.0
+  }
+ },
+ "air_path": {
+  "50 mm above the fan": [
+   [
+    "Enclosure",
+    [
+     11.0,
+     79.7,
+     403.7,
+     150.0,
+     480.3,
+     1004.3
+    ],
+    "100% of the opening, bounding box"
+   ],
+   [
+    "DIN rail 35 mm",
+    [
+     118.0,
+     137.5,
+     499.0,
+     125.5,
+     172.5,
+     939.0
+    ],
+    "2% of the opening, bounding box"
+   ],
+   [
+    "PS-02 side bracket",
+    [
+     38.8,
+     201.8,
+     488.3,
+     125.2,
+     212.4,
+     568.7
+    ],
+    "9% of the opening, bounding box"
+   ],
+   [
+    "W03 loom",
+    [
+     82.4,
+     79.3,
+     295.5,
+     187.3,
+     486.3,
+     731.3
+    ],
+    "45% of the opening, bounding box"
+   ]
+  ],
+  "40 mm in front of the outlet, inside": [
+   [
+    "Enclosure",
+    [
+     11.0,
+     79.7,
+     403.7,
+     150.0,
+     480.3,
+     1004.3
+    ],
+    "100% of the opening, bounding box"
+   ],
+   [
+    "Panel stud nut M8",
+    [
+     123.0,
+     436.0,
+     970.0,
+     147.0,
+     444.0,
+     978.0
+    ],
+    "0% of the opening, bounding box"
+   ],
+   [
+    "DIN rail 35 mm",
+    [
+     118.0,
+     231.0,
+     904.5,
+     125.5,
+     453.0,
+     939.5
+    ],
+    "3% of the opening, bounding box"
+   ],
+   [
+    "OS-1 outlet check controller",
+    [
+     65.4,
+     366.4,
+     877.0,
+     125.0,
+     436.0,
+     967.0
+    ],
+    "54% of the opening, bounding box"
+   ],
+   [
+    "OS-1 terminal screws",
+    [
+     81.2,
+     370.5,
+     879.9,
+     92.6,
+     432.0,
+     964.1
+    ],
+    "10% of the opening, bounding box"
+   ],
+   [
+    "OS-1 name",
+    [
+     65.3,
+     375.8,
+     921.7,
+     65.5,
+     426.6,
+     926.3
+    ],
+    "0% of the opening, bounding box"
+   ]
+  ],
+  "50 mm below the fan, outside": [
+   [
+    "W03 loom",
+    [
+     82.4,
+     79.3,
+     295.5,
+     187.3,
+     486.3,
+     731.3
+    ],
+    "46% of the opening, bounding box"
+   ]
+  ],
+  "50 mm behind the outlet, outside": []
+ }
+}

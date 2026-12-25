@@ -1,6 +1,6 @@
 """The finished machine code of the five boards on a simulated chip (chip_sim.py): python3 test_chips.py FOLDER_WITH_THE_ELF_FILES [part of a test's name]
 Needs: pip install unicorn. Simulated, not run on a real chip."""
-import multiprocessing as M,os,re,struct,sys,time
+import math,multiprocessing as M,os,re,struct,sys,time
 sys.dont_write_bytecode=True
 from chip_sim import *
 ELF=sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(os.path.abspath(__file__)),'out'); BAUD=int(os.environ.get('LINE_BAUD','38400')); T=[]
@@ -26,7 +26,7 @@ def af(c,net,want): f=c.out(net); need(isinstance(f,list) and want in f,'%s shou
 # ---------------------------------------------------------------- SB-1
 SEL={0:'A',1:'B',2:'C',3:'E',4:'U',5:'F',6:'D'}
 class Sb:
-    def __init__(s,**k): s.c=Chip(ELF+'/sb1.elf','SB-1_pump_board',**k); s.i={0:0.,1:0.}; s.v=dict(V_F5=24,V_F6=24,V_F7=24,V_FINE=24,V_BASE=0,V_ACID=24); s.c.inp.update(DRV_FAULT=1,DOSE_TIMEOUT=0); s.q=0; [s.c.volt.__setitem__(n,lambda n=n:s.v[n]*8.2/108.2) for n in s.v]; s.c.volt.update(IS_P01=lambda:s.i[0]/5,IS_P02=lambda:s.i[1]/5); s.c.run(20)
+    def __init__(s,**k): s.c=Chip(ELF+'/sb1.elf','SB-1_pump_board',**k); s.i={0:0.,1:0.}; s.v=dict(V_F5=24,V_F6=24,V_F7=24,V_FINE=24,V_BASE=0,V_ACID=24); s.c.inp.update(DRV_FAULT=1,DOSE_TIMEOUT=0); s.q=0; [s.c.volt.__setitem__(n,lambda n=n:s.v[n]*8.2/108.2) for n in s.v]; s.t=40.; s.c.volt.update(IS_P01=lambda:min(3.27,s.i[0]*.5),IS_P02=lambda:min(3.27,s.i[1]*.5),T_BOARD=lambda:3.3*(lambda r:r/(r+1))(math.exp(3950*(1/(s.t+273.15)-1/298.15)))); s.c.run(20)
     def order(s,pump=0,ml=0,conc=0,water=0,lights=0): s.q+=1; a,s.delay=talk(s.c,s.c.us1,ask(1,[s.q,pump,round(ml*100),round(conc*1000),round(water*1000),lights],10)); return words(a,1,0x17,10)
     def hold(s,ms,**k):
         e=s.c.t+ms*1000
@@ -60,6 +60,18 @@ def sb_silent():
 def sb_amps():
     "SB-1: batch pump blocked, 9 A"
     s=Sb(); s.order(); s.hold(600,conc=.8); s.i[0]=9; t=s.c.t; ok=s.c.run(400,until=lambda:s.c.out('INH_P01')==0); need(ok,'still on'); dt=(s.c.t-t)/1000; r=s.hold(400,conc=.8); need(r[0]&8 and s.c.out('INH_P01')==0,'not kept off'); return 'off after %d ms and kept off'%dt
+@test
+def sb_real_amps():
+    "SB-1: a normal pump current of 3.3 A and a dry pump of 0.5 A are told right, and nothing stops"
+    s=Sb(); s.order(); s.i[0]=3.3; s.i[1]=.5; r=s.hold(1200,conc=.8,water=.8); near(r[4]/1000,3.3,.05,'P-01'); near(r[5]/1000,.5,.05,'P-02'); need(s.c.out('INH_P01')==1 and not r[0],'stopped'); return '%.2f and %.2f A'%(r[4]/1000,r[5]/1000)
+@test
+def sb_adc():
+    "SB-1: the converter that reads the currents falls silent while a pump runs"
+    s=Sb(); s.order(); s.hold(600,conc=.8); s.c.adcDead=True; t=s.c.t; ok=s.c.run(900,until=lambda:s.c.out('INH_P01')==0); need(ok,'still on'); dt=(s.c.t-t)/1000; s.c.adcDead=False; r=s.hold(400,conc=.8); need(r[0]&8,'not told'); return 'off after %d ms and the controller is told'%dt
+@test
+def sb_hot():
+    "SB-1: the board gets too hot"
+    s=Sb(); s.order(); s.hold(600,conc=.8); s.t=100.; r=s.hold(3500,conc=.8); need(r[0]&512 and s.c.out('INH_P01')==0,'still on at 100 C'); s.t=70.; r=s.hold(1000,conc=.8); need(not r[0]&512 and s.c.out('INH_P01')==1,'does not come back'); return 'off above 95 C, on again after cooling down'
 @test
 def sb_hang():
     "SB-1: the program hangs while everything runs"

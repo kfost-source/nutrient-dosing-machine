@@ -1,0 +1,30 @@
+## bare frame {'full': 218.9, 'empty': 159.6}
+full standing                                                     20.0 MPa shelf rail   (897.5, 547.5, 329.5) factor 10.2 {'wheel_N': [531, 522, 555, 540], 'deflection_mm_scale_mid_minus_ends': -0.119}
+full three wheels                                                 49.2 MPa post         (182.5, 12.5, 208.0) factor 4.2 {'wheel_N': {0: 1086, 1: -33, 3: 1095}}
+full 300 N push at the top sideways                               43.1 MPa post         (182.5, 12.5, 208.0) factor 4.8 {'top_moves_mm_relative_to_base': 3.35}
+full 300 N push at the top lengthwise                             27.8 MPa shelf rail   (897.5, 547.5, 329.5) factor 7.4 {'top_moves_mm_relative_to_base': 1.38}
+full lift, all four eyes, spreader frame, straight up             24.5 MPa post         (182.5, 12.5, 984.0) factor 8.4 {'eyes': (0, 1, 2, 3), 'eye_vertical_N': [639, 637, 451, 421], 'sum_N': 2148}
+full lift, one sling slack, straight up                           47.4 MPa top cross    (182.5, 95.0, 996.5) factor 4.3 {'eyes': (0, 2, 3), 'eye_vertical_N': [1276, -186, 1058], 'sum_N': 2148}
+full lift, one sling slack, slings at 45 deg to one hook         109.1 MPa top cross    (897.5, 95.0, 996.5) factor 1.9 {'eyes': (1, 2, 3), 'eye_vertical_N': [1276, 1090, -218], 'sum_N': 2148}
+empty standing                                                    13.4 MPa post         (182.5, 12.5, 208.0) factor 15.3 {'wheel_N': [420, 406, 378, 361], 'deflection_mm_scale_mid_minus_ends': -0.024}
+empty three wheels                                                37.2 MPa post         (182.5, 547.5, 208.0) factor 5.5 {'wheel_N': {1: 826, 2: 798, 3: -58}}
+empty 300 N push at the top sideways                              40.8 MPa post         (182.5, 12.5, 208.0) factor 5.0 {'top_moves_mm_relative_to_base': 3.35}
+empty 300 N push at the top lengthwise                            20.3 MPa shelf rail   (897.5, 12.5, 329.5) factor 10.1 {'top_moves_mm_relative_to_base': 1.38}
+empty lift, all four eyes, spreader frame, straight up            19.6 MPa post         (182.5, 12.5, 984.0) factor 10.5 {'eyes': (0, 1, 2, 3), 'eye_vertical_N': [504, 491, 300, 271], 'sum_N': 1565}
+empty lift, one sling slack, straight up                          36.9 MPa top cross    (182.5, 465.0, 996.5) factor 5.6 {'eyes': (1, 2, 3), 'eye_vertical_N': [994, 803, -232], 'sum_N': 1565}
+empty lift, one sling slack, slings at 45 deg to one hook         83.7 MPa top cross    (897.5, 95.0, 996.5) factor 2.5 {'eyes': (1, 2, 3), 'eye_vertical_N': [994, 803, -232], 'sum_N': 1565}
+## with panels at 10% shear stiffness {'full': 218.9, 'empty': 159.6}
+full standing                                                     19.4 MPa post         (182.5, 547.5, 208.0) factor 10.6 {'wheel_N': [531, 522, 555, 540], 'deflection_mm_scale_mid_minus_ends': -0.12}
+full three wheels                                                 43.7 MPa post         (182.5, 12.5, 208.0) factor 4.7 {'wheel_N': {0: 1086, 1: -33, 3: 1095}}
+full 300 N push at the top sideways                               23.5 MPa post         (182.5, 547.5, 208.0) factor 8.7 {'top_moves_mm_relative_to_base': 2.11}
+full 300 N push at the top lengthwise                             25.6 MPa shelf rail   (897.5, 12.5, 329.5) factor 8.0 {'top_moves_mm_relative_to_base': 1.17}
+full lift, all four eyes, spreader frame, straight up             26.6 MPa post         (182.5, 12.5, 984.0) factor 7.7 {'eyes': (0, 1, 2, 3), 'eye_vertical_N': [624, 652, 466, 405], 'sum_N': 2148}
+full lift, one sling slack, straight up                           44.7 MPa post         (182.5, 12.5, 984.0) factor 4.6 {'eyes': (0, 2, 3), 'eye_vertical_N': [1276, -186, 1058], 'sum_N': 2148}
+full lift, one sling slack, slings at 45 deg to one hook          73.2 MPa top cross    (897.5, 95.0, 996.5) factor 2.8 {'eyes': (1, 2, 3), 'eye_vertical_N': [1276, 1090, -218], 'sum_N': 2148}
+empty standing                                                    15.6 MPa post         (182.5, 547.5, 208.0) factor 13.1 {'wheel_N': [419, 407, 379, 361], 'deflection_mm_scale_mid_minus_ends': -0.024}
+empty three wheels                                                33.5 MPa post         (182.5, 12.5, 208.0) factor 6.1 {'wheel_N': {0: 826, 2: -28, 3: 768}}
+empty 300 N push at the top sideways                              20.4 MPa post         (182.5, 547.5, 208.0) factor 10.1 {'top_moves_mm_relative_to_base': 2.11}
+empty 300 N push at the top lengthwise                            19.3 MPa shelf rail   (897.5, 12.5, 329.5) factor 10.6 {'top_moves_mm_relative_to_base': 1.17}
+empty lift, all four eyes, spreader frame, straight up            21.2 MPa post         (182.5, 12.5, 984.0) factor 9.7 {'eyes': (0, 1, 2, 3), 'eye_vertical_N': [489, 506, 315, 256], 'sum_N': 1565}
+empty lift, one sling slack, straight up                          35.3 MPa post         (182.5, 12.5, 984.0) factor 5.8 {'eyes': (0, 2, 3), 'eye_vertical_N': [994, -191, 762], 'sum_N': 1565}
+empty lift, one sling slack, slings at 45 deg to one hook         55.9 MPa top cross    (897.5, 95.0, 996.5) factor 3.7 {'eyes': (1, 2, 3), 'eye_vertical_N': [994, 803, -232], 'sum_N': 1565}
