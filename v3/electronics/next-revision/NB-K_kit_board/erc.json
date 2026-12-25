@@ -1,0 +1,29 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-24T02:02:35+0000",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/411ba6ff-7e82-5ad3-a90f-3b33177cc7b8",
+            "violations": []
+        },
+        {
+            "path": "/Power, processor and outputs/",
+            "uuid_path": "/411ba6ff-7e82-5ad3-a90f-3b33177cc7b8/03047511-718d-590a-a0f5-b03bba023918",
+            "violations": []
+        },
+        {
+            "path": "/Sensors and data lines/",
+            "uuid_path": "/411ba6ff-7e82-5ad3-a90f-3b33177cc7b8/e4126215-f157-54bd-a368-dc5c2781d416",
+            "violations": []
+        }
+    ],
+    "source": "NB-K_kit_board.kicad_sch"
+}

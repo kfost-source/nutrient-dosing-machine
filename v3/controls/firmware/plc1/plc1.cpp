@@ -16,7 +16,7 @@ static const int8_t WAY[24] = {ndmf::Q_SVS, ndmf::Q_IV, ndmf::Q_FV, ndmf::Q_CV, 
 struct Hw {
   Clock clock; Flash flash; bool sees = false, dry = false, reset_ = false; uint32_t leakAt = 0, fault = 0; int low[12] = {0}; bool feeling = false;
   uint32_t ms() const { return (uint32_t)(us64() / 1000); } uint32_t wall() const { return clock.now(); } void setWall(uint32_t t) { clock.set(t); }
-  void begin() { output(OUT_OFF, true); output(SR_CLK); output(SR_OUT); output(SR_LATCH, true); input(SR_IN); output(HEARTBEAT); output(LED_RUN); output(EC_OFF); output(LS_EXC); const uint8_t I[] = {FT01, FT02, FT03, I4, I6, I7, I8, U1}; for (uint8_t p : I) input(p); input(OS_FINE, true); for (int p = 40; p < 46; p++) analog(p);
+  void begin() { output(OUT_OFF, true); output(SR_CLK); output(SR_OUT); output(SR_LATCH, true); input(SR_IN); output(HEARTBEAT); strong(HEARTBEAT); output(LED_RUN); output(EC_OFF); output(LS_EXC); const uint8_t I[] = {FT01, FT02, FT03, I4, I6, I7, I8, U1}; for (uint8_t p : I) input(p); input(OS_FINE, true); for (int p = 40; p < 46; p++) analog(p);
     Line::load(); b1.begin(LINE_BAUD, true); b2.begin(9600, true); b3.begin(LINE_BAUD == 38400 ? 38400 : 19200, true); os.begin(9600, false);       // the light couplers of the probes' line are made for 9,600, the speed the probes come with
     REG(IO_BANK0 + IO_INTR0) = 0x4440; REG(IO_BANK0 + IO_PROC0_INTE0) = 0x4440; REG(NVIC) = 1u << IRQ_IO; sees = adcBegin(); clock.begin(); flash.begin(); leakAt = ms() - 500; }
   static float supply(int c, float top = 100) { return volts(c) * ((top + 8.2f) / 8.2f); }

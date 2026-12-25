@@ -1,7 +1,7 @@
 """Makes NDM-V3_machine_step.zip, the file for Onshape, from NDM-V3_machine.FCStd: the same groups, part names, places and colors.
   4_make_step.py          writes the STEP file and packs it
   4_make_step.py check    reads the STEP file back and compares every part with what step 3 read from the FreeCAD file
-Run it with FreeCAD's own Python on a computer with a screen, or under xvfb-run. A STEP file made here holds no transparency and no pictures."""
+Run it with FreeCAD's own Python on a computer with a screen, or under xvfb-run. A STEP file made here holds no pictures."""
 import FreeCADGui as Gui
 Gui.showMainWindow()
 import collections, json, os, sys, zipfile

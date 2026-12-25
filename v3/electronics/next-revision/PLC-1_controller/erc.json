@@ -1,0 +1,49 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-24T02:02:37+0000",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/dd8645db-7f40-5499-aa5b-7bcbfbbc0427",
+            "violations": []
+        },
+        {
+            "path": "/Power/",
+            "uuid_path": "/dd8645db-7f40-5499-aa5b-7bcbfbbc0427/9a875a09-0dbf-50f2-a482-e3a214d8d69b",
+            "violations": []
+        },
+        {
+            "path": "/Processor and memory/",
+            "uuid_path": "/dd8645db-7f40-5499-aa5b-7bcbfbbc0427/156a3439-e384-54fa-ad8f-580de66cbe65",
+            "violations": []
+        },
+        {
+            "path": "/Switched 24 V outputs/",
+            "uuid_path": "/dd8645db-7f40-5499-aa5b-7bcbfbbc0427/2324c848-3bd5-57eb-819c-fd02eb00e095",
+            "violations": []
+        },
+        {
+            "path": "/Terminals of the outputs and check of the outputs/",
+            "uuid_path": "/dd8645db-7f40-5499-aa5b-7bcbfbbc0427/5653d5b7-0b45-52f0-8be8-c3d0919b6b7b",
+            "violations": []
+        },
+        {
+            "path": "/Inputs/",
+            "uuid_path": "/dd8645db-7f40-5499-aa5b-7bcbfbbc0427/a1abd036-78a7-51c3-ad82-afeebb13ba7e",
+            "violations": []
+        },
+        {
+            "path": "/Data lines/",
+            "uuid_path": "/dd8645db-7f40-5499-aa5b-7bcbfbbc0427/aece9c9c-9639-545c-800f-ef7704843fb2",
+            "violations": []
+        }
+    ],
+    "source": "PLC-1_controller.kicad_sch"
+}

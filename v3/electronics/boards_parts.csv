@@ -1,5 +1,5 @@
 board,reference,value,part number or what to buy,land pattern,price at 1000 USD,"basis (S = public price, e = estimate)"
-SP-1_input_guard,U1,LTC4368-2,Analog Devices LTC4368IMS-2#PBF,Package_SO:MSOP-10_3x3mm_P0.5mm,12.29,S
+SP-1_input_guard,U1,LTC4368-1,Analog Devices LTC4368IMS-1#PBF,Package_SO:MSOP-10_3x3mm_P0.5mm,12.29,S
 SP-1_input_guard,Q1,CSD19536KTT,"TI CSD19536KTT, 100 V, 2 mohm",Package_TO_SOT_SMD:TO-263-2,1.9,e
 SP-1_input_guard,Q2,CSD19536KTT,"TI CSD19536KTT, 100 V, 2 mohm",Package_TO_SOT_SMD:TO-263-2,1.9,e
 SP-1_input_guard,R1,1.62M,"any, 1.62M 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e

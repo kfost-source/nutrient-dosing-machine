@@ -1,5 +1,5 @@
 {
-  "SP-1_input_guard": {"revision": "A", "changes": ""},
+  "SP-1_input_guard": {"revision": "B", "changes": "B: guard chip LTC4368-1 in place of LTC4368-2, which a small current from the pumps back to the battery could trip. Same shape and place."},
   "SB-1_pump_board": {"revision": "A", "changes": ""},
   "LD-1_light_board": {"revision": "A", "changes": ""},
   "LR-1_refill_light": {"revision": "A", "changes": "", "printed": false},

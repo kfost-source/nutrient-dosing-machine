@@ -6747,7 +6747,7 @@
 				)
 			)
 		)
-		(property "Value" "LTC4368-2"
+		(property "Value" "LTC4368-1"
 			(at 0 2.45 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6783,7 +6783,7 @@
 				)
 			)
 		)
-		(property "MPN" "Analog Devices LTC4368IMS-2#PBF"
+		(property "MPN" "Analog Devices LTC4368IMS-1#PBF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7423,7 +7423,7 @@
 			)
 		)
 	)
-	(gr_text "SP-1 rev A   input guard   2 oz copper"
+	(gr_text "SP-1 rev B   input guard   2 oz copper"
 		(at 52 87.5 0)
 		(layer "F.SilkS")
 		(uuid "e37e4bac-0bd3-472a-bcc2-e8d8b43dfddb")

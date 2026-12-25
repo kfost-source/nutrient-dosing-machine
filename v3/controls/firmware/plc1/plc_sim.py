@@ -8,7 +8,7 @@ H=os.path.dirname(os.path.abspath(__file__))
 class Fault(Exception): pass
 def netlist():
     """pin of the processor -> net, and output bit -> net behind the driver chip, both from the board's own KiCad netlist"""
-    t=open(H+'/../../../electronics/PLC-1_controller/PLC-1_controller.net').read(); val=dict(re.findall(r'\(comp \(ref "(\w+)"\)\s*\(value "([^"]+)"\)',t)); G={}; P={}
+    t=open(H+'/../../../electronics/next-revision/PLC-1_controller/PLC-1_controller.net').read(); val=dict(re.findall(r'\(comp \(ref "(\w+)"\)\s*\(value "([^"]+)"\)',t)); G={}; P={}
     for x in re.finditer(r'\(net \(code "\d+"\) \(name "([^"]*)"\)(.*?)(?=\n    \(net |\Z)',t,re.S):
         for r,p,f in re.findall(r'\(node \(ref "(\w+)"\) \(pin "(\w+)"\)(?: \(pinfunction "([^"]*)"\))?',x[2]):
             P.setdefault(r,{})[f or p]=x[1].split('/')[-1]

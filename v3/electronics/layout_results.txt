@@ -35,11 +35,11 @@ PASS  SB-1: dosing pump driver, one at a time: 0.95 W, about 85 C inside the chi
 PASS  SB-1: P-01 or P-02 driver at 4.5 A, all the time: 1.9 W, about 106 C inside the chip with 55 C air (limit 150 C)
 PASS  SB-1: 3.3 V converter: 0.35 W, about 70 C inside the chip with 55 C air (limit 150 C)
 PASS  SB-1: light driver, one light: 0.25 W, about 69 C inside the chip with 55 C air (limit 150 C)
-PASS  SP-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
+PASS  SP-1: KiCad layout rules check: 0 errors, 19 notes on printed outlines
 PASS  SP-1: every connection of the schematic is there, and no other
 PASS  SP-1: size: 100 x 62 mm, 2 copper layers
 PASS  SP-1: screw holes: 4 of 3.2 mm
-PASS  SP-1: revision letter: A in the circuit diagram, in the order notes and printed on the board
+PASS  SP-1: revision letter: B in the circuit diagram, in the order notes and printed on the board
 PASS  SP-1: all parts are on the top side: 29 parts
 PASS  SP-1: battery plus to the first switch, 20 A: loses 1 mV and 17 mW, copper at most 7 C warmer, at most 0.00 A in one via
 PASS  SP-1: between the switches, 20 A: loses 2 mV and 35 mW, copper at most 18 C warmer, at most 0.00 A in one via

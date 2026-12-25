@@ -1,4 +1,15 @@
 # Circuits of the own boards, Version 3, 22 December 2026
+**NOT CHECKED BY AN ENGINEER. NOT READY TO ORDER.** Drawn and checked by computer only; nothing has been made.
+
+> ## Do not order these seven boards from this folder
+> A review on 24 December 2026 found two faults that must be corrected first. The files in this folder still have them:
+> 1. **SB-1**, revision A: the current of both water pumps is read from the driver chip, whose signal can be wrong by several ampere, and whose fault signal can damage the processor.
+> 2. **WB-1, LT, LT-W, NB-K** (revision A) and **OS-1, PLC-1** (revision B): their LM2936 supply chips have an output capacitor without the resistance the maker asks for, so the supply can swing.
+>
+> The corrected boards, SB-1, WB-1, LT, LT-W and NB-K revision B and OS-1 and PLC-1 revision C, are in [`next-revision/`](next-revision/). They are complete, with layouts and checks, and also wait for an engineer. The FreeCAD, Blender and Onshape models still show the boards of this folder, because all three have to change together. After that the corrected boards move here.
+>
+> SP-1 is corrected here, revision B: another version of the same guard chip, same shape, same place. LD-1 and LR-1 did not change.
+
 Circuit boards that cannot be bought ready-made, or cost much more that way. All have schematics and layouts. No board is made. Their programs are in ../controls/boards, tested on a PC and on a simulated chip only. The program of the controller PLC-1 is in ../controls/firmware/plc1, tested the same way. A qualified person must review everything first.
 - NDM-V3_circuits.pdf: all schematics, 31 pages. Each board also has its own KiCad 9 project folder
 - In the folder of each finished board: the layout (.kicad_pcb), a PDF of every layer, a picture, the shape with its parts for the 3D model (.step), and fabrication/ with the files a board maker asks for: copper layers and drill files, order notes (material, copper, finish), parts list and places of the parts

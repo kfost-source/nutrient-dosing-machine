@@ -1,0 +1,4 @@
+NB-K_kit_board, revision B. NOT CHECKED BY AN ENGINEER YET. NOT READY TO ORDER. Drawn and checked by computer only, never made or tested.
+4 copper layers, outline about 112 x 80 mm, all parts on the top side.
+Material: FR-4, 1.6 mm thick, copper 35 um outside, 18 to 35 um inside.
+Finish: lead-free tin or gold, fit for soldering. Smallest track and gap: see the job file in the zip.

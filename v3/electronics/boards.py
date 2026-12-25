@@ -59,7 +59,7 @@ def G(n,c=1): return ['GND']*c
 def sp1():
     b=B('SP-1_input_guard','SP-1 Input guard board'); b.intro='Used in the prototype and in production. Sits between breaker CB-1 and converter PS-02.\nCuts the machine off when the battery is reversed, below 20 V, above 32 V or above 25 A.\nIt stands 50 V and more without passing it on.'
     b.sheet('1_guard','Input guard'); b.block('Guard','UV 19.8 V falling, 20.8 V rising. OV 31.8 V. Current limit 50 mV / 2 mohm = 25 A.\nAfter a short it stays off until the main switch is turned off and on, because a person should look first.')
-    b.add('U','ndm3:LTC4368','LTC4368-2',{'VIN':'VIN','UV':'UV','OV':'OV','~{SHDN}':'SHDN','RETRY':'GND','~{FAULT}':'FAULT','GATE':'GATE','SENSE':'VSNS','VOUT':'VGUARD','GND':'GND'},'Analog Devices LTC4368IMS-2#PBF','Package_SO:MSOP-10_3x3mm_P0.5mm')
+    b.add('U','ndm3:LTC4368','LTC4368-1',{'VIN':'VIN','UV':'UV','OV':'OV','~{SHDN}':'SHDN','RETRY':'GND','~{FAULT}':'FAULT','GATE':'GATE','SENSE':'VSNS','VOUT':'VGUARD','GND':'GND'},'Analog Devices LTC4368IMS-1#PBF','Package_SO:MSOP-10_3x3mm_P0.5mm')
     for d,so in(('VIN','SRC'),('VSNS','SRC')): b.add('Q','Transistor_FET:Q_NMOS_GDS','CSD19536KTT',{'G':'GATE','D':d,'S':so},'TI CSD19536KTT, 100 V, 2 mohm','Package_TO_SOT_SMD:TO-263-2')
     b.R('1.62M','VIN','UV'); b.R('15.8k','UV','OV'); b.R('26.1k','OV','GND'); b.R('510k','VIN','SHDN'); b.R('22k','GATE','GCAP'); b.C('33nF 100V','GCAP',size='0805'); b.R('0.002 3W','VSNS','VGUARD','any, 2 mohm 1% 3 W 2512','Resistor_SMD:R_2512_6332Metric')
     b.TVS('SMCJ51CA','VIN'); b.C('1uF 100V','VIN',size='1206'); b.C('1uF 100V','VIN',size='1206'); b.C('10nF','OV')

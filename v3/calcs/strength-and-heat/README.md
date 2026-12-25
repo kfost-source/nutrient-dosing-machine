@@ -15,6 +15,8 @@ Why the numbers moved: the lifting eyes stand 82 mm from the corners on a folded
 corners. The earlier strike left out the machine's weight on the wheel, the step down, the frame's own shaking, and counted on
 a very soft rubber pad. The earlier box figure counted the converter only, not the screen, controllers and relays in the same box.
 
+The next model version, with the fixes in it, is checked in [next-revision-check.md](next-revision-check.md).
+
 | File | What it does |
 |---|---|
 | `frame_beams.py` | the frame as beams, member places and weights from the 3D model; standing, three wheels, push, lift |

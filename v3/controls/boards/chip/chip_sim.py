@@ -3,7 +3,7 @@ It is strict: a register that is not modelled, a part whose clock is off, a writ
 Time: a fixed number of instructions for every microsecond. 26 is about what the real chip does at 48 MHz; tests also run at a quarter of that. Not a substitute for the real chip."""
 import json,os,re,struct
 from unicorn import *; from unicorn.arm_const import *
-H=os.path.dirname(os.path.abspath(__file__)); FACTS=json.load(open(H+'/chip_facts.json')); EL=os.path.join(H,'..','..','..','electronics')
+H=os.path.dirname(os.path.abspath(__file__)); FACTS=json.load(open(H+'/chip_facts.json')); EL=os.path.join(H,'..','..','..','electronics','next-revision')
 class Fault(Exception): pass
 def nets(board):
     """pin name of the processor -> net, from the board's own KiCad netlist"""
@@ -185,7 +185,7 @@ class Chip:
             s.pw=[]; s.fbusy=s.t+85
     def adc_r(s,o):
         s.clock('ADC1'); s.t+=.05; on,cal,ch,done=s.adcst
-        if o==0: return (1 if on else 0)|(4 if done and s.t>=done else 0)|1<<13
+        if o==0: return (1 if on else 0)|(4 if done and s.t>=done and not getattr(s,'adcDead',False) else 0)|1<<13
         if o==8: return 1<<28|(1<<31 if s.t<cal else 0)|(1 if on else 0)
         if o==0x28: return ch
         if o==0x40:

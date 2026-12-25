@@ -1,0 +1,61 @@
+{
+ "tread_stiffness_N_per_m": 111000.0,
+ "results": {
+  "full": {
+   "mass": 216.6,
+   "standing": [
+    21,
+    "post",
+    9.9
+   ],
+   "on_three_wheels": [
+    44,
+    "post",
+    4.7
+   ],
+   "threshold": [
+    43,
+    "post",
+    4.7,
+    "peak force N",
+    1419,
+    "frame N/mm",
+    21590
+   ],
+   "lift_four_eyes": [
+    16,
+    "shelf rail",
+    "factor on 515 MPa",
+    32.4
+   ]
+  },
+  "empty": {
+   "mass": 157.2,
+   "standing": [
+    17,
+    "post",
+    12.2
+   ],
+   "on_three_wheels": [
+    32,
+    "post",
+    6.4
+   ],
+   "threshold": [
+    33,
+    "post",
+    6.3,
+    "peak force N",
+    1208,
+    "frame N/mm",
+    15678
+   ],
+   "lift_four_eyes": [
+    10,
+    "shelf rail",
+    "factor on 515 MPa",
+    50.7
+   ]
+  }
+ }
+}

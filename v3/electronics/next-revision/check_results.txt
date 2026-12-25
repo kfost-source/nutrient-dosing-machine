@@ -1,0 +1,152 @@
+PASS  SP-1_input_guard: KiCad electrical rules check: 0 errors or warnings
+PASS  PLC-1_controller: KiCad electrical rules check: 0 errors or warnings
+PASS  OS-1_safety_board: KiCad electrical rules check: 0 errors or warnings
+PASS  SB-1_pump_board: KiCad electrical rules check: 0 errors or warnings
+PASS  WB-1_scale_board: KiCad electrical rules check: 0 errors or warnings
+PASS  LT_level_strip: KiCad electrical rules check: 0 errors or warnings
+PASS  LT-W_level_strip_short: KiCad electrical rules check: 0 errors or warnings
+PASS  LD-1_light_board: KiCad electrical rules check: 0 errors or warnings
+PASS  LR-1_refill_light: KiCad electrical rules check: 0 errors or warnings
+PASS  NB-K_kit_board: KiCad electrical rules check: 0 errors or warnings
+PASS  SP-1: no wire that goes to one place only: 16 nets, 29 parts
+PASS  SP-1: every part has a part number or a value to buy by
+PASS  SP-1: every part has a land pattern
+PASS  SP-1: every capacitor on a 24 V line stands 50 V or more
+PASS  SP-1: every chip supply has a capacitor: 0 chips
+PASS  PLC-1: no wire that goes to one place only: 214 nets, 287 parts
+PASS  PLC-1: every part has a part number or a value to buy by
+PASS  PLC-1: every part has a land pattern
+PASS  PLC-1: every capacitor on a 24 V line stands 50 V or more
+PASS  PLC-1: every chip supply has a capacitor: 17 chips
+PASS  OS-1: no wire that goes to one place only: 130 nets, 130 parts
+PASS  OS-1: every part has a part number or a value to buy by
+PASS  OS-1: every part has a land pattern
+PASS  OS-1: every capacitor on a 24 V line stands 50 V or more
+PASS  OS-1: every chip supply has a capacitor: 3 chips
+PASS  SB-1: no wire that goes to one place only: 208 nets, 192 parts
+PASS  SB-1: every part has a part number or a value to buy by
+PASS  SB-1: every part has a land pattern
+PASS  SB-1: every capacitor on a 24 V line stands 50 V or more
+PASS  SB-1: every chip supply has a capacitor: 6 chips
+PASS  WB-1: no wire that goes to one place only: 43 nets, 53 parts
+PASS  WB-1: every part has a part number or a value to buy by
+PASS  WB-1: every part has a land pattern
+PASS  WB-1: every capacitor on a 24 V line stands 50 V or more
+PASS  WB-1: every chip supply has a capacitor: 2 chips
+PASS  LT: no wire that goes to one place only: 32 nets, 31 parts
+PASS  LT: every part has a part number or a value to buy by
+PASS  LT: every part has a land pattern
+PASS  LT: every capacitor on a 24 V line stands 50 V or more
+PASS  LT: every chip supply has a capacitor: 2 chips
+PASS  LT-W: no wire that goes to one place only: 32 nets, 31 parts
+PASS  LT-W: every part has a part number or a value to buy by
+PASS  LT-W: every part has a land pattern
+PASS  LT-W: every capacitor on a 24 V line stands 50 V or more
+PASS  LT-W: every chip supply has a capacitor: 2 chips
+PASS  LD-1: no wire that goes to one place only: 28 nets, 29 parts
+PASS  LD-1: every part has a part number or a value to buy by
+PASS  LD-1: every part has a land pattern
+PASS  LD-1: every capacitor on a 24 V line stands 50 V or more
+PASS  LD-1: every chip supply has a capacitor: 0 chips
+PASS  LR-1: no wire that goes to one place only: 7 nets, 8 parts
+PASS  LR-1: every part has a part number or a value to buy by
+PASS  LR-1: every part has a land pattern
+PASS  LR-1: every capacitor on a 24 V line stands 50 V or more
+PASS  LR-1: every chip supply has a capacitor: 0 chips
+PASS  NB-K: no wire that goes to one place only: 89 nets, 108 parts
+PASS  NB-K: every part has a part number or a value to buy by
+PASS  NB-K: every part has a land pattern
+PASS  NB-K: every capacitor on a 24 V line stands 50 V or more
+PASS  NB-K: every chip supply has a capacitor: 3 chips
+PASS  OS-1: no copper path between the main controller's cable and the safety board: only light in 8 couplers
+PASS  OS-1: its processor cannot hold either watchdog relay
+PASS  OS-1: watchdogs A and B share nothing but the pulse itself: 10 and 8 nets
+PASS  OS-1: one watchdog contact in each emergency stop channel, open at rest
+PASS  OS-1: a resting watchdog relay lights the red lamp with no processor
+PASS  OS-1: watchdog A is fed by another supply than watchdog B
+PASS  OS-1: K4 is held only through a capacitor, so a stuck pin lets it go
+PASS  OS-1: K5 is held only through a capacitor, so a stuck pin lets it go
+PASS  OS-1: K5 breaks both house water valves, open at rest
+PASS  OS-1: a fault on its side cannot disturb the meter and tray lines
+PASS  PLC-1: power for valves and pumps comes only from the terminals behind K1, K2 and K4: +24V_F10, +24V_F8, +24V_F9
+PASS  PLC-1: SV-01 is fed from F10, behind the outlet check
+PASS  PLC-1: outputs are off after a reset
+PASS  PLC-1: FV-01 leaves through two terminals for the hard contact of LSHH-M
+PASS  SB-1: seven pump drivers, each on its own line of one 1-of-8 chip, so two can never be on
+PASS  SB-1: the pump timer sits in that chip's enable, not in the processor
+PASS  SB-1: acid and pH up pumps have power from different contacts of K3: {'DP-A': '+24V_F7', 'DP-B': '+24V_F7', 'DP-C': '+24V_F7', 'DP-E': '+24V_F7', 'DP-U': '+24V_K3_BASE', 'DP-F': '+24V_K3_FINE', 'DP-D': '+24V_K3_ACID'}
+PASS  SB-1: no part joins the pH up supply to an acid supply
+PASS  SB-1: the timer runs for A, B, C, E and D, not for the two fine pumps: ['DP-A', 'DP-B', 'DP-C', 'DP-E', 'DP-D']
+PASS  SB-1: all pumps are off while its processor starts
+PASS  NB-K: the kit can switch only its watering pump, air pump and probes
+PASS  PLC-1: the probes have no copper path to the rest
+PASS  OS-1: the probes have no copper path to the rest
+PASS  NB-K: the probes have no copper path to the rest
+PASS  PLC-1: every valve, pump and relay output has a diode
+PASS  The link cable PLC-1 to OS-1 has the same order at both ends
+PASS  OS-1: the reset button reaches its processor by a wire of its own, not over the link
+PASS  The meter and tray cable has the same order at both ends
+PASS  Every plug on data line B1 has the same order: ['24V', 'GND', 'B1_A', 'B1_B']
+PASS  SB-1: a plug for power, data or lights fits no pump socket and no other place: 6 kinds of plug
+PASS  Lights: SB-1 and LD-1 plugs match
+PASS  PLC-1 switches exactly the outputs Q1 to Q25 of the wiring diagrams, Q24 is the watchdog pulse: 24 outputs and the pulse
+PASS  PLC-1 has every input of the wiring diagrams; pump currents come from SB-1: 14 inputs
+PASS  NB-K: power, pumps, probes, level and flow plugs all differ, so the pump cannot be put on a socket that is always live: 5 kinds of plug
+PASS  PLC-1: no plug fits a socket where it could do harm: 15 kinds of plug; those of one kind are contacts, sensors or the same line
+PASS  OS-1: no plug fits a socket where it could do harm: 7 kinds of plug; those of one kind are contacts, sensors or the same line
+PASS  SP-1: works from 21 to 30 V, cuts off outside that and before 33.6 V: off below 19.8 V, on again above 20.8 V, off above 31.8 V (at most 33.0)
+PASS  SP-1: current limit above the 13 A peak and below fuse F0: 25 A, 20 to 30 A over its tolerance; FETs lose 0.8 W at 13 A
+PASS  SP-1: stands 50 V all the time, and its surge clamp stays under the 100 V of the chips: clamp starts at 56.7 V, 82.4 V at full surge
+PASS  PLC-1: +3V3 is 3.3 V: 3.33 V
+PASS  PLC-1: +5V_PI is 5.1 V: 5.09 V
+PASS  OS-1: +3V3 is 3.3 V: 3.33 V
+PASS  SB-1: +3V3 is 3.3 V: 3.33 V
+PASS  NB-K: +3V3 is 3.3 V: 3.33 V
+PASS  OS-1: watchdog A lets go between one missed pulse and 1 s: 0.63 to 0.89 s
+PASS  OS-1: watchdog B lets go between one missed pulse and 1 s (circuit simulation, ngspice): 0.62 to 0.91 s over 1024 runs
+PASS  SB-1: pump timer longer than the longest real dose (96 s in simulation): 188 s, 160 to 217
+PASS  SB-1: motor current DP-A under the 1.5 A of the driver: 1.20 A
+PASS  SB-1: motor current DP-E under the 1.5 A of the driver: 0.70 A
+PASS  SB-1: motor current DP-U under the 1.5 A of the driver: 0.40 A
+PASS  SB-1: motor current DP-F under the 1.5 A of the driver: 0.40 A
+PASS  SB-1: motor current DP-D under the 1.5 A of the driver: 0.70 A
+PASS  All voltage readings stay under 3.3 V when a supply reads 33 V
+PASS  LT and LT-W: the short strip has the same circuit as the long one: 31 parts
+PASS  LD-1 and LR-1: LED current, the same in all lights: 17 mA
+PASS  LD-1: each of the seven refill plugs has 24 V and its own switched return from SB-1: ['LD_1', 'LD_2', 'LD_3', 'LD_4', 'LD_5', 'LD_6', 'LD_7']
+PASS  LR-1: six LEDs in one row, the right way round
+PASS  LS-T: dry, wet, cut and shorted read differently: dry 2.7 V, wet below 1.6 V, cut 3.3 V, shorted 0 V
+PASS  Wand trigger: 5 mA at most with both wires shorted, and still a clear signal: 5.1 mA, 2.9 V
+PASS  PLC-1: 15uH converter to +3V3, settings against its data sheet: 3.33 V, 399 kHz, on for 261 ns at 32 V, ripple 0.48 A, control loop crosses at 20 to 39 kHz with at least 68 degrees in hand
+PASS  PLC-1: 10uH converter to +5V_PI, settings against its data sheet: 5.09 V, 399 kHz, on for 398 ns at 32 V, ripple 1.00 A, control loop crosses at 14 to 28 kHz with at least 70 degrees in hand
+PASS  OS-1: 15uH converter to +3V3, settings against its data sheet: 3.33 V, 399 kHz, on for 261 ns at 32 V, ripple 0.48 A, control loop crosses at 20 to 40 kHz with at least 67 degrees in hand
+PASS  SB-1: 15uH converter to +3V3, settings against its data sheet: 3.33 V, 399 kHz, on for 261 ns at 32 V, ripple 0.48 A, control loop crosses at 20 to 40 kHz with at least 67 degrees in hand
+PASS  NB-K: 15uH converter to +3V3, settings against its data sheet: 3.33 V, 399 kHz, on for 261 ns at 32 V, ripple 0.48 A, control loop crosses at 20 to 40 kHz with at least 67 degrees in hand
+PASS  PLC-1: U26 (LM2936-3.3) has an output capacitor with 0.3 to 8 ohm in series, as its maker asks: 47 uF behind 1 ohm, 0.2 uF without
+PASS  OS-1: U5 (LM2936-3.3) has an output capacitor with 0.3 to 8 ohm in series, as its maker asks: 47 uF behind 1 ohm, 0.2 uF without
+PASS  OS-1: U6 (LM2936-5.0) has an output capacitor with 0.3 to 8 ohm in series, as its maker asks: 47 uF behind 1 ohm, 0.1 uF without
+PASS  WB-1: U1 (LM2936-3.3) has an output capacitor with 0.3 to 8 ohm in series, as its maker asks: 47 uF behind 1 ohm, 1.3 uF without
+PASS  WB-1: U4 (LM2936-5.0) has an output capacitor with 0.3 to 8 ohm in series, as its maker asks: 47 uF behind 1 ohm, 0.1 uF without
+PASS  LT: U1 (LM2936-3.3) has an output capacitor with 0.3 to 8 ohm in series, as its maker asks: 47 uF behind 1 ohm, 2.3 uF without
+PASS  LT-W: U1 (LM2936-3.3) has an output capacitor with 0.3 to 8 ohm in series, as its maker asks: 47 uF behind 1 ohm, 2.3 uF without
+PASS  NB-K: U5 (LM2936-5.0) has an output capacitor with 0.3 to 8 ohm in series, as its maker asks: 47 uF behind 1 ohm, 0.0 uF without
+PASS  NB-K: U8 (LM2936-3.3) has an output capacitor with 0.3 to 8 ohm in series, as its maker asks: 47 uF behind 1 ohm, 0.2 uF without
+PASS  SB-1: the current of pump P01 is measured by a resistor and an amplifier, not by the driver chip: 0.5 V for each ampere, wrong by 15 mA at most at rest, reads up to 6.5 A, the resistor loses 0.20 W at 4.5 A
+PASS  SB-1: the program of P01 trips (6 A) below the top of that reading, and no fault puts more than 3.3 V on the processor
+PASS  SB-1: the current of pump P02 is measured by a resistor and an amplifier, not by the driver chip: 0.5 V for each ampere, wrong by 15 mA at most at rest, reads up to 6.5 A, the resistor loses 0.20 W at 4.5 A
+PASS  SB-1: the program of P02 trips (6 A) below the top of that reading, and no fault puts more than 3.3 V on the processor
+PASS  SB-1: the current setting of DP-A stays over 1 V, where the driver is exact: 1.20 V
+PASS  SB-1: the current setting of DP-B stays over 1 V, where the driver is exact: 1.20 V
+PASS  SB-1: the current setting of DP-C stays over 1 V, where the driver is exact: 1.20 V
+PASS  SB-1: the current setting of DP-E stays over 1 V, where the driver is exact: 1.15 V
+PASS  SB-1: the current setting of DP-U stays over 1 V, where the driver is exact: 1.25 V
+PASS  SB-1: the current setting of DP-F stays over 1 V, where the driver is exact: 1.25 V
+PASS  SB-1: the current setting of DP-D stays over 1 V, where the driver is exact: 1.15 V
+PASS  PLC-1: the probe line passes through a digital isolator, the right way round, and listens when a side has no power: F type: outputs rest low without power; about 20 ns late, one bit is 104,000 ns
+PASS  OS-1: the probe line passes through a digital isolator, the right way round, and listens when a side has no power: F type: outputs rest low without power; about 20 ns late, one bit is 104,000 ns
+PASS  NB-K: the probe line passes through a digital isolator, the right way round, and listens when a side has no power: F type: outputs rest low without power; about 20 ns late, one bit is 104,000 ns
+PASS  SP-1: the guard chip is the -1 type, so current from the pumps back to the battery does not trip it: cuts off at 25 A backwards; the -2 type at 1.5 A
+PASS  SB-1: the self-resetting fuses on 24 V lines stand 32 V or more: 1 fuses
+PASS  PLC-1: the self-resetting fuses on 24 V lines stand 32 V or more: 5 fuses
+PASS  NB-K: the self-resetting fuses on 24 V lines stand 32 V or more: 3 fuses
+151 checks, 0 failed

@@ -1,0 +1,12 @@
+{
+  "SP-1_input_guard": {"revision": "B", "changes": "B: guard chip LTC4368-1 in place of LTC4368-2, which a small current from the pumps back to the battery could trip. Same shape and place."},
+  "SB-1_pump_board": {"revision": "B", "changes": "B: pump current measured by a 10 mohm resistor and an amplifier in each motor return, not by the driver chip. Bigger sense resistors for the smaller dosing pumps."},
+  "LD-1_light_board": {"revision": "A", "changes": ""},
+  "LR-1_refill_light": {"revision": "A", "changes": "", "printed": false},
+  "WB-1_scale_board": {"revision": "B", "changes": "B: 1 ohm added at the output capacitor of each LM2936 supply, which could swing without it."},
+  "LT_level_strip": {"revision": "B", "changes": "B: 1 ohm added at the output capacitor of each LM2936 supply, which could swing without it."},
+  "LT-W_level_strip_short": {"revision": "B", "changes": "B: 1 ohm added at the output capacitor of each LM2936 supply, which could swing without it."},
+  "NB-K_kit_board": {"revision": "B", "changes": "B: 1 ohm added at the output capacitor of each LM2936 supply, which could swing without it. Probe line: digital isolator instead of the light coupler, 3 mm between the two sides."},
+  "OS-1_safety_board": {"revision": "C", "changes": "B: input for the reset button added. C: 1 ohm added at the output capacitor of each LM2936 supply, which could swing without it. Probe line: digital isolator instead of the light coupler. 3 mm between the isolated sides. Watchdog B needs less current from its light coupler."},
+  "PLC-1_controller": {"revision": "C", "changes": "B: one memory chip taken out, because it answered at the address of the clock. C: 1 ohm added at the output capacitor of each LM2936 supply, which could swing without it. Probe line: digital isolator instead of the light coupler, 3 mm between the two sides. Cooler diode in the 5.1 V converter."}
+}

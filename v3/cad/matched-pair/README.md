@@ -9,7 +9,7 @@ has been built.
 |---|---|
 | `NDM-V3_machine.FCStd` | the machine for FreeCAD 26.3, with exact surfaces |
 | `NDM-V3_machine.blend` | the same machine for Blender 5.3, with materials, lights and six cameras |
-| `NDM-V3_machine_step.zip` | the same machine as a STEP file for Onshape and other CAD programs: all 2,101 parts, 39 groups and colors. It has no see-through materials and no picture on the touch screen |
+| `NDM-V3_machine_step.zip` | the same machine as a STEP file for Onshape and other CAD programs: all 2,101 parts, 39 groups and colors. It has no picture on the touch screen |
 | `match_summary.txt` | the result of the comparison |
 | `match_report.csv` | the comparison of every part, one line each |
 | `1_make_freecad.py`, `2_make_blender.py`, `3_check_pair.py`, `4_make_step.py`, `pairlib.py` | the scripts that made and compared the files |
@@ -25,6 +25,20 @@ has been built.
 
 The liquids in the tanks are in neither file. Two 12 V converters and the isolating hub, about 0.2 kg together, are missing from the
 design's 3D model and so from both files.
+
+## The model in Onshape
+
+The same machine is in Onshape as a [public document](https://cad.onshape.com/documents/565ec85134cf242235818f8d/w/669a0ecbc554dbd287f2c6ec/e/680f4db224644bc14c1c04b0),
+imported from the STEP file on 23 December 2026. Compared with the FreeCAD file through Onshape's own numbers:
+
+- All 2,101 parts are there, made of 4,069 solid pieces, in the same 39 groups. Every piece sits within 0.0001 mm of its place.
+- The overall size is the same: 997.05 x 609.50 x 1,079.50 mm.
+- Colors match, and doors and tubes are see-through. The exception is 10 small components on two circuit boards inside the machine, which are partly light blue.
+- **33 of the 862 shapes, used 111 times, are not clean copies.** Onshape marks 22 of them as faulty, mostly elbows, screws and three top
+  frame tubes. In 13, volume or surface differs by more than 0.5 %, at most 7 %. They look right. Don't make parts from these in Onshape.
+- The labels on two bottles show stripes, because the label and the bottle share one surface.
+- A part used once has its full name, such as `P0000 Base rail front`. A part used often has its name and shape number, such as `Screw M6x45 (S287)`.
+- Changes in the FreeCAD file don't reach Onshape by themselves. Import the new STEP file again. The first import took more than 40 minutes.
 
 ## Make them again after a design change
 
