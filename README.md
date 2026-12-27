@@ -60,16 +60,16 @@ fruit.
 | | Version 3 |
 |---|---|
 | Size | 997.1 × 609.5 × 1079.5 mm (39.3 × 24.0 × 42.5 in) |
-| Mass | 162.5 kg empty, 221.9 kg full (calculated) |
-| Stability | tips only past 19.9 degrees, at worst (calculated) |
+| Mass | 168.5 kg empty, 227.9 kg full (calculated) |
+| Stability | tips only past 20.0 degrees, at worst (calculated) |
 | Outlets | 8 crop zones, 6 in use, plus a drain |
 | Batch | up to 19 L mixed at three times strength, then blended with water on the way out: 57 L in about 35 minutes |
 | Power | 24 V DC, about 36 W on a peak day |
 | Controller | prototype: Arduino Opta with four output modules, our own pump and scale boards, and a separate 10.1 inch touchscreen |
 | Safety | hard-wired emergency stop, watchdog, high-level switch, a limit on house water, and a separate check of pH and strength at the outlet |
-| Cost | about $7,310 each at 1,000 units, about $18,450 for one prototype (estimates) |
+| Cost | about $7,580 each at 1,000 units, about $18,920 for one prototype (estimates) |
 | Guides | [building guide](v3/guides/building_guide.md) and [user guide](v3/guides/user_guide.md), not tried on a real machine |
-| Build drawings | [88 sheets](v3/drawings/NDM-V3_build_drawings.pdf) |
+| Build drawings | [99 sheets](v3/drawings/NDM-V3_build_drawings.pdf) |
 | Circuits | [31 pages of schematics](v3/electronics/NDM-V3_circuits.pdf) and [layouts](v3/electronics/) for all ten boards of our own |
 | Fault handling | 112 of 112 simulated test lines and 21 of 21 tests of the prototype's controller programs pass; 45 of 45 tests of our own boards' programs pass on simulated chips; 144 of 145 part faults end safely in simulation |
 

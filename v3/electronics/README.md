@@ -1,20 +1,34 @@
 # Circuits of the own boards, Version 3, 22 December 2026
 **NOT CHECKED BY AN ENGINEER. NOT READY TO ORDER.** Drawn and checked by computer only; nothing has been made.
 
-> ## Do not order these seven boards from this folder
-> A review on 24 December 2026 found two faults that must be corrected first. The files in this folder still have them:
-> 1. **SB-1**, revision A: the current of both water pumps is read from the driver chip, whose signal can be wrong by several ampere, and whose fault signal can damage the processor.
-> 2. **WB-1, LT, LT-W, NB-K** (revision A) and **OS-1, PLC-1** (revision B): their LM2936 supply chips have an output capacitor without the resistance the maker asks for, so the supply can swing.
->
-> The corrected boards, SB-1, WB-1, LT, LT-W and NB-K revision B and OS-1 and PLC-1 revision C, are in [`next-revision/`](next-revision/). They are complete, with layouts and checks, and also wait for an engineer. The FreeCAD, Blender and Onshape models still show the boards of this folder, because all three have to change together. After that the corrected boards move here.
->
-> SP-1 is corrected here, revision B: another version of the same guard chip, same shape, same place. LD-1 and LR-1 did not change.
+## Corrected on 26 December 2026
+A review on 24 December found faults in seven boards. The corrected boards, made that day, now stand here in place of the old ones, and the 3D model shows them.
+Outlines, screw holes and plugs did not change. changed_parts.csv lists every part that was added, removed or moved.
+
+| Board | Revision | What changed |
+|---|---|---|
+| SB-1 | A to B | The current of each water pump is measured by a 10 mohm resistor and an amplifier (0.5 V for each ampere). Before, it came from the driver chip, whose signal can be wrong by several ampere and can damage the processor. Bigger sense resistors for the four smaller dosing pumps, because the driver was set below the 1 V where it is exact. Light fuse for 60 V |
+| WB-1, LT, LT-W | A to B | 1 ohm in series with the output capacitor of each LM2936 supply, and less bare ceramic beside it. The maker asks for 0.3 to 8 ohm. Without it the supply can swing |
+| NB-K | A to B | The same 1 ohm. Probe line: a digital isolator (TI ISO7762F) in place of the light coupler, which was too slow to rely on. 3 mm between the two sides on every layer, now a rule in KiCad. Probe fuse for 60 V that holds in the heat |
+| OS-1 | B to C | The same 1 ohm, isolator and 3 mm. Watchdog B needs a quarter of the current from its light coupler, so an old, weak coupler still works |
+| PLC-1 | B to C | The same 1 ohm, isolator, 3 mm and fuse. Cooler diode in the 5.1 V converter |
+
+SP-1 has been at revision B since 24 December: another version of the same guard chip, same shape, same place. LD-1 and LR-1 did not change.
+**Never use an order file of an older revision of these boards.** `../controls/boards/chip/built/sb1.hex` is for SB-1 from revision B on.
+
+## For the engineer to decide or confirm
+1. The valve chips ITS4141N on PLC-1 switch on at 3.0 V at most, and get about 3.15 V. It works on paper with little to spare
+2. The surge clamps on the 24 V lines against the ratings of the chips behind them
+3. The 1.1 A fuse of the screen holds only about 0.7 A at 60 C
+4. A welded relay contact on OS-1 shows only in the monthly test
+5. The 1 ohm and 47 uF of the LM2936 supplies: test for swinging on the first boards, hot and cold
+6. Heat in the box: calculated with 55 C air
 
 Circuit boards that cannot be bought ready-made, or cost much more that way. All have schematics and layouts. No board is made. Their programs are in ../controls/boards, tested on a PC and on a simulated chip only. The program of the controller PLC-1 is in ../controls/firmware/plc1, tested the same way. A qualified person must review everything first.
 - NDM-V3_circuits.pdf: all schematics, 31 pages. Each board also has its own KiCad 9 project folder
 - In the folder of each finished board: the layout (.kicad_pcb), a PDF of every layer, a picture, the shape with its parts for the 3D model (.step), and fabrication/ with the files a board maker asks for: copper layers and drill files, order notes (material, copper, finish), parts list and places of the parts
 - board_revisions.json: the revision letter of each board and what changed. It is set only here. The circuit diagrams, the print on the board and the order notes take it from this file, and check_layout.py compares all of them
-- check_results.txt: 124 checks of the circuits, all pass. layout_results.txt: 170 checks of the finished layouts, all pass. boards_cost.csv: cost of each board. boards_parts.csv: every part with its part number, land pattern and price
+- check_results.txt: 151 checks of the circuits, all pass. layout_results.txt: 148 checks of the finished layouts, all pass. boards_cost.csv: cost of each board. boards_parts.csv: every part with its part number, land pattern and price
 
 ## Which boards, and why
 | Board | Used in | What it does | Could it be bought? |

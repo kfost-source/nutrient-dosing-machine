@@ -120,8 +120,9 @@ def title(s,no,name,qty,mat,fin,scale,mass,rev,page):
     for yy in(270,277,284): s.l(x,yy,414,yy,.2)
     s.l(336,y,336,291,.2)
     s.t(x+2,y+5,name,3.8,b=1); s.t(338,y+5,no,3.8,b=1); s.t(x+2,275,'Material: '+mat,2.5); s.t(x+2,282,'Finish: '+fin,2.5); s.t(x+2,289,'Made per machine: %s    Mass: %s'%(qty,mass),2.5)
-    s.t(338,275,'Scale %s   Third angle   mm'%scale,2.5); s.t(338,282,'Revision %s, 22 Dec 2026   Sheet %s'%(rev,page),2.5); s.t(338,289,'Nutrient Dosing Machine Version 3',2.5)
+    s.t(338,275,'Scale %s   Third angle   mm'%scale,2.5); s.t(338,282,'Revision %s, %s Dec 2026   Sheet %s'%(rev,26 if no in NEW else 22,page),2.5); s.t(338,289,'Nutrient Dosing Machine Version 3',2.5)
     s.t(8,289.5,'For a first prototype. Nothing has been built or tested from this drawing. Unless shown: machined +/-0.2, sheet and weld +/-0.8, moulded +/-0.5 mm; break sharp edges 0.3 mm.',2.3,c=MU)
+NEW={'NDM3-%03d'%n for n in[2]+list(range(100,105))+[109,110,111,122,124,130,132,133,139,161,168]+list(range(181,193))}   # sheets drawn new or changed on 26 December
 def draw(shape,no,name,qty,mat,fin,mass,notes,views=('front','top','right','iso'),dims=(),table=('front','top','right'),flat=None,at=(.5,),section=None,rev='B',page='',scale=None,small=0,extra=None):
     """views: up to four. dims: (view, 'h' or 'v', from, to, side offset, text). table: views whose holes are listed. section: (view, axis, at) adds a cut view in place of the isometric one."""
     s=Sheet(); D={v:lines(shape,v) for v in views if v!='sec'}; E={v:full(shape,v) if v!='iso' else ext(D[v][0]+D[v][1]) for v in D}

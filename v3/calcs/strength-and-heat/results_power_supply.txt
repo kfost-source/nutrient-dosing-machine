@@ -1,0 +1,19 @@
+What the supply can give, W
+  air around it 40 C: 120 V: 480, 110 V: 480, 100 V: 432, 90 V: 384
+  air around it 50 C: 120 V: 480, 110 V: 480, 100 V: 432, 90 V: 384
+  air around it 55 C: 120 V: 416, 110 V: 416, 100 V: 416, 90 V: 384
+  air around it 60 C: 120 V: 352, 110 V: 352, 100 V: 352, 90 V: 352
+  air around it 65 C: 120 V: 288, 110 V: 288, 100 V: 288, 90 V: 288
+What the machine takes from it, W
+  worst real moment                                    244 W, 10.1 A, 51% of the rating; enough up to 65 C around the supply
+  design need, with 30% spare                          338 W, 14.1 A, 70% of the rating; enough up to 61 C around the supply
+  every branch at its limit at once, not a real case   368 W, 15.4 A, 77% of the rating; enough up to 59 C around the supply
+Warm air under the drip cover, taken as a closed box of 0.13 m2 at 6 W/m2K (A, on the safe side: it is open below)
+  average load                               loses 5 to 9 W, +6 to 12 C, so 46 to 52 C in a 40 C room: gives 460 W or more
+  busy hours                                 loses 8 to 13 W, +10 to 17 C, so 50 to 57 C in a 40 C room: gives 395 W or more
+  the worst real moment lasts minutes. 22 W for 10 minutes warms 2.75 kg by about 5 C more, so at worst 62 C: gives 326 W, needs 244 W
+Output wires: two cables side by side, each 17 AWG x 2, 0.3 m (M)
+  one cable may carry 10.9 A at 40 C (90 C cord), 9.8 A (60 C cord)
+  worst real moment                                        5.1 A in each cable, 0.05 V lost; 10.1 A if one cable is loose: within the limit of a 90 C cord
+  with 30% spare                                           7.0 A in each cable, 0.07 V lost; 14.1 A if one cable is loose: TOO MUCH
+  full 20 A of the supply, also the limit of breaker CB-1  10.0 A in each cable, 0.10 V lost; 20.0 A if one cable is loose: TOO MUCH

@@ -2,9 +2,9 @@
 ../boards.h and ../boards2.h decide what each board does. The files here join those decisions to the pins of the STM32C011 and STM32C031 chips. Written and tested 22 December 2026, changed 24 December 2026. **They have run on a simulated chip only, never on a real one.**
 - sb1.cpp pumps and lights, wb1.cpp scales, lt.cpp all four level strips, os1.cpp safety board (production), nbk.cpp crop kit
 - chip.h: clock, pins, data lines, voltages, calibration memory, watchdog. start.cpp and chip.ld: start and memory map. stm32c0.h: register addresses
-- built/: the finished programs, ready to load, for the prototype's line speed of 38,400 baud. **sb1.hex is for SB-1 from revision B on** (../../../electronics/next-revision), which measures the pump currents another way. sb1_revA.hex is the old program for revision A, which should not be built
+- built/: the finished programs, ready to load, for the prototype's line speed of 38,400 baud. **sb1.hex is for SB-1 from revision B on** (../../../electronics), which measures the pump currents another way. sb1_revA.hex is the old program for revision A, which should not be built
 - build.sh: builds them again. With arm-none-eabi-g++ (not tried), or with a zig compiler: ZIG=path/to/zig sh build.sh OUTDIR. Add 115200 for production
-- chip_sim.py, test_chips.py: runs the finished machine code on an emulated processor. The pins, the parts of the chip, the scale converter, the level sensor and the probes are simulated. Pins are found by their names in the board's circuit, so a wrong pin shows. 34 tests, all pass, with the circuits of electronics/next-revision: results.csv. Run: pip install unicorn; python3 test_chips.py OUTDIR
+- chip_sim.py, test_chips.py: runs the finished machine code on an emulated processor. The pins, the parts of the chip, the scale converter, the level sensor and the probes are simulated. Pins are found by their names in the board's circuit, so a wrong pin shows. 34 tests, all pass, with the circuits of electronics: results.csv. Run: pip install unicorn; python3 test_chips.py OUTDIR
 - check_registers.py: compares every register address with an independent list, chip_facts.json, which comes from stm32-metapac 16.0.0 (MIT or Apache-2.0), made from the chip maker's own files
 
 ## Loading a board

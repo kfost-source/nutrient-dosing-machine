@@ -13,14 +13,14 @@ using ndmb::Frame;
 enum { Q_SVS, Q_IV, Q_FV, Q_CV, Q_RV, Q_SV, Q_WV, Q_ZV, Q_DRAIN = Q_ZV + NZ, Q_AIR, Q_AIR_BC, Q_AIR_A, Q_RED, Q_AMBER, Q_GREEN, Q_HORN, Q_BEAT, Q_K3, NQ };
 inline void toTerminals(const Outputs& o, bool* q) { q[Q_SVS] = o.source; q[Q_IV] = o.inlet; q[Q_FV] = o.fillValve; q[Q_CV] = o.concValve; q[Q_RV] = o.recirc; q[Q_SV] = o.series; q[Q_WV] = o.wand; for (int i = 0; i < NZ; i++) q[Q_ZV + i] = o.zone[i]; q[Q_DRAIN] = o.drain; q[Q_AIR] = o.air; q[Q_AIR_BC] = o.stirBC; q[Q_AIR_A] = o.stirA; q[Q_RED] = o.red; q[Q_AMBER] = o.amber; q[Q_GREEN] = o.green; q[Q_HORN] = o.horn; q[Q_BEAT] = o.heartbeat; q[Q_K3] = o.baseSel; }
 // what the terminals say. Contacts are closed (true) in the good state, so a cut wire reads as bad: high switch dry, tray dry, safety relay on, outlet check well
-struct Pins { uint32_t pulses[3]; bool highDry, trayDry, safety, reset, wand, osFine, press; float busV, boxC; };
+struct Pins { uint32_t pulses[3]; bool highDry, trayDry, safety, reset, wand, osFine, press; float busV, boxC, roomC; };
 static const float PULSES_PER_L = 2200;                                                       // Gems FT-110, by its data sheet; then corrected by the water test of the first start
 // A contact counts after three equal readings, 30 ms
 struct Contact { bool on = false; int n = 0; bool take(bool x) { if (x == on) n = 0; else if (++n >= 3) { on = x; n = 0; } return on; } };
 // ------------------------------------------------------------------ data lines: one question at a time on each, in the order of urgency
 enum Kind { K_SB, K_WB, K_LT, K_PH, K_EC, K_KIT };
 struct Device { uint8_t kind, idx, adr, port; uint16_t every, wait; uint32_t due; uint16_t missed; uint32_t good; bool use; };       // every: ms between questions. wait: ms for an answer
-static const int PROGRAM = 10;                                                                 // one more for every program that leaves this folder; an update checks it after loading
+static const int PROGRAM = 11;                                                                 // one more for every program that leaves this folder; an update checks it after loading
 struct Lines { int ports; uint8_t boards, probes, kits; };                                     // which port each group is on
 static const Lines ONE_LINE = {1, 0, 0, 0}, THREE_LINES = {3, 0, 1, 2};                       // the bought controller has one RS-485 port, our own board PLC-1 has three
 static const uint8_t PROBE_ADR[3] = {2, 3, 4};                                                 // AT-01A, AT-01B, AT-02: must be given to the probes before they are wired in, address 1 is the pump board
@@ -57,12 +57,12 @@ template <class H> class Machine {
   H& hw; Lines lines; Pins pins; Contact in_[7]; uint32_t old[3]; bool first = true; float win[3][5] = {{0}}; int wi = 0; uint32_t last = 0, lastRead = 0, lastOrder = 0, osAt = 0, day = 0, offBefore = 0, savedAt = 0, triedAt = 0; int missing[2] = {0, 0}; bool resetWas = false; Controller::Nv saved; bool any = false; float dayRun = 0, w1 = 0; uint32_t pageAt = 0;
   int cur[3]; bool again[3]; uint32_t at[3], freeAt[3]; Frame got[3];
   void module(int way, bool ok) { int& m = missing[way]; m = ok ? 0 : m < 1000 ? m + 1 : m; }       // reading and writing are counted apart: only one module has inputs
-  void contacts(const Pins& p) { memcpy(pins.pulses, p.pulses, sizeof p.pulses); pins.busV = p.busV; pins.boxC = p.boxC; pins.highDry = in_[0].take(p.highDry); pins.trayDry = in_[1].take(p.trayDry); pins.safety = in_[2].take(p.safety); pins.reset = in_[3].take(p.reset); pins.wand = in_[4].take(p.wand); pins.osFine = in_[5].take(p.osFine); pins.press = in_[6].take(p.press); }
+  void contacts(const Pins& p) { memcpy(pins.pulses, p.pulses, sizeof p.pulses); pins.busV = p.busV; pins.boxC = p.boxC; pins.roomC = p.roomC; pins.highDry = in_[0].take(p.highDry); pins.trayDry = in_[1].take(p.trayDry); pins.safety = in_[2].take(p.safety); pins.reset = in_[3].take(p.reset); pins.wand = in_[4].take(p.wand); pins.osFine = in_[5].take(p.osFine); pins.press = in_[6].take(p.press); }
   void setClock(uint32_t v) { uint32_t w = hw.wall(); if (!w && v < offBefore) return;                      // earlier than the last thing in memory: that clock is wrong
     if (!w && offBefore) { uint32_t off = v > offBefore ? v - offBefore : 0, up = hw.ms() / 1000; if (off < 400u * 86400u && off > up) c.offTime(off - up); } offBefore = 0; if (!w || (v > w ? v - w : w - v) > 5) hw.setWall(v); if (!w) day = v / 86400; }
   void tick(uint32_t n) { float dt = n * .001f; boards.tick(dt); link.tick(dt, pins.osFine); ndmb::Bridge::readings(boards, in); in.stock_L[T_EC] = c.bottle[0]; in.stock_L[T_BASE] = c.bottle[1]; if (dead()) in.boards |= 64; if (store.failed > 2) in.boards |= 128;
     float f[3]; for (int i = 0; i < 3; i++) { win[i][wi] = first ? 0 : (pins.pulses[i] - old[i]) * (100.f / n); old[i] = pins.pulses[i]; f[i] = 0; for (int k = 0; k < 5; k++) f[i] += win[i][k]; f[i] *= 120 / PULSES_PER_L; } wi = (wi + 1) % 5; first = false; in.flowIn_Lpm = f[0]; in.flowConc_Lpm = f[1]; in.flowWater_Lpm = f[2];   // the last half second. No pulse is lost, so the litres are right
-    in.highSwitch = !pins.highDry; in.leak = !pins.trayDry; in.estopOK = pins.safety; in.reset = pins.reset; in.wandTrigger = pins.wand; in.press_bar = pins.press ? 3 : 0; in.volts = pins.busV; in.panelC = pins.boxC;
+    in.highSwitch = !pins.highDry; in.leak = !pins.trayDry; in.estopOK = pins.safety; in.reset = pins.reset; in.wandTrigger = pins.wand; in.press_bar = pins.press ? 3 : 0; in.volts = pins.busV; in.panelC = pins.boxC; in.roomC = pins.roomC;
     // a silent pH probe must never look like a good one, nor two silent probes like two that agree
     in.ph1 = alive(0) ? probe[0].v : 0; in.ph2 = alive(1) ? probe[1].v : 14; in.ec = alive(2) ? probe[2].v : 0; in.temp = alive(2) ? probe[2].temp : alive(0) ? probe[0].temp : alive(1) ? probe[1].temp : 0; in.outPh = link.ph; in.outEc = link.ec;
     uint32_t t = hw.ms(); for (int i = 0; i < NZ; i++) { Inputs::Zone& z = in.zone[i]; const Kit& k = kit[i]; bool leak = k.flags & 1; bool fresh = k.any && !k.seq;       // just switched on, first measurement still running: treated as full, so it gets nothing yet and raises no alarm

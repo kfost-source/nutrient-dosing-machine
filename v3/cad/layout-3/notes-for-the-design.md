@@ -1,6 +1,12 @@
 # What the realistic model found, for the design files
 What the 3D model found for the rest of the design, newest round first. The answers are in calcs/v3_layout3_answers.md, and the design files have been changed to match.
 
+# Round 6: real part sizes, strength and heat fixes, sealed power supply (26 December 2026)
+0 clashes in 3,034 pairs, 0 invalid shapes. What changed and why: changes-26-december.md.
+
+Numbers that changed (old figure in brackets): 168.5 kg empty (162.5), 227.9 kg full (221.9), caster load 76.0 kg (74.0), worst tilt 20.0 degrees (19.9) with full stock tanks above empty lower tanks, 20.5 full. Size unchanged: 997.1 x 609.5 x 1,079.5 mm.
+The power supply is a switch in v3_model.py: run with PS01=GST in the environment to get the plain adapter GST360A24 back (166.5 kg empty, 0 clashes in 3,029 pairs). Drawings 168, 191 and 192 then no longer fit.
+
 # Round 5: the open list of 3D_MODEL_CHANGES.md is done
 0 clashes in 3,032 pairs, 0 errors, no invalid shapes. The z heights below are heights above the floor.
 

@@ -1,0 +1,79 @@
+board,part,change,value,land pattern,"x from the left edge, mm","y from the top edge, mm","turned, degrees"
+LT-W_level_strip_short,C3,removed,100nF,C_0603_1608Metric,55.4,24.35,270
+LT-W_level_strip_short,C5,"value only, same shape and place",4.7uF -> 1uF,,,,
+LT-W_level_strip_short,R101,added,1,R_0603_1608Metric,54.6,21.5,0
+LT-W_level_strip_short,printed text,changed,"[('LT-W rev A  Nutrient Dosing Machine V3', 56.9, 115.0)] -> [('LT-W rev B  Nutrient Dosing Machine V3', 56.9, 115.0)]",,,,
+LT_level_strip,C3,removed,100nF,C_0603_1608Metric,55.4,24.35,270
+LT_level_strip,C5,"value only, same shape and place",4.7uF -> 1uF,,,,
+LT_level_strip,R101,added,1,R_0603_1608Metric,54.6,21.5,0
+LT_level_strip,printed text,changed,"[('LT rev A  Nutrient Dosing Machine V3', 56.9, 303.0)] -> [('LT rev B  Nutrient Dosing Machine V3', 56.9, 303.0)]",,,,
+NB-K_kit_board,C101,added,100nF,C_0603_1608Metric,71.6,50.0,180
+NB-K_kit_board,C102,added,100nF,C_0603_1608Metric,82.4,49.8,0
+NB-K_kit_board,C19,removed,100nF,C_0603_1608Metric,22.95,60.05,0
+NB-K_kit_board,C28,"turned, same place",47uF 10V,C_1210_3225Metric,82.6,43.3,0
+NB-K_kit_board,F2,"value only, same shape and place",0.2A 33V -> 0.5A 60V,,,,
+NB-K_kit_board,R101,added,1,R_0603_1608Metric,22.95,60.05,0
+NB-K_kit_board,R102,added,1,R_0603_1608Metric,81.0,40.2,180
+NB-K_kit_board,R29,removed,560,R_0603_1608Metric,71.05,48.55,0
+NB-K_kit_board,R30,removed,560,R_0603_1608Metric,60.05,48.95,0
+NB-K_kit_board,R31,removed,560,R_0603_1608Metric,82.95,53.6,180
+NB-K_kit_board,R32,removed,2.2k,R_0603_1608Metric,83.1,50.0,270
+NB-K_kit_board,R33,"value only, same shape and place",2.2k -> 10k,,,,
+NB-K_kit_board,R35,removed,2.2k,R_0603_1608Metric,69.45,51.05,180
+NB-K_kit_board,U6,"other shape, same place (was SOIC-16_4.55x10.3mm_P1.27mm)",ISO7762F,SSOP-16_3.9x4.9mm_P0.635mm,77.0,53.0,0
+NB-K_kit_board,printed text,changed,"[('NB-K rev A', 124.0, 32.2)] -> [('NB-K rev B', 124.0, 32.2)]",,,,
+OS-1_safety_board,C101,added,100nF,C_0603_1608Metric,108.4,42.6,180
+OS-1_safety_board,C102,added,100nF,C_0603_1608Metric,119.0,39.4,0
+OS-1_safety_board,C29,removed,100nF,C_0603_1608Metric,90.5,67.45,0
+OS-1_safety_board,R10,removed,560,R_0603_1608Metric,110.75,37.95,270
+OS-1_safety_board,R101,added,1,R_0603_1608Metric,90.5,67.45,0
+OS-1_safety_board,R102,added,1,R_0603_1608Metric,129.0,29.9,180
+OS-1_safety_board,R11,removed,560,R_0603_1608Metric,108.8,43.95,90
+OS-1_safety_board,R12,removed,560,R_0603_1608Metric,119.2,46.45,90
+OS-1_safety_board,R13,removed,2.2k,R_0603_1608Metric,122.15,42.9,90
+OS-1_safety_board,R14,"value only, same shape and place",2.2k -> 10k,,,,
+OS-1_safety_board,R16,removed,2.2k,R_0603_1608Metric,103.75,46.65,270
+OS-1_safety_board,R33,"value only, same shape and place",1k -> 4.7k,,,,
+OS-1_safety_board,U3,"other shape, same place (was SOIC-16_4.55x10.3mm_P1.27mm)",ISO7762F,SSOP-16_3.9x4.9mm_P0.635mm,114.0,45.0,0
+OS-1_safety_board,printed text,changed,"[('OS-1 rev B  safety board', 70.0, 114.6)] -> [('OS-1 rev C  safety board', 70.0, 114.6)]",,,,
+PLC-1_controller,C101,added,100nF,C_0603_1608Metric,258.4,42.8,180
+PLC-1_controller,C102,added,100nF,C_0603_1608Metric,268.9,40.6,0
+PLC-1_controller,D6,"value only, same shape and place",SS54 -> MBRS540T3G,,,,
+PLC-1_controller,F2,"value only, same shape and place",0.2A 33V -> 0.5A 60V,,,,
+PLC-1_controller,R102,added,1,R_0603_1608Metric,280.5,33.0,0
+PLC-1_controller,R71,removed,560,R_0603_1608Metric,259.95,38.35,0
+PLC-1_controller,R72,removed,560,R_0603_1608Metric,237.3,51.0,0
+PLC-1_controller,R73,removed,560,R_0603_1608Metric,269.55,47.5,90
+PLC-1_controller,R74,removed,2.2k,R_0603_1608Metric,269.55,39.4,90
+PLC-1_controller,R75,"value only, same shape and place",2.2k -> 10k,,,,
+PLC-1_controller,R77,removed,2.2k,R_0603_1608Metric,254.45,46.65,0
+PLC-1_controller,U24,"other shape, same place (was SOIC-16_4.55x10.3mm_P1.27mm)",ISO7762F,SSOP-16_3.9x4.9mm_P0.635mm,264.0,45.0,0
+PLC-1_controller,printed text,changed,"[('PLC-1 rev B  controller', 45.0, 91.0)] -> [('PLC-1 rev C  controller', 45.0, 91.0)]",,,,
+SB-1_pump_board,C101,added,100nF,C_0603_1608Metric,2.1,78.4,90
+SB-1_pump_board,C102,added,100nF,C_0603_1608Metric,30.9,78.2,90
+SB-1_pump_board,F1,"value only, same shape and place",0.5A 33V -> 0.5A 60V,,,,
+SB-1_pump_board,R101,added,0.01 1W,R_1206_3216Metric,11.4,78.2,0
+SB-1_pump_board,R102,added,0.01 1W,R_1206_3216Metric,39.9,78.2,0
+SB-1_pump_board,R42,"value only, same shape and place",0.2 1W -> 0.33 1W,,,,
+SB-1_pump_board,R43,"value only, same shape and place",0.2 1W -> 0.33 1W,,,,
+SB-1_pump_board,R44,"value only, same shape and place",36.5k -> 18.7k,,,,
+SB-1_pump_board,R46,"value only, same shape and place",0.2 1W -> 0.62 1W,,,,
+SB-1_pump_board,R47,"value only, same shape and place",0.2 1W -> 0.62 1W,,,,
+SB-1_pump_board,R48,"value only, same shape and place",73.2k -> 16.5k,,,,
+SB-1_pump_board,R50,"value only, same shape and place",0.2 1W -> 0.62 1W,,,,
+SB-1_pump_board,R51,"value only, same shape and place",0.2 1W -> 0.62 1W,,,,
+SB-1_pump_board,R52,"value only, same shape and place",73.2k -> 16.5k,,,,
+SB-1_pump_board,R54,"value only, same shape and place",0.2 1W -> 0.33 1W,,,,
+SB-1_pump_board,R55,"value only, same shape and place",0.2 1W -> 0.33 1W,,,,
+SB-1_pump_board,R56,"value only, same shape and place",36.5k -> 18.7k,,,,
+SB-1_pump_board,R61,"value only, same shape and place",3.9k -> 1k,,,,
+SB-1_pump_board,R68,"value only, same shape and place",3.9k -> 1k,,,,
+SB-1_pump_board,U101,added,INA180A2,SOT-23-5,5.4,78.15,90
+SB-1_pump_board,U102,added,INA180A2,SOT-23-5,33.9,78.15,90
+SB-1_pump_board,printed text,changed,"[('P-01  F5', 39.9, 107.8), ('P-02  F6', 68.4, 107.8), ('SB-1 rev A   pumps and lights', 47.0, 60.4)] -> [('P-01  F5', 55.3, 109.2), ('P-02  F6', 84.2, 109.2), ('SB-1 rev B   pumps and lights', 47.0, 60.4)]",,,,
+WB-1_scale_board,C10,removed,100nF,C_0603_1608Metric,19.65,31.8,0
+WB-1_scale_board,C3,removed,100nF,C_0603_1608Metric,9.65,12.05,90
+WB-1_scale_board,C5,"value only, same shape and place",4.7uF -> 1uF,,,,
+WB-1_scale_board,R101,added,1,R_0603_1608Metric,9.65,12.05,90
+WB-1_scale_board,R102,added,1,R_0603_1608Metric,6.9,32.6,270
+WB-1_scale_board,printed text,changed,"[('WB-1 rev A  scales', 90.5, 32.2)] -> [('WB-1 rev B  scales', 90.5, 32.2)]",,,,

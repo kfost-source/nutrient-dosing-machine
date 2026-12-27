@@ -1,7 +1,7 @@
 # Frame strength and control box heat, second check
 24 December 2026, for design release 3.11.0. Calculation only. Nothing was built or measured. It replaces the strength results in
 `../../cad/layout-3/frame3_results.json` for lifting and for the threshold, and the control box line in `../v3_improvements_results.txt`.
-The 3D model and the drawings were not changed.
+The table is for the machine before the three fixes.
 
 | Question | Earlier | Now |
 |---|---|---|
@@ -15,7 +15,8 @@ Why the numbers moved: the lifting eyes stand 82 mm from the corners on a folded
 corners. The earlier strike left out the machine's weight on the wheel, the step down, the frame's own shaking, and counted on
 a very soft rubber pad. The earlier box figure counted the converter only, not the screen, controllers and relays in the same box.
 
-The next model version, with the fixes in it, is checked in [next-revision-check.md](next-revision-check.md).
+**The current model, with the fixes in it, is checked in [next-revision-check.md](next-revision-check.md)**, with the power supply.
+How the machine notices a stopped fan or dirty filters: [fan-alarm.md](fan-alarm.md), calculated by `fan_alarm.py`.
 
 | File | What it does |
 |---|---|

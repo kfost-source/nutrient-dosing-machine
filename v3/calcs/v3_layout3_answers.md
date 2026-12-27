@@ -46,3 +46,6 @@ The points are under "Round 4" in cad/layout-3/notes-for-the-design.md. All are 
 - New on the parts list: one line for the plugs and cables of the level strips and refill lights, 14 USD for one machine and 10 at 1,000, an estimate. The total goes from about 6,850 to about 6,860.
 - 0.3 kg more, an estimate for the cables. Push test, joints and handles were run again: 312 N, factor 1.25, joints 3.2, frame 4.7 at the threshold. The angle at which it tips goes from 20.0 to 19.9 degrees, goal 15.
 - Wiring steps: on SP-1 the ring lug of the + wire to PS-02 turns sideways to the board edge, away from the choke. Unplug the seven refill lights at board LD-1 before the deck is lifted.
+
+# Round 6, 26 December 2026
+- 168.5 kg empty and 227.9 kg full with real part sizes, closed top tubes, the filter fan and the sealed power supply. Push test: 325 N, factor 1.30. Joints and handles were run again (v3_joint_layout3.py).

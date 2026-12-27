@@ -5,7 +5,7 @@ They join the controller code (../core) to the terminals, data lines, memory and
 - machine.h: what the main controller does: data line, memory, crop kits, link to the safety controller, clock, status
 - safety.h: the same for the safety controller. store.h: what survives a power cut. journal.h: the diary. screen.h: what the screen may ask, and what it is told
 - platformio.ini: loads both programs. Not tried
-- test_firmware.cpp, cases.h, pc/: both programs, unchanged, on a PC. Behind their terminals stand the simulated machine, the programs of our own boards, six crop kits, five probes and a memory chip. Every message goes byte by byte at its real speed. 21 cases, all pass: results.csv
+- test_firmware.cpp, cases.h, pc/: both programs, unchanged, on a PC. Behind their terminals stand the simulated machine, the programs of our own boards, six crop kits, five probes and a memory chip. Every message goes byte by byte at its real speed. 22 cases, all pass: results.csv
 - check_screen_link.py: the real screen server on a simulated USB cable: 14 checks, all pass
 
 Run: g++ -std=c++11 -O2 -w -I. -Ipc -I../core -I../boards -I../sim -I../../zone-kit test_firmware.cpp -o tf -pthread && ./tf; python3 check_screen_link.py ./tf
@@ -22,9 +22,9 @@ Run: g++ -std=c++11 -O2 -w -I. -Ipc -I../core -I../boards -I../sim -I../../zone-
 
 **Set each probe before it goes in**, one at a time on a USB adapter: address and speed as above. They come with address 1 and 9,600 baud, so two new ones on a line answer together. A new speed counts after the probe was without power.
 
-**Parts the makers' data ask for** (all in the parts list): 2.2 kohm from each flow meter's signal to 24 V; 4.7 kohm in the wire of the wand trigger; 2.2 kohm in series and 2.2 kohm to 0 V for the supply voltage at module 1, input 3; 2.2 kohm to 0 V at input 4 for the box sensor. The meters feed two controllers from one wire, FT-01 only, with one resistor.
+**Parts the makers' data ask for** (all in the parts list): 2.2 kohm from each flow meter's signal to 24 V; 4.7 kohm in the wire of the wand trigger; 2.2 kohm in series and 2.2 kohm to 0 V for the supply voltage at module 1, input 3; 2.2 kohm to 0 V at input 4 for the box sensor TT-P and another at input 5 for the room sensor TT-R. The meters feed two controllers from one wire, FT-01 only, with one resistor.
 
-**12 V.** The bought tray sensor stands 18 V at most, so 24 V would destroy it. Converter PS-03 feeds it and the box sensor. Use the sensor contact that is closed while dry, and lead the 24 V of that loop through it, so a cut wire, a dead sensor or a lost 12 V supply reads as wet. PS-04 feeds only the three batch probes, and its 0 V touches nothing else: if the probes shared the machine's 0 V, the hub would isolate nothing.
+**12 V.** The bought tray sensor stands 18 V at most, so 24 V would destroy it. Converter PS-03 feeds it and the two box sensors. Use the sensor contact that is closed while dry, and lead the 24 V of that loop through it, so a cut wire, a dead sensor or a lost 12 V supply reads as wet. PS-04 feeds only the three batch probes, and its 0 V touches nothing else: if the probes shared the machine's 0 V, the hub would isolate nothing.
 
 ## What it does when something fails
 - The order to the pumps goes out about six times a second and is never held up by a slow neighbour. The longest gap on the busiest simulated day was 0.16 s; the pump board stops everything after 0.5 s.

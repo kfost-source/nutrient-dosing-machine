@@ -1,0 +1,442 @@
+part_number,name,change
+P0004,Top rail front,changed shape or place
+P0011,Top rail rear,changed shape or place
+P0032,Top cross 170,changed shape or place
+P0033,Top cross 885,changed shape or place
+P0501,"Tray slide stud M4, welded",changed shape or place
+P0502,Slide nut M4,changed shape or place
+P0503,"Tray slide stud M4, welded",changed shape or place
+P0504,Slide nut M4,changed shape or place
+P0505,"Tray slide stud M4, welded",changed shape or place
+P0506,Slide nut M4,changed shape or place
+P0507,"Tray slide stud M4, welded",changed shape or place
+P0508,Slide nut M4,changed shape or place
+P0509,"Tray slide stud M4, welded",changed shape or place
+P0510,Slide nut M4,changed shape or place
+P0511,"Tray slide stud M4, welded",changed shape or place
+P0512,Slide nut M4,changed shape or place
+P0535,Leak sensor,changed shape or place
+P0540,Handle backing plate,removed
+P0542,Handle nut M6,removed
+P0544,Handle nut M6,removed
+P0547,Handle backing plate,removed
+P0549,Handle nut M6,removed
+P0551,Handle nut M6,removed
+P0556,Handle backing plate,removed
+P0558,Handle nut M6,removed
+P0560,Handle nut M6,removed
+P0563,Handle backing plate,removed
+P0565,Handle nut M6,removed
+P0567,Handle nut M6,removed
+P0568,Lift eye DIN 580 M10,changed shape or place
+P0569,Nut M10,removed
+P0570,Lift eye DIN 580 M10,changed shape or place
+P0571,Nut M10,removed
+P0572,Lift eye DIN 580 M10,changed shape or place
+P0573,Nut M10,removed
+P0574,Lift eye DIN 580 M10,changed shape or place
+P0575,Nut M10,removed
+P0576,Beacon,changed shape or place
+P0577,Beacon,changed shape or place
+P0688,SB-1 pump and light board print,changed shape or place
+P0809,DP-F,changed shape or place
+P0810,DP-F,changed shape or place
+P0812,DP-F,changed shape or place
+P0816,DP-F,changed shape or place
+P0817,DP-F,changed shape or place
+P0818,DP-F,removed
+P0839,DP-U,changed shape or place
+P0840,DP-U,changed shape or place
+P0842,DP-U,changed shape or place
+P0845,DP-U,removed
+P0846,DP-U,changed shape or place
+P0848,DP-U,changed shape or place
+P0850,Acid scale plate,changed shape or place
+P0851,WT-02 load cell,changed shape or place
+P0852,WT-02 load cell,changed shape or place
+P0853,"BT-D pH down jug, 4.4 L",changed shape or place
+P0854,BT-D cap,changed shape or place
+P0855,BT-D cap text,changed shape or place
+P0856,Acid label,changed shape or place
+P0857,Acid label,changed shape or place
+P0858,Acid label,changed shape or place
+P0859,Acid label,changed shape or place
+P0860,Acid label,changed shape or place
+P0861,Acid label,changed shape or place
+P0862,Acid label,changed shape or place
+P0863,Acid label,changed shape or place
+P0864,Acid label,changed shape or place
+P0865,Acid label,changed shape or place
+P0866,Acid label,changed shape or place
+P0867,Acid label,changed shape or place
+P0868,Acid label,changed shape or place
+P0869,Acid label,changed shape or place
+P0870,BT-D dry break,changed shape or place
+P0875,BT-E label,changed shape or place
+P0881,BT-U label,changed shape or place
+P0887,BT-S label,changed shape or place
+P0926,LSHH-M level switch,removed
+P0927,LSHH-M level switch,changed shape or place
+P0928,LSHH-M level switch,changed shape or place
+P0929,LSHH-M level switch,changed shape or place
+P1255,PT-01 pressure switch,changed shape or place
+P1256,PT-01 pressure switch,changed shape or place
+P1257,PT-01 pressure switch,changed shape or place
+P1268,ZV-1 outlet bulkhead,changed shape or place
+P1269,ZV-1 outlet bulkhead,changed shape or place
+P1270,ZV-1 outlet bulkhead,changed shape or place
+P1271,ZV-1 outlet bulkhead,changed shape or place
+P1272,ZV-1 outlet bulkhead,changed shape or place
+P1273,ZV-1 tube,changed shape or place
+P1286,ZV-2 outlet bulkhead,changed shape or place
+P1287,ZV-2 outlet bulkhead,changed shape or place
+P1288,ZV-2 outlet bulkhead,changed shape or place
+P1289,ZV-2 outlet bulkhead,changed shape or place
+P1290,ZV-2 outlet bulkhead,changed shape or place
+P1291,ZV-2 tube,changed shape or place
+P1304,ZV-3 outlet bulkhead,changed shape or place
+P1305,ZV-3 outlet bulkhead,changed shape or place
+P1306,ZV-3 outlet bulkhead,changed shape or place
+P1307,ZV-3 outlet bulkhead,changed shape or place
+P1308,ZV-3 outlet bulkhead,changed shape or place
+P1309,ZV-3 tube,changed shape or place
+P1322,ZV-4 outlet bulkhead,changed shape or place
+P1323,ZV-4 outlet bulkhead,changed shape or place
+P1324,ZV-4 outlet bulkhead,changed shape or place
+P1325,ZV-4 outlet bulkhead,changed shape or place
+P1326,ZV-4 outlet bulkhead,changed shape or place
+P1327,ZV-4 tube,changed shape or place
+P1340,ZV-5 outlet bulkhead,changed shape or place
+P1341,ZV-5 outlet bulkhead,changed shape or place
+P1342,ZV-5 outlet bulkhead,changed shape or place
+P1343,ZV-5 outlet bulkhead,changed shape or place
+P1344,ZV-5 outlet bulkhead,changed shape or place
+P1345,ZV-5 tube,changed shape or place
+P1358,ZV-6 outlet bulkhead,changed shape or place
+P1359,ZV-6 outlet bulkhead,changed shape or place
+P1360,ZV-6 outlet bulkhead,changed shape or place
+P1361,ZV-6 outlet bulkhead,changed shape or place
+P1362,ZV-6 outlet bulkhead,changed shape or place
+P1363,ZV-6 tube,changed shape or place
+P1376,ZV-7 outlet bulkhead,changed shape or place
+P1377,ZV-7 outlet bulkhead,changed shape or place
+P1378,ZV-7 outlet bulkhead,changed shape or place
+P1379,ZV-7 outlet bulkhead,changed shape or place
+P1380,ZV-7 outlet bulkhead,changed shape or place
+P1381,ZV-7 tube,changed shape or place
+P1394,ZV-8 outlet bulkhead,changed shape or place
+P1395,ZV-8 outlet bulkhead,changed shape or place
+P1396,ZV-8 outlet bulkhead,changed shape or place
+P1397,ZV-8 outlet bulkhead,changed shape or place
+P1398,ZV-8 outlet bulkhead,changed shape or place
+P1399,ZV-8 tube,changed shape or place
+P1412,ZV-9 outlet bulkhead,changed shape or place
+P1413,ZV-9 outlet bulkhead,changed shape or place
+P1414,ZV-9 outlet bulkhead,changed shape or place
+P1415,ZV-9 outlet bulkhead,changed shape or place
+P1416,ZV-9 outlet bulkhead,changed shape or place
+P1417,ZV-9 tube,changed shape or place
+P1522,PS-01 supply HEP-480-24A,changed shape or place
+P1523,PS-01 supply HEP-480-24A,changed shape or place
+P1524,PS-01 supply HEP-480-24A,changed shape or place
+P1525,PS-01 adapter GST360A24,removed
+P1526,PS-01 adapter GST360A24,removed
+P1527,PS-01 tray,changed shape or place
+P1528,PS-01 foot pad,removed
+P1529,PS-01 foot pad,removed
+P1530,PS-01 strap,removed
+P1531,PS-01 strap,removed
+P1534,PS-01 lead,changed shape or place
+P1535,IEC plug,removed
+P1536,"Mains cord, coiled",removed
+P1537,Wall plug,removed
+P1538,Wall plug,removed
+P1539,Cord hook,removed
+P1540,Cord hook,removed
+P1570,Lamp ALARM,changed shape or place
+P1571,Lamp ALARM,changed shape or place
+P1574,Lamp CHECK,changed shape or place
+P1575,Lamp CHECK,changed shape or place
+P1578,Lamp READY,changed shape or place
+P1579,Lamp READY,changed shape or place
+P1581,QS-1 main switch,changed shape or place
+P1582,QS-1 main switch,changed shape or place
+P1583,QS-1 main switch,changed shape or place
+P1584,QS-1 main switch,changed shape or place
+P1585,QS-1 main switch,changed shape or place
+P1586,QS-1 main switch,changed shape or place
+P1587,QS-1 main switch,changed shape or place
+P1588,QS-1 main switch,changed shape or place
+P1589,QS-1 main switch,changed shape or place
+P1590,QS-1 main switch,changed shape or place
+P1591,Main switch label,changed shape or place
+P1592,"H4 horn, 26 mm",changed shape or place
+P1593,"H4 horn, 26 mm",changed shape or place
+P1595,Reset button,changed shape or place
+P1596,Reset button,changed shape or place
+P1597,Reset button,changed shape or place
+P1598,Reset button,changed shape or place
+P1610,DIN rail 35 mm,changed shape or place
+P1649,PLC-1.5 Opta expansion,removed
+P1650,PLC terminal screws,removed
+P1651,PLC name,removed
+P1652,PLC light,removed
+P1653,PLC light,removed
+P1654,PLC light,removed
+P1655,PLC light,removed
+P1656,CB-1 breaker,changed shape or place
+P1657,CB-1 breaker face,changed shape or place
+P1658,CB-1 breaker screws,changed shape or place
+P1659,SR-1 safety relay,changed shape or place
+P1660,SR-1 safety relay face,changed shape or place
+P1661,SR-1 safety relay screws,changed shape or place
+P1662,WD-1 watchdog relay,changed shape or place
+P1663,WD-1 watchdog relay face,changed shape or place
+P1664,WD-1 watchdog relay screws,changed shape or place
+P1665,K-3 changeover relay,changed shape or place
+P1666,K-3 changeover relay face,changed shape or place
+P1667,K-3 changeover relay screws,changed shape or place
+P1668,K-4 relay,changed shape or place
+P1669,K-4 relay face,changed shape or place
+P1670,K-4 relay screws,changed shape or place
+P1671,TE-1 box temperature sensor,removed
+P1672,TE-1 box temperature sensor face,removed
+P1673,TE-1 box temperature sensor screws,removed
+P1674,K-1 contactor,changed shape or place
+P1676,K-1 contactor,changed shape or place
+P1677,K-1 contactor,changed shape or place
+P1678,K-1 contactor,changed shape or place
+P1679,K-1 contactor,changed shape or place
+P1680,K-1 contactor,changed shape or place
+P1681,K-1 contactor,changed shape or place
+P1682,K-1 contactor,changed shape or place
+P1683,K-1 contactor,changed shape or place
+P1684,K-1 contactor,changed shape or place
+P1685,K-1 contactor,changed shape or place
+P1686,K-2 contactor,changed shape or place
+P1688,K-2 contactor,changed shape or place
+P1689,K-2 contactor,changed shape or place
+P1690,K-2 contactor,changed shape or place
+P1691,K-2 contactor,changed shape or place
+P1692,K-2 contactor,changed shape or place
+P1693,K-2 contactor,changed shape or place
+P1694,K-2 contactor,changed shape or place
+P1695,K-2 contactor,changed shape or place
+P1696,K-2 contactor,changed shape or place
+P1697,K-2 contactor,changed shape or place
+P1737,"F-1 fuse block, two groups of six, Blue Sea 5032",changed shape or place
+P1738,"F-1 fuse block, two groups of six, Blue Sea 5032",changed shape or place
+P1739,"F-1 fuse block, two groups of six, Blue Sea 5032",changed shape or place
+P1740,"F-1 fuse block, two groups of six, Blue Sea 5032",changed shape or place
+P1741,"F-1 fuse block, two groups of six, Blue Sea 5032",changed shape or place
+P1742,"F-1 fuse block, two groups of six, Blue Sea 5032",changed shape or place
+P1743,"F-1 fuse block, two groups of six, Blue Sea 5032",changed shape or place
+P1744,"F-1 fuse block, two groups of six, Blue Sea 5032",changed shape or place
+P1745,"F-1 fuse block, two groups of six, Blue Sea 5032",changed shape or place
+P1746,"F-1 fuse block, two groups of six, Blue Sea 5032",changed shape or place
+P1747,"F-1 fuse block, two groups of six, Blue Sea 5032",changed shape or place
+P1748,"F-1 fuse block, two groups of six, Blue Sea 5032",changed shape or place
+P1749,"F-1 fuse block, two groups of six, Blue Sea 5032",changed shape or place
+P1750,"F-1 fuse block, 12 blade fuses",removed
+P1751,"F-1 fuse block, 12 blade fuses",removed
+P1752,Terminal,changed shape or place
+P1753,Terminal,changed shape or place
+P1754,Terminal,changed shape or place
+P1755,Terminal,changed shape or place
+P1756,Terminal,changed shape or place
+P1757,Terminal,changed shape or place
+P1758,Terminal,changed shape or place
+P1759,Terminal,changed shape or place
+P1760,Terminal,changed shape or place
+P1761,Terminal,changed shape or place
+P1762,Terminal,changed shape or place
+P1763,Terminal,removed
+P1764,Terminal,removed
+P1765,Terminal,removed
+P1766,Terminal,removed
+P1767,Terminal,removed
+P1768,Terminal,removed
+P1769,Terminal,changed shape or place
+P1770,Terminal,changed shape or place
+P1771,Terminal,changed shape or place
+P1772,Terminal,changed shape or place
+P1773,Terminal,changed shape or place
+P1774,Terminal,changed shape or place
+P1775,Terminal,changed shape or place
+P1776,Terminal,changed shape or place
+P1777,Terminal,changed shape or place
+P1778,Terminal,changed shape or place
+P1779,Terminal,changed shape or place
+P1780,Terminal,changed shape or place
+P1781,Terminal,changed shape or place
+P1782,Terminal,changed shape or place
+P1783,Terminal,changed shape or place
+P1784,Terminal,changed shape or place
+P1785,Terminal,changed shape or place
+P1786,Terminal,changed shape or place
+P1787,Terminal,changed shape or place
+P1788,Terminal,changed shape or place
+P1789,Terminal,changed shape or place
+P1790,Terminal,changed shape or place
+P1791,Terminal,changed shape or place
+P1792,Terminal,changed shape or place
+P1793,Terminal,changed shape or place
+P1794,Terminal,changed shape or place
+P1795,Terminal,changed shape or place
+P1822,Supply cable to main switch,changed shape or place
+P1823,Supply cable to breaker,changed shape or place
+P1824,PS-02 wire,changed shape or place
+P1825,PS-02 wire,removed
+P1826,PS-02 wire,removed
+P1827,PS-02 wire,changed shape or place
+P1828,PS-02 wire,changed shape or place
+P1829,PS-02 wire,removed
+P1830,PS-02 wire,removed
+P1831,PS-02 wire,changed shape or place
+P1844,WB-1 scale board print,changed shape or place
+P1889,"Acid cover, key locked",changed shape or place
+P1894,Acid cover key lock,changed shape or place
+P1895,Acid cover key lock,changed shape or place
+P1896,Acid cover key lock,changed shape or place
+P1897,Acid cover key lock,changed shape or place
+P1898,Acid cover label,changed shape or place
+P1899,Acid cover label,changed shape or place
+P1900,Acid cover label,changed shape or place
+P1901,Acid cover label,changed shape or place
+P1919,Buffer bottle pH4,changed shape or place
+P1921,Buffer bottle pH7,changed shape or place
+P1968,Probe box AT-04,changed shape or place
+P1969,Probe box AT-04,changed shape or place
+P1970,Probe box AT-04,changed shape or place
+P1971,Probe box AT-04,changed shape or place
+P1972,Probe box AT-04,changed shape or place
+P1973,Probe box AT-04,changed shape or place
+P1974,Probe box AT-04,changed shape or place
+P1975,Probe box AT-04,changed shape or place
+P1976,Probe box AT-04,changed shape or place
+P1977,Probe box cable,changed shape or place
+P1978,Probe box cable,changed shape or place
+P1990,Probe box shelf,changed shape or place
+P1991,Screw M5x12,changed shape or place
+P1992,Nut M5,changed shape or place
+P1993,Screw M5x12,changed shape or place
+P1994,Nut M5,changed shape or place
+P1995,Probe box strap,changed shape or place
+P1996,Probe box strap,changed shape or place
+P1998,W03 loom,changed shape or place
+P2103,PS-01 foot,new
+P2104,Screw M4x16,new
+P2105,Nut M4,new
+P2106,PS-01 foot,new
+P2107,Screw M4x16,new
+P2108,Nut M4,new
+P2109,PS-01 foot,new
+P2110,Screw M4x16,new
+P2111,Nut M4,new
+P2112,PS-01 foot,new
+P2113,Screw M4x16,new
+P2114,Nut M4,new
+P2115,PS-01 lead,new
+P2116,PS-01 mains lead,new
+P2117,XB-1 mains entry box,new
+P2118,"Cable gland M16, mains",new
+P2119,"Cable gland M16, mains",new
+P2120,Earth wire,new
+P2121,Earth stud M6,new
+P2122,Mains cord,new
+P2123,Cord cleat,new
+P2124,Cord cleat,new
+P2125,Wall plug with ground-fault protection,new
+P2126,Drip cover,new
+P2127,Screw M5x12,new
+P2128,Nut M5,new
+P2129,Screw M5x12,new
+P2130,Nut M5,new
+P2131,Screw M4x8,new
+P2132,Screw M4x8,new
+P2133,"DV-1 divider, wand hose and cord",new
+P2134,Screw M5x12,new
+P2135,Nut M5,new
+P2136,Screw M5x12,new
+P2137,Nut M5,new
+P2138,Top rail end cap,new
+P2139,Top rail end cap,new
+P2140,Top rail end cap,new
+P2141,Top rail end cap,new
+P2142,Lifting boss,new
+P2143,Lifting boss,new
+P2144,Lifting boss,new
+P2145,Lifting boss,new
+P2146,Handle boss,new
+P2147,Handle boss,new
+P2148,Handle boss,new
+P2149,Handle boss,new
+P2150,Handle boss,new
+P2151,Handle boss,new
+P2152,Handle boss,new
+P2153,Handle boss,new
+P2154,Tray slide front bracket,new
+P2155,Tray slide front bracket,new
+P2156,LSHH-M2 level switch,new
+P2157,LSHH-M2 level switch,new
+P2158,LSHH-M2 level switch,new
+P2159,Level switch cap,new
+P2160,Screw M4x16,new
+P2161,Nut M4,new
+P2162,Screw M4x16,new
+P2163,Nut M4,new
+P2164,Screw M4x16,new
+P2165,Nut M4,new
+P2166,Screw M4x16,new
+P2167,Nut M4,new
+P2168,Level switch cap,new
+P2169,Screw M4x16,new
+P2170,Nut M4,new
+P2171,Screw M4x16,new
+P2172,Nut M4,new
+P2173,Screw M4x16,new
+P2174,Nut M4,new
+P2175,Screw M4x16,new
+P2176,Nut M4,new
+P2177,WT-02 spacer,new
+P2178,WT-02 spacer,new
+P2179,Screw M6x16,new
+P2180,Countersunk screw M6x16,new
+P2181,Screw M6x16,new
+P2182,Countersunk screw M6x16,new
+P2183,Main switch cup,new
+P2184,"DIN rail 35 mm, relay rail",new
+P2185,PS-03 converter Mean Well DDR-15G-12,new
+P2186,PS-03 converter Mean Well DDR-15G-12 face,new
+P2187,PS-03 converter Mean Well DDR-15G-12 screws,new
+P2188,PS-04 converter Mean Well DDR-15G-12,new
+P2189,PS-04 converter Mean Well DDR-15G-12 face,new
+P2190,PS-04 converter Mean Well DDR-15G-12 screws,new
+P2191,"K-6 fill valve relay, Phoenix PLC-RSC-24DC/21",new
+P2192,"K-6 fill valve relay, Phoenix PLC-RSC-24DC/21 face",new
+P2193,"K-6 fill valve relay, Phoenix PLC-RSC-24DC/21 screws",new
+P2194,"Isolating hub, Waveshare RS485 HUB 2P",new
+P2195,"SF-01 filter fan, Rittal 3237.724",new
+P2196,"SF-01 filter fan, Rittal 3237.724",new
+P2197,"SF-02 outlet filter, Rittal 3237.300",new
+P2198,"SF-02 outlet filter, Rittal 3237.300",new
+P2199,"Threshold ramp, 20 mm",new
+P2200,"Threshold ramp, 20 mm",new
+P2201,"Threshold ramp, 20 mm",new
+P2202,"Threshold ramp, 20 mm",new
+P2203,TT-P box sensor,new
+P2204,TT-P box sensor,new
+P2205,TT-P clip,new
+P2206,TT-P lead,new
+P2207,TT-R room sensor,new
+P2208,TT-R room sensor,new
+P2209,TT-R clip,new
+P2210,Power gland M20,new
+P2211,Supply cable to main switch,new
+P2212,Screw M4x12,new
+P2213,Nut M4,new
+P2214,"Cable gland M12, room sensor",new
+P2215,"Cable gland M12, room sensor",new
+P2216,TT-R lead,new
+P2217,"F-10 fuse holder, Phoenix ST 4-FSI/C",new
+P2218,"F-10 blade fuse, 2 A",new

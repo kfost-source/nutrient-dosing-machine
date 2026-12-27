@@ -31,10 +31,17 @@ q=sum(r[1][0]=='Q' for r in OUT); ok('Switched outputs with 20% spare fit',1.2*q
 AMP={16:10,18:7,20:5}; R={16:.0132,18:.021,20:.0333}                       # A in a bundle in a warm box (derated), ohm per m
 for f,bus,a,w,L,W,l in BR:
     I=W/24; d=2*L*R[w]*I; ok('%s: load %.1f A, fuse %g A, wire %d AWG'%(f,I,a,w),I*1.25<=a<=AMP[w] and d/24<.10,'drop %.2f V (%.1f%%)'%(d,100*d/24))
+AM={10:32.8,12:24.6,14:20.5}; RM={10:.0033,12:.0052,14:.0083}               # one 90 C copper wire in a 50 C box (NEC table 310.16 x 0.82), ohm per m
+for n,p,by,lim,w,L,k,W,to in MAIN:
+    d=(1+k)*L*RM[w]*W/24; ok('Main wire %s, %s: at most %g A for long, wire %d AWG carries %.1f A at 50 C'%(n,p,lim,w,AM[w]),lim<=AM[w] and lim<=dict(((10,30),(12,25),(14,20)))[w] and d/24<.03,'drop %.2f V (%.1f%%)'%(d,100*d/24))
+ok('Fuses on Bus 2 and Bus 3 add up to what M5 is sized for',sum(b[2] for b in BR if b[1]!='always on')==[m for m in MAIN if m[0]=='M5'][0][3])
+fu=[f for x in FEED for f in x[3]]; bus={b[0]:b[1] for b in BR}; amp={b[0]:b[2] for b in BR}
+ok('Every fuse sits on exactly one feed, and on the feed of its own bus',sorted(fu)==sorted(bus) and all(bus[f]==x[2] for x in FEED for f in x[3]),'; '.join('%s: %s'%(x[0],', '.join(x[3])) for x in FEED))
+ok('Three separate feeds, none too full or overloaded',len({x[1] for x in FEED})==3 and all(len(x[3])<=x[4] and sum(amp[f] for f in x[3])<=x[5] for x in FEED) and sum(amp[f] for x in FEED[:2] for f in x[3])<=100,', '.join('%s %g A of %g A'%(x[0],sum(amp[f] for f in x[3]),x[5]) for x in FEED))
 two=lambda f:[b for b in BR if b[0]==f][0][1]; ok('Kits, safety relay and outlet processor stay powered after an emergency stop',all(two(f)=='always on' for f in('F2','F3','F4')))
 ok('Every pump and valve loses power after an emergency stop',all(b[1]!='always on' for b in BR if re.search(r'P-0|DP-|AP-|SV-|IV-',b[6])))
 ok('House water passes the water stop K5 at both shutoffs',all('K5' in SERIES[v] for v in('SV-S','IV-01')))
-ok('Filling the mixing tank passes the high switch, and every delivery the outlet relay','LSHH-M' in SERIES['FV-01'] and 'K4' in SERIES['SV-01'])
+ok('Filling the mixing tank passes the high switch, and every delivery the outlet relay','K-6' in SERIES['FV-01'] and 'LSHH-M' in COIL['K-6'] and 'K4' in SERIES['SV-01'])
 sf={r[1] for r in SAFE}; ok('The water stop has its own look at the meter and the tray',{'FT-01','LS-T','K5'}<=sf); ok('The outlet check has its own probes and relay',{'AT-03','AT-04','K4'}<=sf and not any(r[2] in('AT-03','AT-04') for r in INP))
 ok('Everything on data line B1 has a board to answer for it',{q.strip() for r in INP if r[1]=='B1' for q in r[2].split(',')}<=set(B1_NODES)|{'WT-01','WT-02'},', '.join(B1_NODES))
 print('%d failed'%bad); sys.exit(bad>0)

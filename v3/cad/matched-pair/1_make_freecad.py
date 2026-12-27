@@ -16,6 +16,7 @@ WORK = os.environ.get('WORK', os.path.join(HERE, 'build'))
 OUT = os.environ.get('OUT', HERE)
 BOARDS = {'SB-1 pump and light board': 'SB-1_pump_board', 'SP-1 input guard': 'SP-1_input_guard',
           'WB-1 scale board': 'WB-1_scale_board', 'LD-1 inside light board': 'LD-1_light_board'}
+PICTURE = 2101   # number of the picture on the touchscreen
 # Parts of these systems get a group of their own, so a door or the tray can be hidden in one click
 OWN_GROUP = {'front door': 'Front door', 'service door': 'Service door', 'tray': 'Drip tray (slides out)', 'rear skin': 'Rear skin',
              'deck': 'Deck', 'acid cover': 'Acid cover', 'outlet panel': 'Outlet panel', 'work top': 'Work top'}
@@ -60,6 +61,8 @@ def main():
     t = time.time(); os.makedirs(WORK, exist_ok=True)
     pal = palette(); mats = {k: material(v) for k, v in pal.items()}
     rows = [p for p in json.load(open(os.path.join(SRC, 'layout3_parts.json'))) if p['group'] != 'Fluids']
+    # numbers stay with a part from one design version to the next: a removed part leaves a gap, new parts come after the picture
+    ids = json.load(open(os.path.join(SRC, 'part_numbers.json'))); assert len(ids) == len(rows) == len(set(ids)) and PICTURE not in ids
     src = App.openDocument(os.path.join(SRC, 'NDM-V3_layout3_full.FCStd'))
     links = sorted((o for o in src.Objects if o.TypeId == 'App::Link'), key=lambda o: int(o.Name[1:]))
     assert len(links) == len(rows), (len(links), len(rows))
@@ -69,7 +72,7 @@ def main():
     root = doc.addObject('App::Part', 'Machine'); root.Label = 'NDM Version 3'
     hold = doc.addObject('App::Part', 'Shapes'); hold.Label = 'Shapes used by the parts (hidden)'
     groups, shapes, table, jobs, repaired = {}, {}, [], [], []
-    for i, (l, r) in enumerate(zip(links, rows)):
+    for i, l, r in zip(ids, links, rows):
         assert l.Label.startswith('%s [%s]' % (r['name'], r['basis'])), (l.Label, r['name'])
         g = OWN_GROUP.get(r['system'], r['group'])
         if g not in groups:
@@ -98,7 +101,7 @@ def main():
         table.append(dict(id=pid, name=name, group=g, shape=shapes[key][0], m=list(m.A), system=r['system'], basis=r['basis'], finish=r['finish'], mass_kg=r['mass_kg']))
     # the picture on the touchscreen
     w, h, x, y, z = 216.96, 135.6, -6.56, 280.0, 868.0
-    im = doc.addObject('Image::ImagePlane', 'P%04d' % len(rows)); im.Label = 'P%04d Touchscreen picture' % len(rows)
+    im = doc.addObject('Image::ImagePlane', 'P%04d' % PICTURE); im.Label = 'P%04d Touchscreen picture' % PICTURE
     im.ImageFile = os.path.join(SRC, 'screen.png'); im.XSize = w; im.YSize = h
     im.Placement = App.Placement(App.Vector(x, y, z), App.Rotation(App.Vector(0, -1, 0), App.Vector(0, 0, 1), App.Vector(-1, 0, 0), 'ZXY')); groups['Control box'].addObject(im)
     doc.recompute()
