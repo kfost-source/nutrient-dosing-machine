@@ -1,5 +1,6 @@
 {
   "board": {
+    "3dviewports": [],
     "design_settings": {
       "defaults": {
         "apply_defaults_to_fp_fields": false,
@@ -208,27 +209,30 @@
       },
       "via_dimensions": [],
       "zones_allow_external_fillets": false
-    }
+    },
+    "ipc2581": {
+      "dist": "",
+      "distpn": "",
+      "internal_id": "",
+      "mfg": "",
+      "mpn": ""
+    },
+    "layer_pairs": [],
+    "layer_presets": [],
+    "viewports": []
+  },
+  "boards": [],
+  "cvpcb": {
+    "equivalence_files": []
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
   },
   "meta": {
     "filename": "WB-1_scale_board.kicad_pro",
     "version": 3
   },
-  "schematic": {
-    "legacy_lib_dir": "",
-    "legacy_lib_list": []
-  },
-  "sheets": [
-    [
-      "75397e0d-04e8-56ef-88bb-7fa97977429f",
-      "Root"
-    ],
-    [
-      "02ffb959-3b0c-572b-84af-0ba0d6d4863b",
-      "Scales"
-    ]
-  ],
-  "text_variables": {},
   "net_settings": {
     "classes": [
       {
@@ -291,5 +295,34 @@
         "pattern": "GND"
       }
     ]
-  }
+  },
+  "pcbnew": {
+    "last_paths": {
+      "gencad": "",
+      "idf": "",
+      "netlist": "",
+      "plot": "",
+      "pos_files": "",
+      "specctra_dsn": "",
+      "step": "",
+      "svg": "",
+      "vrml": ""
+    },
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "75397e0d-04e8-56ef-88bb-7fa97977429f",
+      "Root"
+    ],
+    [
+      "02ffb959-3b0c-572b-84af-0ba0d6d4863b",
+      "Scales"
+    ]
+  ],
+  "text_variables": {}
 }

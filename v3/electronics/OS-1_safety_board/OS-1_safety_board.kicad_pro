@@ -1,5 +1,6 @@
 {
   "board": {
+    "3dviewports": [],
     "design_settings": {
       "defaults": {
         "apply_defaults_to_fp_fields": false,
@@ -208,35 +209,30 @@
       },
       "via_dimensions": [],
       "zones_allow_external_fillets": false
-    }
+    },
+    "ipc2581": {
+      "dist": "",
+      "distpn": "",
+      "internal_id": "",
+      "mfg": "",
+      "mpn": ""
+    },
+    "layer_pairs": [],
+    "layer_presets": [],
+    "viewports": []
+  },
+  "boards": [],
+  "cvpcb": {
+    "equivalence_files": []
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
   },
   "meta": {
     "filename": "OS-1_safety_board.kicad_pro",
     "version": 3
   },
-  "schematic": {
-    "legacy_lib_dir": "",
-    "legacy_lib_list": []
-  },
-  "sheets": [
-    [
-      "5a01c19e-cb0d-5ac9-b30c-da28e56f664a",
-      "Root"
-    ],
-    [
-      "f38567d4-9b47-528d-9105-1a34f377d69e",
-      "Power, processor and probes"
-    ],
-    [
-      "0297d181-4d31-56c9-9ae2-496180295653",
-      "Outlet stop and water stop"
-    ],
-    [
-      "2f1bdee9-c0db-5954-8dea-a66c713ecfaa",
-      "Watchdog and link to the main controller"
-    ]
-  ],
-  "text_variables": {},
   "net_settings": {
     "classes": [
       {
@@ -387,5 +383,42 @@
         "pattern": "K4_SEEN"
       }
     ]
-  }
+  },
+  "pcbnew": {
+    "last_paths": {
+      "gencad": "",
+      "idf": "",
+      "netlist": "",
+      "plot": "",
+      "pos_files": "",
+      "specctra_dsn": "",
+      "step": "",
+      "svg": "",
+      "vrml": ""
+    },
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "5a01c19e-cb0d-5ac9-b30c-da28e56f664a",
+      "Root"
+    ],
+    [
+      "f38567d4-9b47-528d-9105-1a34f377d69e",
+      "Power, processor and probes"
+    ],
+    [
+      "0297d181-4d31-56c9-9ae2-496180295653",
+      "Outlet stop and water stop"
+    ],
+    [
+      "2f1bdee9-c0db-5954-8dea-a66c713ecfaa",
+      "Watchdog and link to the main controller"
+    ]
+  ],
+  "text_variables": {}
 }

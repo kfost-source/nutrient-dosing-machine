@@ -25,7 +25,7 @@
   "qty": 1,
   "material": "316 stainless steel tube, ASTM A554",
   "finish": "Passivated after welding",
-  "mass_kg": 26.871
+  "mass_kg": 28.883
  },
  "NDM3-101": {
   "scale": 0.2,
@@ -37,12 +37,6 @@
   "rows": [
    [
     "A",
-    "Right",
-    1,
-    4.4
-   ],
-   [
-    "B",
     "Right",
     12,
     7.0
@@ -65,12 +59,6 @@
    [
     "A",
     "Right",
-    1,
-    4.4
-   ],
-   [
-    "B",
-    "Right",
     3,
     7.0
    ]
@@ -79,7 +67,7 @@
   "qty": 1,
   "material": "316 stainless steel tube 25 x 25 x 2.5",
   "finish": "Passivated after welding",
-  "mass_kg": 1.295
+  "mass_kg": 1.296
  },
  "NDM3-103": {
   "scale": 0.2,
@@ -254,21 +242,21 @@
    [
     "A",
     "Top",
-    2,
-    6.6
+    5,
+    7.0
    ],
    [
     "B",
     "Top",
-    5,
-    7.5
+    2,
+    12.1
    ]
   ],
   "name": "Top rail, front",
   "qty": 1,
-  "material": "316 stainless steel sheet 1.5 mm, folded",
+  "material": "316 stainless steel tube 25 x 25 x 2.5",
   "finish": "Passivated after welding",
-  "mass_kg": 0.613
+  "mass_kg": 1.224
  },
  "NDM3-110": {
   "scale": 0.2,
@@ -282,26 +270,26 @@
     "A",
     "Front",
     3,
-    7.5
+    7.0
    ],
    [
     "B",
     "Top",
-    2,
-    6.6
+    5,
+    7.0
    ],
    [
     "C",
     "Top",
-    5,
-    7.5
+    2,
+    12.1
    ]
   ],
   "name": "Top rail, rear",
   "qty": 1,
-  "material": "316 stainless steel sheet 1.5 mm, folded",
+  "material": "316 stainless steel tube 25 x 25 x 2.5",
   "finish": "Passivated after welding",
-  "mass_kg": 0.611
+  "mass_kg": 1.221
  },
  "NDM3-111": {
   "scale": 0.25,
@@ -315,20 +303,20 @@
     "A",
     "Top",
     2,
-    6.6
+    12.1
    ],
    [
     "B",
     "Top",
     2,
-    10.8
+    20.1
    ]
   ],
   "name": "Top cross",
   "qty": 2,
-  "material": "316 stainless steel sheet 1.5 mm, folded",
+  "material": "316 stainless steel tube 25 x 25 x 2.5",
   "finish": "Passivated after welding",
-  "mass_kg": 0.423
+  "mass_kg": 0.819
  },
  "NDM3-112": {
   "scale": 0.125,
@@ -575,6 +563,12 @@
    [
     "C",
     "Top",
+    2,
+    6.6
+   ],
+   [
+    "D",
+    "Top",
     4,
     18.4
    ]
@@ -583,7 +577,7 @@
   "qty": 1,
   "material": "5052-H32 aluminium 3 mm",
   "finish": "Epoxy coat, it can get acid drips",
-  "mass_kg": 0.799
+  "mass_kg": 0.798
  },
  "NDM3-123": {
   "scale": 0.25,
@@ -617,6 +611,12 @@
    [
     "A",
     "Top",
+    2,
+    6.6
+   ],
+   [
+    "B",
+    "Top",
     1,
     24.0
    ]
@@ -625,7 +625,7 @@
   "qty": 1,
   "material": "316 stainless steel plate 4 mm",
   "finish": "Passivated",
-  "mass_kg": 0.705
+  "mass_kg": 0.701
  },
  "NDM3-130": {
   "scale": 0.125,
@@ -638,7 +638,7 @@
    [
     "A",
     "Right",
-    26,
+    30,
     5.5
    ],
    [
@@ -670,7 +670,7 @@
   "qty": 1,
   "material": "5052-H32 aluminium 3 mm",
   "finish": "White polyester powder coat, 60 to 80 um, holes masked",
-  "mass_kg": 3.616
+  "mass_kg": 3.615
  },
  "NDM3-131": {
   "scale": 0.2,
@@ -729,22 +729,28 @@
     "D",
     "Top",
     4,
-    10.8
+    21.0
    ],
    [
     "E",
+    "Top",
+    1,
+    30.4
+   ],
+   [
+    "F",
     "Top",
     5,
     45.0
    ],
    [
-    "F",
+    "G",
     "Top",
     3,
     98.0
    ],
    [
-    "G",
+    "H",
     "Top",
     3,
     172.0
@@ -754,7 +760,7 @@
   "qty": 1,
   "material": "5052-H32 aluminium 3 mm",
   "finish": "White polyester powder coat, 60 to 80 um, holes masked",
-  "mass_kg": 2.318
+  "mass_kg": 2.303
  },
  "NDM3-133": {
   "scale": 0.125,
@@ -769,19 +775,13 @@
     "Right",
     6,
     5.5
-   ],
-   [
-    "B",
-    "Right",
-    9,
-    26.9
    ]
   ],
   "name": "Outlet panel",
   "qty": 1,
   "material": "5052-H32 aluminium 3 mm",
   "finish": "White polyester powder coat, 60 to 80 um, holes masked",
-  "mass_kg": 1.843
+  "mass_kg": 1.844
  },
  "NDM3-134": {
   "scale": 0.2,
@@ -894,7 +894,7 @@
   "qty": 1,
   "material": "5052-H32 aluminium 9 mm, cut from plate",
   "finish": "Dark grey powder coat",
-  "mass_kg": 1.051
+  "mass_kg": 1.05
  },
  "NDM3-138": {
   "scale": 0.2,
@@ -915,7 +915,7 @@
   "size": [
    145.5,
    201.0,
-   34.8
+   48.8
   ],
   "rows": [
    [
@@ -929,7 +929,7 @@
   "qty": 1,
   "material": "5052-H32 aluminium 2 mm",
   "finish": "White polyester powder coat, 60 to 80 um, holes masked",
-  "mass_kg": 0.268
+  "mass_kg": 0.319
  },
  "NDM3-140": {
   "scale": 0.125,
@@ -1069,27 +1069,6 @@
   "finish": "Polished",
   "mass_kg": 0.038
  },
- "NDM3-147": {
-  "scale": 1,
-  "size": [
-   21.0,
-   72.0,
-   4.0
-  ],
-  "rows": [
-   [
-    "A",
-    "Top",
-    2,
-    6.6
-   ]
-  ],
-  "name": "Handle backing plate",
-  "qty": 4,
-  "material": "316 stainless steel plate 4 mm",
-  "finish": "None",
-  "mass_kg": 0.045
- },
  "NDM3-148": {
   "scale": 2,
   "size": [
@@ -1108,7 +1087,7 @@
     "B",
     "Right",
     2,
-    6.8
+    7.6
    ]
   ],
   "name": "Divider bracket",
@@ -1312,21 +1291,15 @@
    [
     "B",
     "Right",
-    16,
+    14,
     3.5
-   ],
-   [
-    "C",
-    "Right",
-    2,
-    23.0
    ]
   ],
   "name": "Dry box for the small pumps",
   "qty": 1,
   "material": "5052-H32 aluminium 2 mm",
   "finish": "White polyester powder coat, 60 to 80 um, holes masked",
-  "mass_kg": 1.012
+  "mass_kg": 1.001
  },
  "NDM3-162": {
   "scale": 1,
@@ -1437,15 +1410,22 @@
   "scale": 0.3333333333333333,
   "size": [
    142.0,
-   233.0,
-   19.84
+   270.0,
+   10.0
   ],
-  "rows": [],
-  "name": "Tray for the wall adapter",
+  "rows": [
+   [
+    "A",
+    "Top",
+    4,
+    4.5
+   ]
+  ],
+  "name": "Tray for the power supply",
   "qty": 1,
   "material": "5052-H32 aluminium 2 mm, folded",
   "finish": "White polyester powder coat, 60 to 80 um, holes masked",
-  "mass_kg": 0.222
+  "mass_kg": 0.195
  },
  "NDM3-169": {
   "scale": 1,
@@ -1674,6 +1654,286 @@
   "material": "5052-H32 aluminium 2 mm",
   "finish": "White polyester powder coat, 60 to 80 um, holes masked",
   "mass_kg": 0.248
+ },
+ "NDM3-181": {
+  "scale": 2,
+  "size": [
+   20.0,
+   20.0,
+   28.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    1,
+    8.5
+   ]
+  ],
+  "name": "Lifting boss",
+  "qty": 4,
+  "material": "316 stainless steel bar 20 mm",
+  "finish": "Welded into the top cross",
+  "mass_kg": 0.057
+ },
+ "NDM3-182": {
+  "scale": 5,
+  "size": [
+   12.0,
+   12.0,
+   25.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    1,
+    5.0
+   ]
+  ],
+  "name": "Handle boss",
+  "qty": 8,
+  "material": "316 stainless steel bar 12 mm",
+  "finish": "Welded into the top cross",
+  "mass_kg": 0.019
+ },
+ "NDM3-183": {
+  "scale": 2,
+  "size": [
+   2.5,
+   19.8,
+   19.8
+  ],
+  "rows": [],
+  "name": "Top rail end cap",
+  "qty": 4,
+  "material": "316 stainless steel sheet 2.5 mm",
+  "finish": "Welded",
+  "mass_kg": 0.008
+ },
+ "NDM3-184": {
+  "scale": 2,
+  "size": [
+   3.0,
+   37.0,
+   40.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Right",
+    2,
+    4.4
+   ]
+  ],
+  "name": "Tray slide front bracket",
+  "qty": 2,
+  "material": "316 stainless steel sheet 3 mm",
+  "finish": "None",
+  "mass_kg": 0.034
+ },
+ "NDM3-185": {
+  "scale": 1,
+  "size": [
+   60.0,
+   60.0,
+   17.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    4,
+    4.4
+   ],
+   [
+    "B",
+    "Top",
+    1,
+    30.0
+   ]
+  ],
+  "name": "Cap for the tank level switch",
+  "qty": 2,
+  "material": "Polypropylene",
+  "finish": "Moulded or turned",
+  "mass_kg": 0.022
+ },
+ "NDM3-186": {
+  "scale": 2,
+  "size": [
+   25.0,
+   22.0,
+   3.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    2,
+    6.6
+   ]
+  ],
+  "name": "Spacer for the acid scale",
+  "qty": 2,
+  "material": "316 stainless steel sheet 3 mm",
+  "finish": "None",
+  "mass_kg": 0.011
+ },
+ "NDM3-187": {
+  "scale": 0.5,
+  "size": [
+   24.4,
+   96.0,
+   96.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Right",
+    4,
+    4.4
+   ],
+   [
+    "B",
+    "Right",
+    1,
+    59.0
+   ]
+  ],
+  "name": "Cup behind the main switch",
+  "qty": 1,
+  "material": "Polypropylene",
+  "finish": "Moulded or turned",
+  "mass_kg": 0.026
+ },
+ "NDM3-188": {
+  "scale": 0.5,
+  "size": [
+   180.0,
+   125.0,
+   20.0
+  ],
+  "rows": [],
+  "name": "Threshold ramp",
+  "qty": 4,
+  "material": "Aluminium or hard rubber wedge",
+  "finish": "Non-slip top",
+  "mass_kg": 0.672
+ },
+ "NDM3-189": {
+  "scale": 0.125,
+  "size": [
+   139.0,
+   400.0,
+   600.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Top",
+    1,
+    4.5
+   ],
+   [
+    "B",
+    "Top",
+    1,
+    12.5
+   ],
+   [
+    "C",
+    "Top",
+    3,
+    20.4
+   ],
+   [
+    "D",
+    "Top",
+    1,
+    25.4
+   ]
+  ],
+  "name": "Control box, holes to drill",
+  "qty": 1,
+  "material": "Bought enclosure",
+  "finish": "Holes masked, edges sealed",
+  "mass_kg": null
+ },
+ "NDM3-190": {
+  "scale": 0.125,
+  "size": [
+   9.78,
+   398.0,
+   598.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Right",
+    6,
+    22.4
+   ],
+   [
+    "B",
+    "Right",
+    1,
+    94.0
+   ]
+  ],
+  "name": "Control box door, holes to cut",
+  "qty": 1,
+  "material": "Bought with the enclosure",
+  "finish": "Edges sealed",
+  "mass_kg": null
+ },
+ "NDM3-191": {
+  "scale": 0.3333333333333333,
+  "size": [
+   145.0,
+   288.0,
+   59.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Front",
+    2,
+    4.5
+   ],
+   [
+    "B",
+    "Right",
+    2,
+    5.5
+   ]
+  ],
+  "name": "Drip cover for the power supply",
+  "qty": 1,
+  "material": "5052-H32 aluminium 1.5 mm, folded",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 0.259
+ },
+ "NDM3-192": {
+  "scale": 1,
+  "size": [
+   141.0,
+   14.5,
+   135.0
+  ],
+  "rows": [
+   [
+    "A",
+    "Right",
+    2,
+    5.5
+   ]
+  ],
+  "name": "Divider, wand hose and mains",
+  "qty": 1,
+  "material": "5052-H32 aluminium 1.5 mm, folded",
+  "finish": "White polyester powder coat, 60 to 80 um, holes masked",
+  "mass_kg": 0.084
  },
  "NDM3-201": {
   "scale": 0.3333333333333333,

@@ -1,7 +1,7 @@
 terminal,direction,tag,what,name_in_code
 Q1,out,SV-S,"Water shutoff at the house tap, through K5",source
 Q2,out,IV-01,"Water shutoff at the machine, through K5",inlet
-Q3,out,FV-01,"Water into the mixing tank, in series with LSHH-M",fillValve
+Q3,out,FV-01,"Water into the mixing tank, through relay K-6",fillValve
 Q4,out,CV-01,Concentrate to the mixer,concValve
 Q5,out,RV-01,Mixing loop,recirc
 Q6,out,SV-01,"All deliveries, in series with K4",series
@@ -38,7 +38,7 @@ B2,out,OS-1,"Self-test of the outlet stop, by data line",testStop
 I1,in,FT-01,"Pulses, interrupt input",flowIn_Lpm
 I2,in,FT-02,"Pulses, interrupt input",flowConc_Lpm
 I3,in,FT-03,"Pulses, interrupt input",flowWater_Lpm
-I4,in,LSHH-M,"Second contact of the high switch, closed when dry",highSwitch
+I4,in,LSHH-M,"High switch 2, closed when dry",highSwitch
 I5,in,LS-T,"Drip tray, closed loop through the sensor",leak
 I6,in,SR-1,Safety relay is on,estopOK
 I7,in,S1,Reset button,reset
@@ -49,7 +49,8 @@ B1,in,LT-W,Level strip on the water tank,break_L
 U3,in,P-01,"Motor current, read by SB-1",ampsC
 U4,in,P-02,"Motor current, read by SB-1",ampsW
 U5,in,Input bus,"Before the converter, through a divider",volts
-U6,in,TT-P,Control box temperature,panelC
+U6,in,TT-P,"Control box temperature, at the top controller",panelC
+U7,in,TT-R,"Room air at the box fan, for the fan alarm",roomC
 B1,in,WT-01,"Mixing tank scale, through WB-1",scale_kg
 B1,in,WT-02,"Acid bottle scale, through WB-1",acid_kg
 B1,in,"LT-A, LT-B, LT-C","Level strips, whole height; bottles counted",stock_L[]

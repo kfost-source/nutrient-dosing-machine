@@ -1,8 +1,8 @@
 Quantity,Value,Buy as,Land pattern,Places
-5,100nF,"any, 100nF X7R 0603",C_0603_1608Metric,C3 C4 C6 C7 C9
+4,100nF,"any, 100nF X7R 0603",C_0603_1608Metric,C4 C6 C7 C9
 1,100nF 50V,"any, 100nF 50V X7R 0603",C_0603_1608Metric,C1
 1,1uF,"any, 1uF X7R 0603",C_0603_1608Metric,C8
-1,4.7uF,"any, 4.7uF X7R 0805",C_0805_2012Metric,C5
+1,1uF,"any, 1uF X7R 0805",C_0805_2012Metric,C5
 1,47uF 10V,"any, 47uF 10V X7R 1210",C_1210_3225Metric,C2
 1,SM712,Semtech SM712.TCT,SOT-23,D3
 1,SMAJ33A,SMAJ33A,D_SMA,D1
@@ -14,6 +14,7 @@ Quantity,Value,Buy as,Land pattern,Places
 1,programming,"any, 1x5 pin header 1.27 mm",PinHeader_1x05_P1.27mm_Vertical,J3
 5,10k,"any, 10k 1% 0603",R_0603_1608Metric,R1 R3 R4 R5 R6
 2,4.7k,"any, 4.7k 1% 0603",R_0603_1608Metric,R8 R9
+1,1,"any, 1 1% 0603",R_0603_1608Metric,R101
 1,120,"any, 120 1% 1206",R_1206_3216Metric,R7
 1,1k,"any, 1k 1% 0603",R_0603_1608Metric,R2
 1,FDC1004,TI FDC1004DGSR,VSSOP-10_3x3mm_P0.5mm,U4

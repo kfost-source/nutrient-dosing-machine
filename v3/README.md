@@ -13,12 +13,10 @@ study that is not published here.
 ## At a glance
 
 - **Size:** 997.1 x 609.5 x 1,079.5 mm.
-- **Weight:** 162.5 kg empty, 221.9 kg full, calculated from the 3D model.
-- **Stability:** tips only past 19.9 degrees at worst. The empty machine takes about 312 N sideways at the top; the goal is 250 N.
-- **Cost:** about $7,310 each at 1,000 units and $18,450 for one prototype. These are estimates: see [Cost](#cost).
-- **Drawings:** 88 build drawings, for a first prototype.
-- **Model behind the parts list:** the filter fan, closed top tubes and threshold ramp chosen in December 2026 are in the parts list,
-  requirements and guides, but not yet in the 3D model, drawings or weights above. Details: [fixes for the model](calcs/strength-and-heat/fixes-for-the-model.md).
+- **Weight:** 168.5 kg empty, 227.9 kg full, calculated from the 3D model.
+- **Stability:** tips only past 20.0 degrees at worst. The empty machine takes about 325 N sideways at the top; the goal is 250 N.
+- **Cost:** about $7,580 each at 1,000 units and $18,920 for one prototype. These are estimates: see [Cost](#cost).
+- **Drawings:** 99 build drawings, for a first prototype.
 - **Circuits:** schematics for the ten circuit boards of our own, each with a finished layout.
 
 ## Before you build
@@ -51,31 +49,31 @@ study that is not published here.
   forget its probe calibration and the dates of its safety tests. Both are fixed in simulation.
 - **Never use the controller program of versions 3.0.0 to 3.4.0.** If the stop button was pressed about a minute after a crop valve got power,
   the valve could stay half open. In the simulation, the next delivery then sent 29 L to the wrong crop. This version corrects it.
-- **None of our own circuit boards has been made or tried.** All ten designs have a layout. **Do not order any yet:** seven in [`electronics/`](electronics/) still have faults that a review found on 24 December 2026; the corrected ones are in [`electronics/next-revision/`](electronics/next-revision/), not yet checked by an engineer. An electronics engineer should review them
+- **None of our own circuit boards has been made or tried.** All ten designs have a layout. **Do not order any yet:** a review on 24 December 2026 found faults in seven of them. The corrected boards are now in [`electronics/`](electronics/), but no engineer has checked them. An electronics engineer should review them
   before anyone orders them.
 - **Versions 3.1.0 to 3.3.0 had more mistakes on these two boards.** PLC-1 and OS-1 are for production only. On PLC-1, two small output chips
   would have joined 24 V to 0 V. The 24 V plug of OS-1 also fitted the screen computer's 5 V socket, and a relay plug fitted the stop
   button's socket. This version corrects all three.
 - **Don't use the crop kit board of version 3.1.0 or 3.2.0.** Its pump plug also fitted a socket that is always live, so the watering pump
   could have run without a stop. Since 3.3.0 the plugs differ in size.
-- **The 3D model doesn't show three small new parts yet:** two 12 V converters and the isolating hub in the prototype's control box, about
-  0.2 kg together.
+- **House voltage is on the machine:** the power supply PS-01, its entry box and cord sit under the control box, behind a drip cover. This is drawn, not
+  built or tested, and no test laboratory has seen it. The design threads chose this supply. Going back to a plain adapter is one switch in the model script.
 - **Cable sizes and paths in the 3D model are estimates.** So are the volume marks on the stock tanks: check them with measured water.
 - **Some sizes are assumed,** above all the motor valves. Measure the real parts first.
 - **The house supply must give at least 5 L/min.** At 4 L/min, ten of the simulated cases fail.
 - **Strength is calculated by hand,** with simple beams and joints. Lifting one end of the full machine by a handle stays just under our own
-  safety margin (2.8 against 3), so empty it first.
+  safety margin (2.7 against 3), so empty it first.
 - **The mixing recipe needs jar tests,** and the acid step needs a test with real water.
 - Of 144 requirements, 66 are met on paper, 53 need a physical test, 17 still have to be designed, 6 are not met and 2 were waived: see
   [`v3_requirements.csv`](v3_requirements.csv).
-- One of the 145 simulated part faults does not end safely: a wand leak that needs two faults at once and spills about 3 L on the floor.
+- One of the 148 simulated part faults does not end safely: a wand leak that needs two faults at once and spills about 3 L on the floor.
 
 ## Files
 
 | File or folder | Contents |
 |---|---|
 | [`guides/`](guides/) | the [building guide](guides/building_guide.md) in 11 stages and the [user guide](guides/user_guide.md) with all 47 messages, also as PDF ([building](guides/building_guide.pdf), [use](guides/user_guide.pdf)) |
-| [`drawings/`](drawings/) | [88 build drawings in one PDF](drawings/NDM-V3_build_drawings.pdf), each sheet as SVG, each part as STEP, and the scripts that make and check them |
+| [`drawings/`](drawings/) | [99 build drawings in one PDF](drawings/NDM-V3_build_drawings.pdf), each sheet as SVG, each part as STEP, and the scripts that make and check them |
 | [`cad/layout-3/`](cad/layout-3/) | **the current 3D model:** the full model for FreeCAD, a lighter one as STEP, the scripts, and the check results |
 | [`cad/matched-pair/`](cad/matched-pair/) | the same model as one FreeCAD file and one Blender file with the same parts, colors and names, and the comparison of the two |
 | [`v3_bom.csv`](v3_bom.csv) | every part with candidate, price and how sure the price is |
@@ -101,8 +99,8 @@ published sizes, and the rest are stand-ins: [`part-sources.csv`](cad/layout-3/p
 
 ## Cost
 
-About $7,310 each at 1,000 units and $18,450 for one prototype. No seller has quoted. The first figure assumes a 28% volume discount on the
-parts that have a public price; without it the figure is about $8,830. The kits at the crops are extra, about $2,490 for six at volume.
+About $7,580 each at 1,000 units and $18,920 for one prototype. No seller has quoted. The first figure assumes a 28% volume discount on the
+parts that have a public price; without it the figure is about $9,140. The kits at the crops are extra, about $2,490 for six at volume.
 
 ## Measure before cutting
 
@@ -111,9 +109,9 @@ These sizes are assumed or come from a sister part. Buy the part and measure it 
 1. Motor ball valves (ZV-1 to ZV-9, RV-01, WV-01): 92 mm high, motor box 69 x 61 mm, taken from a sister model's manual. At most 104 mm from the pipe center to the top fits under the upper row. Sheets 134, 202 and 208.
 2. Tray slides, Accuride CH3832E 22 in: 550 mm long by the maker's table, which leaves 0.7 mm to the rear skin. Also the bolt holes. Sheets 101 to 104, 140 and 145.
 3. Scale Zemic L6D: 130 x 30 x 22 mm and its bolt holes. Sheets 113, 120 and 123.
-4. Acid scale: outline and bolt holes. Sheet 124.
-5. Main switch QS-1: how much of its 102 mm depth stands outside the door. More than 25 mm makes the machine longer; only 2.9 mm is left to 1,000.
-6. Fuse block: height of 38 mm with cover.
+4. Acid scale, Laumas ALLUE: outline and bolt holes. Sheets 124 and 186.
+5. Main switch QS-1: it sits 20 mm deep in the door in a cup. Measure its depth; only 2.9 mm is left to 1,000. Sheets 187 and 190.
+6. Fuse block F-1, Blue Sea 5032: 186.6 x 84.2 x 38.4 mm by a seller. Its hole places, and which + stud feeds which six fuses, before the back panel is drilled. Sheet 156.
 7. Casters: plate holes 80 x 60 mm, 150 mm high, wheel offset 38 mm. Sheet 114.
 8. Outlet fittings, John Guest PP1216W: hole 26.9 mm. Sheet 133.
 9. Elbows on the dosing manifold for lines A, B and C: only 14 mm is free under the pump box. Sheet 201.
@@ -123,7 +121,8 @@ These sizes are assumed or come from a sister part. Buy the part and measure it 
 13. Control box: corner hole pattern, door cutouts and the size of the two contactors (45 mm wide, 59 mm deep). Sheet 156.
 14. Air pumps, door latches, hinges and key lock: drill from the real parts. Sheets 135, 137, 139, 154, 166 and 167.
 15. Probe boxes: lid, screws and cable exits. Sheets 176 to 178.
-16. Stock pump box: the M4 sealing rivet nuts (6.8 mm holes), the pressed M3 standoffs (5.4 mm) and the two rubber cable entries (50 and 25 mm). Sheets 160, 161 and 180. Board SB-1 is 130 x 90 mm with holes 122 x 82 mm apart, final.
+16. Power supply HEP-480-24A: its four holes, 78 mm apart across and about 244 mm along, are read off a small drawing. Fan and outlet openings, 92 x 92 mm. Sheets 168 and 189.
+17. Stock pump box: the M4 sealing rivet nuts (6.8 mm holes), the pressed M3 standoffs (5.4 mm) and the two rubber cable entries (50 and 25 mm). Sheets 160, 161 and 180. Board SB-1 is 130 x 90 mm with holes 122 x 82 mm apart, final.
 
 ## Not included in the parts list
 
@@ -131,7 +130,7 @@ Battery or solar supply, stock salts, acid and other chemicals, pH and conductiv
 
 ## Names that differ
 
-The 3D model labels the seven small check valves CV-A to CV-U; the diagrams and the parts list call them CK-A to CK-U. The model's TE-1 is TT-P, F-1 is fuses F1 to F11, K-1 to K-4 are K1 to K4.
+The 3D model labels the seven small check valves CV-A to CV-U; the diagrams and the parts list call them CK-A to CK-U. F-1 is fuses F1 to F9 and F11, F-10 is the holder of fuse F10, K-1 to K-4 are K1 to K4.
 
 ## Run the simulations and checks
 

@@ -1,7 +1,7 @@
 """Our own circuit boards, read from the shape files in electronics/ with the color of every face. The part shapes on them come from KiCad's libraries (CC-BY-SA 4.0 with KiCad's exception for designs)."""
-import Part,FreeCAD as App,re,os,glob
+import Part,FreeCAD as App,re,os,glob,json
 
-HERE=os.path.dirname(os.path.abspath(__file__)); DIRS=[os.environ.get('V3BOARDS',''),os.path.join(HERE,'..','..','electronics')]
+HERE=os.path.dirname(os.path.abspath(__file__)); DIRS=[os.environ.get('V3BOARDS',''),os.path.join(HERE,'..','..','electronics'),]
 def path(n):
     for d in DIRS:
         for p in(os.path.join(d,n+'.step'),os.path.join(d,n,n+'.step')):
@@ -52,6 +52,15 @@ def extra(n):
         o.append((_box(x-8.5,x+8.5,y-8.575,y+8.575,TOP+.15,TOP+7,.7),'chip'))
         for s in(-1,1): o.append((_box(min(x+s*8.4,x+s*8.65),max(x+s*8.4,x+s*8.65),y-5.9,y+5.9,TOP,TOP+3.6,.08),'zinc')); o.append((_box(min(x+s*6.2,x+s*8.65),max(x+s*6.2,x+s*8.65),y-5.9,y+5.9,TOP,TOP+.2,.05),'zinc'))
     return o
+def known(n,so):
+    "board files made without colors: every part takes the colors of the same part on the earlier, colored board (board_colors.json), the nearest one of the same shape"
+    K=json.load(open(os.path.join(HERE,'board_colors.json')))[n]; o=[]; new=0
+    for x in so:
+        k,v,c=len(x.Faces),x.Volume,x.CenterOfMass; dist=lambda a:sum((p-q)**2 for p,q in zip(a[2],c))
+        h=[a for a in K if a[0]==k and abs(a[1]-v)<=.01*v+.002]
+        if h: o+=min(h,key=dist)[3]
+        else: new+=1; h=[a for a in K if a[0]==k]; h=[a for a in h if .7*v<a[1]<1.4*v]; o+=min(h,key=lambda a:abs(a[1]-v))[3] if h else ['chip']*k
+    print(n,'colors from the earlier board,',new,'of',len(so),'parts without the same shape there',flush=True); return o
 def load(n):
     "(shape, fin of every face, one box for each part)"
     p=path(n); s=Part.Shape(); s.read(p); J=parse(p); so=s.Solids; f=[]; bad=0; D={}
@@ -63,12 +72,14 @@ def load(n):
             if not h: bad+=1; f+=['chip']*len(ty); continue
             h=[max(h,key=lambda a:sum(u[0]==v for u,v in zip(a[0],ty)))]
         w=tuple(len(y.Wires) for y in x.Faces); h=[a for a in h if tuple(b for _,b in a[0])==w] or h; f+=[fin(c) if c else 'chip' for c in h[0][1]]
+    if open(p).read().count('STYLED_ITEM')<9: f=known(n,so)
     bx=[]
     for x in so:
         b=x.BoundBox
         if len(bx)==0 and b.DiagonalLength>30: pass
         bx.append(b)
-    for x,c in extra(n): so=so+[x]; f+=[c]*len(x.Faces); bx.append(x.BoundBox)
+    for x,c in [] if n=='SP-1_input_guard' and any(abs(b.XLength-17.2)<.2 and abs(b.ZLength-7)<.2 for b in bx) else extra(n):   # newer board files bring the choke L1 themselves
+        so=so+[x]; f+=[c]*len(x.Faces); bx.append(x.BoundBox)
     big=max(so,key=lambda x:x.BoundBox.XLength*x.BoundBox.YLength); ch=[big]+[Part.makeBox(max(b.XLength,.01),max(b.YLength,.01),max(b.ZLength,.01),App.Vector(b.XMin,b.YMin,b.ZMin)) for x,b in zip(so,bx) if x is not big]
     c=Part.makeCompound(so); assert len(c.Faces)==len(f),(len(c.Faces),len(f)); return c,f,Part.makeCompound(ch),bad,big
 def texts(n):

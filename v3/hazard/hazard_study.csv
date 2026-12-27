@@ -3,13 +3,13 @@ People,Acid splash while changing the bottle or a tube,"1 N acid only, keyed clo
 People,Child opens the acid bottle or starts a dose,"Bottle inside the cabinet; the screen needs a code of 4 to 8 digits, with no factory code; it can only ask for safe steps",Tested on the simulated machine,4,1,"Key lock on the cabinet, chosen and on the 3D list; a way to reset a forgotten code",
 People,Child or animal falls into a crop drum,Lid ring and top plate open only with a special key; no other opening over 60 mm,Drawn in the kit's 3D model,5,1,Try it on a real drum; keep the key in the care cabinet,
 People,Someone drinks from the wand or a crop hose,"Wand gives plain water only, with air gap, vacuum breaker and check valve",Path check on the plumbing list,2,2,Label: not drinking water,
-People,Machine tips when pushed at the top while empty,"Casters 20 mm further out and a 14 kg steel plate in the base: tips at about 312 N, goal 250",Hand calculation,4,1,A real push test,
+People,Machine tips when pushed at the top while empty,"Casters 20 mm further out and a 14 kg steel plate in the base: tips at about 325 N, goal 250",Hand calculation,4,1,A real push test,
 People,Machine stops hard at a doorway threshold,Ramps for any step above 6 mm: factor 3.8 or more. On a bare 20 mm step only 1.5 to 2.8,Hand calculation,3,2,Real threshold test,
 People,Tray pulled out full tips the machine,Drain valve empties it first; stops 460 mm out; factor 3.0 with a full tray,Hand calculation,3,1,A real pull-out test with a full tray,
 People,Fingers caught by the sliding hood or tray,Slow hand movement only,Design,2,2,Finger gap of 25 mm or more at both,
 People,Stored fertilizer burns with fuel or is mixed dry,"Packs per tank, instructions",Design,4,1,"Say on every pack: keep from fuel, heat and children; never mix A with B dry",
 Electric,Short circuit in the battery cable,30 A fuse within 300 mm of the battery; lockable switch,Wiring check,4,1,Choose the fuse and holder,
-Electric,Mains fault through the adapter,Listed adapter outside the wet area; everything inside is below 35 V,Design,5,1,Plug it into an outlet with ground-fault protection,
+Electric,Mains fault through the adapter,"Sealed IP65 supply behind a drip cover, cord clamped, frame earthed, ground-fault protection in the plug; everything after the supply is below 35 V",Design,5,2,"Build it, spray it, measure earth under 0.1 ohm and trip the plug; a test laboratory must judge it",
 Electric,"Battery, charger or solar controller gives too much or too little voltage","Input guard SP-1 cuts off under 19.8 V and over 31.8 V, and stands 50 V all the time",Circuit drawn and calculated,3,1,"Build it and try it at 18, 33 and 50 V",
 Electric,Converter fails and gives too much voltage,Converter's own over-voltage cutoff,Data sheet still to be read,3,1,Confirm the cutoff level; add a clamp at 33 V if it is higher than the valves allow,
 Electric,Water gets into the control box,"Sealed box, cable glands at the bottom, box above the wet parts",Design,3,2,Spray test; drip loops on all cables,
@@ -121,6 +121,9 @@ Machine part,P-02 current sensor: dead,Controller program and hardware stops,9 s
 Machine part,Battery voltage: reads low,Controller program and hardware stops,9 simulated runs,,,Ends safely,Low battery
 Machine part,Battery: runs flat,Controller program and hardware stops,9 simulated runs,,,Ends safely,Low battery
 Machine part,TT-P box temperature: reads hot,Controller program and hardware stops,9 simulated runs,,,Ends safely,Too hot or too cold to run
+Machine part,TT-P box temperature: wire cut,Controller program and hardware stops,9 simulated runs,,,Ends safely,Too hot or too cold to run
+Machine part,TT-R room temperature: wire cut,Controller program and hardware stops,9 simulated runs,,,Ends safely,Control box fan or filter
+Machine part,SF-01 box fan: stops,Controller program and hardware stops,9 simulated runs,,,Ends safely,Control box fan or filter
 Machine part,Control box: too hot,Controller program and hardware stops,9 simulated runs,,,Ends safely,Too hot or too cold to run
 Machine part,Water temperature: reads 0 C,Controller program and hardware stops,9 simulated runs,,,Ends safely,Too hot or too cold to run
 Machine part,LS-T tray sensor: never sees water,Controller program and hardware stops,9 simulated runs,,,Ends safely,"none: no effect on the crops, or hidden until the test that covers it"

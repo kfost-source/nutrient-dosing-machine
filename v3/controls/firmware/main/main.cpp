@@ -3,6 +3,7 @@
 //   Opta I4 to I8   LSHH-M, LS-T, SR-1, S1, wand trigger S3 (through 4.7 kohm)
 //   module 1 to 4   outputs Q1 to Q8, Q9 to Q16, Q17 to Q24, Q25. The Opta's own four relays stay free
 //   module 1 I1     "all well" contact of the safety controller      I2  pressure switch PT-01
+//   module 1 I5     TT-R (the same kind of sensor as TT-P, outside under the box beside the fan) from +12 V, 2.2 kohm to 0 V
 //   module 1 I3     supply before the converter through 2.2 kohm, 2.2 kohm to 0 V      I4  TT-P (10 kohm NTC) from +12 V, 2.2 kohm to 0 V
 //   RS-485          one line for everything, 38,400 baud: SB-1, WB-1, LT-W and LT-A to C; through the isolating hub the probes on one branch and the crop kits on the other
 //   Ethernet        one short cable straight to the safety controller, never into a network      USB  the screen computer
@@ -32,7 +33,7 @@ struct Hw {
     static mbed::MBRBlockDevice part(mbed::BlockDevice::get_default_instance(), 4); disk = &part; memory = part.init() == 0; }     // the free 7 MB part of the memory chip; used without a file system: 256 KB for the state, then 5 MB for the diary
   bool read(ndmf::Pins& p) { if (!modules) return false; noInterrupts(); for (int i = 0; i < 3; i++) p.pulses[i] = pulses[i]; interrupts(); p.highDry = digitalRead(A3) == HIGH; p.trayDry = digitalRead(A4) == HIGH; p.safety = digitalRead(A5) == HIGH; p.reset = digitalRead(A6) == HIGH; p.wand = digitalRead(A7) == HIGH;
     noAnswer = false; DigitalStSolidExpansion e = OptaController.getExpansion(0); e.updateAnalogInputs(); p.osFine = e.pinVoltage(0) > 6; p.press = e.pinVoltage(1) > 6; const float low = 2.2f * 5.85f / (2.2f + 5.85f);          // the input itself is 5.85 kohm
-    p.busV = e.pinVoltage(2) * (2.2f + low) / low; float v = e.pinVoltage(3); if (v < .2f) p.boxC = 99; else { float r = low * (12 / fminf(v, 11.9f) - 1); p.boxC = 1 / (1 / 298.15f + logf(r / 10) / 3950) - 273.15f; } return !noAnswer; }   // a sensor that is not there counts as too hot
+    p.busV = e.pinVoltage(2) * (2.2f + low) / low; auto ntc = [&](int k) { float v = e.pinVoltage(k); if (v < .2f) return 99.f; float r = low * (12 / fminf(v, 11.9f) - 1); return 1 / (1 / 298.15f + logf(r / 10) / 3950) - 273.15f; }; p.boxC = ntc(3); p.roomC = ntc(4); return !noAnswer; }   // a sensor that is not there counts as too hot
   // every module is written and then asked something, because a write alone is not answered
   bool write(const bool* q) { if (!modules) return false; noAnswer = false; for (int m = 0; m < 4; m++) { DigitalStSolidExpansion e = OptaController.getExpansion(m); if (!e) return false; for (int k = 0; k < 8; k++) { int n = m * 8 + k; e.digitalWrite(k, n < ndmf::NQ && q[n] ? HIGH : LOW); } e.updateDigitalOutputs(); e.updateDigitalInputs(); } return !noAnswer; }
   void send(int, const uint8_t* b, int n) { while (RS485.available()) RS485.read(); RS485.noReceive(); RS485.beginTransmission(); RS485.write(b, n); RS485.endTransmission(); RS485.receive(); }

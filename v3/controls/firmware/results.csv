@@ -20,3 +20,4 @@ L-18,"Hose off at a crop, water on the floor beside it, level tube reads wrong: 
 L-19,"Crop level before and after a delivery comes from a fresh measurement",PASS,"the kit measures on request and does not water meanwhile; it was out by less than 2% of the tank in three deliveries"
 L-20,"The diary of a peak day, read over the screen cable, then a power cut",PASS,"182 entries: every one of the 20 batches, each hour, each crop; at this pace it holds 874 days; after the cut it goes on without a gap"
 L-21,"The diary is written round two and a half times, with power cuts in the middle of entries",PASS,"162192 entries kept and in order after 111 cuts; each cut costs one entry at most, 44 unreadable; nothing is ever written over"
+L-22,"Fan check through both temperature sensors, then the wire of the room sensor is cut",PASS,"both read right within 0.5 C; message 600 s after the box got 13 C warmer than the room, gone after the repair, and again 600 s after the cut"

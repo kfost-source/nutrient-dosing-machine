@@ -2,9 +2,24 @@
 
 No version has been built, tested on hardware or certified.
 
+## New 3D model, 26 December 2026
+
+The FreeCAD, Blender and STEP files, drawings, wiring diagrams, parts list and guides now describe the same new model. The model in Onshape was imported again the same day and shows it too: [what matches and what does not](v3/cad/matched-pair/README.md).
+
+- closed 25 x 25 x 2.5 mm top tubes with welded bosses under the lifting eyes, a filter fan and an outlet filter on the control box, and ramps for steps over 6 mm
+- an alarm when the control box gets much warmer than the room, with a second temperature sensor beside the fan
+- sealed 24 V power supply Mean Well HEP-480-24A with its own entry box, drip cover and divider, in place of the open-air adapter
+- published sizes for five parts that were assumed before, and the seven corrected circuit boards
+- 99 drawing sheets instead of 88. Part numbers that changed: [list](v3/cad/layout-3/changed_part_numbers.csv)
+- 168.5 kg empty and 227.9 kg full instead of 162.5 and 221.9, still 997.1 mm long
+- **emergency stop corrected:** the fuse block chosen before (Blue Sea 5026) has one common feed, so pumps and valves would have stayed live after a stop. Now Blue Sea 5032 with two separate groups, and fuse F10 in a holder of its own
+- about $7,580 each at 1,000 units and $18,920 for one prototype
+
+The strength and heat calculation was repeated with the sealed supply. Still to do: ask the maker of contactors K1 and K2 for their largest wire and direct-current rating, and have an electrician or test laboratory look at the mains side. All details: [changes](v3/cad/layout-3/changes-26-december.md).
+
 ## Circuit boards, 24 December 2026
 
-**Do not order any of our own boards yet.** A review found faults in seven of them. The corrected boards are in [`v3/electronics/next-revision/`](v3/electronics/next-revision/). No engineer has checked them, and the 3D models still show the older ones.
+**Do not order any of our own boards yet.** A review found faults in seven of them. The corrected boards are in [`v3/electronics/`](v3/electronics/), and since 26 December 2026 in the 3D model too. No engineer has checked them.
 
 - SB-1: the current of the water pumps is measured by a resistor and an amplifier, not by the driver chip
 - WB-1, LT, LT-W, NB-K, OS-1 and PLC-1: the LM2936 supply chips get the output resistance their maker asks for

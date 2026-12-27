@@ -29,7 +29,7 @@ def main():
     me = {}
     for j in J['shapes']:
         z = np.load('%s/%s.npz' % (WORK, j['s'])); p, f, c = z['p'], z['f'], z['c']; m = bpy.data.meshes.new(j['s'])
-        m.vertices.add(len(p)); m.vertices.foreach_set('co', (np.round(p / 1000 * 2 ** 19) / 2 ** 19).astype('f4').ravel())   # steps of 0.002 mm: a much smaller file
+        m.vertices.add(len(p)); m.vertices.foreach_set('co', (np.round(p / 1000 * 2 ** 18) / 2 ** 18).astype('f4').ravel())   # steps of 0.004 mm: a much smaller file
         m.loops.add(f.size); m.loops.foreach_set('vertex_index', f.ravel()); m.polygons.add(len(f)); m.polygons.foreach_set('loop_start', np.arange(0, f.size, 3, dtype='i4'))
         m.polygons.foreach_set('material_index', c); m.polygons.foreach_set('use_smooth', np.ones(len(f), bool)); m.update(calc_edges=True); m.set_sharp_from_angle(angle=math.radians(28))
         for k in z['fins']: m.materials.append(rlib.mat(str(k)))

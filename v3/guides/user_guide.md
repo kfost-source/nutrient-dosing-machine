@@ -14,7 +14,9 @@ It looks at every crop tank. When one needs more, it weighs water into its mixin
 - Goggles and gloves for every bottle change and for cleaner. They are in the care cabinet behind the screen.
 - The key of the acid cover and the special key of the crop drums stay with an adult.
 - The big red button stops all pumps and valves at once. The crop kits keep watering with what is already in their tanks.
-- The machine plugs into an outlet with ground-fault protection.
+- The plug of the machine has ground-fault protection. Press its test button once a month: it must cut the power. Then press reset. If it does not trip, do not use the machine.
+- The main switch does not switch off the power supply under the control box. **Pull the wall plug** before you open or clean the screen end.
+- Never use an extension cord that lies in water, and keep the plug off the floor.
 
 **If acid gets on you:** rinse with plenty of running water for 15 minutes and take off wet clothes. Eyes: rinse for 15 minutes and get medical help at once. Swallowed: rinse the mouth, do not bring it up again, get medical help at once. **Spilled acid or pH up:** wipe up with plenty of water, one after the other, never both together.
 
@@ -75,13 +77,15 @@ Each cap has its own shape. If a bottle ran completely dry, fill its tube again:
 ## Once a month
 The machine reminds you and stops making batches when these are late: calibration at once, the safety test after one week.
 
+**Fan of the control box.** Hold a strip of paper at the fan under the box: the air must pull it on. Take out both filter mats, under the box and high on its side, and shake or rinse them. Put them back dry. If the screen says **Control box fan or filter** in between, do this at once.
+
 **Calibrate, page Calibrate.** Fresh buffer in the cups on the work top: pH 4, pH 7, and the EC standard of 1.41 mS/cm. Never pour used buffer back.
 1. Press **Start**. Take the five probes out one at a time and rinse each in the RINSE cup.
 2. pH probes: in the pH 4 cup press **Read 4**, rinse, in the pH 7 cup press **Read 7**.
 3. EC probes: in the EC cup press **Read, 1.41 solution**.
 4. Put them all back, tight, and press **Finish**. A pH probe must never dry out: the STORE cup holds storage solution.
 
-**Safety test, same page.** Press **Start the safety test**, then lift the float in the mixing tank, wet the sensor in the drip tray and dry it again, press the red button and turn it to release. When all three say Works, press **Finish**. Then press Reset.
+**Safety test, same page.** Press **Start the safety test**, then lift both floats in the mixing tank, one after the other, wet the sensor in the drip tray and dry it again, press the red button and turn it to release. With float 1 lifted, no water may run into the mixing tank, even when the machine asks for it: that shows that relay K-6 and valve FV-01 still close. When all three say Works, press **Finish**. Then press Reset.
 
 **Clean, page Fill and clean.**
 1. Goggles, face shield and gloves. Pour a peroxide cleaner for food equipment into the mixing tank, the amount its label gives for 10 L. Which cleaner and how much still has to be proven on this machine.
@@ -107,9 +111,9 @@ The machine does not start by itself. Press **OK** on the message. A half-made b
 
 ## Moving it
 1. Page Fill and clean, **Park to move it**. It works only when the mixing tank is empty.
-2. Close the house tap, take off the house hose, unplug the machine, empty the drip tray and push it in.
+2. Close the house tap, take off the house hose, unplug the machine, hang the cord on its two cleats, empty the drip tray and push it in.
 3. Take off the crop hoses and the cable to the kits.
-4. Unlock all four casters. Two people, slowly, by the handles, and over thresholds straight on. For any step above 6 mm lay the four ramps from under the drip tray, two before it and two behind it, one pair in each wheel track. Full, it weighs about 222 kg: move it with empty stock tanks if you can. Never on a slope or stairs, never lift it by a handle.
+4. Unlock all four casters. Two people, slowly, by the handles, and over thresholds straight on. For any step above 6 mm lay the four ramps from under the drip tray, two before it and two behind it, one pair in each wheel track. Full, it weighs about 228 kg: move it with empty stock tanks if you can. Never on a slope or stairs, never lift it by a handle.
 5. Lock all four casters, connect everything, press **End parking**.
 
 ## Winter or a long break
@@ -190,6 +194,7 @@ If the message "A circuit board does not answer" names an output module or the m
 | Batch came out too weak | It was still too weak after topping up A, B and C together. | Check that the packs dissolved and were filled to the right line. Then calibrate the EC probe. |
 | Batch too strong | The scale saw more stock arrive than was asked for. | The batch goes to drain. If it repeats, replace that pump's tube. |
 | Cleaner may still be inside | The last rinse did not read like plain water. | Run the cleaning cycle again with no cleaner. |
+| Control box is too hot | The air at the controller is above 55 C. Its parts are made for 50 C. | Switch the machine off at the main switch and let it cool. Then check the fan and both filter mats. |
 | Crop tank did not rise as expected | The crop tank's level does not match the amount sent. | Look for a slow leak at the hose, then check the dip tube. |
 | Daily limit reached | The zone has had its largest safe amount today. | Look at the plants and the zone sensors before raising the limit. |
 | Dilution water stopped | Concentrate was shut off because plain water stopped. | Check the water pump and the water tank. |
@@ -214,6 +219,7 @@ If the message "A circuit board does not answer" names an output module or the m
 |---|---|---|
 | Calibration was not accepted | The reading was too far from the buffer's value. | Use fresh buffer and rinse the probe. Replace it if this repeats. |
 | Cleaning is due | The mixing tank and lines were last cleaned more than 30 days ago. | Open Fill and clean, then Cleaning cycle. It takes about 35 minutes, mostly by itself. |
+| Control box fan or filter | The control box is warmer than it should be for this room, or one of its two temperature sensors does not answer. | Check that the fan under the box turns and clean both filter mats. Keep the sun off the door. The message goes away by itself. |
 | Fine acid pump needs a look | It moved a different amount of acid than it was told to. | Check its tube, then press OK. Until then the pH ends a little high, as it would without this pump. |
 | First start is not finished | This machine has not been set up completely, or a new board was put in. | Open First start and do the steps that are still open. |
 | Low battery | Supply is below 22.0 V. | New batches are paused until the battery recovers. |

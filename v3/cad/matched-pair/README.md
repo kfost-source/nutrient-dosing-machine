@@ -3,42 +3,49 @@
 Version 3 of the Nutrient Dosing Machine as one FreeCAD file and one Blender file with the same content. It is a design on paper: nothing
 has been built.
 
-![The same view in FreeCAD and in Blender](side_by_side.jpg)
+![The machine, rendered from the same source](../../pictures/layout-3/02-finished-screen-end.jpg)
 
 | File | What it is |
 |---|---|
 | `NDM-V3_machine.FCStd` | the machine for FreeCAD 26.3, with exact surfaces |
 | `NDM-V3_machine.blend` | the same machine for Blender 5.3, with materials, lights and six cameras |
-| `NDM-V3_machine_step.zip` | the same machine as a STEP file for Onshape and other CAD programs: all 2,101 parts, 39 groups and colors. It has no picture on the touch screen |
+| `NDM-V3_machine_step.zip` | the same machine as a STEP file for Onshape and other CAD programs: all 2,164 parts, 40 groups and colors. Doors and tubes are see-through. It has no picture on the touch screen |
 | `match_summary.txt` | the result of the comparison |
 | `match_report.csv` | the comparison of every part, one line each |
 | `1_make_freecad.py`, `2_make_blender.py`, `3_check_pair.py`, `4_make_step.py`, `pairlib.py` | the scripts that made and compared the files |
 
 ## What "match" means here
 
-- Both files hold the same 2,102 objects: 2,101 parts and the picture on the touch screen. They have the same names and the same 39 groups.
+- Both files hold the same 2,165 objects: 2,164 parts and the picture on the touch screen. They have the same names and the same 40 groups.
+- A part keeps its number from one version to the next. A removed part leaves a gap; new parts start at P2103. The list is `../layout-3/part_numbers.json`, and what changed on
+  26 December 2026 is in `../layout-3/changed_part_numbers.csv`.
 - Every part sits in the same place, has the same colors, and carries the same data: system, source of its size, finish and mass.
 - **Curved surfaces are not identical, and can't be.** FreeCAD stores exact curves, and Blender stores flat triangles. The largest gap found is
   0.1 mm. On half of the parts it is about 0.03 mm or less. For making parts, use the FreeCAD file or the drawings.
 - The gap is measured at up to 6,000 points per shape in each direction, not everywhere.
 - FreeCAD works in millimetres and Blender in metres. Blender shows millimetres.
 
-The liquids in the tanks are in neither file. Two 12 V converters and the isolating hub, about 0.2 kg together, are missing from the
-design's 3D model and so from both files.
+The liquids in the tanks are in neither file.
 
 ## The model in Onshape
 
-The same machine is in Onshape as a [public document](https://cad.onshape.com/documents/565ec85134cf242235818f8d/w/669a0ecbc554dbd287f2c6ec/e/680f4db224644bc14c1c04b0),
-imported from the STEP file on 23 December 2026. Compared with the FreeCAD file through Onshape's own numbers:
+The same machine is in Onshape as a [public document](https://cad.onshape.com/documents/6400a986b7bf7aa4e30c066f/w/1ce533d4e5fc6d3a2c908213/e/273a1897f3fa25fa31ae5b4a),
+imported from the STEP file on 26 December 2026. `onshape.jpg` shows it. Compared with the FreeCAD file through Onshape's own numbers:
 
-- All 2,101 parts are there, made of 4,069 solid pieces, in the same 39 groups. Every piece sits within 0.0001 mm of its place.
-- The overall size is the same: 997.05 x 609.50 x 1,079.50 mm.
-- Colors match, and doors and tubes are see-through. The exception is 10 small components on two circuit boards inside the machine, which are partly light blue.
-- **33 of the 862 shapes, used 111 times, are not clean copies.** Onshape marks 22 of them as faulty, mostly elbows, screws and three top
-  frame tubes. In 13, volume or surface differs by more than 0.5 %, at most 7 %. They look right. Don't make parts from these in Onshape.
-- The labels on two bottles show stripes, because the label and the bottle share one surface.
-- A part used once has its full name, such as `P0000 Base rail front`. A part used often has its name and shape number, such as `Screw M6x45 (S287)`.
-- Changes in the FreeCAD file don't reach Onshape by themselves. Import the new STEP file again. The first import took more than 40 minutes.
+- All 2,164 parts are there, made of 4,095 solid pieces, in the same 40 groups. Every piece sits within 0.0001 mm of its place.
+- The overall size is the same: 997.05 x 609.50 x 1,079.50 mm. Onshape's own bounding box may say 997.44 mm, because it draws a loose box
+  around the bent mains cord. The cord itself is the same size in both.
+- Colors match, and doors and tubes are see-through. The exception is 10 small components on two circuit boards inside the machine, which
+  have some faces in a wrong color.
+- **32 of the 888 shapes, used 100 times, are not clean copies.** Onshape marks 19 of them as faulty, mostly elbows and screws, and the wand
+  hose. In 16, volume or surface differs by more than 0.5 %, at most 12 % (the lead of the power supply). Three are in both lists.
+  They look right. Don't make parts from these in Onshape.
+- The labels on two bottles show stripes on the screen in Onshape.
+- The picture on the touch screen is missing, because STEP files can't hold pictures.
+- A part used once has its full name, such as `P0000 Base rail front`. A part used often has its name and shape number, such as `Screw M6x45 (S281)`.
+- Changes in the FreeCAD file don't reach Onshape by themselves. Import the new STEP file again. This import took less than an hour.
+
+The [Onshape document of 23 December 2026](https://cad.onshape.com/documents/565ec85134cf242235818f8d) shows the machine before the changes and is out of date.
 
 ## Make them again after a design change
 
