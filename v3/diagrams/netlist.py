@@ -1,7 +1,8 @@
 """Version 3 connections as data: tubes, power branches, signals. draw.py draws from the same tags and check.py tests the rules on these lists.
 Wire and fuse sizes are first choices from the calculated loads, not a certified electrical design."""
 # from, to, line tag, tube inside diameter mm, what is in it
-TUBES=[l.split('|') for l in '''House tap|SV-S|W1|12.7|water
+TUBES=[l.split('|') for l in '''House tap|BF-1|W1|12.7|water
+BF-1|SV-S|W1|12.7|water
 SV-S|BH-02|W2 hose|12.7|water
 BH-02|ST-01|W3|12.7|water
 ST-01|IV-01|W3|12.7|water
@@ -43,11 +44,11 @@ DP-B|MX-01|L-DB|3.2|stock B
 TK-C|HV-C|L-SC|3.2|stock C
 HV-C|DP-C|L-SC|3.2|stock C
 DP-C|MX-01|L-DC|3.2|stock C
-BT-D|DP-D|L-SD|1.6|acid
+BT-D|DP-D|L-SD|2.4|acid
 DP-D|MX-01|L-DD|1.6|acid
 BT-D|DP-F|L-SF|1.6|acid
 DP-F|J-F|L-DF|1.6|acid
-BT-E|DP-E|L-SE|1.6|EC stock
+BT-E|DP-E|L-SE|2.4|EC stock
 DP-E|MX-01|L-DE|1.6|EC stock
 BT-U|DP-U|L-SU|1.6|pH up
 DP-U|J-U|L-DU|1.6|pH up'''.split('\n')]
@@ -59,9 +60,9 @@ SHUT={'SV-S','IV-01','FV-01','CV-01','RV-01','SV-01','WV-01'}|{'ZV-%d'%i for i i
 BR=[('F1','always on',4,18,2,26,'Controller, pump and light board, probes, screen, box fan SF-01, beacon, horn, lights'),
 ('F2','always on',1,20,2,4,'Safety board OS-1 with AT-03, AT-04, K4 and K5'),
 ('F3','always on',4,18,20,64,'Crop-zone kits: socket X20, cable to six kits'),
-('F4','always on',1,20,2,4,'Safety relay SR-1; in the prototype also WD-1'),
-('F5','after K1 and K2',5,16,2,65,'Batch pump P-01 through its speed driver'),
-('F6','after K1 and K2',5,16,2,65,'Water pump P-02 through its speed driver'),
+('F4','always on',1,20,2,12,'Safety relay SR-1 and the coils of K1 and K2, 4 W each; in the prototype also WD-1'),
+('F5','after K1 and K2',4,16,2,65,'Batch pump P-01 through its speed driver'),
+('F6','after K1 and K2',4,16,2,65,'Water pump P-02 through its speed driver'),
 ('F7','after K1 and K2',3,18,2,29,'Stock pumps DP-A, DP-B, DP-C, DP-E: one at a time'),
 ('F8','after K1 and K2',3,18,3,35,'Valves SV-S, IV-01, FV-01, CV-01, RV-01, WV-01, ZV-1 to ZV-9'),
 ('F9','after K1 and K2',2,18,2,12,'Air pumps AP-01, AP-02, AP-03'),
@@ -74,11 +75,11 @@ FEED=[('Bus 1','block F-1, left group','always on',['F1','F2','F3','F4'],6,80),
 ('Bus 3','holder F-10','after K1, K2 and K4',['F10'],1,30)]
 # Main 24 V wires before the fuses, + and 0 V alike. AN ELECTRICIAN MUST CONFIRM THESE SIZES AND LUGS.
 # name, from and to, protected or limited by, most A that can flow for long, wire AWG, one-way length m (estimate), + and 0 V both carry it, peak W, lands on
-MAIN=[('M1','Battery through F0 to QS-1','30 A fuse F0',30,10,2,1,244,'ring lugs on the 3/8 in studs of QS-1. Only if a battery is used; never together with PS-01, whose own two cables of 17 AWG land here instead, each on its own lugs'),
-('M2','QS-1 to CB-1 to SP-1','SP-1 cuts off at 20 to 30 A, CB-1 is 20 A',30,10,.8,1,244,'3/8 in ring lug at QS-1, ferrule in CB-1 (takes 18 to 4 AWG), M4 ring lug on SP-1. 0 V goes straight from the supply to SP-1'),
-('M3','SP-1 to PS-02','SP-1 cuts off at 20 to 30 A, CB-1 is 20 A',30,10,.6,1,244,'M4 ring lugs on SP-1, ferrules in PS-02 (its maker allows 10 AWG for 30 A, 5 mm stripped)'),
-('M4','PS-02 to Bus 1, the left + stud of the fuse block','PS-02 limits itself to 135%',27,10,.6,1,224,'ferrules in PS-02, #10 ring lugs on the left + stud and the 0 V stud of the fuse block'),
-('M5','Bus 1 to K1 to K2 to Bus 2, the right + stud','the fuses after it add up to 22 A',22,12,.8,0,201,'#10 ring lugs on the two + studs of the fuse block, ferrules in K1 and K2. OPEN, ask the maker of K1 and K2: largest wire size, and the direct-current rating at 24 V. They are rated 20 A for long on alternating current; the real load is about 10 A, but the fuses after them add up to 22 A'),
+MAIN=[('M1','Battery through F0 to QS-1','30 A fuse F0',30,10,2,1,252,'ring lugs on the 3/8 in studs of QS-1. Only if a battery is used; never together with PS-01, whose own two cables of 17 AWG land here instead, each on its own lugs'),
+('M2','QS-1 to CB-1 to SP-1','SP-1 cuts off at 20 to 30 A, CB-1 is 20 A',30,10,.8,1,252,'3/8 in ring lug at QS-1, ferrule in CB-1 (takes 18 to 4 AWG), M4 ring lug on SP-1. 0 V goes straight from the supply to SP-1'),
+('M3','SP-1 to PS-02','SP-1 cuts off at 20 to 30 A, CB-1 is 20 A',30,10,.6,1,252,'M4 ring lugs on SP-1, ferrules in PS-02 (its maker allows 10 AWG for 30 A, 5 mm stripped)'),
+('M4','PS-02 to Bus 1, the left + stud of the fuse block','PS-02 limits itself to 135%',27,10,.6,1,232,'ferrules in PS-02, #10 ring lugs on the left + stud and the 0 V stud of the fuse block'),
+('M5','Bus 1 to K1 to K2 to Bus 2, the right + stud','the fuses after it add up to 20 A',20,12,.8,0,201,'#10 ring lugs on the two + studs of the fuse block, ferrules in K1 and K2 (Siemens 3RT2017-1BB42, which take two wires up to 12 AWG). The maker rates them 20 A at 24 V direct current; the real load is about 10 A'),
 ('M6','Bus 2 to K4 to F10','fuse F10, 2 A, after it',2,14,.6,0,20,'#10 ring lug on the right + stud, ferrules in the socket of K4 (its contact terminals take 20 to 12 AWG by the maker) and in holder F-10 (28 to 10 AWG)')]
 # code name in ndm3_core.h, terminal, tag, what it does
 OUT=[l.split('|') for l in '''source|Q1|SV-S|Water shutoff at the house tap, through K5

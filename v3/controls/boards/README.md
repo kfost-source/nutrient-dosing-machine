@@ -2,7 +2,7 @@
 Everything a board decides, in portable C++11 without heap. Tested on a PC and in the simulated machine only. No board has run any of it.
 - boards.h: data line B1 with its check sums, pump and light board SB-1 (Sb1), scale board WB-1 (Wb1), level strips LT and LT-W (Strip), and the controller's side of the line (B1Master)
 - boards2.h: safety board OS-1 with its link to the controller (Os1, OsLink), crop kit board NB-K (NbK, round ../../zone-kit/zone_kit.h)
-- test_boards.cpp: 62 tests of the boards on their own
+- test_boards.cpp: 65 tests of the boards on their own
 - bridge.h: turns the controller's orders and readings into messages and back; shared by the simulation and the real program in ../firmware
 - rig.h: puts the board programs between the controller and the simulated machine, so every case in ../sim and ../../hazard goes through real messages, with the delays of the real boards
 

@@ -55,7 +55,7 @@ s.ins(530,515,'AT-01A',19); s.ins(572,515,'AT-01B',19); s.ins(614,515,'AT-02',19
 # concentrate out
 s.l([(615,745),(985,745)],C['conc'],5); s.ins(690,745,'FT-02'); s.valve(775,745,'CV-01'); s.chk(850,745,'CK-C')
 # water in
-s.l([(30,900),(395,900),(395,868)],C['water'],5,0); s.l([(395,900),(395,850),(445,850),(445,872)],C['water'],5); s.t(30,868,'House tap',13,b=1); s.valve(95,900,'SV-S',note='at the tap'); s.box(162,890,24,20,'#e9edef'); s.tag(174,930,'BH-02'); s.add(f'<path d="M205 890h26l-6 20h-14z" fill="#fff" stroke="{C["ink"]}" stroke-width="1.8"/>'); s.tag(218,930,'ST-01'); s.valve(280,900,'IV-01'); s.ins(340,900,'FT-01')
+s.l([(30,900),(395,900),(395,868)],C['water'],5,0); s.l([(395,900),(395,850),(445,850),(445,872)],C['water'],5); s.t(30,868,'House tap',13,b=1); s.box(34,889,26,22,'#fff'); s.l([(47,911),(47,921)],C['water'],2); s.tag(47,936,'BF-1'); s.valve(105,900,'SV-S',note='at the tap'); s.box(162,890,24,20,'#e9edef'); s.tag(174,930,'BH-02'); s.add(f'<path d="M205 890h26l-6 20h-14z" fill="#fff" stroke="{C["ink"]}" stroke-width="1.8"/>'); s.tag(218,930,'ST-01'); s.valve(280,900,'IV-01'); s.ins(340,900,'FT-01')
 s.tank(420,890,130,100,'TK-W',C['water'],.72,'water tank, 3.7 L'); s.t(456,868,'air gap',11,c=C['mu']); s.ins(405,960,'LT-W',18); s.l([(440,990),(440,1025),(345,1025)],C['water'],2.5); s.t(338,1029,'overflow hose',11,'end',c=C['mu'])
 s.l([(550,960),(596,960)],C['water'],5); s.pump(618,960,'P-02','water pump'); s.l([(638,960),(985,960),(985,745)],C['water'],5,0)
 s.add(f'<circle cx="660" cy="960" r="6" fill="{C["water"]}"/>')

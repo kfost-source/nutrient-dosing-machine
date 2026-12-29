@@ -1818,7 +1818,7 @@
 				)
 			)
 		)
-		(property "Value" "0.62 1W"
+		(property "Value" "0.22 1W"
 			(at 0 1.83 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1854,7 +1854,7 @@
 				)
 			)
 		)
-		(property "MPN" "any, 0.62 ohm 1% 1 W 1206"
+		(property "MPN" "any, 0.22 ohm 1% 1 W 1206"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5816,7 +5816,7 @@
 				)
 			)
 		)
-		(property "Value" "SMAJ33A"
+		(property "Value" "SMAJ26A"
 			(at 0 2.6 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5854,7 +5854,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMAJ33A"
+		(property "MPN" "SMAJ26A"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6086,7 +6086,7 @@
 				)
 			)
 		)
-		(property "Value" "0.62 1W"
+		(property "Value" "0.22 1W"
 			(at 0 1.83 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6122,7 +6122,7 @@
 				)
 			)
 		)
-		(property "MPN" "any, 0.62 ohm 1% 1 W 1206"
+		(property "MPN" "any, 0.22 ohm 1% 1 W 1206"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6482,7 +6482,7 @@
 				)
 			)
 		)
-		(property "Value" "0.33 1W"
+		(property "Value" "0.2 1W"
 			(at 0 1.83 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6518,7 +6518,7 @@
 				)
 			)
 		)
-		(property "MPN" "any, 0.33 ohm 1% 1 W 1206"
+		(property "MPN" "any, 0.2 ohm 1% 1 W 1206"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9087,7 +9087,7 @@
 				)
 			)
 		)
-		(property "Value" "16.5k"
+		(property "Value" "20k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9123,7 +9123,7 @@
 				)
 			)
 		)
-		(property "MPN" "any, 16.5k 1% 0603"
+		(property "MPN" "any, 20k 1% 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12405,7 +12405,7 @@
 				)
 			)
 		)
-		(property "Value" "18.7k"
+		(property "Value" "17.4k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12441,7 +12441,7 @@
 				)
 			)
 		)
-		(property "MPN" "any, 18.7k 1% 0603"
+		(property "MPN" "any, 17.4k 1% 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13197,7 +13197,7 @@
 				)
 			)
 		)
-		(property "Value" "0.62 1W"
+		(property "Value" "0.22 1W"
 			(at 0 1.83 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13233,7 +13233,7 @@
 				)
 			)
 		)
-		(property "MPN" "any, 0.62 ohm 1% 1 W 1206"
+		(property "MPN" "any, 0.22 ohm 1% 1 W 1206"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24377,7 +24377,7 @@
 				)
 			)
 		)
-		(property "Value" "SMCJ33A"
+		(property "Value" "SMCJ26A"
 			(at 0 4.2 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -24415,7 +24415,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMCJ33A"
+		(property "MPN" "SMCJ26A"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26678,7 +26678,7 @@
 				)
 			)
 		)
-		(property "Value" "SMCJ33A"
+		(property "Value" "SMCJ26A"
 			(at 0 4.2 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -26716,7 +26716,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMCJ33A"
+		(property "MPN" "SMCJ26A"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27943,7 +27943,7 @@
 				)
 			)
 		)
-		(property "Value" "SMAJ33A"
+		(property "Value" "SMAJ26A"
 			(at 0 2.6 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -27981,7 +27981,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMAJ33A"
+		(property "MPN" "SMAJ26A"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28411,7 +28411,7 @@
 				)
 			)
 		)
-		(property "Value" "0.33 1W"
+		(property "Value" "0.2 1W"
 			(at 0 1.83 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -28447,7 +28447,7 @@
 				)
 			)
 		)
-		(property "MPN" "any, 0.33 ohm 1% 1 W 1206"
+		(property "MPN" "any, 0.2 ohm 1% 1 W 1206"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28609,7 +28609,7 @@
 				)
 			)
 		)
-		(property "Value" "0.33 1W"
+		(property "Value" "0.2 1W"
 			(at 0 1.83 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -28645,7 +28645,7 @@
 				)
 			)
 		)
-		(property "MPN" "any, 0.33 ohm 1% 1 W 1206"
+		(property "MPN" "any, 0.2 ohm 1% 1 W 1206"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34802,7 +34802,7 @@
 				)
 			)
 		)
-		(property "Value" "SMCJ33A"
+		(property "Value" "SMCJ26A"
 			(at 0 4.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34840,7 +34840,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMCJ33A"
+		(property "MPN" "SMCJ26A"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -39049,7 +39049,7 @@
 				)
 			)
 		)
-		(property "Value" "0.33 1W"
+		(property "Value" "0.2 1W"
 			(at 0 1.83 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -39085,7 +39085,7 @@
 				)
 			)
 		)
-		(property "MPN" "any, 0.33 ohm 1% 1 W 1206"
+		(property "MPN" "any, 0.2 ohm 1% 1 W 1206"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -46846,7 +46846,7 @@
 				)
 			)
 		)
-		(property "Value" "SMAJ33A"
+		(property "Value" "SMAJ26A"
 			(at 0 2.6 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -46884,7 +46884,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMAJ33A"
+		(property "MPN" "SMAJ26A"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -47314,7 +47314,7 @@
 				)
 			)
 		)
-		(property "Value" "SMAJ33A"
+		(property "Value" "SMAJ26A"
 			(at 0 2.6 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -47352,7 +47352,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMAJ33A"
+		(property "MPN" "SMAJ26A"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -49320,7 +49320,7 @@
 				)
 			)
 		)
-		(property "Value" "0.62 1W"
+		(property "Value" "0.22 1W"
 			(at 0 1.83 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -49356,7 +49356,7 @@
 				)
 			)
 		)
-		(property "MPN" "any, 0.62 ohm 1% 1 W 1206"
+		(property "MPN" "any, 0.22 ohm 1% 1 W 1206"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -51849,7 +51849,7 @@
 				)
 			)
 		)
-		(property "Value" "16.5k"
+		(property "Value" "20k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -51885,7 +51885,7 @@
 				)
 			)
 		)
-		(property "MPN" "any, 16.5k 1% 0603"
+		(property "MPN" "any, 20k 1% 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -55103,7 +55103,7 @@
 				)
 			)
 		)
-		(property "Value" "18.7k"
+		(property "Value" "17.4k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -55139,7 +55139,7 @@
 				)
 			)
 		)
-		(property "MPN" "any, 18.7k 1% 0603"
+		(property "MPN" "any, 17.4k 1% 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -56908,7 +56908,7 @@
 			)
 		)
 	)
-	(gr_text "SB-1 rev B   pumps and lights"
+	(gr_text "SB-1 rev C   pumps and lights"
 		(at 47 60.4 0)
 		(layer "F.SilkS")
 		(uuid "af488631-89fe-47d2-b2de-a932f87e060a")

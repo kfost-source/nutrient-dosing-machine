@@ -13,11 +13,11 @@ PASS  SP-1: every part has a part number or a value to buy by
 PASS  SP-1: every part has a land pattern
 PASS  SP-1: every capacitor on a 24 V line stands 50 V or more
 PASS  SP-1: every chip supply has a capacitor: 0 chips
-PASS  PLC-1: no wire that goes to one place only: 214 nets, 287 parts
+PASS  PLC-1: no wire that goes to one place only: 216 nets, 296 parts
 PASS  PLC-1: every part has a part number or a value to buy by
 PASS  PLC-1: every part has a land pattern
 PASS  PLC-1: every capacitor on a 24 V line stands 50 V or more
-PASS  PLC-1: every chip supply has a capacitor: 17 chips
+PASS  PLC-1: every chip supply has a capacitor: 19 chips
 PASS  OS-1: no wire that goes to one place only: 130 nets, 130 parts
 PASS  OS-1: every part has a part number or a value to buy by
 PASS  OS-1: every part has a land pattern
@@ -90,7 +90,7 @@ PASS  Every plug on data line B1 has the same order: ['24V', 'GND', 'B1_A', 'B1_
 PASS  SB-1: a plug for power, data or lights fits no pump socket and no other place: 6 kinds of plug
 PASS  Lights: SB-1 and LD-1 plugs match
 PASS  PLC-1 switches exactly the outputs Q1 to Q25 of the wiring diagrams, Q24 is the watchdog pulse: 24 outputs and the pulse
-PASS  PLC-1 has every input of the wiring diagrams; pump currents come from SB-1. Still without a plug: U7, room sensor TT-R of the fan alarm: 15 inputs
+PASS  PLC-1 has every input of the wiring diagrams; pump currents come from SB-1: 15 inputs
 PASS  NB-K: power, pumps, probes, level and flow plugs all differ, so the pump cannot be put on a socket that is always live: 5 kinds of plug
 PASS  PLC-1: no plug fits a socket where it could do harm: 15 kinds of plug; those of one kind are contacts, sensors or the same line
 PASS  OS-1: no plug fits a socket where it could do harm: 7 kinds of plug; those of one kind are contacts, sensors or the same line
@@ -106,10 +106,10 @@ PASS  OS-1: watchdog A lets go between one missed pulse and 1 s: 0.63 to 0.89 s
 PASS  OS-1: watchdog B lets go between one missed pulse and 1 s (circuit simulation, ngspice): 0.62 to 0.91 s over 1024 runs
 PASS  SB-1: pump timer longer than the longest real dose (96 s in simulation): 188 s, 160 to 217
 PASS  SB-1: motor current DP-A under the 1.5 A of the driver: 1.20 A
-PASS  SB-1: motor current DP-E under the 1.5 A of the driver: 0.70 A
-PASS  SB-1: motor current DP-U under the 1.5 A of the driver: 0.40 A
-PASS  SB-1: motor current DP-F under the 1.5 A of the driver: 0.40 A
-PASS  SB-1: motor current DP-D under the 1.5 A of the driver: 0.70 A
+PASS  SB-1: motor current DP-E under the 1.5 A of the driver: 1.20 A
+PASS  SB-1: motor current DP-U under the 1.5 A of the driver: 1.00 A
+PASS  SB-1: motor current DP-F under the 1.5 A of the driver: 1.00 A
+PASS  SB-1: motor current DP-D under the 1.5 A of the driver: 1.20 A
 PASS  All voltage readings stay under 3.3 V when a supply reads 33 V
 PASS  LT and LT-W: the short strip has the same circuit as the long one: 31 parts
 PASS  LD-1 and LR-1: LED current, the same in all lights: 17 mA
@@ -118,7 +118,7 @@ PASS  LR-1: six LEDs in one row, the right way round
 PASS  LS-T: dry, wet, cut and shorted read differently: dry 2.7 V, wet below 1.6 V, cut 3.3 V, shorted 0 V
 PASS  Wand trigger: 5 mA at most with both wires shorted, and still a clear signal: 5.1 mA, 2.9 V
 PASS  PLC-1: 15uH converter to +3V3, settings against its data sheet: 3.33 V, 399 kHz, on for 261 ns at 32 V, ripple 0.48 A, control loop crosses at 20 to 39 kHz with at least 68 degrees in hand
-PASS  PLC-1: 10uH converter to +5V_PI, settings against its data sheet: 5.09 V, 399 kHz, on for 398 ns at 32 V, ripple 1.00 A, control loop crosses at 14 to 28 kHz with at least 70 degrees in hand
+PASS  PLC-1: 10uH converter to +5V_PI, settings against its data sheet: 5.09 V, 399 kHz, on for 398 ns at 32 V, ripple 1.00 A, control loop crosses at 14 to 28 kHz with at least 71 degrees in hand
 PASS  OS-1: 15uH converter to +3V3, settings against its data sheet: 3.33 V, 399 kHz, on for 261 ns at 32 V, ripple 0.48 A, control loop crosses at 20 to 40 kHz with at least 67 degrees in hand
 PASS  SB-1: 15uH converter to +3V3, settings against its data sheet: 3.33 V, 399 kHz, on for 261 ns at 32 V, ripple 0.48 A, control loop crosses at 20 to 40 kHz with at least 67 degrees in hand
 PASS  NB-K: 15uH converter to +3V3, settings against its data sheet: 3.33 V, 399 kHz, on for 261 ns at 32 V, ripple 0.48 A, control loop crosses at 20 to 40 kHz with at least 67 degrees in hand
@@ -138,10 +138,10 @@ PASS  SB-1: the program of P02 trips (6 A) below the top of that reading, and no
 PASS  SB-1: the current setting of DP-A stays over 1 V, where the driver is exact: 1.20 V
 PASS  SB-1: the current setting of DP-B stays over 1 V, where the driver is exact: 1.20 V
 PASS  SB-1: the current setting of DP-C stays over 1 V, where the driver is exact: 1.20 V
-PASS  SB-1: the current setting of DP-E stays over 1 V, where the driver is exact: 1.15 V
-PASS  SB-1: the current setting of DP-U stays over 1 V, where the driver is exact: 1.25 V
-PASS  SB-1: the current setting of DP-F stays over 1 V, where the driver is exact: 1.25 V
-PASS  SB-1: the current setting of DP-D stays over 1 V, where the driver is exact: 1.15 V
+PASS  SB-1: the current setting of DP-E stays over 1 V, where the driver is exact: 1.20 V
+PASS  SB-1: the current setting of DP-U stays over 1 V, where the driver is exact: 1.10 V
+PASS  SB-1: the current setting of DP-F stays over 1 V, where the driver is exact: 1.10 V
+PASS  SB-1: the current setting of DP-D stays over 1 V, where the driver is exact: 1.20 V
 PASS  PLC-1: the probe line passes through a digital isolator, the right way round, and listens when a side has no power: F type: outputs rest low without power; about 20 ns late, one bit is 104,000 ns
 PASS  OS-1: the probe line passes through a digital isolator, the right way round, and listens when a side has no power: F type: outputs rest low without power; about 20 ns late, one bit is 104,000 ns
 PASS  NB-K: the probe line passes through a digital isolator, the right way round, and listens when a side has no power: F type: outputs rest low without power; about 20 ns late, one bit is 104,000 ns
@@ -149,4 +149,29 @@ PASS  SP-1: the guard chip is the -1 type, so current from the pumps back to the
 PASS  SB-1: the self-resetting fuses on 24 V lines stand 32 V or more: 1 fuses
 PASS  PLC-1: the self-resetting fuses on 24 V lines stand 32 V or more: 5 fuses
 PASS  NB-K: the self-resetting fuses on 24 V lines stand 32 V or more: 3 fuses
-151 checks, 0 failed
+PASS  OS-1: both watchdog relays have contacts that are forced to move together, and the closed one is what PLC-1 is told: EN 50205 type B: 21-22 cannot close while 11-14 is welded
+PASS  OS-1: one lamp line cannot report for the other relay: S1M leaks 0.05 mA at most, the light coupler needs about 1 mA
+PASS  PLC-1: the second temperature sensor TT-R has a plug, on a free converter input, wired like TT-P
+PASS  PLC-1: U18 is switched by a 5 V gate, and rests off without a signal: the gate gives 4.4 V or more, the chip asks for 3.0 V at most; the gate asks for 2.0 V and gets 3.1 V
+PASS  PLC-1: U19 is switched by a 5 V gate, and rests off without a signal: the gate gives 4.4 V or more, the chip asks for 3.0 V at most; the gate asks for 2.0 V and gets 3.1 V
+PASS  SB-1: clamp D1 on +24V_F1 holds a braking pump or a hot plug below what the chips there stand: SMCJ26A: 34.4 V at 2 A and 85 C, TPS54360B stands 60 V; it stays quiet up to 26 V
+PASS  SB-1: clamp D10 on +24V_F5 holds a braking pump or a hot plug below what the chips there stand: SMCJ26A: 36.7 V at 10 A and 85 C, BTN8982TA stands 40 V; it stays quiet up to 26 V
+PASS  SB-1: clamp D12 on +24V_F6 holds a braking pump or a hot plug below what the chips there stand: SMCJ26A: 36.7 V at 10 A and 85 C, BTN8982TA stands 40 V; it stays quiet up to 26 V
+PASS  SB-1: clamp D6 on +24V_F7 holds a braking pump or a hot plug below what the chips there stand: SMAJ26A: 36.0 V at 2 A and 85 C, DRV8825 stands 47 V; it stays quiet up to 26 V
+PASS  SB-1: clamp D7 on +24V_K3_FINE holds a braking pump or a hot plug below what the chips there stand: SMAJ26A: 36.0 V at 2 A and 85 C, DRV8825 stands 47 V; it stays quiet up to 26 V
+PASS  SB-1: clamp D8 on +24V_K3_BASE holds a braking pump or a hot plug below what the chips there stand: SMAJ26A: 36.0 V at 2 A and 85 C, DRV8825 stands 47 V; it stays quiet up to 26 V
+PASS  SB-1: clamp D9 on +24V_K3_ACID holds a braking pump or a hot plug below what the chips there stand: SMAJ26A: 36.0 V at 2 A and 85 C, DRV8825 stands 47 V; it stays quiet up to 26 V
+PASS  PLC-1: clamp D1 on +24V_F1 holds a braking pump or a hot plug below what the chips there stand: SMCJ26A: 34.4 V at 2 A and 85 C, ITS724G stands 43 V; it stays quiet up to 26 V
+PASS  PLC-1: clamp D2 on +24V_F8 holds a braking pump or a hot plug below what the chips there stand: SMCJ26A: 34.4 V at 2 A and 85 C, ITS724G stands 43 V; it stays quiet up to 26 V
+PASS  PLC-1: clamp D3 on +24V_F9 holds a braking pump or a hot plug below what the chips there stand: SMCJ26A: 34.4 V at 2 A and 85 C, ITS724G stands 43 V; it stays quiet up to 26 V
+PASS  PLC-1: clamp D4 on +24V_F10 holds a braking pump or a hot plug below what the chips there stand: SMCJ26A: 34.4 V at 2 A and 85 C, ITS4141N stands 45 V; it stays quiet up to 26 V
+PASS  NB-K: clamp D2 on +24V holds a braking pump or a hot plug below what the chips there stand: SMCJ26A: 36.7 V at 10 A and 85 C, ITS724G stands 43 V; it stays quiet up to 26 V
+PASS  PLC-1: the fuse of the 24 V screen holds in a hot box: 0.73 A at 60 C; a sister model of the screen takes 0.22 A at 24 V
+PASS  SB-1: DP-A gets the current its maker names: 1.20 A of 1.2 A
+PASS  SB-1: DP-B gets the current its maker names: 1.20 A of 1.2 A
+PASS  SB-1: DP-C gets the current its maker names: 1.20 A of 1.2 A
+PASS  SB-1: DP-E gets the current its maker names: 1.20 A of 1.2 A
+PASS  SB-1: DP-U gets the current its maker names: 1.00 A of 1.0 A
+PASS  SB-1: DP-F gets the current its maker names: 1.00 A of 1.0 A
+PASS  SB-1: DP-D gets the current its maker names: 1.20 A of 1.2 A
+176 checks, 0 failed

@@ -29,5 +29,9 @@ say('   So the pilot type fits only on house pressure (SV-S, IV-01). Everywhere 
 for d in(4.75,7.9): 
     A=math.pi*(d/1000)**2/4; say('Eductor with a %.2f mm opening at 9 L/min: %.2f bar'%(d,RHO*(9/60000/A/.9)**2/2/1e5))
 say('Fine acid, 3 mL/min at most: 0.5 mm tube gives 0.016 mL a turn with 3 rollers, so %.0f rpm at most and %.0f rpm at 0.1 mL/min; the motor could reach 500 rpm = %.1f mL/min, so the driver has to be limited'%(3/.016,.1/.016,500*.016))
+# dosing pumps, from the makers' tables: (tag, model, rollers, mL a turn at the two published speeds, highest order mL/min, speed the program allows). Kamoer KCM table at 24 V, 550 rpm, and 12 V, 350 rpm; KCM-B253 as sold: 420 mL/min at 350 rpm
+for tag,mod,rol,pts,q,lim in(('DP-A, B, C','KCM-B253, 4.8 mm tube',3,((670,550),(420,350)),300,400),('   chosen before','KCM-B163, 3.2 mm tube',3,((300,550),(190,350),(160,300)),300,400),('DP-D, E','KCM-B196, 2.4 mm tube',6,((130,550),(82,350)),60,400),('   chosen before','KCM-B146, 1.6 mm tube',6,((60,550),(38,350)),60,400),('DP-F, U','Boxer 9QX, 0.5 mm tube',3,((4.8,300),(1.6,100)),3,240)):
+    ml=min(a/n for a,n in pts); r=q/ml; say('%-16s %-24s %.3f mL a turn, %.3f a roller; %g mL/min needs %.0f rpm, %.0f with a tube worn 18%%; limit %d: %s'%(tag,mod,ml,ml/rol,q,r,r/.82,lim,'fits' if r/.82<lim else 'too slow'))
+say('Largest simulated dose, 395 mL at 300 mL/min: %.0f s, %.0f s with a tube worn 18%%; the pump board stops at 150 s. Smallest, 52 mL: one roller of the KCM-B253 is %.2f%% of it'%(395/5,395/5/.82,1.19/3/52*100))
 say('Mixing scale: 19 L batch, tank and fittings about %.0f kg (e) on one 50 kg cell; 40 mL dose = 44 g = 1 part in %.0f of the range'%(24,50000/44))
 open(__file__.replace('.py','_results.txt'),'w').write('\n'.join(out)+'\n')

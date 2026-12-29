@@ -13,9 +13,9 @@ study that is not published here.
 ## At a glance
 
 - **Size:** 997.1 x 609.5 x 1,079.5 mm.
-- **Weight:** 168.5 kg empty, 227.9 kg full, calculated from the 3D model.
-- **Stability:** tips only past 20.0 degrees at worst. The empty machine takes about 325 N sideways at the top; the goal is 250 N.
-- **Cost:** about $7,580 each at 1,000 units and $18,920 for one prototype. These are estimates: see [Cost](#cost).
+- **Weight:** 168.8 kg empty, 228.1 kg full, calculated from the 3D model.
+- **Stability:** tips only past 20.0 degrees at worst. The empty machine takes about 326 N sideways at the top; the goal is 250 N.
+- **Cost:** about $7,780 each at 1,000 units and $19,220 for one prototype. These are estimates: see [Cost](#cost).
 - **Drawings:** 99 build drawings, for a first prototype.
 - **Circuits:** schematics for the ten circuit boards of our own, each with a finished layout.
 
@@ -31,9 +31,11 @@ study that is not published here.
   program of the prototype is written.
 - **Never use the PLC-1 plans of versions 3.1.0 to 3.10.0.** On this later controller board, two chips answered at the same address and would have
   disturbed each other. Revision B leaves one of them out. The prototype uses bought controllers instead.
-- **A qualified person must review PLC-1 before anyone orders it.** Its program has only run on a simulated chip. The board must say "PLC-1 rev B".
+- **A qualified person must review PLC-1 before anyone orders it.** Its program has only run on a simulated chip. The board must say "PLC-1 rev D".
 - **The signature lock in PLC-1's processor is untried and can't be undone.** Lose its key, and no new program can ever go into that board. The
   USB number in its program is one for tests, so a machine that is sold needs its own.
+- **Don't use any controller program from before 27 December 2026 (3.0.0 to 3.11.0).** After an emergency stop, a leak or just after switching on, the
+  machine could not have been started again. This is fixed in simulation. The monthly safety test now also tests the two watchdogs.
 - **Don't use the controller programs of versions 3.0.0 to 3.9.0.** A stuck EC pump could make the machine take a healthy crop for a weak one and
   feed it up to 14% too strong. After a power cut or a stop, the outlet check could also stop the next delivery for no reason. Both are fixed in
   simulation.
@@ -66,13 +68,13 @@ study that is not published here.
 - **The mixing recipe needs jar tests,** and the acid step needs a test with real water.
 - Of 144 requirements, 66 are met on paper, 53 need a physical test, 17 still have to be designed, 6 are not met and 2 were waived: see
   [`v3_requirements.csv`](v3_requirements.csv).
-- One of the 148 simulated part faults does not end safely: a wand leak that needs two faults at once and spills about 3 L on the floor.
+- One of the 150 simulated part faults does not end safely: a wand leak that needs two faults at once and spills about 3 L on the floor.
 
 ## Files
 
 | File or folder | Contents |
 |---|---|
-| [`guides/`](guides/) | the [building guide](guides/building_guide.md) in 11 stages and the [user guide](guides/user_guide.md) with all 47 messages, also as PDF ([building](guides/building_guide.pdf), [use](guides/user_guide.pdf)) |
+| [`guides/`](guides/) | the [building guide](guides/building_guide.md) in 11 stages and the [user guide](guides/user_guide.md) with all 48 messages, also as PDF ([building](guides/building_guide.pdf), [use](guides/user_guide.pdf)) |
 | [`drawings/`](drawings/) | [99 build drawings in one PDF](drawings/NDM-V3_build_drawings.pdf), each sheet as SVG, each part as STEP, and the scripts that make and check them |
 | [`cad/layout-3/`](cad/layout-3/) | **the current 3D model:** the full model for FreeCAD, a lighter one as STEP, the scripts, and the check results |
 | [`cad/matched-pair/`](cad/matched-pair/) | the same model as one FreeCAD file and one Blender file with the same parts, colors and names, and the comparison of the two |
@@ -82,14 +84,15 @@ study that is not published here.
 | [`v3_stock_packs.csv`](v3_stock_packs.csv) | grams of each salt in a stock pack |
 | [`electronics/`](electronics/) | [schematics of our own ten boards in one PDF](electronics/NDM-V3_circuits.pdf), 31 pages, with the KiCad 9 projects, the reasons for each board, checks, parts and cost. Each board also has a PDF of its layers, a picture, a 3D shape and the files a board maker asks for |
 | [`diagrams/`](diagrams/) | [plumbing, power, controller wiring and crop kit](diagrams/NDM-V3_plumbing_and_wiring.pdf), with lists and a rule check |
-| [`controls/`](controls/) | controller program, [the programs of the prototype's two bought controllers](controls/firmware/) with their wiring list, [the same program for our own controller PLC-1](controls/firmware/plc1/), [the programs of our own boards](controls/boards/) with [files ready to load](controls/boards/chip/), [signed updates](controls/update/), simulated machine, 112 test lines, 60 board tests, 21 tests of the controllers' programs, 45 tests on simulated chips, [the free tools used](controls/TOOLS.md), and touchscreen |
+| [`controls/`](controls/) | controller program, [the programs of the prototype's two bought controllers](controls/firmware/) with their wiring list, [the same program for our own controller PLC-1](controls/firmware/plc1/), [the programs of our own boards](controls/boards/) with [files ready to load](controls/boards/chip/), [signed updates](controls/update/), simulated machine, 118 test lines, 65 board tests, 22 tests of the controllers' programs, 50 tests on simulated chips, [the free tools used](controls/TOOLS.md), and touchscreen |
 | [`hazard/`](hazard/) | part-by-part hazard study |
 | [`zone-kit/`](zone-kit/) | the kit that stands at each crop: sizes, cost, program, 13 test cases, 3D model |
 | [`calcs/`](calcs/) | calculations for cost, pressure and flow, pH, shelves, joints, handles and casters, with their results |
-| [`pictures/layout-3/`](pictures/layout-3/) | 17 computer renders of the current model. The two files in `pictures/` show the earlier layout 2 |
+| [`pictures/layout-3/`](pictures/layout-3/) | 17 computer renders of the current model |
 | [`tools/`](tools/) | `check_numbers.py` compares sizes, weights, part counts and cost between all of these files |
 | [`3D_MODEL_CHANGES.md`](3D_MODEL_CHANGES.md) | the working list behind the 3D model |
-| [`cad/`](cad/) | the earlier, simpler layout 2, kept for its scripts and the frame strength check |
+| [`cad/`](cad/) | `v3_frame_check.py`, the frame strength check that later calculations build on, with two small data files of the earlier layout 2 that they read or cite, and the [published part sizes](cad/published-part-sizes.csv) |
+| [`approvals/`](approvals/us-approvals.md) | what it would take to sell the machine in the United States, open gaps and questions for a test lab |
 
 The shapes in the 3D files were drawn for this project, except the small parts on our circuit boards, which come from
 KiCad's free libraries: see [LICENSING.md](../LICENSING.md). No supplier CAD, drawing or logo is included. Many bought parts follow the maker's
@@ -99,8 +102,8 @@ published sizes, and the rest are stand-ins: [`part-sources.csv`](cad/layout-3/p
 
 ## Cost
 
-About $7,580 each at 1,000 units and $18,920 for one prototype. No seller has quoted. The first figure assumes a 28% volume discount on the
-parts that have a public price; without it the figure is about $9,140. The kits at the crops are extra, about $2,490 for six at volume.
+About $7,780 each at 1,000 units and $19,220 for one prototype. No seller has quoted. The first figure assumes a 28% volume discount on the
+parts that have a public price; without it the figure is about $9,440. The kits at the crops are extra, about $2,490 for six at volume.
 
 ## Measure before cutting
 
@@ -111,17 +114,17 @@ These sizes are assumed or come from a sister part. Buy the part and measure it 
 3. Scale Zemic L6D: 130 x 30 x 22 mm and its bolt holes. Sheets 113, 120 and 123.
 4. Acid scale, Laumas ALLUE: outline and bolt holes. Sheets 124 and 186.
 5. Main switch QS-1: it sits 20 mm deep in the door in a cup. Measure its depth; only 2.9 mm is left to 1,000. Sheets 187 and 190.
-6. Fuse block F-1, Blue Sea 5032: 186.6 x 84.2 x 38.4 mm by a seller. Its hole places, and which + stud feeds which six fuses, before the back panel is drilled. Sheet 156.
+6. Fuse block F-1, Blue Sea 5032: 186.6 x 84.2 x 38.4 mm by a seller. Four M4 screws, 63.5 x 160.8 mm apart by another seller. Check the holes, and which + stud feeds which six fuses, before the back panel is drilled. Sheet 156.
 7. Casters: plate holes 80 x 60 mm, 150 mm high, wheel offset 38 mm. Sheet 114.
 8. Outlet fittings, John Guest PP1216W: hole 26.9 mm. Sheet 133.
 9. Elbows on the dosing manifold for lines A, B and C: only 14 mm is free under the pump box. Sheet 201.
 10. Low-flow pumps DP-F and DP-U: bolt holes and motor length. Sheet 161.
 11. pH and conductivity probes: must slide through 23.4 and 18 mm holes. Sheets 203 and 204.
 12. Tanks: moulded tanks vary by about 2%. Sheets 120, 121 and 170 to 173.
-13. Control box: corner hole pattern, door cutouts and the size of the two contactors (45 mm wide, 59 mm deep). Sheet 156.
+13. Control box: corner hole pattern, door cutouts and the size of the two contactors (Siemens 3RT2017, 45 mm wide, 73 mm deep). Sheet 156.
 14. Air pumps, door latches, hinges and key lock: drill from the real parts. Sheets 135, 137, 139, 154, 166 and 167.
 15. Probe boxes: lid, screws and cable exits. Sheets 176 to 178.
-16. Power supply HEP-480-24A: its four holes, 78 mm apart across and about 244 mm along, are read off a small drawing. Fan and outlet openings, 92 x 92 mm. Sheets 168 and 189.
+16. Power supply HEP-480-24A: its four holes, 78 x 244.2 mm apart by the maker, +/-1 mm. Fan and outlet openings, 92 x 92 mm. Sheets 168 and 189.
 17. Stock pump box: the M4 sealing rivet nuts (6.8 mm holes), the pressed M3 standoffs (5.4 mm) and the two rubber cable entries (50 and 25 mm). Sheets 160, 161 and 180. Board SB-1 is 130 x 90 mm with holes 122 x 82 mm apart, final.
 
 ## Not included in the parts list
@@ -156,7 +159,7 @@ cd controls/firmware
 g++ -std=c++11 -O2 -w -I. -Ipc -I../core -I../boards -I../sim -I../../zone-kit test_firmware.cpp -o tf -pthread && ./tf
 ```
 
-The 45 tests on simulated chips need more: see [`controls/boards/chip/README.md`](controls/boards/chip/README.md) and
+The 50 tests on simulated chips need more: see [`controls/boards/chip/README.md`](controls/boards/chip/README.md) and
 [`controls/firmware/plc1/README.md`](controls/firmware/plc1/README.md). `python3 controls/boards/chip/check_registers.py`
 compares the chip's register addresses with an independent list.
 

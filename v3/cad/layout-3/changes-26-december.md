@@ -1,4 +1,5 @@
 # What changed in the model on 26 December 2026
+Replaced by the model of [27 December](changes-27-december.md). This page describes the version before it.
 On paper only. Nothing has been built, bought or measured. This version replaced the model of 22 December.
 
 ## Changes the owner chose
@@ -55,13 +56,13 @@ contact of K-6 is in the supply of valve FV-01. Switch 2 goes to controller inpu
 slings to one hook, which stays forbidden: [`next-revision-check.md`](../../calcs/strength-and-heat/next-revision-check.md).
 
 ## Still assumed
-- The holes of the supply: read off a small drawing, +/-1 mm. Its lead diameters are guesses.
-- Fuse block 5032: 186.6 x 84.2 x 38.4 mm from a seller (12 Volt Planet); the maker's drawing could not be opened. Hole places are not known, and which
-  + stud feeds which six fuses is assumed. Measure before drilling the back panel.
-- Contactors K1 and K2: largest wire size and rating for 24 V direct current not found. 12 AWG is needed. They carry 20 A for long on alternating
-  current; the real load is about 10 A, but the fuses behind them add up to 22 A. Ask Carlo Gavazzi.
-- XB-1, the plug and the cord cleats have no part number. An electrician must choose them, and a test laboratory must judge the whole mains side.
-- Outlet SF-02 is 33.2 mm deep in all; that 18.5 mm of it stands outside is assumed.
-- PT-01: no drinking-water listing and no price found: ask Gems.
-- Whether the M8000 still switches safely at the 9 mA of the relay: ask Madison.
+Read again in makers' and sellers' data on 27 December 2026. The model has followed since: [changes-27-december.md](changes-27-december.md).
+- Fuse block 5032: which + stud feeds which six fuses is not published. Check with a meter before wiring. Its hole places come from one seller.
+- XB-1 and the cord cleats have no part number. The plug is proposed: Leviton GSRM1. An electrician must confirm them, and a test laboratory must
+  judge the whole mains side.
+- Outlet SF-02: 17 mm inside comes from one seller, not from Rittal's own drawing.
+- PT-01: no price found. It has no drinking-water listing and needs none: it sits on fertilizer solution, after the air gap. The maker advises gold contacts
+  for loads below 12 V and 20 mA and allows 42 V with silver ones; ours has gold and switches 5 mA at 24 V.
+- Settled on 27 December 2026: the M8000's data sheet gives no smallest current, so Gems LS-3 (142505) takes its place. Its maker asks for special contacts
+  only at or below 10 V or 1 mA.
 - Stock tank valves, tube adapters, air pumps, motor valves and the probe box still have assumed sizes. Measure one of each.

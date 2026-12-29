@@ -5,8 +5,8 @@ using namespace plc;
 #ifndef LINE_BAUD
 #define LINE_BAUD 38400                                                                       // as the files in ../../boards/chip/built. At 115200 the crop kits talk at 19200
 #endif
-enum { FT01 = 1, FT02, FT03, HEARTBEAT = 22, SR_CLK = 26, SR_OUT, SR_IN, SR_LATCH, OUT_OFF, I4 = 32, I6, I7, I8, U1, LS_EXC = 38, OS_FINE = 21, LED_RUN = 11, EC_OFF = 7 };
-enum { A_U5, A_U6, A_I5, A_F1, A_F8, A_F10 };                                                  // voltages at pins 40 to 45
+enum { FT01 = 1, FT02, FT03, HEARTBEAT = 22, SR_CLK = 26, SR_OUT, SR_IN, SR_LATCH, OUT_OFF, I4 = 32, I6, I7, I8, U1, LS_EXC = 38, OS_FINE = 21, WD_A = 23, WD_B, LED_RUN = 11, EC_OFF = 7 };
+enum { A_U5, A_U6, A_I5, A_F1, A_F8, A_F10, A_U7 };                                            // voltages at pins 40 to 46
 static Line b1(0, 12, 13, 14), b2(1, 4, 5, 6), b3(2, 16, 17, 18), os(3, 19, 20, 15);           // pump, scale and level boards; batch probes; crop kits; safety board OS-1, which has no driver to switch (pin 15 leads nowhere)
 static Line* const LINES[3] = {&b1, &b2, &b3}; static volatile uint32_t pulses[3], pulseAt[3]; static Usb usb;
 extern "C" { void PIO0_Handler() { b1.sending(); b2.sending(); b3.sending(); os.sending(); } void PIO1_Handler() { b1.hearing(); b2.hearing(); b3.hearing(); os.hearing(); }
@@ -16,14 +16,15 @@ static const int8_t WAY[24] = {ndmf::Q_SVS, ndmf::Q_IV, ndmf::Q_FV, ndmf::Q_CV, 
 struct Hw {
   Clock clock; Flash flash; bool sees = false, dry = false, reset_ = false; uint32_t leakAt = 0, fault = 0; int low[12] = {0}; bool feeling = false;
   uint32_t ms() const { return (uint32_t)(us64() / 1000); } uint32_t wall() const { return clock.now(); } void setWall(uint32_t t) { clock.set(t); }
-  void begin() { output(OUT_OFF, true); output(SR_CLK); output(SR_OUT); output(SR_LATCH, true); input(SR_IN); output(HEARTBEAT); strong(HEARTBEAT); output(LED_RUN); output(EC_OFF); output(LS_EXC); const uint8_t I[] = {FT01, FT02, FT03, I4, I6, I7, I8, U1}; for (uint8_t p : I) input(p); input(OS_FINE, true); for (int p = 40; p < 46; p++) analog(p);
+  void begin() { output(OUT_OFF, true); output(SR_CLK); output(SR_OUT); output(SR_LATCH, true); input(SR_IN); output(HEARTBEAT); strong(HEARTBEAT); output(LED_RUN); output(EC_OFF); output(LS_EXC); const uint8_t I[] = {FT01, FT02, FT03, I4, I6, I7, I8, U1}; for (uint8_t p : I) input(p); input(OS_FINE, true); input(WD_A, true); input(WD_B, true); for (int p = 40; p < 47; p++) analog(p);
     Line::load(); b1.begin(LINE_BAUD, true); b2.begin(9600, true); b3.begin(LINE_BAUD == 38400 ? 38400 : 19200, true); os.begin(9600, false);       // the light couplers of the probes' line are made for 9,600, the speed the probes come with
     REG(IO_BANK0 + IO_INTR0) = 0x4440; REG(IO_BANK0 + IO_PROC0_INTE0) = 0x4440; REG(NVIC) = 1u << IRQ_IO; sees = adcBegin(); clock.begin(); flash.begin(); leakAt = ms() - 500; }
   static float supply(int c, float top = 100) { return volts(c) * ((top + 8.2f) / 8.2f); }
-  bool read(ndmf::Pins& p) { irqOff(); for (int i = 0; i < 3; i++) p.pulses[i] = pulses[i]; irqOn(); p.highDry = in(I4); p.safety = in(I6); p.reset = in(I7); p.wand = in(I8); p.press = in(U1); p.osFine = !in(OS_FINE); reset_ = p.reset;
+  static float ntc(int c) { float v = volts(c); if (v > 3.2f) return 99; float r = 10 * fmaxf(v, .01f) / (3.3f - v); return 1 / (1 / 298.15f + logf(r / 10) / 3950) - 273.15f; }        // a sensor that is not there counts as too hot
+  bool read(ndmf::Pins& p) { irqOff(); for (int i = 0; i < 3; i++) p.pulses[i] = pulses[i]; irqOn(); p.highDry = in(I4); p.safety = in(I6); p.reset = in(I7); p.wand = in(I8); p.press = in(U1); p.osFine = !in(OS_FINE); p.dogs = 4 | !in(WD_A) | !in(WD_B) << 1; reset_ = p.reset;
     // tray sensor: power for 20 ms four times a second, so its contacts do not wear away. OS-1 looks at the same wire meanwhile
     uint32_t t = ms(); if (t - leakAt >= 250) { leakAt = t; high(LS_EXC, feeling = true); } else if (feeling && t - leakAt >= 20) { dry = ndmb::loopDry(volts(A_I5)); high(LS_EXC, feeling = false); } p.trayDry = dry;
-    p.busV = supply(A_U5, 90.9f); float v = volts(A_U6); if (v > 3.2f) p.boxC = 99; else { float r = 10 * fmaxf(v, .01f) / (3.3f - v); p.boxC = 1 / (1 / 298.15f + logf(r / 10) / 3950) - 273.15f; } p.roomC = ndm3::NO_SENSOR; return sees; }      // a sensor that is not there counts as too hot. The board has no plug for the second sensor TT-R yet (pin 46 is free), so its fan check is off
+    p.busV = supply(A_U5, 90.9f); p.boxC = ntc(A_U6); p.roomC = ntc(A_U7); return sees; }
   // 24 outputs go out through three memories, and what their driver chips report comes back through two more at the same time. A chip that reports a fault three times running takes everything off until somebody presses Reset
   bool write(const bool* q) { uint32_t w = 0, back = 0; for (int i = 0; i < 24; i++) w |= (uint32_t)q[WAY[i]] << i; if (fault) w &= 0xFu << 18;          // the lamps and the horn may stay
     for (int i = 23; i >= 0; i--) { high(SR_OUT, w >> i & 1); back = back << 1 | in(SR_IN); high(SR_CLK, true); waitUs(1); high(SR_CLK, false); waitUs(1); } high(SR_LATCH, false); waitUs(1); high(SR_LATCH, true); high(OUT_OFF, false); high(HEARTBEAT, q[ndmf::Q_BEAT] && !fault); high(LED_RUN, q[ndmf::Q_BEAT]);

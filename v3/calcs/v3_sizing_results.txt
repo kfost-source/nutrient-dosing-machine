@@ -22,4 +22,10 @@ Smallest pressure drop a pilot valve must have to stay open is 4 psi = 0.28 bar 
 Eductor with a 4.75 mm opening at 9 L/min: 0.44 bar
 Eductor with a 7.90 mm opening at 9 L/min: 0.06 bar
 Fine acid, 3 mL/min at most: 0.5 mm tube gives 0.016 mL a turn with 3 rollers, so 188 rpm at most and 6 rpm at 0.1 mL/min; the motor could reach 500 rpm = 8.0 mL/min, so the driver has to be limited
+DP-A, B, C       KCM-B253, 4.8 mm tube    1.200 mL a turn, 0.400 a roller; 300 mL/min needs 250 rpm, 305 with a tube worn 18%; limit 400: fits
+   chosen before KCM-B163, 3.2 mm tube    0.533 mL a turn, 0.178 a roller; 300 mL/min needs 562 rpm, 686 with a tube worn 18%; limit 400: too slow
+DP-D, E          KCM-B196, 2.4 mm tube    0.234 mL a turn, 0.039 a roller; 60 mL/min needs 256 rpm, 312 with a tube worn 18%; limit 400: fits
+   chosen before KCM-B146, 1.6 mm tube    0.109 mL a turn, 0.018 a roller; 60 mL/min needs 553 rpm, 674 with a tube worn 18%; limit 400: too slow
+DP-F, U          Boxer 9QX, 0.5 mm tube   0.016 mL a turn, 0.005 a roller; 3 mL/min needs 188 rpm, 229 with a tube worn 18%; limit 240: fits
+Largest simulated dose, 395 mL at 300 mL/min: 79 s, 96 s with a tube worn 18%; the pump board stops at 150 s. Smallest, 52 mL: one roller of the KCM-B253 is 0.76% of it
 Mixing scale: 19 L batch, tank and fittings about 24 kg (e) on one 50 kg cell; 40 mL dose = 44 g = 1 part in 1136 of the range

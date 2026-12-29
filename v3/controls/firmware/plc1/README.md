@@ -4,10 +4,10 @@ PLC-1 takes the place of the bought controller and its output modules in product
 - chip.h: clock, pins, data lines, voltages, clock chip, memory chip, watchdog. usb.h: the socket for the screen computer. start.cpp, plc1.ld: start and memory map. rp2350.h: register addresses. tiny/: two header files for the zig compiler
 - built/: the finished program, plc1.uf2 for loading by hand and plc1.elf for the update tool, with the probes at their own speeds as below
 - build.sh: builds it again, with arm-none-eabi-g++ (not tried) or with a zig compiler: ZIG=path/to/zig sh build.sh OUTDIR. Add 115200 for the faster line to the machine's own boards
-- plc_sim.py, test_plc1.py, peer.cpp: runs the finished machine code on an emulated processor, with the whole simulated machine behind its plugs. The small programs that make the data lines are followed step by step, the USB socket is asked the way a computer asks, and pins are found by their names in the board's circuit, so a wrong pin shows. 14 tests, all pass: results.csv
+- plc_sim.py, test_plc1.py, peer.cpp: runs the finished machine code on an emulated processor, with the whole simulated machine behind its plugs. The small programs that make the data lines are followed step by step, the USB socket is asked the way a computer asks, and pins are found by their names in the board's circuit, so a wrong pin shows. 16 tests, all pass: results.csv
 - check_registers.py: compares every address in rp2350.h with the maker's own description of the chip: 114 compared, none wrong
 
-Run: build the simulated machine with the command at the top of test_plc1.py, then `python3 test_plc1.py OUTDIR`. About ten minutes on four processors.
+Run: build the simulated machine with the command at the top of test_plc1.py, then `python3 test_plc1.py OUTDIR`. About fifteen minutes on four processors.
 
 ## What is different from the bought controller
 | What | PLC-1 |

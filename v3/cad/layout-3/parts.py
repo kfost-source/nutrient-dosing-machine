@@ -59,18 +59,18 @@ def kcm_loop(od):
     r=30.5-od/2; pts=[(-18,33,17),(-18,24,17)]+[(-r*math.sin(math.radians(a)),r*math.cos(math.radians(a)),17) for a in range(52,309,16)]+[(18,24,17),(18,33,17)]; pts=[V(*q) for q in pts]
     c=Part.BSplineCurve(); c.interpolate(pts); w=Part.Wire(c.toShape()); s=w.makePipeShell([Part.Wire(Part.makeCircle(od/2,pts[0],w.Edges[0].tangentAt(w.Edges[0].FirstParameter)))],True,False); return s if s.Volume>0 else s.reversed()
 @cached
-def kcm_port():
-    b=rev([(0,-2),(5,-2),(5,1),(7.6,1,.6),(7.6,12.5,1.2),(5,12.5),(5,15,.8),(0,15)]).cut(knurl(8.0,10,14,.75,2)); return b.cut(cyl(1.6,40,(0,0,-10)))
+def kcm_port(od=6.4):
+    b=rev([(0,-2),(5,-2),(5,1),(7.6,1,.6),(7.6,12.5,1.2),(5,12.5),(5,15,.8),(0,15)]).cut(knurl(8.0,10,14,.75,2)); return b.cut([cyl(od/2-1.6,40,(0,0,-10)),cyl(od/2,3,(0,0,12.9))])
 @cached
 def nema17(L):
     f=[(21.15,17.2),(17.2,21.15),(-17.2,21.15),(-21.15,17.2),(-21.15,-17.2),(-17.2,-21.15),(17.2,-21.15),(21.15,-17.2)]; e=lambda a,b,re:T(ext([(x,y,.8) for x,y in f],b-a,re),0,0,a)
     al=fuse(e(0,8,.6),e(L-10,L,1.0)); al=al.cut([cyl(1.5,L+2,(15.5*x,15.5*y,8.2)) for x in(-1,1) for y in(-1,1)]); lam=e(8,L-10,0).cut([rev([(20.2,8+k*1.9),(40,8+k*1.9),(40,8.25+k*1.9),(20.2,8.25+k*1.9)]) for k in range(1,1)] or [cyl(.1,1,(0,0,-5))]); return al,lam
-def kcm(od):
+def kcm(od,nr=3):
     r=R('x',90); up=lambda s:T(s,0,0,0,r)   # local z -> -y, local y -> z
     al,lam=_nema(45); mr=R('x',-90)
     o=[S(up(kcm_base()),'pp',.11),S(up(kcm_cover()),'smoke',.06),S(up(kcm_rotor()),'ppw',.03),S(up(kcm_loop(od)),'bpt',.01)]
-    for i in range(3): a=math.radians(90+120*i); o.append(S(up(T(kcm_roll(),16.2*math.cos(a),16.2*math.sin(a),0)),'ppw',.004))
-    for x in(-18,18): o.append(S(T(kcm_port(),x,-17,32),'ppw',.004))
+    for i in range(nr): a=math.radians(90+360/nr*i); o.append(S(up(T(kcm_roll(),16.2*math.cos(a),16.2*math.sin(a),0)),'ppw',.004))
+    for x in(-18,18): o.append(S(T(kcm_port(od),x,-17,32),'ppw',.004))
     for x in(-1,1):
         for z in(-1,1):
             o.append(S(T(rubpad(),23.5*x,2.05,23.5*z,mr),'rubber',.002)); o.append(S(T(bhs(3,12),23.5*x,8.6,23.5*z,mr),'ss',.001,cyl(3,2,(23.5*x,8.6,23.5*z),'y')))

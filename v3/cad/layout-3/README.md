@@ -2,10 +2,10 @@
 Layout 2's arrangement with real part shapes, real threads, rounded edges, fasteners, seals, wiring and labels, plus the changes in ../../3D_MODEL_CHANGES.md (items 1 to 54, except 16 and 54, which are the crop kit in ../../zone-kit, and 45, which is for production only). Design model, not built and not certified.
 
 - NDM-V3_layout3_full.FCStd: full detail, every real thread. Open this one in FreeCAD.
-- NDM-V3_layout3_light.step: the same machine with plain cylinders in place of most threads and no labels, for slower computers and other CAD programs.
+- NDM-V3_layout3_light_step.zip: a STEP file, zipped, of the same machine with plain cylinders in place of most threads and no labels, for slower computers and other CAD programs.
 - part-sources.csv: which parts follow a real product, which follow a standard, which are stand-ins.
 - layout3_results.json, layout3_parts.json, edge_check.json, frame3_results.json: check results.
-- changes-26-december.md: what changed on 26 December 2026 and what is still assumed. changed_part_numbers.csv: which part numbers left, came or changed. part_numbers.json: the number of every part, so numbers stay the same from version to version.
+- changes-27-december.md: what changed on 27 December 2026. changes-26-december.md: the version before it, and what is still assumed. changed_part_numbers.csv and changed_part_numbers_27-december.csv: which part numbers left, came or changed each time. part_numbers.json: the number of every part, so numbers stay the same from version to version.
 - notes-for-the-design.md: what the drawings, parts list and requirements should pick up from this model.
 - shapes/: twelve parts taken from the build drawings (drawings/step). boards.py reads our own circuit boards from ../../electronics.
 - v3_model.py builds it (PS01=GST in the environment puts the plain wall adapter back); run.py runs the checks and exports (arguments: check edges mesh cad light); v3_render.py makes the pictures; inside.py checks the packed control box; shapes_index.py writes every finished shape for drawings/make_steps.py; board_colors.json keeps the part colors of the circuit boards; frame3.py reruns the frame strength. Working files go to build/ beside the scripts, or where V3CACHE, V3OUT and CADOUT point.

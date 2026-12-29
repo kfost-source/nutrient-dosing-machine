@@ -2,6 +2,42 @@
 
 No version has been built, tested on hardware or certified.
 
+## Archived, 28 December 2026
+
+- [HANDOFF.md](HANDOFF.md) is new: where everything stands and what comes next
+- added the [bench test plan](bench-test/test-plan.md) and the [approvals research](v3/approvals/us-approvals.md), which were not in these files before
+- removed, because the current model replaces them: the 3D files, scripts and pictures of layout 2, and the folder `v3-blender/`. The Blender file is in [v3/cad/matched-pair/](v3/cad/matched-pair/). All removed files stay in the Git history
+- the light STEP file is now zipped. No part, drawing, program or number changed
+
+## Notice for weak stock, 27 December 2026
+
+- the controller now says "Batches keep needing a top-up" after three weak batches in a row. Before, it filled them up with more A, B and C without telling anyone, so a badly dissolved pack or a drifting EC probe stayed hidden. It stops nothing and goes away by itself
+- checked in simulation only: 118 test lines, 65 board tests, 22 with the prototype's programs, 16 on PLC-1's simulated chip and all 150 part faults were run again. The files of PLC-1 in [built/](v3/controls/firmware/plc1/built/) are new. PROGRAM is 13
+- the user guide lists the new message, 48 in all. No part, drawing or 3D model changed
+
+## Circuit boards and safety, 27 December 2026
+
+- **restart after a stop corrected:** after an emergency stop, a leak or just after switching on, the controller held back its pulse for good, so safety relay SR-1 could never be switched on again and the machine could not have been started. Found when SR-1 was added to the simulated machine. Every program up to 3.11.0 has this fault. Reset now works 5 seconds after the stop is released, and nothing moves before a person presses it
+- the monthly safety test has a fourth step: the machine stops its pulse and checks that the power really goes off. With our own boards it finds a welded watchdog relay by itself
+- four boards with a new revision, [PLC-1 D, OS-1 D, SB-1 C and NB-K C](v3/electronics/README.md): a plug for the second temperature sensor TT-R, so the fan alarm works on PLC-1 too; safety relays with linked contacts on OS-1; more drive for two valve chips; lower surge clamps; current limits for the new dosing pumps. Outlines and screw holes did not change. [Changed parts](v3/electronics/changed_parts_2026-12-27.csv)
+- checks, all by computer: 176 on the circuits, 177 on the layouts, 117 simulated cases, 22 with the prototype's programs, 16 on PLC-1's simulated chip. **No engineer has checked the boards. Do not order them**
+- the 3D model shows the prototype with bought controllers, so PLC-1 and OS-1 are not in it. The new SB-1 has the same shapes as before
+
+## Dosing pumps, 27 December 2026
+
+Five dosing pumps change their model. The design counted on flows that the old ones reach only at their top speed, and the pump board's program used mL a turn that were about three times too high.
+
+- stock pumps DP-A, DP-B, DP-C: Kamoer KCM-B253 (4.8 x 8.0 mm tube) instead of KCM-B163. 300 mL/min at about 250 turns a minute instead of 562
+- acid and EC pumps DP-D, DP-E: Kamoer KCM-B196 (2.4 x 5.6 mm tube, 6 rollers) instead of KCM-B146. 60 mL/min at about 255 turns a minute instead of 553
+- same body, motor and screw holes. The lines keep their size, so there are eight reducing barbs: on both ports of DP-A, DP-B and DP-C, and on the outlets of DP-D and DP-E
+- program of SB-1: mL a turn, highest speed and start of all seven pumps now follow the makers' tables, also for the Boxer 9QX pumps DP-F and DP-U (0.016 mL a turn, not 0.05). [sb1.hex](v3/controls/boards/chip/built/) is new
+- three more tests compare the pump table with the makers' tables and with a tube worn 18%. All 115 simulated cases pass
+- numbers: [sizing](v3/calcs/v3_sizing_results.txt). They come from the makers' tables; no pump has been measured. A [bench test](bench-test/README.md) is planned
+
+## Next 3D model, 27 December 2026
+
+The FreeCAD, Blender and STEP files, pictures and lists now show the pumps above and seven corrected parts: contactors, fuse block with its screws, blade fuses, outlet filter, plug, level switches and the higher fill spout. No collisions, still 997.1 mm long, 168.8 kg empty and 228.1 kg full. Drawing sheet 156 has new holes. The model in Onshape is still the one of 26 December. [All changes](v3/cad/layout-3/changes-27-december.md)
+
 ## New 3D model, 26 December 2026
 
 The FreeCAD, Blender and STEP files, drawings, wiring diagrams, parts list and guides now describe the same new model. The model in Onshape was imported again the same day and shows it too: [what matches and what does not](v3/cad/matched-pair/README.md).
@@ -13,9 +49,13 @@ The FreeCAD, Blender and STEP files, drawings, wiring diagrams, parts list and g
 - 99 drawing sheets instead of 88. Part numbers that changed: [list](v3/cad/layout-3/changed_part_numbers.csv)
 - 168.5 kg empty and 227.9 kg full instead of 162.5 and 221.9, still 997.1 mm long
 - **emergency stop corrected:** the fuse block chosen before (Blue Sea 5026) has one common feed, so pumps and valves would have stayed live after a stop. Now Blue Sea 5032 with two separate groups, and fuse F10 in a holder of its own
-- about $7,580 each at 1,000 units and $18,920 for one prototype
+- **house water:** a backflow preventer at the house tap (Watts LF9D 3/4), and a larger air gap over the small water tank: 40 mm from the spout to the rim.
+- level switches Gems LS-3 in place of Madison M8000, whose data sheet gives no smallest load
+- about $7,780 each at 1,000 units and $19,220 for one prototype
+- dosing pumps Kamoer KCM-B253 and KCM-B196 are counted at $71.09 each, the price of that pump family in a listing, instead of $65. Their eight reducing barbs now have part numbers (Eldon James). The suction tubes of the acid and EC pumps are 2.4 mm wide, so they need no reducer
+- **contactors K1 and K2 changed:** Siemens 3RT2017-1BB42, whose data sheet states 20 A at 24 V direct current and wires up to 12 AWG. The maker of the earlier type publishes neither. Fuses F5 and F6 are 4 A instead of 5 A, so all fuses behind the contactors add up to 20 A
 
-The strength and heat calculation was repeated with the sealed supply. Still to do: ask the maker of contactors K1 and K2 for their largest wire and direct-current rating, and have an electrician or test laboratory look at the mains side. All details: [changes](v3/cad/layout-3/changes-26-december.md).
+The strength and heat calculation was repeated with the sealed supply. Still to do: have an electrician or test laboratory look at the mains side. All details: [changes](v3/cad/layout-3/changes-26-december.md).
 
 ## Circuit boards, 24 December 2026
 

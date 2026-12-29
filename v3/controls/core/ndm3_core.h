@@ -14,7 +14,7 @@ enum Tank { T_A, T_B, T_C, T_ACID, T_EC, T_SPARE, T_BASE, NT };   // order of th
 enum State { IDLE, FILL, SRC_CHECK, TITRATE, ACID, AIR, DOSE_A, MIX_A, DOSE_B, MIX_B, DOSE_C, MIX_C, TRIM_EC, VERIFY, DELIVER, VALVE_TEST, RINSE_FILL, RINSE_OUT, DUMP, HOLD, SAFE, WAND, CAL, PARK, SAFETEST, FLUSH, CLEAN, SETUP, NSTATE };
 enum Alarm { AL_NONE, AL_DOSE_FAIL, AL_STOCK_LOW, AL_VALVE_OPEN, AL_VALVE_CLOSED, AL_PH_DRIFT, AL_EC_IMPLAUSIBLE, AL_OVERDOSE, AL_OVERFILL, AL_LEAK, AL_DRY_RUN,
   AL_ZONE_LOST, AL_WATCHDOG, AL_POWER_RESTORED, AL_LOW_BATTERY, AL_ESTOP, AL_NO_WATER, AL_DAILY_LIMIT, AL_SCALE, AL_ACID_CHECK, AL_ALK_CHANGED, AL_DILUTION, AL_OUTLET,
-  AL_HOSE_OFF, AL_PUMP_WORN, AL_WAND_SPILL, AL_WAND_VALVE, AL_WRONG_TANK, AL_CAL_DUE, AL_CAL_BAD, AL_ZONE_LEAK, AL_ZONE_METER, AL_WEAK, AL_ACID_LEAK, AL_FINE_ACID, AL_TEMP, AL_OUT_PROBE, AL_BLEND, AL_WATER_LEVEL, AL_CELL, AL_STOP_TEST, AL_SOURCE, AL_SAFETY_DUE, AL_CLEAN_DUE, AL_RECIPE, AL_NOT_RINSED, AL_BOARD, AL_SETUP, AL_FAN, AL_HOT, AL_COUNT };
+  AL_HOSE_OFF, AL_PUMP_WORN, AL_WAND_SPILL, AL_WAND_VALVE, AL_WRONG_TANK, AL_CAL_DUE, AL_CAL_BAD, AL_ZONE_LEAK, AL_ZONE_METER, AL_WEAK, AL_ACID_LEAK, AL_FINE_ACID, AL_TEMP, AL_OUT_PROBE, AL_BLEND, AL_WATER_LEVEL, AL_CELL, AL_STOP_TEST, AL_SOURCE, AL_SAFETY_DUE, AL_CLEAN_DUE, AL_RECIPE, AL_NOT_RINSED, AL_BOARD, AL_SETUP, AL_FAN, AL_HOT, AL_DOG, AL_TOPUP, AL_COUNT };
 enum Level { LV_WARN = 1, LV_HIGH = 2, LV_CRIT = 3 };
 enum Refusal { RF_NONE, RF_BUSY, RF_HARD_WATER, RF_TOO_FULL, RF_LOCKED, RF_BAD, RF_NO_LEVEL, RF_SETUP };
 struct AlarmText { uint8_t level; const char* title; const char* cause; const char* fix; };
@@ -34,7 +34,7 @@ inline const AlarmText& alarmText(int a) {
     {3, "Controller restarted by watchdog", "The controller stopped responding. All outputs were switched off.", "If this repeats, save the log and replace the controller."},
     {1, "Power was restored", "Power was lost during a batch.", "Press OK to continue. The unfinished batch goes to drain."},
     {1, "Low battery", "Supply is below 22.0 V.", "New batches are paused until the battery recovers."},
-    {3, "Emergency stop pressed", "Hard-wired power to pumps and valves is off.", "Make the machine safe, release the button, then press Reset."},
+    {3, "Emergency stop pressed", "Hard-wired power to pumps and valves is off. After switching the machine on this message is normal.", "Make the machine safe and release the button. Wait 5 seconds, then press Reset."},
     {2, "No water supply", "The water tank is not filling.", "Open the supply and clean the inlet strainer."},
     {2, "Daily limit reached", "The zone has had its largest safe amount today.", "Look at the plants and the zone sensors before raising the limit."},
     {2, "Scale reading is wrong", "The scale disagrees with the water meter or the dose.", "Check that nothing touches the mixing tank, then press OK."},
@@ -61,19 +61,21 @@ inline const AlarmText& alarmText(int a) {
     {2, "Tank probes look stuck", "Plain water did not read like plain water.", "Clean the flow cell and its thin tube, then calibrate both probes."},
     {3, "The outlet stop did not close", "The daily self-test found flow after the outlet stop was told to cut it.", "Do not use the machine. Relay K4 or valve SV-01 needs replacing."},
     {2, "House water shutoff does not close", "Water still came through valve SV-S after it was told to close.", "Close the water by hand after each use until SV-S is replaced. Valve IV-01 still protects the room."},
-    {2, "Monthly safety test is due", "The high switch, tray sensor and stop button were last tested more than 30 days ago.", "Open Calibrate and follow the three steps. No new batch starts a week after the due date."},
+    {2, "Monthly safety test is due", "The high switch, tray sensor and stop button were last tested more than 30 days ago.", "Open Calibrate and follow the steps. No new batch starts a week after the due date."},
     {1, "Cleaning is due", "The mixing tank and lines were last cleaned more than 30 days ago.", "Open Fill and clean, then Cleaning cycle. It takes about 35 minutes, mostly by itself."},
     {2, "A recipe or limit has changed by itself", "The stored crop settings do not match their check number.", "Do not press OK until you have checked every line on the Recipes page."},
     {2, "Cleaner may still be inside", "The last rinse did not read like plain water.", "Run the cleaning cycle again with no cleaner."},
     {2, "A circuit board does not answer", "The board shown stopped answering, or it found a fault in what it drives.", "Check its cable and plugs, then press OK. If it comes back, replace the board or the part it drives."},
     {1, "First start is not finished", "This machine has not been set up completely, or a new board was put in.", "Open First start and do the steps that are still open."},
     {1, "Control box fan or filter", "The control box is warmer than it should be for this room, or one of its two temperature sensors does not answer.", "Check that the fan under the box turns and clean both filter mats. Keep the sun off the door. The message goes away by itself."},
-    {2, "Control box is too hot", "The air at the controller is above 55 C. Its parts are made for 50 C.", "Switch the machine off at the main switch and let it cool. Then check the fan and both filter mats."} };
+    {2, "Control box is too hot", "The air at the controller is above 55 C. Its parts are made for 50 C.", "Switch the machine off at the main switch and let it cool. Then check the fan and both filter mats."},
+    {2, "Safety test: the power did not switch off", "When the controller held back its pulse, a watchdog relay or the safety relay stayed on, or did not report. One of them may be welded.", "Do not use the machine. Have an electrician replace the safety board OS-1, or in the prototype the watchdog relay, then do the safety test again."},
+    {1, "Batches keep needing a top-up", "Three batches in a row came out weak and were filled up with more A, B and C.", "Check that the packs dissolved and that each got 1.9 L of water. Then calibrate the EC probe."} };
   return T[a < AL_COUNT ? a : 0]; }
 static const float NO_SENSOR = -400;
 struct Inputs {   // physical units from the I/O layer
   float scale_kg, acid_kg, stock_L[NT], ph1, ph2, ec, temp, break_L, flowIn_Lpm, flowConc_Lpm, flowWater_Lpm, press_bar, ampsC, ampsW, volts, outPh, outEc, panelC, roomC;   // panelC: air at the top controller. roomC: air the fan takes in, NO_SENSOR on a board without that input. press_bar comes from a pressure switch: 0 when open, 3 when closed at 2.6 bar
-  bool highSwitch, leak, estopOK, reset, wandTrigger; uint8_t boards, uncal, opDone;   // boards: one bit for each own board that does not answer or reports a fault: pumps, scales, level strips A, B, C, water tank, and output modules. uncal: scales or strips never calibrated, 1 tank scale, 2 acid scale, 4 to 32 the strips. opDone: answer to out.op, 1 done, 2 refused
+  bool highSwitch, leak, estopOK, reset, wandTrigger; uint8_t boards, uncal, opDone, dogs;   // dogs: 4 when the two watchdog relays report by wires of their own, plus 1 and 2 for a relay whose contact proves that it has let go. 0 in the prototype. boards: one bit for each own board that does not answer or reports a fault: pumps, scales, level strips A, B, C, water tank, and output modules. uncal: scales or strips never calibrated, 1 tank scale, 2 acid scale, 4 to 32 the strips. opDone: answer to out.op, 1 done, 2 refused
   struct Zone { bool online, leak;  float level_L, ec, ph, arrived_L; uint16_t seq; } zone[NZ]; };   // seq: goes up with every new level measurement; a kit measures only now and then
 // op: calibration step for a scale (opWhere 0 tank, 1 acid) or a level strip (2 to 5), 1 empty, 2 known amount, opValue in kg or L
 struct Outputs { uint8_t op, opWhere; float opValue; bool source, inlet, fillValve, concValve, recirc, series, wand, drain, zone[NZ], dose[NP], air, horn, red, amber, green, heartbeat, light[NT], inside, testStop, stirA, stirBC, baseSel; float pumpC, pumpW, baseMlMin, fineMlMin; };
@@ -97,7 +99,7 @@ inline void cropPlan(Config& c, int n) { const float A[NZ] = {4.5f, 1, 10, 7, 2.
 class Controller {
  public:
   Config cfg; State st = IDLE; int zone = -1; Outputs out; uint8_t active[AL_COUNT], alarmZone[AL_COUNT]; LogEntry log[64]; uint16_t nlog = 0; uint32_t now = 0, batches = 0, dumped = 0;
-  float todayL[NZ], deliveredL = 0, alk = -1, alkNow = 0, gain[NP], strength = 1, batchL = 0, finalL = 0, baseUsed = 0, acidUsed = 0, ecLimit = 9, wandGoal = 0, wandL = 0, ecSrc = 0, srcGood = 0 /* the source's EC in the last batch that was good: a wrong reading in a failed batch must not make a healthy crop look weak */; uint32_t lastFed[NZ], sec = 0; bool blocked[NZ], locked[NT], phLocked = false, useBase = false, fineOff = false; float conc = 3, fineRate = 0, fineUsed = 0, stirT[3] = {0}, dayUse[NT], avgUse[NT]; uint32_t weakFixed = 0;
+  float todayL[NZ], deliveredL = 0, alk = -1, alkNow = 0, gain[NP], strength = 1, batchL = 0, finalL = 0, baseUsed = 0, acidUsed = 0, ecLimit = 9, wandGoal = 0, wandL = 0, ecSrc = 0, srcGood = 0 /* the source's EC in the last batch that was good: a wrong reading in a failed batch must not make a healthy crop look weak */; uint32_t lastFed[NZ], sec = 0; bool blocked[NZ], locked[NT], phLocked = false, useBase = false, fineOff = false; float conc = 3, fineRate = 0, fineUsed = 0, stirT[3] = {0}, dayUse[NT], avgUse[NT]; uint32_t weakFixed = 0; int weakRow = 0;   // weakRow: topped-up batches one after the other
   int wandTank = -1, refusal = RF_NONE; Cal calPh1, calPh2, calOut, calEc1, calEcO; bool allValvesBad = false; bool outletTrip = false; int chkZone = -1;   // chkZone: crop tank whose level is being compared after a delivery. sec: seconds of running time, kept over a power cut; every date below is one of these
   Controller() { memset(active, 0, sizeof active); memset(alarmZone, 0, sizeof alarmZone); memset(todayL, 0, sizeof todayL); memset(lastFed, 0, sizeof lastFed); memset(blocked, 0, sizeof blocked); memset(locked, 0, sizeof locked); memset(dayUse, 0, sizeof dayUse); memset(avgUse, 0, sizeof avgUse); for (int i = 0; i < NP; i++) gain[i] = 1; Cal c = {1, 0, 0, false};   // a new machine: nothing is calibrated or tested yet
     calPh1 = calPh2 = calOut = calEc1 = calEcO = c; off(); }
@@ -114,10 +116,10 @@ class Controller {
   void tick(uint32_t ms, Inputs in) { bool rs = in.reset; in.reset = rs && !rsWas; rsWas = rs;   // only a fresh press counts, so a stuck button cannot clear alarms
     dt = now == 0 ? 0 : (ms - now) / 1000.f; secMs += now == 0 ? 0 : ms - now; now = ms; sec += secMs / 1000; secMs %= 1000; lostPower(); off();
     in.ph1 = in.ph1 * calPh1.gain + calPh1.off; in.ph2 = in.ph2 * calPh2.gain + calPh2.off; in.ec *= calEc1.gain; in.outEc *= calEcO.gain; ph = .5f * (in.ph1 + in.ph2); boards(in); L = in.scale_kg; Lf = fabsf(L - Lf) > .5f ? L : Lf + (L - Lf) * fminf(1, dt / 4); phF += (ph - phF) * fminf(1, dt / 5); ecN = in.ec - 350 * powf(10, -phF); ecF += (ecN - ecF) * fminf(1, dt / 5);   // EC with the free acid's own share taken out
-    inSum += in.flowIn_Lpm * dt / 60; if (interlocks(in)) { indicators(in); return; }
-    out.heartbeat = (ms / 250) & 1; run(in); keepBalls(); water(in); stirStock(); guard(in); tally(); indicators(in); }
+    inSum += in.flowIn_Lpm * dt / 60; if (interlocks(in)) { indicators(in); out.heartbeat = cutT > 3 && ((ms / 250) & 1); return; }
+    out.heartbeat = !(st == SAFETEST && dog == 1) && ((ms / 250) & 1); run(in); keepBalls(); water(in); stirStock(); guard(in); tally(); indicators(in); }
   // ---- requests from the screen. Each is checked here; none can bypass an interlock ----
-  void acknowledge(int a) { if (a <= 0 || a >= AL_COUNT || alarmText(a).level == LV_CRIT) return; if (a == AL_ZONE_LOST || a == AL_STOCK_LOW || a == AL_LOW_BATTERY || a == AL_CAL_DUE || a == AL_PH_DRIFT) return; if (a == AL_ALK_CHANGED) alk = alkNow; if (a == AL_VALVE_CLOSED || a == AL_ZONE_LEAK || a == AL_ZONE_METER) memset(blocked, 0, sizeof blocked); if (a == AL_FINE_ACID) fineOff = false; if (a == AL_TEMP || a == AL_OUT_PROBE || a == AL_SAFETY_DUE || a == AL_CLEAN_DUE || a == AL_NOT_RINSED || a == AL_SETUP || a == AL_FAN || a == AL_HOT) return; if (a == AL_BOARD && sick) return; if (a == AL_RECIPE) acceptRecipes(); if (a == AL_POWER_RESTORED) waitAck = false; active[a] = 0; strong = 0; if (st == HOLD) go(DUMP); }
+  void acknowledge(int a) { if (a <= 0 || a >= AL_COUNT || alarmText(a).level == LV_CRIT) return; if (a == AL_ZONE_LOST || a == AL_STOCK_LOW || a == AL_LOW_BATTERY || a == AL_CAL_DUE || a == AL_PH_DRIFT) return; if (a == AL_ALK_CHANGED) alk = alkNow; if (a == AL_VALVE_CLOSED || a == AL_ZONE_LEAK || a == AL_ZONE_METER) memset(blocked, 0, sizeof blocked); if (a == AL_FINE_ACID) fineOff = false; if (a == AL_TOPUP) weakRow = 0; if (a == AL_TEMP || a == AL_OUT_PROBE || a == AL_SAFETY_DUE || a == AL_CLEAN_DUE || a == AL_NOT_RINSED || a == AL_SETUP || a == AL_FAN || a == AL_HOT || a == AL_DOG) return; if (a == AL_BOARD && sick) return; if (a == AL_RECIPE) acceptRecipes(); if (a == AL_POWER_RESTORED) waitAck = false; active[a] = 0; strong = 0; if (st == HOLD) go(DUMP); }
   int wandRefill(int tank, int packs, const Inputs& in) { refusal = RF_NONE; if (tank < 0 || tank > T_C || packs < 1 || packs > 4) return refusal = RF_BAD; if (st != IDLE || waitAck) return refusal = RF_BUSY; if (setupNext()) return refusal = RF_SETUP; if (locked[tank]) return refusal = RF_LOCKED; if (alk < 0 || alk > (tank == T_A ? .9f : 2.6f)) return refusal = RF_HARD_WATER;   // above about 45 mg/L the calcium in tank A would turn cloudy (PHREEQC)
      if (sick) return refusal = RF_NO_LEVEL; if (in.stock_L[tank] + packs * cfg.pack_L > cfg.stockFull_L) return refusal = RF_TOO_FULL; onlyWater &= ~(1 << tank); wandTank = tank; wandGoal = packs * cfg.packWater_L; wandStart(in); return RF_NONE; }   // the salts take up room: 1.9 L of water on a pack makes 2.0 L of stock
   int wandRinse(const Inputs& in) { refusal = RF_NONE; if (st != IDLE || waitAck) return refusal = RF_BUSY; wandTank = -1; wandGoal = 12; wandStart(in); return RF_NONE; }
@@ -131,9 +133,9 @@ class Controller {
   void calDone() { if (st == CAL) go(restartCheck || L > .6f ? DUMP : IDLE); }
   bool park() { if (st != IDLE || waitAck || L > .6f) return false; go(PARK); return true; }                                      // rolling the cart: nothing can run until a person ends it
   // monthly proof test: a person lifts the float, wets the tray sensor and presses the stop button. Nothing can run meanwhile
-  bool safetyStart() { if ((st != IDLE && !(st == SETUP && sub == 0)) || waitAck) return false; seen = 0; go(SAFETEST); return true; }
-  void safetyDone() { if (st != SAFETEST) return; if (seen == 7) { safeT = sec; safeOk = true; active[AL_SAFETY_DUE] = 0; } go(restartCheck || L > .6f ? DUMP : IDLE); restT = 0; }
-  uint8_t seen = 0; uint32_t safeT = 0; bool safeOk = false;
+  bool safetyStart() { if ((st != IDLE && !(st == SETUP && sub == 0)) || waitAck) return false; seen = 0; dog = 0; go(SAFETEST); return true; }
+  void safetyDone() { if (st != SAFETEST) return; if (seen == 15) { safeT = sec; safeOk = true; active[AL_SAFETY_DUE] = active[AL_DOG] = 0; } go(restartCheck || L > .6f ? DUMP : IDLE); restT = 0; }
+  uint8_t seen = 0, dog = 0;   /* seen: 1 float, 2 tray, 4 stop button, 8 watchdogs. dog: 0 not yet, 1 pulse held back, 2 passed, 3 failed */ bool dogOk = false; uint32_t dogAt = 0; float cutT = 0, rstT = 0; uint32_t safeT = 0; bool safeOk = false;
   // ---- first start. A new machine, or one with a new scale or strip board, is set up step by step; nothing can be made before the last step is done. Every step can be repeated later
   uint8_t onlyWater = 0;                                                                     // stock tanks that hold the plain water of step 3 and nothing else
   uint8_t primed = 0,   // 1: tubes filled and pumps measured, 2: water measured
@@ -262,12 +264,18 @@ class Controller {
   float still3 = 0; bool srcOn = false, noSrc = false, tempBad = false; float fanT = 0, boxT = 0;
   void pumpWater(float lpm, const Inputs& in, bool metered) { needWater = true; float set = lpm / cfg.pumpMaxLpm; if (metered) { qwI += .05f * (lpm - in.flowWater_Lpm) * dt; qwI = fminf(1, fmaxf(.05f, qwI)); set = qwI; } out.pumpW = in.break_L > .25f ? set : 0; }
   bool interlocks(const Inputs& in) {
-    if (st == SAFETEST) { seen |= (in.highSwitch ? 1 : 0) | (in.leak ? 2 : 0) | (in.estopOK ? 0 : 4); return false; }
+    if (st == SAFETEST) { if (dog != 1) seen |= (in.highSwitch ? 1 : 0) | (in.leak ? 2 : 0) | (in.estopOK ? 0 : 4);
+      // last step, by itself once the person has pressed Reset: hold the pulse back for 2 s. Both watchdog relays must prove that they let go, and the safety relay must drop. A welded contact shows here, while the other one still protects
+      if (dog == 0 && seen == 7 && in.estopOK && !in.leak && !in.highSwitch) { dog = 1; dogAt = now; dogOk = !(in.dogs & 3); }
+      else if (dog == 1 && now - dogAt >= 2000) { if (dogOk && !in.estopOK && (!(in.dogs & 4) || (in.dogs & 3) == 3)) { dog = 2; seen |= 8; } else { dog = 3; safeOk = false; raise(AL_DOG, 255); } }
+      return false; }
     if (cfgSum == 0) cfgSum = recipeSum(); else if (cfgSum != recipeSum()) { if (!active[AL_RECIPE]) { raise(AL_RECIPE, 255); if (st != IDLE && st != SAFE && st != HOLD && st != DUMP) { go(HOLD); off(); return true; } } }
     if (sec - cleanT > 30UL * 86400UL) raise(AL_CLEAN_DUE, 255);
     if (sec - safeT > 30UL * 86400UL) raise(AL_SAFETY_DUE, 255);
+    if (st != SAFE) cutT = rstT = 0;
     if (!in.estopOK) { raise(AL_ESTOP, 255); go(SAFE); } if (in.leak) { raise(AL_LEAK, 255); go(SAFE); } if (in.highSwitch && st != DUMP) { raise(AL_OVERFILL, 255); go(SAFE); }
-    if (st == SAFE) { if (in.reset && in.estopOK && !in.leak) { const int k[] = {AL_ESTOP, AL_LEAK, AL_OVERFILL, AL_VALVE_OPEN, AL_HOSE_OFF, AL_OUTLET, AL_WAND_VALVE, AL_WRONG_TANK, AL_WATCHDOG, AL_ACID_LEAK, AL_WATER_LEVEL, AL_STOP_TEST}; for (int a : k) active[a] = 0; outletTrip = false; restartCheck = true; go(in.highSwitch ? DUMP : IDLE); } return true; }
+    // the pulse stops for 3 s and for as long as the tray is wet, so both watchdogs cut the power too. Then it must come back: without it the safety relay cannot be switched on again. The power still stays off until a person presses Reset
+    if (st == SAFE) { cutT = in.leak ? 0 : cutT + dt; rstT = in.reset ? 5 : rstT - dt; if (rstT > 0 && in.estopOK && !in.leak) { if (active[AL_WATCHDOG]) waitAck = false; const int k[] = {AL_ESTOP, AL_LEAK, AL_OVERFILL, AL_VALVE_OPEN, AL_HOSE_OFF, AL_OUTLET, AL_WAND_VALVE, AL_WRONG_TANK, AL_WATCHDOG, AL_ACID_LEAK, AL_WATER_LEVEL, AL_STOP_TEST}; for (int a : k) active[a] = 0; outletTrip = false; restartCheck = primed || L > .6f; go(in.highSwitch ? DUMP : IDLE); } return true; }
     if (in.reset) { if (active[AL_WATCHDOG]) { active[AL_WATCHDOG] = 0; waitAck = false; } if (active[AL_OUTLET]) { active[AL_OUTLET] = 0; outletTrip = false; if (st == HOLD) go(DUMP); } if (active[AL_WRONG_TANK]) { active[AL_WRONG_TANK] = 0; memset(locked, 0, sizeof locked); } if (active[AL_HOSE_OFF]) { active[AL_HOSE_OFF] = 0; memset(blocked, 0, sizeof blocked); } }
     if (hold(7, in.volts < cfg.lowVolt, 5)) raise(AL_LOW_BATTERY, 255); else if (in.volts > cfg.lowVolt + 1) active[AL_LOW_BATTERY] = 0;
     { float c = cfg.hotC; if (tempBad ? in.panelC > c - 2 || in.temp < 4 : in.panelC > c || in.temp < 3) { tempBad = true; raise(AL_TEMP, 255); } else { tempBad = false; active[AL_TEMP] = 0; } }
@@ -360,7 +368,7 @@ class Controller {
         if (sub == 1) { if (met < want) { out.dose[P_EC] = true; met += cfg.pumpMlps[P_EC] * dt; return; } tS += dt; if (tS > 45) { saltPred += cfg.ecPerMl[P_EC] * met / L; go(VERIFY); } return; }
         if (met * gain[fixP] < want) { out.dose[fixP] = true; met += cfg.pumpMlps[fixP] * dt; tS = 0; return; } tS += dt; if (tS < 60) return; saltPred += cfg.ecPerMl[fixP] * want / L; met = 0; tS = 0; if (++fixP > 2) sub = 0; return; }
       case VERIFY: { recirc(); tS += dt; if (tS < 30) return; float goal = z->ec1x * conc, have = ecF - ecAcid; if (fabsf(have - saltPred) > .08f * saltPred + .1f) { stop(AL_EC_IMPLAUSIBLE, zone, HOLD); return; } if (have > goal * 1.08f || have < goal * .95f || ph > 5.2f) { tooStrong(255); return; }
-        strong = 0; srcGood = ecSrc; ecLimit = ecSrc + 1.10f * strength * z->ec1x; sent = 0; setBase(); expAll = solve((1 - cfg.acidShare) * alk + baseRate * (1 - xConc)); concT = 0; fineGo = false; fineUsed = fineT = 0; fineA0 = in.acid_kg; arr0 = in.zone[zone].arrived_L; startL = L; lastOk = 9; chkZone = -1; chkL = in.zone[zone].level_L; go(DELIVER); return; }
+        strong = 0; srcGood = ecSrc; if (!fixed_) { weakRow = 0; active[AL_TOPUP] = 0; } else if (++weakRow >= 3) raise(AL_TOPUP, 255); ecLimit = ecSrc + 1.10f * strength * z->ec1x; sent = 0; setBase(); expAll = solve((1 - cfg.acidShare) * alk + baseRate * (1 - xConc)); concT = 0; fineGo = false; fineUsed = fineT = 0; fineA0 = in.acid_kg; arr0 = in.zone[zone].arrived_L; startL = L; lastOk = 9; chkZone = -1; chkL = in.zone[zone].level_L; go(DELIVER); return; }
       case DELIVER: { if (!in.zone[zone].online && tS == 0) {} blend(in, false);
         if (cvBad) { cvBad = false; stop(AL_BLEND, zone, HOLD); return; }                                                     // concentrate moved while CV-01 was told to stay shut
         if (tS > 5 && lastOk > 2) { stop(in.press_bar > 2.6f ? AL_VALVE_CLOSED : AL_DILUTION, zone, HOLD); if (active[AL_VALVE_CLOSED] && zone >= 0) { blocked[zone] = true; go(DUMP); } return; }

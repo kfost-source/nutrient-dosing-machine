@@ -16,11 +16,23 @@ Outlines, screw holes and plugs did not change. changed_parts.csv lists every pa
 SP-1 has been at revision B since 24 December: another version of the same guard chip, same shape, same place. LD-1 and LR-1 did not change.
 **Never use an order file of an older revision of these boards.** `../controls/boards/chip/built/sb1.hex` is for SB-1 from revision B on.
 
+## Changed on paper on 27 December 2026
+Four boards got a new revision while the engineer's list below was worked through. Parts that could be made safer on paper were changed. Plugs, outlines and screw holes are the same, except one new plug on PLC-1. changed_parts_2026-12-27.csv lists every changed part; the 3D model shows SB-1, whose shapes did not change. PLC-1 and OS-1 are not in it, because it shows the prototype.
+
+| Board | Revision | What changed |
+|---|---|---|
+| PLC-1 | C to D | New two-pin plug J101 for TT-R, the second temperature sensor, on pin GPIO46: the fan alarm now works on this board. Gates that run on 5 V (74AHCT1G125) drive the two valve chips ITS4141N with 3.8 V or more; they need 3.0 V. Lower surge clamps |
+| OS-1 | C to D | The two watchdog relays are now safety relays with linked contacts (TE SR2M). A second contact of each tells the controller that the first one has really opened, so the monthly test finds a welded relay by itself. Larger diodes at their coils |
+| SB-1 | B to C | Current limits for the pumps chosen on 27 December: 1.2 A for DP-A to DP-E, 1.0 A for DP-F and DP-U. Lower surge clamps |
+| NB-K | B to C | Lower surge clamp |
+
+**Surge clamps:** a strong pulse on the 24 V line stays below 37 V at the pump drivers BTN8982TA, which stand 40 V. Before, it could pass 45 V. This holds only while converter PS-02 stays at 24 V: never set it above 25 V.
+
 ## For the engineer to decide or confirm
-1. The valve chips ITS4141N on PLC-1 switch on at 3.0 V at most, and get about 3.15 V. It works on paper with little to spare
-2. The surge clamps on the 24 V lines against the ratings of the chips behind them
-3. The 1.1 A fuse of the screen holds only about 0.7 A at 60 C
-4. A welded relay contact on OS-1 shows only in the monthly test
+1. The hole pattern of the relays K2 and K3 on OS-1. It is the 5 mm pattern that sockets for this relay use; the maker's own drawing could not be opened. Compare before ordering
+2. The surge clamps: check the pulse currents assumed for them
+3. The 1.1 A fuse of the screen holds about 0.7 A at 60 C. A sister screen takes 0.22 A; the figure of the chosen screen was not found, so measure it
+4. The coils of K2 and K3 give about 1 W more heat than before
 5. The 1 ohm and 47 uF of the LM2936 supplies: test for swinging on the first boards, hot and cold
 6. Heat in the box: calculated with 55 C air
 
@@ -28,7 +40,7 @@ Circuit boards that cannot be bought ready-made, or cost much more that way. All
 - NDM-V3_circuits.pdf: all schematics, 31 pages. Each board also has its own KiCad 9 project folder
 - In the folder of each finished board: the layout (.kicad_pcb), a PDF of every layer, a picture, the shape with its parts for the 3D model (.step), and fabrication/ with the files a board maker asks for: copper layers and drill files, order notes (material, copper, finish), parts list and places of the parts
 - board_revisions.json: the revision letter of each board and what changed. It is set only here. The circuit diagrams, the print on the board and the order notes take it from this file, and check_layout.py compares all of them
-- check_results.txt: 151 checks of the circuits, all pass. layout_results.txt: 148 checks of the finished layouts, all pass. boards_cost.csv: cost of each board. boards_parts.csv: every part with its part number, land pattern and price
+- check_results.txt: 176 checks of the circuits, all pass. layout_results.txt: 177 checks of the finished layouts, all pass. boards_cost.csv: cost of each board. boards_parts.csv: every part with its part number, land pattern and price
 
 ## Which boards, and why
 | Board | Used in | What it does | Could it be bought? |

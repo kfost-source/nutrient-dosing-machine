@@ -7,13 +7,13 @@ So the controller compares two temperatures: the air right above the top control
 
 | Air through the box | Box warmer than room by (calculated, 5 to 95%) | Message |
 |---|---|---|
-| 15 m3/h, clean filters | 5 to 6 C, 7 C in busy hours | none |
-| 7.5 m3/h | 8 to 10 C | rarely |
-| 5 m3/h, very dirty filters | 9 to 12 C | mostly |
-| none, fan stopped | 18 to 28 C in any room | always |
-| 15 m3/h with full sun on the door, no shield | 10 to 12 C | mostly, and rightly |
+| 15 m3/h, clean filters | 5 to 7 C, 7 C in busy hours | none |
+| 7.5 m3/h | 8 to 11 C | sometimes |
+| 5 m3/h, very dirty filters | 10 to 13 C | nearly always |
+| none, fan stopped | 20 to 30 C in any room | always |
+| 15 m3/h with full sun on the door, no shield | 10 to 13 C | nearly always, and rightly |
 
-After a fan stops, the 10 C are reached in about 25 to 55 minutes. In a 40 C room the air reaches 50 C in about 20 to 45 minutes, so there the second line speaks first.
+After a fan stops, the 10 C are reached in about 20 to 45 minutes. In a 40 C room the air reaches 50 C in about 15 to 35 minutes, so there the second line speaks first.
 
 ## What the machine does
 | When | What | Lamp | Batches |
@@ -25,7 +25,7 @@ After a fan stops, the 10 C are reached in about 25 to 55 minutes. In a 40 C roo
 
 The messages go away by themselves after the repair. If heat stops the controller itself, the watchdog relay takes the power from pumps and valves, as before.
 **Limits:** a sensor that drifts slowly is not noticed. The monthly safety test should compare both readings with a thermometer. Our own board PLC-1
-has no plug for TT-R yet: pin GPIO46 is free and needs a two-pin plug, 10 kohm and 100 nF, as for TT-P. Until then its fan check is off, only the heat limits work.
+has its own two-pin plug J101 for TT-R (GPIO46) since revision D of 27 December 2026, so its fan check works too. Tested on a simulated chip only.
 
 ## Parts and places
 | | TT-P box sensor (moved) | TT-R room sensor (new) |

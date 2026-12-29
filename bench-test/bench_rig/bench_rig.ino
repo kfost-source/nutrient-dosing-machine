@@ -7,7 +7,7 @@
      run U 1.2     run pump U at 1.2 mL/min until x is sent
      x             stop the pump
      cal A 52 50.8 pump A was asked for 52 mL and gave 50.8: correct it
-     rpm A 300     speed of pump A
+     rpm A 330     speed of pump A, turns a minute
      v 1 1         valve 1 on;  v 1 0  valve 1 off
      tare          the scale reads zero now
      span 5.000    5.000 kg lie on the scale now
@@ -25,6 +25,7 @@ const char NAME[NP + 1] = "ABCDU";
 const byte STEP_PIN[NP] = {22, 24, 26, 28, 30}, DIR_PIN[NP] = {23, 25, 27, 29, 31}, VALVE_PIN[NV] = {40, 41, 42};
 const byte ESTOP_PIN = 4, FLOW_PIN[2] = {2, 3}, RS485_DIR = 17;   // probes on Serial1 (pins 18 and 19), scale on pins 20 and 21
 const float STEPS_PER_TURN = 1600;      // set the same on every driver
+const float ML_PER_TURN[NP] = {1.20, 1.20, 1.20, 0.236, 0.016};   // makers' tables: Kamoer KCM-B253 (A, B, C), KCM-B196 (D), Boxer 9QX with 0.5 mm tube (U)
 const float PULSES_PER_L = 2200;        // flow meter FT-110 173934-C, check with a bucket
 const unsigned long LONGEST_MS = 240000; // no single dose may run longer
 
@@ -112,7 +113,7 @@ void setup() {
   for (byte i = 0; i < 2; i++) pinMode(FLOW_PIN[i], INPUT_PULLUP);
   attachInterrupt(digitalPinToInterrupt(FLOW_PIN[0]), flow0, FALLING); attachInterrupt(digitalPinToInterrupt(FLOW_PIN[1]), flow1, FALLING);
   TCCR1A = 0; TIMSK1 = 0; EEPROM.get(0, s);
-  if (s.magic != 0x4E33) { s.magic = 0x4E33; for (byte i = 0; i < NP; i++) { s.stepsPerMl[i] = i < 3 ? STEPS_PER_TURN / 0.53 : STEPS_PER_TURN / 0.16; s.rpm[i] = 300; } s.kgPerCount = 1e-5; s.zero = 0; save(); }   // first guess from the makers' tables; cal replaces it
+  if (s.magic != 0x4E34) { s.magic = 0x4E34; for (byte i = 0; i < NP; i++) { s.stepsPerMl[i] = STEPS_PER_TURN / ML_PER_TURN[i]; s.rpm[i] = i < 4 ? 250 : 190; } s.kgPerCount = 1e-5; s.zero = 0; save(); }   // first guess from the makers' tables; cal replaces it
   Wire.begin(); Wire.setWireTimeout(5000, true); Wire.setClock(100000); scaleOk = nauStart(); Serial.println(F("Bench rig ready")); help();
 }
 void loop() {

@@ -45,7 +45,7 @@ def sb_start():
 def sb_pumps():
     "SB-1: each of the seven dosing pumps turns alone, at the ordered speed"
     s=Sb(); s.order(); out=[]
-    for n,(p,ml,per) in enumerate((('A',150,1000),('B',150,1000),('C',150,1000),('D',30,4000),('E',30,4000),('U',3,128000),('F',3,128000)),1):
+    for n,(p,ml,per) in enumerate((('A',300,1600/1.2),('B',300,1600/1.2),('C',300,1600/1.2),('D',60,1600/.236),('E',60,1600/.236),('U',3,6400/.016),('F',3,6400/.016)),1):
         s.v['V_BASE'],s.v['V_ACID'],s.v['V_FINE']=(24,0,0) if p=='U' else (0,24,24); s.hold(700,conc=.5,water=.5); s.hold(700,pump=n,ml=ml,conc=.5,water=.5); q,hz=s.pump(); need(q==p,'pump %s turns instead of %s'%(q,p)); near(hz,ml/60*per,ml/60*per*.09,'steps of '+p); m=(s.c.out('M0'),s.c.out('M1'),s.c.out('M2')); need(m==((1,1,1) if p in 'UF' else (1,1,0)),'step size '+p); out.append('%s %.0f'%(p,hz))
     return 'steps in a second: '+', '.join(out)
 @test
@@ -95,7 +95,7 @@ def sb_lights():
 @test
 def sb_slow():
     "SB-1: the same on a chip four times slower"
-    s=Sb(ipus=6.5); s.order(); s.hold(900,pump=1,ml=150,conc=.5,water=.5); q,hz=s.pump(); need(q=='A','pump'); near(hz,2500,220,'steps'); need(not s.c.resets,'restarted'); return '%.0f steps in a second, answer after %.1f ms'%(hz,s.delay)
+    s=Sb(ipus=6.5); s.order(); s.hold(900,pump=1,ml=150,conc=.5,water=.5); q,hz=s.pump(); need(q=='A','pump'); near(hz,150/60*1600/1.2,290,'steps'); need(not s.c.resets,'restarted'); return '%.0f steps in a second, answer after %.1f ms'%(hz,s.delay)
 # ---------------------------------------------------------------- WB-1
 class Ads:
     """the converter: a value ten times a second, four times as long after a change of channel or a restart. As its data sheet asks, it gives none before it was on, off and on again, each for 26 us or more"""

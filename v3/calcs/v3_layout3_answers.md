@@ -48,4 +48,4 @@ The points are under "Round 4" in cad/layout-3/notes-for-the-design.md. All are 
 - Wiring steps: on SP-1 the ring lug of the + wire to PS-02 turns sideways to the board edge, away from the choke. Unplug the seven refill lights at board LD-1 before the deck is lifted.
 
 # Round 6, 26 December 2026
-- 168.5 kg empty and 227.9 kg full with real part sizes, closed top tubes, the filter fan and the sealed power supply. Push test: 325 N, factor 1.30. Joints and handles were run again (v3_joint_layout3.py).
+- 168.8 kg empty and 228.1 kg full with the parts of 27 December (168.5 and 227.9 with those of 26 December). Push test: 326 N, factor 1.30. Joints and handles were run with the model of 26 December (v3_joint_layout3.py); it is 0.1% lighter.

@@ -11,7 +11,7 @@ def paths(a,ends,seen=()):
     for b in G.get(a,[]):
         if b not in seen: yield from paths(b,ends,seen+(a,))
 outs={'Outlet %d'%i for i in range(1,9)}; ends=outs|{'Drain hose'}
-P=list(paths('House tap',{'TK-W'})); ok('Tap to machine passes two shutoffs and an air gap',all({'SV-S','IV-01','Air gap'}<=set(p) for p in P) and P!=[])
+P=list(paths('House tap',{'TK-W'})); ok('Tap to machine passes a backflow preventer, two shutoffs and an air gap',all({'BF-1','SV-S','IV-01','Air gap'}<=set(p) for p in P) and P!=[])
 for src in('TK-M','TK-A','TK-B','TK-C','BT-D','BT-E','BT-U','TK-W'):
     P=list(paths(src,ends)); ok(src+' to any outlet passes the outlet check, SV-01 and a zone valve',P!=[] and all('OC-01' in p and 'SV-01' in p and any(x.startswith('ZV') for x in p) for p in P),'%d paths'%len(P))
 P=list(paths('TK-M',ends)); ok('Concentrate can leave only through CV-01',all('CV-01' in p for p in P))
@@ -24,7 +24,7 @@ core=open(H+'/../controls/core/ndm3_core.h').read()
 def fields(name):
     b=re.sub(r'struct Zone \{.*?\} zone','int zone',re.search(r'struct '+name+r' \{(.*?)\n?.*?\};',core,re.S).group(0).split('{',1)[1],flags=re.S); b=re.sub(r'//[^\n]*','',b); return {re.sub(r'\[.*','',x).strip() for d in b.replace('};','').split(';') for x in re.sub(r'^\s*(bool|float|int|uint8_t)\s+','',d.strip()).split(',') if x.strip()}
 have=lambda L:{re.sub(r'\[.*','',x).strip() for r in L for x in r[0].split(',')}
-o,i=fields('Outputs'),fields('Inputs'); mo,mi=have(OUT),have(INP)|{'outletTrip'}; o-={'op','opValue','opWhere'}; i-={'boards','uncal','opDone'}   # these travel as messages between the controller and the boards and need no wire
+o,i=fields('Outputs'),fields('Inputs'); mo,mi=have(OUT),have(INP)|{'outletTrip'}; o-={'op','opValue','opWhere'}; i-={'boards','uncal','opDone','dogs'}   # these travel as messages between the controller and the boards and need no wire. dogs: on the production boards only, by the cable between PLC-1 and OS-1; 0 in the prototype
 ok('Every controller output has a terminal',o<=mo,str(o-mo) if o-mo else '%d outputs'%len(OUT)); ok('Every controller input has a terminal',i<=mi,str(i-mi) if i-mi else '%d inputs'%len(INP)); ok('No terminal without code',not(mo-o) and not(mi-i-{'outletTrip'}),str((mo-o)|(mi-i-{'outletTrip'})))
 ok('No terminal used twice',len({r[1] for r in OUT})==len(OUT))
 q=sum(r[1][0]=='Q' for r in OUT); ok('Switched outputs with 20% spare fit',1.2*q<=36,'%d used of 36 on the prototype'%q)

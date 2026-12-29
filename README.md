@@ -9,6 +9,8 @@ fruit.
 **Current version: 3.11.0**, in [`v3/`](v3/). The original machine (PR-02) is version
 1.0.0: [see it as it was](https://github.com/kfost-source/nutrient-dosing-machine/tree/60a69491a74221d244316ca855be12d0e9bd1692). [What changed](CHANGELOG.md).
 
+**Work paused and archived on 28 December 2026.** To pick it up again, start with [HANDOFF.md](HANDOFF.md).
+
 > **Status: a design on paper, not a product. No version has been built or run on hardware.**
 >
 > - The programs of the controllers and of our own boards have only run in simulation, never on a real chip.
@@ -24,7 +26,7 @@ fruit.
 >   starts. Nothing is certified.
 >
 > **Correction to 3.1.0 through 3.10.0:** on the later controller board PLC-1, two chips answered at the same address and would have disturbed each
-> other. Version 3.11.0 leaves one of them out. Never use the older PLC-1 plans: the corrected board says "PLC-1 rev B". The first machine doesn't use
+> other. Version 3.11.0 leaves one of them out. Never use the older PLC-1 plans: the corrected board says "PLC-1 rev D". The first machine doesn't use
 > this board.
 >
 > **Correction to 3.0.0 through 3.9.0:** a pump for EC stock that never stops could make the machine take a healthy crop for a weak one and feed it
@@ -60,18 +62,18 @@ fruit.
 | | Version 3 |
 |---|---|
 | Size | 997.1 × 609.5 × 1079.5 mm (39.3 × 24.0 × 42.5 in) |
-| Mass | 168.5 kg empty, 227.9 kg full (calculated) |
+| Mass | 168.8 kg empty, 228.1 kg full (calculated) |
 | Stability | tips only past 20.0 degrees, at worst (calculated) |
 | Outlets | 8 crop zones, 6 in use, plus a drain |
 | Batch | up to 19 L mixed at three times strength, then blended with water on the way out: 57 L in about 35 minutes |
 | Power | 24 V DC, about 36 W on a peak day |
 | Controller | prototype: Arduino Opta with four output modules, our own pump and scale boards, and a separate 10.1 inch touchscreen |
 | Safety | hard-wired emergency stop, watchdog, high-level switch, a limit on house water, and a separate check of pH and strength at the outlet |
-| Cost | about $7,580 each at 1,000 units, about $18,920 for one prototype (estimates) |
+| Cost | about $7,780 each at 1,000 units, about $19,220 for one prototype (estimates) |
 | Guides | [building guide](v3/guides/building_guide.md) and [user guide](v3/guides/user_guide.md), not tried on a real machine |
 | Build drawings | [99 sheets](v3/drawings/NDM-V3_build_drawings.pdf) |
 | Circuits | [31 pages of schematics](v3/electronics/NDM-V3_circuits.pdf) and [layouts](v3/electronics/) for all ten boards of our own |
-| Fault handling | 112 of 112 simulated test lines and 21 of 21 tests of the prototype's controller programs pass; 45 of 45 tests of our own boards' programs pass on simulated chips; 144 of 145 part faults end safely in simulation |
+| Fault handling | 118 of 118 simulated test lines and 22 of 22 tests of the prototype's controller programs pass; 50 of 50 tests of our own boards' programs pass on simulated chips; 149 of 150 part faults end safely in simulation |
 
 ## What is new in Version 3
 
@@ -111,7 +113,8 @@ maker's published sizes. Others, the motor valves among them, are stand-ins:
 | Folder | Contents |
 |---|---|
 | [`v3/`](v3/) | **Version 3, the current design:** building and user guides, build drawings, 3D model, parts list, circuits, requirements, diagrams, controller programs, hazard study and calculations |
-| [`v3-blender/`](v3-blender/) | Version 3 as a Blender 5.3 file, rebuilt from the published FreeCAD model, with two preview pictures. The liquids in the tanks aren't included |
+| [`HANDOFF.md`](HANDOFF.md) | **start here to continue the work:** state of the project, decisions, what is unproven and the next tasks in order |
+| [`bench-test/`](bench-test/) | plan, program and results workbook for testing the dosing pumps first. Nothing bought or built yet |
 | [`PR-02.md`](PR-02.md) | the front page of the original machine, Version 1, with its pictures and turntable video |
 | `docs/`, `drawings/`, `controls/`, `cad/`, `electrical/`, `calc/`, `renders/`, `blender/` | the original machine, unchanged |
 
