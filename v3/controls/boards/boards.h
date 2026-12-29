@@ -28,7 +28,8 @@ inline uint32_t join(uint16_t hi, uint16_t lo) { return (uint32_t)hi << 16 | lo;
 enum { DP_A, DP_B, DP_C, DP_D, DP_E, DP_U, DP_F, NDP };                                     // same order as in ndm3_core.h
 enum { SF_SILENT = 1, SF_RULE = 2, SF_LONG = 4, SF_OVER1 = 8, SF_OVER2 = 16, SF_DRIVER = 32, SF_TIMER = 64, SF_POWER = 128, SF_LIGHT = 256, SF_HOT = 512 };
 struct PumpSet { float mlRev; uint8_t micro; uint16_t rpmMax; float rampS; float longest; };   // mL for one turn: to be measured on every machine. micro: steps in one full step
-static const PumpSet PUMP[NDP] = {{1.60f, 8, 220, .12f, 150}, {1.60f, 8, 220, .12f, 150}, {1.60f, 8, 220, .12f, 150}, {.40f, 8, 180, .10f, 150}, {.40f, 8, 180, .10f, 150}, {.05f, 32, 150, .10f, 900}, {.05f, 32, 150, .10f, 900}};
+static const PumpSet PUMP[NDP] = {{1.20f, 8, 400, .12f, 150}, {1.20f, 8, 400, .12f, 150}, {1.20f, 8, 400, .12f, 150}, {.236f, 8, 400, .06f, 150}, {.236f, 8, 400, .06f, 150}, {.016f, 32, 240, .06f, 900}, {.016f, 32, 240, .06f, 900}};
+// from the makers' tables, not measured. A, B, C: Kamoer KCM-B253, 670 mL/min at 550 rpm and 420 at 350. D, E: KCM-B196, 130 at 550 and 82 at 350. U, F: Boxer 9QX, 0.5 mm tube, 3 rollers, 16 uL a turn. 400 rpm: the speed Kamoer recommends; Boxer: stay under 300. See calcs/v3_sizing.py
 static const uint8_t SELECT[NDP] = {0, 1, 2, 6, 3, 4, 5};                                   // input of the 1-of-8 chip for each pump
 struct Sb1In { float ampsC, ampsW, vF5, vF6, vF7, vFine, vBase, vAcid; bool driverFault, timerTripped; float tBoard; };   // driverFault: line DRV_FAULT is low
 struct Sb1Out { uint8_t select, micro; bool doseEn, inhC, inhW; float stepHz, dutyC, dutyW; uint8_t lights; };

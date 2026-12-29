@@ -7,18 +7,18 @@
   "public": 12.29
  },
  "PLC-1": {
-  "vol": 119.4,
-  "one": 395,
+  "vol": 120.8,
+  "one": 400,
   "qty": 1,
-  "parts": 287,
+  "parts": 296,
   "public": 18.4
  },
  "OS-1": {
-  "vol": 51.19,
-  "one": 240,
+  "vol": 59.67,
+  "one": 260,
   "qty": 1,
   "parts": 130,
-  "public": 4.49
+  "public": 2.99
  },
  "SB-1": {
   "vol": 69.53,

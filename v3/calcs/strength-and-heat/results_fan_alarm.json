@@ -1,194 +1,194 @@
 {
  "room 15 C, air 15 m3/h": {
   "rise_K": [
-   5.1,
-   5.7,
-   6.4
-  ],
-  "share_over_10K": 0.0
- },
- "room 15 C, air 10 m3/h": {
-  "rise_K": [
-   6.8,
-   7.6,
-   8.5
-  ],
-  "share_over_10K": 0.0
- },
- "room 15 C, air 7.5 m3/h": {
-  "rise_K": [
-   8.1,
-   9.0,
-   10.1
-  ],
-  "share_over_10K": 0.068
- },
- "room 15 C, air 5 m3/h": {
-  "rise_K": [
-   9.8,
-   11.0,
-   12.3
-  ],
-  "share_over_10K": 0.905
- },
- "room 15 C, air 3 m3/h": {
-  "rise_K": [
-   11.7,
-   13.2,
-   14.9
-  ],
-  "share_over_10K": 1.0
- },
- "room 15 C, air 0 m3/h": {
-  "rise_K": [
-   19.7,
-   23.5,
-   28.0
-  ],
-  "share_over_10K": 1.0
- },
- "room 25 C, air 15 m3/h": {
-  "rise_K": [
-   5.0,
-   5.6,
-   6.3
-  ],
-  "share_over_10K": 0.0
- },
- "room 25 C, air 10 m3/h": {
-  "rise_K": [
-   6.7,
-   7.5,
-   8.4
-  ],
-  "share_over_10K": 0.0
- },
- "room 25 C, air 7.5 m3/h": {
-  "rise_K": [
-   7.9,
-   8.9,
-   9.9
-  ],
-  "share_over_10K": 0.036
- },
- "room 25 C, air 5 m3/h": {
-  "rise_K": [
-   9.6,
-   10.7,
-   12.1
-  ],
-  "share_over_10K": 0.841
- },
- "room 25 C, air 3 m3/h": {
-  "rise_K": [
-   11.4,
-   12.9,
-   14.5
-  ],
-  "share_over_10K": 1.0
- },
- "room 25 C, air 0 m3/h": {
-  "rise_K": [
-   19.1,
-   22.9,
-   27.2
-  ],
-  "share_over_10K": 1.0
- },
- "room 40 C, air 15 m3/h": {
-  "rise_K": [
-   4.9,
-   5.5,
-   6.2
-  ],
-  "share_over_10K": 0.0
- },
- "room 40 C, air 10 m3/h": {
-  "rise_K": [
-   6.5,
-   7.3,
-   8.2
-  ],
-  "share_over_10K": 0.0
- },
- "room 40 C, air 7.5 m3/h": {
-  "rise_K": [
-   7.7,
-   8.6,
-   9.6
-  ],
-  "share_over_10K": 0.014
- },
- "room 40 C, air 5 m3/h": {
-  "rise_K": [
-   9.3,
-   10.4,
-   11.7
-  ],
-  "share_over_10K": 0.7
- },
- "room 40 C, air 3 m3/h": {
-  "rise_K": [
-   11.0,
-   12.4,
-   14.0
-  ],
-  "share_over_10K": 0.999
- },
- "room 40 C, air 0 m3/h": {
-  "rise_K": [
-   18.3,
-   21.9,
-   26.1
-  ],
-  "share_over_10K": 1.0
- },
- "busy hours, full air, 40 C": {
-  "rise_K": [
-   5.7,
-   6.3,
-   6.9
-  ],
-  "share_over_10K": 0.0
- },
- "sun on the door, full air, no shield, 30 C": {
-  "rise_K": [
-   9.7,
-   10.9,
-   12.3
-  ],
-  "share_over_10K": 0.877
- },
- "sun, white shield, 30 C": {
-  "rise_K": [
    5.6,
    6.2,
    6.9
   ],
   "share_over_10K": 0.0
  },
+ "room 15 C, air 10 m3/h": {
+  "rise_K": [
+   7.4,
+   8.3,
+   9.1
+  ],
+  "share_over_10K": 0.001
+ },
+ "room 15 C, air 7.5 m3/h": {
+  "rise_K": [
+   8.8,
+   9.8,
+   10.8
+  ],
+  "share_over_10K": 0.356
+ },
+ "room 15 C, air 5 m3/h": {
+  "rise_K": [
+   10.7,
+   11.9,
+   13.2
+  ],
+  "share_over_10K": 0.998
+ },
+ "room 15 C, air 3 m3/h": {
+  "rise_K": [
+   12.7,
+   14.3,
+   16.0
+  ],
+  "share_over_10K": 1.0
+ },
+ "room 15 C, air 0 m3/h": {
+  "rise_K": [
+   21.5,
+   25.4,
+   30.2
+  ],
+  "share_over_10K": 1.0
+ },
+ "room 25 C, air 15 m3/h": {
+  "rise_K": [
+   5.5,
+   6.1,
+   6.8
+  ],
+  "share_over_10K": 0.0
+ },
+ "room 25 C, air 10 m3/h": {
+  "rise_K": [
+   7.3,
+   8.1,
+   9.0
+  ],
+  "share_over_10K": 0.0
+ },
+ "room 25 C, air 7.5 m3/h": {
+  "rise_K": [
+   8.7,
+   9.6,
+   10.6
+  ],
+  "share_over_10K": 0.258
+ },
+ "room 25 C, air 5 m3/h": {
+  "rise_K": [
+   10.4,
+   11.6,
+   13.0
+  ],
+  "share_over_10K": 0.991
+ },
+ "room 25 C, air 3 m3/h": {
+  "rise_K": [
+   12.4,
+   13.9,
+   15.6
+  ],
+  "share_over_10K": 1.0
+ },
+ "room 25 C, air 0 m3/h": {
+  "rise_K": [
+   20.8,
+   24.8,
+   29.3
+  ],
+  "share_over_10K": 1.0
+ },
+ "room 40 C, air 15 m3/h": {
+  "rise_K": [
+   5.4,
+   6.0,
+   6.7
+  ],
+  "share_over_10K": 0.0
+ },
+ "room 40 C, air 10 m3/h": {
+  "rise_K": [
+   7.2,
+   7.9,
+   8.8
+  ],
+  "share_over_10K": 0.0
+ },
+ "room 40 C, air 7.5 m3/h": {
+  "rise_K": [
+   8.4,
+   9.3,
+   10.4
+  ],
+  "share_over_10K": 0.141
+ },
+ "room 40 C, air 5 m3/h": {
+  "rise_K": [
+   10.1,
+   11.2,
+   12.6
+  ],
+  "share_over_10K": 0.964
+ },
+ "room 40 C, air 3 m3/h": {
+  "rise_K": [
+   11.9,
+   13.4,
+   15.0
+  ],
+  "share_over_10K": 1.0
+ },
+ "room 40 C, air 0 m3/h": {
+  "rise_K": [
+   19.9,
+   23.7,
+   28.1
+  ],
+  "share_over_10K": 1.0
+ },
+ "busy hours, full air, 40 C": {
+  "rise_K": [
+   6.2,
+   6.8,
+   7.4
+  ],
+  "share_over_10K": 0.0
+ },
+ "sun on the door, full air, no shield, 30 C": {
+  "rise_K": [
+   10.1,
+   11.4,
+   12.8
+  ],
+  "share_over_10K": 0.969
+ },
+ "sun, white shield, 30 C": {
+  "rise_K": [
+   6.1,
+   6.7,
+   7.4
+  ],
+  "share_over_10K": 0.0
+ },
  "fan stops, room 25 C": {
   "minutes_to_10K": [
-   25,
-   36,
-   53
+   20,
+   29,
+   41
   ],
   "minutes_to_50C": [
-   235,
-   null,
+   179,
+   436,
    null
   ]
  },
  "fan stops, room 40 C": {
   "minutes_to_10K": [
-   26,
-   38,
-   55
-  ],
-  "minutes_to_50C": [
    20,
    30,
-   45
+   43
+  ],
+  "minutes_to_50C": [
+   15,
+   23,
+   34
   ]
  }
 }

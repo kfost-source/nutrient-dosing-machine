@@ -2,57 +2,57 @@
  "heat": {
   "filter fan, 40 C, average load": {
    "top_controller_C": [
-    45.7,
-    46.4,
-    47.1
+    46.2,
+    46.9,
+    47.6
    ],
    "chance_over_50C": 0.0
   },
   "filter fan, 40 C, busy hours (100 W)": {
    "top_controller_C": [
-    46.4,
-    47.1,
-    47.8
+    46.9,
+    47.6,
+    48.3
    ],
    "chance_over_50C": 0.0
   },
   "filter fan, 40 C, supply outside the cart, to compare": {
    "top_controller_C": [
-    45.3,
-    45.9,
-    46.6
+    45.8,
+    46.4,
+    47.1
    ],
    "chance_over_50C": 0.0
   },
   "filter fan, half the air (dirty filter), 40 C": {
    "top_controller_C": [
-    48.4,
-    49.4,
-    50.6
+    49.1,
+    50.2,
+    51.3
    ],
-   "chance_over_50C": 0.21
+   "chance_over_50C": 0.6
   },
   "filter fan stopped, 40 C": {
    "top_controller_C": [
-    59.1,
-    62.7,
-    67.0
+    60.7,
+    64.6,
+    69.0
    ],
    "chance_over_50C": 1.0
   },
   "filter fan, outdoors 40 C, sun 600 W/m2": {
    "top_controller_C": [
-    50.2,
-    51.5,
-    52.9
+    50.7,
+    52.0,
+    53.4
    ],
-   "chance_over_50C": 0.98
+   "chance_over_50C": 1.0
   },
   "filter fan and white sun shield, outdoors 40 C, sun 600 W/m2": {
    "top_controller_C": [
-    46.2,
-    46.9,
-    47.7
+    46.7,
+    47.4,
+    48.2
    ],
    "chance_over_50C": 0.0
   }

@@ -1,24 +1,27 @@
 USD                               one at 1,000
-Water path                       3000     1899
-Dosing and sensors               2573     1470
-Electrical                       4320     1713
+Water path                       3135     1997
+Dosing and sensors               2674     1542
+Electrical                       4351     1746
 Tanks and bottles                 566      276
 Frame and body                   3115     1522
 Locks and guards (new)            109       32
 Assembly, test, packing          2700      663
-Overhead (Version 1 rule)        2538        -
-TOTAL                           18921     7575
-Share of the 1,000-unit parts cost that has a public price behind it: 58%
+Overhead (Version 1 rule)        2565        -
+TOTAL                           19215     7777
+Share of the 1,000-unit parts cost that has a public price behind it: 60%
 At 1,000 units, split by how well it is known:
-   parts with a public price        4026  (5589 at today's single-piece prices; the 28% discount is assumed)
-   parts that are estimates         2885, of which frame and panels 644, own circuit boards 391, wire 173
+   parts with a public price        4272  (5931 at today's single-piece prices; the 28% discount is assumed)
+   parts that are estimates         2842, of which frame and panels 644, own circuit boards 401, wire 173
    assembly, test, packing          663  (estimate)
-   with no discount on the public prices the total would be 9138
+   with no discount on the public prices the total would be 9436
 Before the price check of 23 December 2026: 6,864
 Before the new 3D model and the sealed supply, 26 December 2026: 7,310
 Before the fuse block with two feeds, 26 December 2026: 7,553
+Before contactors with a published direct-current rating, 26 December 2026: 7,579
+Before the level switches with a published smallest load and the backflow preventer at the house tap, 26 December 2026: 7,598
 Before the cheaper parts: 6,967. Before the last part numbers: 6,535. Before the build drawings: 6,272. Before the finished 3D model: 6,490. Before the circuits of the own boards: 6,689. Before the layout of board SB-1: 6,812. Before the other layouts: 6,842. Before the last wires in the model: 6,854
+Before the price of the dosing pump family was read from listings and the reducers were added, 27 December 2026: 7,739
 Not taken: half price on valves by contract, and own electronics behind the probes. Neither has a price behind it; bare probes cost 160 to 177, more than the complete ones
 The power supply stays on the machine: the owner chose that on 22 and 26 December 2026. The sealed kind was chosen by the design threads
-On Version 1's own basis this list comes to 8058, against 7,455 for Version 1
-111 lines, 0 without a part number or drawing, 35 custom, 26 still an estimate
+On Version 1's own basis this list comes to 8260, against 7,455 for Version 1
+114 lines, 0 without a part number or drawing, 35 custom, 24 still an estimate

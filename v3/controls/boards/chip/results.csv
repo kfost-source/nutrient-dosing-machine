@@ -1,6 +1,6 @@
 test,result,evidence
 "SB-1: after switching on nothing turns, lights or speaks",PASS,"all outputs at rest, five special pins right"
-"SB-1: each of the seven dosing pumps turns alone, at the ordered speed",PASS,"steps in a second: A 2500, B 2500, C 2500, D 2000, E 2000, U 6397, F 6397"
+"SB-1: each of the seven dosing pumps turns alone, at the ordered speed",PASS,"steps in a second: A 6667, B 6667, C 6667, D 6772, E 6772, U 20000, F 20000"
 "SB-1: water pumps get 20 kHz pulses with the ordered share",PASS,"20.0 kHz, 62% and 35%; supply told as 24.0 V"
 "SB-1: controller falls silent while pump A and both water pumps run",PASS,"everything off after 370 ms"
 "SB-1: batch pump blocked, 9 A",PASS,"off after 222 ms and kept off"
@@ -11,7 +11,7 @@ test,result,evidence
 "SB-1: hardware timer trips, or a driver reports a fault",PASS,"pump stops both times and the controller is told"
 "SB-1: noise, cut messages, wrong speed and messages for others",PASS,"six kinds ignored, the next good message is answered after 1.5 ms"
 "SB-1: every light at its own output",PASS,"eight lights, never two refill lights"
-"SB-1: the same on a chip four times slower",PASS,"2500 steps in a second, answer after 3.0 ms"
+"SB-1: the same on a chip four times slower",PASS,"3333 steps in a second, answer after 3.2 ms"
 "WB-1: a new board is set with 5 kg and 2 kg over the data line, then weighs",PASS,"31.237 kg read as 31.237, 1.804 as 1.804; 4 writes to memory"
 "WB-1: power cut afterwards, and one in the middle of a write",PASS,"both times the calibration is still there"
 "WB-1: converter dies, then comes back",PASS,"reported, started again 1 times, then weighs again"

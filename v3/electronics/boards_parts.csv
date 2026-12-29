@@ -30,13 +30,13 @@ SP-1_input_guard,J4,"to PS-02, 0 V",M4 screw and lug on a plated hole,MountingHo
 SP-1_input_guard,J5,battery voltage to U5,"Phoenix MC 1,5/2-G-3,5 (1844210)","Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal",0.6,e
 PLC-1_controller,J1,"F1 24 V, 0 V","Phoenix MSTBVA 2,5/3-G-5,08 (1755749)","Connector_Phoenix_MSTB:PhoenixContact_MSTBVA_2,5_3-G-5,08_1x03_P5.08mm_Vertical",0.8999999999999999,e
 PLC-1_controller,J2,"F8, F9, F10, 0 V","Phoenix MSTBVA 2,5/6-G-5,08 (1755778)","Connector_Phoenix_MSTB:PhoenixContact_MSTBVA_2,5_6-G-5,08_1x06_P5.08mm_Vertical",1.7999999999999998,e
-PLC-1_controller,D1,SMCJ33A,SMCJ33A,Diode_SMD:D_SMC,0.15,e
+PLC-1_controller,D1,SMCJ26A,SMCJ26A,Diode_SMD:D_SMC,0.15,e
 PLC-1_controller,C1,100uF 50V,Panasonic EEE-FK1H101P,Capacitor_SMD:CP_Elec_8x10.5,0.22,e
-PLC-1_controller,D2,SMCJ33A,SMCJ33A,Diode_SMD:D_SMC,0.15,e
+PLC-1_controller,D2,SMCJ26A,SMCJ26A,Diode_SMD:D_SMC,0.15,e
 PLC-1_controller,C2,100uF 50V,Panasonic EEE-FK1H101P,Capacitor_SMD:CP_Elec_8x10.5,0.22,e
-PLC-1_controller,D3,SMCJ33A,SMCJ33A,Diode_SMD:D_SMC,0.15,e
+PLC-1_controller,D3,SMCJ26A,SMCJ26A,Diode_SMD:D_SMC,0.15,e
 PLC-1_controller,C3,100uF 50V,Panasonic EEE-FK1H101P,Capacitor_SMD:CP_Elec_8x10.5,0.22,e
-PLC-1_controller,D4,SMCJ33A,SMCJ33A,Diode_SMD:D_SMC,0.15,e
+PLC-1_controller,D4,SMCJ26A,SMCJ26A,Diode_SMD:D_SMC,0.15,e
 PLC-1_controller,C4,100uF 50V,Panasonic EEE-FK1H101P,Capacitor_SMD:CP_Elec_8x10.5,0.22,e
 PLC-1_controller,U1,TPS54360B,TI TPS54360BDDAR,Package_SO:TI_SO-PowerPAD-8_ThermalVias,0.39,S
 PLC-1_controller,C5,4.7uF 50V,"any, 4.7uF 50V X7R 1210",Capacitor_SMD:C_1210_3225Metric,0.1,e
@@ -164,8 +164,14 @@ PLC-1_controller,U17,ITS724G,"Infineon ITS724GFUMA1 or BTS724GXUMA1, ITS716G fit
 PLC-1_controller,C55,100nF 50V,"any, 100nF 50V X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 PLC-1_controller,R29,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 PLC-1_controller,R30,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
+PLC-1_controller,U101,74AHCT1G125,TI SN74AHCT1G125DBVR,Package_TO_SOT_SMD:SOT-23-5,0.12,e
+PLC-1_controller,C104,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
+PLC-1_controller,R104,100k,"any, 100k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 PLC-1_controller,U18,ITS4141N,Infineon ITS4141NHUMA1,Package_TO_SOT_SMD:SOT-223,0.92,S
 PLC-1_controller,D26,S1M,S1M,Diode_SMD:D_SMA,0.02,e
+PLC-1_controller,U102,74AHCT1G125,TI SN74AHCT1G125DBVR,Package_TO_SOT_SMD:SOT-23-5,0.12,e
+PLC-1_controller,C105,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
+PLC-1_controller,R105,100k,"any, 100k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 PLC-1_controller,U19,ITS4141N,Infineon ITS4141NHUMA1,Package_TO_SOT_SMD:SOT-223,0.92,S
 PLC-1_controller,D27,S1M,S1M,Diode_SMD:D_SMA,0.02,e
 PLC-1_controller,J6,SV-S and IV-01 through OS-1; FV-01 through LSHH-M,"Phoenix MC 1,5/8-G-3,5 (1844278)","Connector_Phoenix_MC:PhoenixContact_MC_1,5_8-G-3.5_1x08_P3.50mm_Horizontal",2.4,e
@@ -240,6 +246,9 @@ PLC-1_controller,R58,1k,"any, 1k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 PLC-1_controller,C68,10nF,"any, 10nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 PLC-1_controller,J19,battery voltage from SP-1,"Phoenix MC 1,5/2-G-3,5 (1844210)","Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal",0.6,e
 PLC-1_controller,J20,TT-P,"Phoenix MC 1,5/2-G-3,5 (1844210)","Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal",0.6,e
+PLC-1_controller,J101,TT-R,"Phoenix MC 1,5/2-G-3,5 (1844210)","Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal",0.6,e
+PLC-1_controller,R103,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
+PLC-1_controller,C103,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 PLC-1_controller,R59,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 PLC-1_controller,C69,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 PLC-1_controller,R60,90.9k,"any, 90.9k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
@@ -409,7 +418,7 @@ OS-1_safety_board,C31,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metri
 OS-1_safety_board,R32,100k,"any, 100k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 OS-1_safety_board,Q3,BSS138,BSS138,Package_TO_SOT_SMD:SOT-23,0.03,e
 OS-1_safety_board,D12,S1M,S1M,Diode_SMD:D_SMA,0.02,e
-OS-1_safety_board,K2,G6S-2 DC24,Omron G6S-2 DC24,Relay_THT:Relay_DPDT_Omron_G6S-2,0.75,S
+OS-1_safety_board,K2,SR2M DC24,TE Schrack SR2M V23047-A1024-A501,Relay_THT:Relay_DPDT_Schrack-RT2-FormC_RM5mm,5.0,e
 OS-1_safety_board,R33,4.7k,"any, 4.7k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 OS-1_safety_board,C32,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 OS-1_safety_board,R34,47k,"any, 47k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
@@ -425,11 +434,11 @@ OS-1_safety_board,R39,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.00
 OS-1_safety_board,C35,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 OS-1_safety_board,Q5,BSS138,BSS138,Package_TO_SOT_SMD:SOT-23,0.03,e
 OS-1_safety_board,D13,S1M,S1M,Diode_SMD:D_SMA,0.02,e
-OS-1_safety_board,K3,G6S-2 DC24,Omron G6S-2 DC24,Relay_THT:Relay_DPDT_Omron_G6S-2,0.75,S
+OS-1_safety_board,K3,SR2M DC24,TE Schrack SR2M V23047-A1024-A501,Relay_THT:Relay_DPDT_Schrack-RT2-FormC_RM5mm,5.0,e
 OS-1_safety_board,J8,"S0 to SR-1, two channels","Phoenix MSTBVA 2,5/4-G-5,08 (1755752)","Connector_Phoenix_MSTB:PhoenixContact_MSTBVA_2,5_4-G-5,08_1x04_P5.08mm_Vertical",1.2,e
 OS-1_safety_board,J9,red lamp H1,"Phoenix MC 1,5/2-G-3,5 (1844210)","Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal",0.6,e
-OS-1_safety_board,D14,SS14,SS14,Diode_SMD:D_SMA,0.03,e
-OS-1_safety_board,D15,SS14,SS14,Diode_SMD:D_SMA,0.03,e
+OS-1_safety_board,D14,S1M,S1M,Diode_SMD:D_SMA,0.02,e
+OS-1_safety_board,D15,S1M,S1M,Diode_SMD:D_SMA,0.02,e
 OS-1_safety_board,U9,TLP293-4,Toshiba TLP293-4(GB),Package_SO:SOIC-16_4.55x10.3mm_P1.27mm,0.55,e
 OS-1_safety_board,U10,TLP293-4,Toshiba TLP293-4(GB),Package_SO:SOIC-16_4.55x10.3mm_P1.27mm,0.55,e
 OS-1_safety_board,J10,PLC-1 link,"Phoenix MC 1,5/10-G-3,5 (1844294)","Connector_Phoenix_MC:PhoenixContact_MC_1,5_10-G-3.5_1x10_P3.50mm_Horizontal",3.0,e
@@ -446,7 +455,7 @@ OS-1_safety_board,R48,100k,"any, 100k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.
 OS-1_safety_board,R49,8.2k,"any, 8.2k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 OS-1_safety_board,C36,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 SB-1_pump_board,J1,"F1 24 V, 0 V, B1","Phoenix MCV 1,5/5-G-3,5 (1843635)","Connector_Phoenix_MC:PhoenixContact_MCV_1,5_5-G-3.5_1x05_P3.50mm_Vertical",1.5,e
-SB-1_pump_board,D1,SMCJ33A,SMCJ33A,Diode_SMD:D_SMC,0.15,e
+SB-1_pump_board,D1,SMCJ26A,SMCJ26A,Diode_SMD:D_SMC,0.15,e
 SB-1_pump_board,U1,TPS54360B,TI TPS54360BDDAR,Package_SO:TI_SO-PowerPAD-8_ThermalVias,0.39,S
 SB-1_pump_board,C1,4.7uF 50V,"any, 4.7uF 50V X7R 1210",Capacitor_SMD:C_1210_3225Metric,0.1,e
 SB-1_pump_board,C2,4.7uF 50V,"any, 4.7uF 50V X7R 1210",Capacitor_SMD:C_1210_3225Metric,0.1,e
@@ -499,22 +508,22 @@ SB-1_pump_board,C16,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,
 SB-1_pump_board,R20,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,R21,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,J3,"F7, K3 fine acid, K3 pH up, K3 acid, 0 V","Phoenix MCV 1,5/6-G-3,5 (1843648)","Connector_Phoenix_MC:PhoenixContact_MCV_1,5_6-G-3.5_1x06_P3.50mm_Vertical",1.7999999999999998,e
-SB-1_pump_board,D6,SMAJ33A,SMAJ33A,Diode_SMD:D_SMA,0.08,e
+SB-1_pump_board,D6,SMAJ26A,SMAJ26A,Diode_SMD:D_SMA,0.08,e
 SB-1_pump_board,C17,100uF 50V,Panasonic EEE-FK1H101P,Capacitor_SMD:CP_Elec_8x10.5,0.22,e
 SB-1_pump_board,R22,100k,"any, 100k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,R23,8.2k,"any, 8.2k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,C18,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
-SB-1_pump_board,D7,SMAJ33A,SMAJ33A,Diode_SMD:D_SMA,0.08,e
+SB-1_pump_board,D7,SMAJ26A,SMAJ26A,Diode_SMD:D_SMA,0.08,e
 SB-1_pump_board,C19,100uF 50V,Panasonic EEE-FK1H101P,Capacitor_SMD:CP_Elec_8x10.5,0.22,e
 SB-1_pump_board,R24,100k,"any, 100k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,R25,8.2k,"any, 8.2k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,C20,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
-SB-1_pump_board,D8,SMAJ33A,SMAJ33A,Diode_SMD:D_SMA,0.08,e
+SB-1_pump_board,D8,SMAJ26A,SMAJ26A,Diode_SMD:D_SMA,0.08,e
 SB-1_pump_board,C21,100uF 50V,Panasonic EEE-FK1H101P,Capacitor_SMD:CP_Elec_8x10.5,0.22,e
 SB-1_pump_board,R26,100k,"any, 100k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,R27,8.2k,"any, 8.2k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,C22,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
-SB-1_pump_board,D9,SMAJ33A,SMAJ33A,Diode_SMD:D_SMA,0.08,e
+SB-1_pump_board,D9,SMAJ26A,SMAJ26A,Diode_SMD:D_SMA,0.08,e
 SB-1_pump_board,C23,100uF 50V,Panasonic EEE-FK1H101P,Capacitor_SMD:CP_Elec_8x10.5,0.22,e
 SB-1_pump_board,R28,100k,"any, 100k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,R29,8.2k,"any, 8.2k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
@@ -554,9 +563,9 @@ SB-1_pump_board,C38,100nF 50V,"any, 100nF 50V X7R 0603",Capacitor_SMD:C_0603_160
 SB-1_pump_board,C39,4.7uF 50V,"any, 4.7uF 50V X7R 1210",Capacitor_SMD:C_1210_3225Metric,0.1,e
 SB-1_pump_board,U10,DRV8825,TI DRV8825PWPR,Package_SO:HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.4x9.5mm_ThermalVias,1.57,S
 SB-1_pump_board,J7,DP-E,"Phoenix MCV 1,5/4-G-3,5 (1843622)","Connector_Phoenix_MC:PhoenixContact_MCV_1,5_4-G-3.5_1x04_P3.50mm_Vertical",1.2,e
-SB-1_pump_board,R42,0.33 1W,"any, 0.33 ohm 1% 1 W 1206",Resistor_SMD:R_1206_3216Metric,0.05,e
-SB-1_pump_board,R43,0.33 1W,"any, 0.33 ohm 1% 1 W 1206",Resistor_SMD:R_1206_3216Metric,0.05,e
-SB-1_pump_board,R44,18.7k,"any, 18.7k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
+SB-1_pump_board,R42,0.2 1W,"any, 0.2 ohm 1% 1 W 1206",Resistor_SMD:R_1206_3216Metric,0.05,e
+SB-1_pump_board,R43,0.2 1W,"any, 0.2 ohm 1% 1 W 1206",Resistor_SMD:R_1206_3216Metric,0.05,e
+SB-1_pump_board,R44,17.4k,"any, 17.4k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,R45,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,C40,470nF,"any, 470nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 SB-1_pump_board,C41,10nF 50V,"any, 10nF 50V X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
@@ -565,9 +574,9 @@ SB-1_pump_board,C43,100nF 50V,"any, 100nF 50V X7R 0603",Capacitor_SMD:C_0603_160
 SB-1_pump_board,C44,4.7uF 50V,"any, 4.7uF 50V X7R 1210",Capacitor_SMD:C_1210_3225Metric,0.1,e
 SB-1_pump_board,U11,DRV8825,TI DRV8825PWPR,Package_SO:HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.4x9.5mm_ThermalVias,1.57,S
 SB-1_pump_board,J8,DP-U,"Phoenix MCV 1,5/4-G-3,5 (1843622)","Connector_Phoenix_MC:PhoenixContact_MCV_1,5_4-G-3.5_1x04_P3.50mm_Vertical",1.2,e
-SB-1_pump_board,R46,0.62 1W,"any, 0.62 ohm 1% 1 W 1206",Resistor_SMD:R_1206_3216Metric,0.05,e
-SB-1_pump_board,R47,0.62 1W,"any, 0.62 ohm 1% 1 W 1206",Resistor_SMD:R_1206_3216Metric,0.05,e
-SB-1_pump_board,R48,16.5k,"any, 16.5k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
+SB-1_pump_board,R46,0.22 1W,"any, 0.22 ohm 1% 1 W 1206",Resistor_SMD:R_1206_3216Metric,0.05,e
+SB-1_pump_board,R47,0.22 1W,"any, 0.22 ohm 1% 1 W 1206",Resistor_SMD:R_1206_3216Metric,0.05,e
+SB-1_pump_board,R48,20k,"any, 20k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,R49,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,C45,470nF,"any, 470nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 SB-1_pump_board,C46,10nF 50V,"any, 10nF 50V X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
@@ -576,9 +585,9 @@ SB-1_pump_board,C48,100nF 50V,"any, 100nF 50V X7R 0603",Capacitor_SMD:C_0603_160
 SB-1_pump_board,C49,4.7uF 50V,"any, 4.7uF 50V X7R 1210",Capacitor_SMD:C_1210_3225Metric,0.1,e
 SB-1_pump_board,U12,DRV8825,TI DRV8825PWPR,Package_SO:HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.4x9.5mm_ThermalVias,1.57,S
 SB-1_pump_board,J9,DP-F,"Phoenix MCV 1,5/4-G-3,5 (1843622)","Connector_Phoenix_MC:PhoenixContact_MCV_1,5_4-G-3.5_1x04_P3.50mm_Vertical",1.2,e
-SB-1_pump_board,R50,0.62 1W,"any, 0.62 ohm 1% 1 W 1206",Resistor_SMD:R_1206_3216Metric,0.05,e
-SB-1_pump_board,R51,0.62 1W,"any, 0.62 ohm 1% 1 W 1206",Resistor_SMD:R_1206_3216Metric,0.05,e
-SB-1_pump_board,R52,16.5k,"any, 16.5k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
+SB-1_pump_board,R50,0.22 1W,"any, 0.22 ohm 1% 1 W 1206",Resistor_SMD:R_1206_3216Metric,0.05,e
+SB-1_pump_board,R51,0.22 1W,"any, 0.22 ohm 1% 1 W 1206",Resistor_SMD:R_1206_3216Metric,0.05,e
+SB-1_pump_board,R52,20k,"any, 20k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,R53,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,C50,470nF,"any, 470nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 SB-1_pump_board,C51,10nF 50V,"any, 10nF 50V X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
@@ -587,9 +596,9 @@ SB-1_pump_board,C53,100nF 50V,"any, 100nF 50V X7R 0603",Capacitor_SMD:C_0603_160
 SB-1_pump_board,C54,4.7uF 50V,"any, 4.7uF 50V X7R 1210",Capacitor_SMD:C_1210_3225Metric,0.1,e
 SB-1_pump_board,U13,DRV8825,TI DRV8825PWPR,Package_SO:HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.4x9.5mm_ThermalVias,1.57,S
 SB-1_pump_board,J10,DP-D,"Phoenix MCV 1,5/4-G-3,5 (1843622)","Connector_Phoenix_MC:PhoenixContact_MCV_1,5_4-G-3.5_1x04_P3.50mm_Vertical",1.2,e
-SB-1_pump_board,R54,0.33 1W,"any, 0.33 ohm 1% 1 W 1206",Resistor_SMD:R_1206_3216Metric,0.05,e
-SB-1_pump_board,R55,0.33 1W,"any, 0.33 ohm 1% 1 W 1206",Resistor_SMD:R_1206_3216Metric,0.05,e
-SB-1_pump_board,R56,18.7k,"any, 18.7k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
+SB-1_pump_board,R54,0.2 1W,"any, 0.2 ohm 1% 1 W 1206",Resistor_SMD:R_1206_3216Metric,0.05,e
+SB-1_pump_board,R55,0.2 1W,"any, 0.2 ohm 1% 1 W 1206",Resistor_SMD:R_1206_3216Metric,0.05,e
+SB-1_pump_board,R56,17.4k,"any, 17.4k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,R57,10k,"any, 10k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,C55,470nF,"any, 470nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
 SB-1_pump_board,C56,10nF 50V,"any, 10nF 50V X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
@@ -610,7 +619,7 @@ SB-1_pump_board,C60,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,
 SB-1_pump_board,C61,220uF 50V,Panasonic EEE-FK1H221P,Capacitor_SMD:CP_Elec_10x10.5,0.22,e
 SB-1_pump_board,C62,220uF 50V,Panasonic EEE-FK1H221P,Capacitor_SMD:CP_Elec_10x10.5,0.22,e
 SB-1_pump_board,C63,100nF 50V,"any, 100nF 50V X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
-SB-1_pump_board,D10,SMCJ33A,SMCJ33A,Diode_SMD:D_SMC,0.15,e
+SB-1_pump_board,D10,SMCJ26A,SMCJ26A,Diode_SMD:D_SMC,0.15,e
 SB-1_pump_board,R63,100k,"any, 100k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,R64,8.2k,"any, 8.2k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,C64,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
@@ -629,7 +638,7 @@ SB-1_pump_board,C65,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,
 SB-1_pump_board,C66,220uF 50V,Panasonic EEE-FK1H221P,Capacitor_SMD:CP_Elec_10x10.5,0.22,e
 SB-1_pump_board,C67,220uF 50V,Panasonic EEE-FK1H221P,Capacitor_SMD:CP_Elec_10x10.5,0.22,e
 SB-1_pump_board,C68,100nF 50V,"any, 100nF 50V X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
-SB-1_pump_board,D12,SMCJ33A,SMCJ33A,Diode_SMD:D_SMC,0.15,e
+SB-1_pump_board,D12,SMCJ26A,SMCJ26A,Diode_SMD:D_SMC,0.15,e
 SB-1_pump_board,R70,100k,"any, 100k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,R71,8.2k,"any, 8.2k 1% 0603",Resistor_SMD:R_0603_1608Metric,0.005,e
 SB-1_pump_board,C69,100nF,"any, 100nF X7R 0603",Capacitor_SMD:C_0603_1608Metric,0.008,e
@@ -793,7 +802,7 @@ NB-K_kit_board,J1,"24 V, 0 V, B3","Phoenix MC 1,5/4-G-3,5 (1844236)","Connector_
 NB-K_kit_board,J2,"24 V, 0 V, B3","Phoenix MC 1,5/4-G-3,5 (1844236)","Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.5_1x04_P3.50mm_Horizontal",1.2,e
 NB-K_kit_board,F1,2A,"Littelfuse 0154002.DR or like, 2 A",Fuse:Fuseholder_Littelfuse_Nano2_154x,0.7,e
 NB-K_kit_board,D1,SS54,SS54,Diode_SMD:D_SMC,0.08,e
-NB-K_kit_board,D2,SMCJ33A,SMCJ33A,Diode_SMD:D_SMC,0.15,e
+NB-K_kit_board,D2,SMCJ26A,SMCJ26A,Diode_SMD:D_SMC,0.15,e
 NB-K_kit_board,C1,100uF 50V,Panasonic EEE-FK1H101P,Capacitor_SMD:CP_Elec_8x10.5,0.22,e
 NB-K_kit_board,U1,TPS54360B,TI TPS54360BDDAR,Package_SO:TI_SO-PowerPAD-8_ThermalVias,0.39,S
 NB-K_kit_board,C2,4.7uF 50V,"any, 4.7uF 50V X7R 1210",Capacitor_SMD:C_1210_3225Metric,0.1,e

@@ -13022,7 +13022,7 @@
 				)
 			)
 		)
-		(property "Value" "SMCJ33A"
+		(property "Value" "SMCJ26A"
 			(at 0 4.2 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -13060,7 +13060,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMCJ33A"
+		(property "MPN" "SMCJ26A"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27325,7 +27325,7 @@
 			)
 		)
 	)
-	(gr_text "NB-K rev B"
+	(gr_text "NB-K rev C"
 		(at 124 32.2 0)
 		(layer "F.SilkS")
 		(uuid "056ef94b-583f-466d-8a9d-2e12787daf26")

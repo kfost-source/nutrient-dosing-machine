@@ -20,6 +20,8 @@ It looks at every crop tank. When one needs more, it weighs water into its mixin
 
 **If acid gets on you:** rinse with plenty of running water for 15 minutes and take off wet clothes. Eyes: rinse for 15 minutes and get medical help at once. Swallowed: rinse the mouth, do not bring it up again, get medical help at once. **Spilled acid or pH up:** wipe up with plenty of water, one after the other, never both together.
 
+- **Never take off the backflow preventer at the house tap** or plug its vent. It keeps water of the machine out of the house water. A few drops from the vent are normal; if it keeps running, close the tap and have it replaced.
+
 ## Lights and horn
 | Light | Meaning | What to do |
 |---|---|---|
@@ -85,7 +87,7 @@ The machine reminds you and stops making batches when these are late: calibratio
 3. EC probes: in the EC cup press **Read, 1.41 solution**.
 4. Put them all back, tight, and press **Finish**. A pH probe must never dry out: the STORE cup holds storage solution.
 
-**Safety test, same page.** Press **Start the safety test**, then lift both floats in the mixing tank, one after the other, wet the sensor in the drip tray and dry it again, press the red button and turn it to release. With float 1 lifted, no water may run into the mixing tank, even when the machine asks for it: that shows that relay K-6 and valve FV-01 still close. When all three say Works, press **Finish**. Then press Reset.
+**Safety test, same page.** Press **Start the safety test**, then lift both floats in the mixing tank, one after the other, wet the sensor in the drip tray and dry it again, press the red button and turn it to release. With float 1 lifted, no water may run into the mixing tank, even when the machine asks for it: that shows that relay K-6 and valve FV-01 still close. When these three say Works, wait 5 seconds and press the Reset button. The machine then switches its own power off for a moment: that tests its two watchdog relays. When the fourth line says Works too, press **Finish**. Then press Reset once more. If a message says that the power did not switch off, do not use the machine.
 
 **Clean, page Fill and clean.**
 1. Goggles, face shield and gloves. Pour a peroxide cleaner for food equipment into the mixing tank, the amount its label gives for 10 L. Which cleaner and how much still has to be proven on this machine.
@@ -135,7 +137,7 @@ The machine must not freeze with water in it, and it makes nothing below 3 C. Th
 Main switch off, house tap closed, and press the red button first.
 | New part | What to do afterwards, page Set up, **Open service** |
 |---|---|
-| Pump tube or dosing pump | Press its letter: the machine fills the tube and starts measuring the pump again |
+| Pump tube or dosing pump | Press its letter: the machine fills the tube and starts measuring the pump again. Use the same tube, BPT: 4.8 x 8.0 mm for A, B and C, 2.4 x 5.6 mm for pH down and EC |
 | Scale, or scale board WB-1 | Step 1: empty, then the known weight, for both scales |
 | Level strip | Step 2 or 3. That tank must be empty and dry |
 | Probe | Step 4, the calibration |
@@ -175,7 +177,7 @@ If the message "A circuit board does not answer" names an output module or the m
 | Acid is leaving the bottle | The acid bottle got lighter while both acid pumps were off. | Close the acid valve. Look for a loose tube or a pump that keeps turning, then press Reset. |
 | Controller restarted by watchdog | The controller stopped responding. All outputs were switched off. | If this repeats, save the log and replace the controller. |
 | Delivery stopped by the outlet check | The solution leaving the machine was too strong or too acidic. | The rest of the batch goes to drain. Calibrate the outlet probes. |
-| Emergency stop pressed | Hard-wired power to pumps and valves is off. | Make the machine safe, release the button, then press Reset. |
+| Emergency stop pressed | Hard-wired power to pumps and valves is off. After switching the machine on this message is normal. | Make the machine safe and release the button. Wait 5 seconds, then press Reset. |
 | Leak detected | There is water in the drip tray. | Water and pumps are off. Open the tray drain, then find the leak. |
 | Mixing tank overfull | The separate high-level switch closed the filling valve. | Press Reset to drain it, then check the scale. |
 | The outlet stop did not close | The daily self-test found flow after the outlet stop was told to cut it. | Do not use the machine. Relay K4 or valve SV-01 needs replacing. |
@@ -201,10 +203,11 @@ If the message "A circuit board does not answer" names an output module or the m
 | Dosing pump did not deliver | The scale did not see the dose arrive, even after one retry. | Check for air in the suction tube, a closed shutoff valve or a worn pump tube. |
 | EC reading is not believable | The EC probe disagrees with the weighed doses. | Clean and calibrate the EC probe. The batch was not delivered. |
 | House water shutoff does not close | Water still came through valve SV-S after it was told to close. | Close the water by hand after each use until SV-S is replaced. Valve IV-01 still protects the room. |
-| Monthly safety test is due | The high switch, tray sensor and stop button were last tested more than 30 days ago. | Open Calibrate and follow the three steps. No new batch starts a week after the due date. |
+| Monthly safety test is due | The high switch, tray sensor and stop button were last tested more than 30 days ago. | Open Calibrate and follow the steps. No new batch starts a week after the due date. |
 | No water supply | The water tank is not filling. | Open the supply and clean the inlet strainer. |
 | Probe calibration is due | A probe was last calibrated more than 30 days ago. | Put the probes in the cups on the work top and follow the steps. |
 | Pump running dry | Pump current is low and there is no flow. | Check the tank outlet and suction hose. |
+| Safety test: the power did not switch off | When the controller held back its pulse, a watchdog relay or the safety relay stayed on, or did not report. One of them may be welded. | Do not use the machine. Have an electrician replace the safety board OS-1, or in the prototype the watchdog relay, then do the safety test again. |
 | Scale reading is wrong | The scale disagrees with the water meter or the dose. | Check that nothing touches the mixing tank, then press OK. |
 | Tank probes look stuck | Plain water did not read like plain water. | Clean the flow cell and its thin tube, then calibrate both probes. |
 | The blend was wrong | What left the machine was not the strength or pH that was asked for. | Check valve CV-01, both pumps and the two flow meters. The rest of the batch goes to drain. |
@@ -217,6 +220,7 @@ If the message "A circuit board does not answer" names an output module or the m
 ### Notice
 | Message | Why | What to do |
 |---|---|---|
+| Batches keep needing a top-up | Three batches in a row came out weak and were filled up with more A, B and C. | Check that the packs dissolved and that each got 1.9 L of water. Then calibrate the EC probe. |
 | Calibration was not accepted | The reading was too far from the buffer's value. | Use fresh buffer and rinse the probe. Replace it if this repeats. |
 | Cleaning is due | The mixing tank and lines were last cleaned more than 30 days ago. | Open Fill and clean, then Cleaning cycle. It takes about 35 minutes, mostly by itself. |
 | Control box fan or filter | The control box is warmer than it should be for this room, or one of its two temperature sensors does not answer. | Check that the fan under the box turns and clean both filter mats. Keep the sun off the door. The message goes away by itself. |

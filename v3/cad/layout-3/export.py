@@ -25,7 +25,7 @@ def cad(M,light=False,out=None):
     hold=d.addObject('App::Part','Shapes'); hold.Label='Shapes used below'; hold.Visibility=False; n=0; top=[]
     for q in M.P:
         if q['grp']=='Fluids': continue
-        if light and q['grp']=='Labels': continue
+        if light and (q['grp']=='Labels' or q['fin'] in('ink','labelw')): continue   # no labels and no printed text
         s=q['shape']; pm=q['pm']; k=q['k']
         if light and q.get('chk') is not None: s=Part.Shape(q['chk']); pm=App.Placement(q['pm']); s2=Part.Shape(s); s2.Placement=pm.inverse().multiply(s.Placement); s=s2; k+='c'
         else: s=Part.Shape(s); s.Placement=App.Placement()

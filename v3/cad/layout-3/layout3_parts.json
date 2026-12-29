@@ -11319,12 +11319,12 @@
 "basis": "replica",
 "mass_kg": 0.01,
 "box": [
-242.9,
-48.9,
+241.5,
+47.4,
 670.0,
-315.1,
-61.1,
-740.1
+316.5,
+62.6,
+741.5
 ]
 },
 {
@@ -11616,19 +11616,83 @@
 ]
 },
 {
+"name": "L-SA pump tube",
+"system": "L-SA",
+"group": "Tubing",
+"finish": "bpt",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+257.0,
+49.7,
+630.3,
+265.0,
+100.8,
+659.0
+]
+},
+{
+"name": "L-SA reducer",
+"system": "L-SA",
+"group": "Fittings",
+"finish": "ppw",
+"basis": "replica",
+"mass_kg": 0.0003,
+"box": [
+257.9,
+85.5,
+632.5,
+264.1,
+118.5,
+638.8
+]
+},
+{
 "name": "L-SA",
 "system": "L-SA",
 "group": "Tubing",
 "finish": "bpt",
 "basis": "standard",
-"mass_kg": 0.0044,
+"mass_kg": 0.0028,
 "box": [
-257.7,
-50.6,
-631.2,
+257.6,
+103.2,
+632.4,
 283.4,
 219.1,
+639.2
+]
+},
+{
+"name": "L-DA pump tube",
+"system": "L-DA",
+"group": "Tubing",
+"finish": "bpt",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+293.0,
+49.9,
+633.5,
+301.0,
+100.8,
 659.0
+]
+},
+{
+"name": "L-DA reducer",
+"system": "L-DA",
+"group": "Fittings",
+"finish": "ppw",
+"basis": "replica",
+"mass_kg": 0.0003,
+"box": [
+293.9,
+85.5,
+635.5,
+300.1,
+118.5,
+641.8
 ]
 },
 {
@@ -11637,14 +11701,14 @@
 "group": "Tubing",
 "finish": "bpt",
 "basis": "standard",
-"mass_kg": 0.0028,
+"mass_kg": 0.0012,
 "box": [
 293.8,
-50.7,
-634.4,
+103.2,
+635.4,
 300.2,
 155.0,
-659.0
+641.9
 ]
 },
 {
@@ -11703,12 +11767,12 @@
 "basis": "replica",
 "mass_kg": 0.01,
 "box": [
-424.9,
-48.9,
+423.5,
+47.4,
 670.0,
-497.1,
-61.1,
-740.1
+498.5,
+62.6,
+741.5
 ]
 },
 {
@@ -12000,19 +12064,83 @@
 ]
 },
 {
+"name": "L-SB pump tube",
+"system": "L-SB",
+"group": "Tubing",
+"finish": "bpt",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+439.0,
+49.7,
+630.3,
+447.0,
+100.8,
+659.0
+]
+},
+{
+"name": "L-SB reducer",
+"system": "L-SB",
+"group": "Fittings",
+"finish": "ppw",
+"basis": "replica",
+"mass_kg": 0.0003,
+"box": [
+439.9,
+85.5,
+632.5,
+446.1,
+118.5,
+638.8
+]
+},
+{
 "name": "L-SB",
 "system": "L-SB",
 "group": "Tubing",
 "finish": "bpt",
 "basis": "standard",
-"mass_kg": 0.0045,
+"mass_kg": 0.0029,
 "box": [
 438.5,
-50.6,
-631.2,
+103.2,
+632.4,
 465.4,
 219.1,
+639.2
+]
+},
+{
+"name": "L-DB pump tube",
+"system": "L-DB",
+"group": "Tubing",
+"finish": "bpt",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+475.0,
+49.9,
+633.5,
+483.0,
+100.8,
 659.0
+]
+},
+{
+"name": "L-DB reducer",
+"system": "L-DB",
+"group": "Fittings",
+"finish": "ppw",
+"basis": "replica",
+"mass_kg": 0.0003,
+"box": [
+475.9,
+85.5,
+635.5,
+482.1,
+118.5,
+641.8
 ]
 },
 {
@@ -12021,14 +12149,14 @@
 "group": "Tubing",
 "finish": "bpt",
 "basis": "standard",
-"mass_kg": 0.0028,
+"mass_kg": 0.0012,
 "box": [
 475.8,
-50.7,
-634.4,
+103.2,
+635.4,
 482.2,
 155.0,
-659.0
+641.9
 ]
 },
 {
@@ -12087,12 +12215,12 @@
 "basis": "replica",
 "mass_kg": 0.01,
 "box": [
-606.9,
-48.9,
+605.5,
+47.4,
 670.0,
-679.1,
-61.1,
-740.1
+680.5,
+62.6,
+741.5
 ]
 },
 {
@@ -12384,19 +12512,83 @@
 ]
 },
 {
+"name": "L-SC pump tube",
+"system": "L-SC",
+"group": "Tubing",
+"finish": "bpt",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+621.0,
+49.7,
+630.3,
+629.0,
+100.8,
+659.0
+]
+},
+{
+"name": "L-SC reducer",
+"system": "L-SC",
+"group": "Fittings",
+"finish": "ppw",
+"basis": "replica",
+"mass_kg": 0.0003,
+"box": [
+621.9,
+85.5,
+632.5,
+628.1,
+118.5,
+638.8
+]
+},
+{
 "name": "L-SC",
 "system": "L-SC",
 "group": "Tubing",
 "finish": "bpt",
 "basis": "standard",
-"mass_kg": 0.0045,
+"mass_kg": 0.0029,
 "box": [
 620.5,
-50.6,
-631.2,
+103.2,
+632.4,
 647.4,
 219.1,
+639.2
+]
+},
+{
+"name": "L-DC pump tube",
+"system": "L-DC",
+"group": "Tubing",
+"finish": "bpt",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+643.6,
+50.1,
+633.5,
+665.1,
+99.8,
 659.0
+]
+},
+{
+"name": "L-DC reducer",
+"system": "L-DC",
+"group": "Fittings",
+"finish": "ppw",
+"basis": "replica",
+"mass_kg": 0.0003,
+"box": [
+640.9,
+83.6,
+635.5,
+653.7,
+116.0,
+641.8
 ]
 },
 {
@@ -12405,14 +12597,14 @@
 "group": "Tubing",
 "finish": "bpt",
 "basis": "standard",
-"mass_kg": 0.0029,
+"mass_kg": 0.0013,
 "box": [
-632.7,
-50.7,
-634.4,
-665.3,
+633.6,
+100.1,
+635.4,
+649.6,
 155.0,
-659.0
+641.9
 ]
 },
 {
@@ -12471,12 +12663,12 @@
 "basis": "replica",
 "mass_kg": 0.01,
 "box": [
-847.4,
-87.3,
-669.3,
-856.6,
-156.7,
-737.9
+846.7,
+86.6,
+668.6,
+857.3,
+157.4,
+738.0
 ]
 },
 {
@@ -12505,10 +12697,42 @@
 "box": [
 842.0,
 101.5,
+705.6,
+862.5,
+114.5,
+718.6
+]
+},
+{
+"name": "DP-D",
+"system": "DP-D",
+"group": "Dosing pumps",
+"finish": "ppw",
+"basis": "replica",
+"mass_kg": 0.004,
+"box": [
+842.0,
+101.5,
 689.4,
 862.5,
 114.5,
 702.4
+]
+},
+{
+"name": "DP-D",
+"system": "DP-D",
+"group": "Dosing pumps",
+"finish": "ppw",
+"basis": "replica",
+"mass_kg": 0.004,
+"box": [
+842.0,
+115.5,
+681.3,
+862.5,
+128.5,
+694.3
 ]
 },
 {
@@ -12525,6 +12749,22 @@
 862.5,
 142.5,
 702.4
+]
+},
+{
+"name": "DP-D",
+"system": "DP-D",
+"group": "Dosing pumps",
+"finish": "ppw",
+"basis": "replica",
+"mass_kg": 0.004,
+"box": [
+842.0,
+129.5,
+705.6,
+862.5,
+142.5,
+718.6
 ]
 },
 {
@@ -12935,12 +13175,12 @@
 "basis": "replica",
 "mass_kg": 0.01,
 "box": [
-847.4,
-240.3,
-669.3,
-856.6,
-309.7,
-737.9
+846.7,
+239.6,
+668.6,
+857.3,
+310.4,
+738.0
 ]
 },
 {
@@ -12969,10 +13209,42 @@
 "box": [
 842.0,
 254.5,
+705.6,
+862.5,
+267.5,
+718.6
+]
+},
+{
+"name": "DP-E",
+"system": "DP-E",
+"group": "Dosing pumps",
+"finish": "ppw",
+"basis": "replica",
+"mass_kg": 0.004,
+"box": [
+842.0,
+254.5,
 689.4,
 862.5,
 267.5,
 702.4
+]
+},
+{
+"name": "DP-E",
+"system": "DP-E",
+"group": "Dosing pumps",
+"finish": "ppw",
+"basis": "replica",
+"mass_kg": 0.004,
+"box": [
+842.0,
+268.5,
+681.3,
+862.5,
+281.5,
+694.3
 ]
 },
 {
@@ -12989,6 +13261,22 @@
 862.5,
 295.5,
 702.4
+]
+},
+{
+"name": "DP-E",
+"system": "DP-E",
+"group": "Dosing pumps",
+"finish": "ppw",
+"basis": "replica",
+"mass_kg": 0.004,
+"box": [
+842.0,
+282.5,
+705.6,
+862.5,
+295.5,
+718.6
 ]
 },
 {
@@ -14037,13 +14325,13 @@
 "group": "Tubing",
 "finish": "bpt",
 "basis": "standard",
-"mass_kg": 0.0003,
+"mass_kg": 0.0004,
 "box": [
-849.6,
-137.6,
+849.2,
+137.2,
 749.0,
-854.4,
-142.4,
+854.8,
+142.8,
 767.0
 ]
 },
@@ -14055,10 +14343,10 @@
 "basis": "stand-in",
 "mass_kg": 0.003,
 "box": [
-847.3,
-135.8,
+846.6,
+135.3,
 751.5,
-856.2,
+856.7,
 149.0,
 764.5
 ]
@@ -14101,13 +14389,13 @@
 "group": "Tubing",
 "finish": "bpt",
 "basis": "standard",
-"mass_kg": 0.0008,
+"mass_kg": 0.001,
 "box": [
-820.3,
-272.4,
+819.9,
+272.0,
 749.0,
-854.8,
-295.6,
+855.2,
+296.0,
 769.0
 ]
 },
@@ -14128,19 +14416,83 @@
 ]
 },
 {
+"name": "L-DD pump tube",
+"system": "L-DD",
+"group": "Tubing",
+"finish": "bpt",
+"basis": "standard",
+"mass_kg": 0.0008,
+"box": [
+830.2,
+101.2,
+749.0,
+855.8,
+106.8,
+776.8
+]
+},
+{
+"name": "L-DD reducer",
+"system": "L-DD",
+"group": "Fittings",
+"finish": "ppw",
+"basis": "replica",
+"mass_kg": 0.0001,
+"box": [
+819.2,
+102.2,
+771.2,
+838.8,
+105.8,
+774.8
+]
+},
+{
 "name": "L-DD",
 "system": "L-DD",
 "group": "Tubing",
 "finish": "bpt",
 "basis": "standard",
-"mass_kg": 0.0125,
+"mass_kg": 0.0118,
 "box": [
 248.7,
 100.7,
 640.9,
-855.3,
+827.8,
 166.9,
 776.3
+]
+},
+{
+"name": "L-DE pump tube",
+"system": "L-DE",
+"group": "Tubing",
+"finish": "bpt",
+"basis": "standard",
+"mass_kg": 0.0008,
+"box": [
+830.2,
+254.2,
+749.0,
+855.8,
+259.8,
+776.8
+]
+},
+{
+"name": "L-DE reducer",
+"system": "L-DE",
+"group": "Fittings",
+"finish": "ppw",
+"basis": "replica",
+"mass_kg": 0.0001,
+"box": [
+819.2,
+255.2,
+771.2,
+838.8,
+258.8,
+774.8
 ]
 },
 {
@@ -14149,12 +14501,12 @@
 "group": "Tubing",
 "finish": "bpt",
 "basis": "standard",
-"mass_kg": 0.0087,
+"mass_kg": 0.008,
 "box": [
 536.7,
 156.7,
 641.7,
-855.3,
+827.8,
 260.3,
 776.3
 ]
@@ -14645,14 +14997,14 @@
 "group": "Mixing tank",
 "finish": "ppw",
 "basis": "replica",
-"mass_kg": 0.02,
+"mass_kg": 0.012,
 "box": [
-611.8,
-411.9,
-542.8,
-628.2,
+612.7,
+412.9,
+550.8,
+627.3,
 434.2,
-614.2
+616.2
 ]
 },
 {
@@ -14661,7 +15013,7 @@
 "group": "Mixing tank",
 "finish": "ppw",
 "basis": "replica",
-"mass_kg": 0.01,
+"mass_kg": 0.008,
 "box": [
 606.3,
 406.3,
@@ -14679,12 +15031,12 @@
 "basis": "replica",
 "mass_kg": 0.001,
 "box": [
-611.1,
-411.1,
-545.0,
-628.9,
-428.9,
-546.5
+613.0,
+413.0,
+551.2,
+627.0,
+427.0,
+552.5
 ]
 },
 {
@@ -15285,14 +15637,14 @@
 "group": "Water inlet",
 "finish": "tubeb",
 "basis": "standard",
-"mass_kg": 0.0041,
+"mass_kg": 0.0039,
 "box": [
 451.6,
 505.6,
-566.0,
-516.6,
+571.0,
+516.4,
 518.4,
-602.0
+601.8
 ]
 },
 {
@@ -24599,10 +24951,10 @@
 "basis": "stand-in",
 "mass_kg": 0.25,
 "box": [
--19.1,
+-18.7,
 88.1,
 222.8,
-8.7,
+14.8,
 416.2,
 291.2
 ]
@@ -24643,16 +24995,96 @@
 "name": "Wall plug with ground-fault protection",
 "system": "PS-01",
 "group": "Power",
-"finish": "dark",
-"basis": "stand-in",
-"mass_kg": 0.15,
+"finish": "yel",
+"basis": "replica",
+"mass_kg": 0.2,
 "box": [
--23.9,
-208.0,
-235.4,
-19.9,
-322.0,
-278.7
+-23.7,
+200.0,
+236.6,
+19.7,
+304.0,
+280.1
+]
+},
+{
+"name": "Wall plug blades",
+"system": "PS-01",
+"group": "Power",
+"finish": "brass",
+"basis": "replica",
+"mass_kg": 0.012,
+"box": [
+-9.1,
+209.8,
+278.0,
+5.1,
+227.5,
+302.4
+]
+},
+{
+"name": "Wall plug cord nut",
+"system": "PS-01",
+"group": "Power",
+"finish": "pp",
+"basis": "replica",
+"mass_kg": 0.02,
+"box": [
+-17.0,
+303.9,
+243.6,
+13.0,
+315.1,
+271.8
+]
+},
+{
+"name": "Wall plug screws",
+"system": "PS-01",
+"group": "Hardware",
+"finish": "zinc",
+"basis": "replica",
+"mass_kg": 0.004,
+"box": [
+-21.1,
+204.4,
+278.3,
+17.1,
+299.6,
+279.3
+]
+},
+{
+"name": "Wall plug button",
+"system": "PS-01",
+"group": "Power",
+"finish": "redm",
+"basis": "replica",
+"mass_kg": 0.001,
+"box": [
+-11.2,
+253.7,
+235.8,
+7.2,
+264.1,
+238.7
+]
+},
+{
+"name": "Wall plug button",
+"system": "PS-01",
+"group": "Power",
+"finish": "dark",
+"basis": "replica",
+"mass_kg": 0.001,
+"box": [
+-11.2,
+266.2,
+235.8,
+7.2,
+276.6,
+238.7
 ]
 },
 {
@@ -26816,387 +27248,547 @@
 ]
 },
 {
-"name": "K-1 contactor",
-"system": "EN-01",
-"group": "Control box",
-"finish": "greyl",
-"basis": "replica",
-"mass_kg": 0.19,
-"box": [
-57.0,
-300.1,
-770.0,
-125.0,
-344.7,
-828.0
-]
-},
-{
-"name": "K-1 contactor",
-"system": "EN-01",
-"group": "Control box",
-"finish": "zinc",
-"basis": "replica",
-"mass_kg": 0.01,
-"box": [
-96.0,
-302.8,
-771.7,
-97.6,
-342.0,
-826.3
-]
-},
-{
-"name": "K-1 contactor",
+"name": "K-1 contactor, Siemens 3RT2017-1BB42",
 "system": "EN-01",
 "group": "Control box",
 "finish": "dark",
 "basis": "replica",
+"mass_kg": 0.16,
+"box": [
+76.8,
+299.8,
+770.2,
+123.0,
+345.0,
+827.8
+]
+},
+{
+"name": "K-1 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "slate",
+"basis": "replica",
+"mass_kg": 0.1,
+"box": [
+50.0,
+299.9,
+770.2,
+77.0,
+344.9,
+827.8
+]
+},
+{
+"name": "K-1 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "zinc",
+"basis": "replica",
+"mass_kg": 0.02,
+"box": [
+52.5,
+302.0,
+777.9,
+54.7,
+342.8,
+820.1
+]
+},
+{
+"name": "K-1 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "pp",
+"basis": "replica",
 "mass_kg": 0.002,
 "box": [
-57.4,
-316.7,
-794.8,
-60.5,
-328.1,
-803.2
-]
-},
-{
-"name": "K-1 contactor",
-"system": "EN-01",
-"group": "Control box",
-"finish": "ink",
-"basis": "replica",
-"mass_kg": 0,
-"box": [
-56.8,
-316.5,
-804.8,
-57.0,
-328.3,
-811.6
-]
-},
-{
-"name": "K-1 contactor",
-"system": "EN-01",
-"group": "Control box",
-"finish": "ink",
-"basis": "replica",
-"mass_kg": 0,
-"box": [
-66.8,
-337.8,
-813.6,
-67.0,
-340.0,
-816.8
-]
-},
-{
-"name": "K-1 contactor",
-"system": "EN-01",
-"group": "Control box",
-"finish": "ink",
-"basis": "replica",
-"mass_kg": 0,
-"box": [
-66.8,
-326.7,
-813.5,
-67.0,
-329.1,
-816.9
-]
-},
-{
-"name": "K-1 contactor",
-"system": "EN-01",
-"group": "Control box",
-"finish": "ink",
-"basis": "replica",
-"mass_kg": 0,
-"box": [
-66.8,
-315.7,
-813.6,
-67.0,
+51.6,
 318.1,
-816.8
-]
-},
-{
-"name": "K-1 contactor",
-"system": "EN-01",
-"group": "Control box",
-"finish": "ink",
-"basis": "replica",
-"mass_kg": 0,
-"box": [
-66.8,
-303.4,
-813.6,
-67.0,
-308.4,
-816.8
-]
-},
-{
-"name": "K-1 contactor",
-"system": "EN-01",
-"group": "Control box",
-"finish": "ink",
-"basis": "replica",
-"mass_kg": 0,
-"box": [
-66.8,
-337.8,
-781.2,
-67.0,
-340.0,
-784.4
-]
-},
-{
-"name": "K-1 contactor",
-"system": "EN-01",
-"group": "Control box",
-"finish": "ink",
-"basis": "replica",
-"mass_kg": 0,
-"box": [
-66.8,
-326.6,
-781.2,
-67.0,
-329.2,
-784.4
-]
-},
-{
-"name": "K-1 contactor",
-"system": "EN-01",
-"group": "Control box",
-"finish": "ink",
-"basis": "replica",
-"mass_kg": 0,
-"box": [
-66.8,
-315.8,
-781.1,
-67.0,
-318.0,
-784.5
-]
-},
-{
-"name": "K-1 contactor",
-"system": "EN-01",
-"group": "Control box",
-"finish": "ink",
-"basis": "replica",
-"mass_kg": 0,
-"box": [
-66.8,
-303.5,
-781.2,
-67.0,
-308.3,
-784.4
-]
-},
-{
-"name": "K-2 contactor",
-"system": "EN-01",
-"group": "Control box",
-"finish": "greyl",
-"basis": "replica",
-"mass_kg": 0.19,
-"box": [
+795.7,
 57.0,
-345.1,
-770.0,
-125.0,
-389.7,
-828.0
+335.2,
+807.0
 ]
 },
 {
-"name": "K-2 contactor",
+"name": "K-1 contactor, Siemens 3RT2017-1BB42",
 "system": "EN-01",
 "group": "Control box",
-"finish": "zinc",
+"finish": "labelw",
 "basis": "replica",
-"mass_kg": 0.01,
+"mass_kg": 0,
 "box": [
-96.0,
-347.8,
-771.7,
-97.6,
-387.0,
-826.3
+49.9,
+308.8,
+823.8,
+50.0,
+336.0,
+826.4
 ]
 },
 {
-"name": "K-2 contactor",
+"name": "K-1 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+50.4,
+322.7,
+787.2,
+50.6,
+342.2,
+794.1
+]
+},
+{
+"name": "K-1 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "ink",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+50.3,
+327.5,
+787.8,
+50.4,
+337.3,
+793.5
+]
+},
+{
+"name": "K-1 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+49.9,
+337.8,
+821.1,
+50.0,
+341.6,
+822.7
+]
+},
+{
+"name": "K-1 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+49.9,
+329.1,
+821.1,
+50.0,
+333.0,
+822.7
+]
+},
+{
+"name": "K-1 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+49.9,
+320.4,
+821.1,
+50.0,
+324.4,
+822.7
+]
+},
+{
+"name": "K-1 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+49.9,
+310.8,
+821.1,
+50.0,
+316.7,
+822.7
+]
+},
+{
+"name": "K-1 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+49.9,
+303.0,
+821.1,
+50.0,
+307.2,
+822.7
+]
+},
+{
+"name": "K-1 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+49.9,
+337.7,
+775.3,
+50.0,
+341.7,
+776.9
+]
+},
+{
+"name": "K-1 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+49.9,
+329.1,
+775.3,
+50.0,
+333.0,
+776.9
+]
+},
+{
+"name": "K-1 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+49.9,
+320.5,
+775.3,
+50.0,
+324.3,
+776.9
+]
+},
+{
+"name": "K-1 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+49.9,
+310.8,
+775.3,
+50.0,
+316.7,
+776.9
+]
+},
+{
+"name": "K-1 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+49.9,
+303.3,
+775.3,
+50.0,
+306.9,
+776.9
+]
+},
+{
+"name": "K-2 contactor, Siemens 3RT2017-1BB42",
 "system": "EN-01",
 "group": "Control box",
 "finish": "dark",
 "basis": "replica",
+"mass_kg": 0.16,
+"box": [
+76.8,
+344.8,
+770.2,
+123.0,
+390.0,
+827.8
+]
+},
+{
+"name": "K-2 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "slate",
+"basis": "replica",
+"mass_kg": 0.1,
+"box": [
+50.0,
+344.9,
+770.2,
+77.0,
+389.9,
+827.8
+]
+},
+{
+"name": "K-2 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "zinc",
+"basis": "replica",
+"mass_kg": 0.02,
+"box": [
+52.5,
+347.0,
+777.9,
+54.7,
+387.8,
+820.1
+]
+},
+{
+"name": "K-2 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "pp",
+"basis": "replica",
 "mass_kg": 0.002,
 "box": [
-57.4,
-361.7,
-794.8,
-60.5,
-373.1,
-803.2
-]
-},
-{
-"name": "K-2 contactor",
-"system": "EN-01",
-"group": "Control box",
-"finish": "ink",
-"basis": "replica",
-"mass_kg": 0,
-"box": [
-56.8,
-361.6,
-804.7,
-57.0,
-373.2,
-811.7
-]
-},
-{
-"name": "K-2 contactor",
-"system": "EN-01",
-"group": "Control box",
-"finish": "ink",
-"basis": "replica",
-"mass_kg": 0,
-"box": [
-66.8,
-382.8,
-813.6,
-67.0,
-385.0,
-816.8
-]
-},
-{
-"name": "K-2 contactor",
-"system": "EN-01",
-"group": "Control box",
-"finish": "ink",
-"basis": "replica",
-"mass_kg": 0,
-"box": [
-66.8,
-371.7,
-813.5,
-67.0,
-374.1,
-816.9
-]
-},
-{
-"name": "K-2 contactor",
-"system": "EN-01",
-"group": "Control box",
-"finish": "ink",
-"basis": "replica",
-"mass_kg": 0,
-"box": [
-66.8,
-360.7,
-813.6,
-67.0,
+51.6,
 363.1,
-816.8
+795.7,
+57.0,
+380.2,
+807.0
 ]
 },
 {
-"name": "K-2 contactor",
+"name": "K-2 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+49.9,
+353.8,
+823.8,
+50.0,
+381.0,
+826.4
+]
+},
+{
+"name": "K-2 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+50.4,
+367.7,
+787.2,
+50.6,
+387.2,
+794.1
+]
+},
+{
+"name": "K-2 contactor, Siemens 3RT2017-1BB42",
 "system": "EN-01",
 "group": "Control box",
 "finish": "ink",
 "basis": "replica",
 "mass_kg": 0,
 "box": [
-66.8,
-348.4,
-813.6,
-67.0,
-353.4,
-816.8
+50.3,
+372.5,
+787.7,
+50.4,
+382.3,
+793.6
 ]
 },
 {
-"name": "K-2 contactor",
+"name": "K-2 contactor, Siemens 3RT2017-1BB42",
 "system": "EN-01",
 "group": "Control box",
-"finish": "ink",
+"finish": "labelw",
 "basis": "replica",
 "mass_kg": 0,
 "box": [
-66.8,
+49.9,
 382.8,
-781.2,
-67.0,
-385.0,
-784.4
+821.1,
+50.0,
+386.6,
+822.7
 ]
 },
 {
-"name": "K-2 contactor",
+"name": "K-2 contactor, Siemens 3RT2017-1BB42",
 "system": "EN-01",
 "group": "Control box",
-"finish": "ink",
+"finish": "labelw",
 "basis": "replica",
 "mass_kg": 0,
 "box": [
-66.8,
-371.6,
-781.2,
-67.0,
-374.2,
-784.4
+49.9,
+374.1,
+821.1,
+50.0,
+378.0,
+822.7
 ]
 },
 {
-"name": "K-2 contactor",
+"name": "K-2 contactor, Siemens 3RT2017-1BB42",
 "system": "EN-01",
 "group": "Control box",
-"finish": "ink",
+"finish": "labelw",
 "basis": "replica",
 "mass_kg": 0,
 "box": [
-66.8,
-360.8,
-781.1,
-67.0,
-363.0,
-784.5
+49.9,
+365.4,
+821.1,
+50.0,
+369.4,
+822.7
 ]
 },
 {
-"name": "K-2 contactor",
+"name": "K-2 contactor, Siemens 3RT2017-1BB42",
 "system": "EN-01",
 "group": "Control box",
-"finish": "ink",
+"finish": "labelw",
 "basis": "replica",
 "mass_kg": 0,
 "box": [
-66.8,
-348.5,
-781.2,
-67.0,
-353.3,
-784.4
+49.9,
+355.8,
+821.1,
+50.0,
+361.7,
+822.7
+]
+},
+{
+"name": "K-2 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+49.9,
+348.0,
+821.1,
+50.0,
+352.2,
+822.7
+]
+},
+{
+"name": "K-2 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+49.9,
+382.7,
+775.3,
+50.0,
+386.7,
+776.9
+]
+},
+{
+"name": "K-2 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+49.9,
+374.1,
+775.3,
+50.0,
+378.0,
+776.9
+]
+},
+{
+"name": "K-2 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+49.9,
+365.5,
+775.3,
+50.0,
+369.3,
+776.9
+]
+},
+{
+"name": "K-2 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+49.9,
+355.8,
+775.3,
+50.0,
+361.7,
+776.9
+]
+},
+{
+"name": "K-2 contactor, Siemens 3RT2017-1BB42",
+"system": "EN-01",
+"group": "Control box",
+"finish": "labelw",
+"basis": "replica",
+"mass_kg": 0,
+"box": [
+49.9,
+348.3,
+775.3,
+50.0,
+351.9,
+776.9
 ]
 },
 {
@@ -27824,6 +28416,70 @@
 ]
 },
 {
+"name": "F-1 screw M4x12",
+"system": "EN-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+122.8,
+372.4,
+452.8,
+125.0,
+380.1,
+460.4
+]
+},
+{
+"name": "F-1 screw M4x12",
+"system": "EN-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+122.8,
+372.4,
+613.6,
+125.0,
+380.1,
+621.2
+]
+},
+{
+"name": "F-1 screw M4x12",
+"system": "EN-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+122.8,
+435.9,
+452.8,
+125.0,
+443.6,
+460.4
+]
+},
+{
+"name": "F-1 screw M4x12",
+"system": "EN-01",
+"group": "Hardware",
+"finish": "ss",
+"basis": "standard",
+"mass_kg": 0.002,
+"box": [
+122.8,
+435.9,
+613.6,
+125.0,
+443.6,
+621.2
+]
+},
+{
 "name": "F-1 fuse block, two groups of six, Blue Sea 5032",
 "system": "EN-01",
 "group": "Control box",
@@ -27843,7 +28499,7 @@
 "name": "F-1 fuse block, two groups of six, Blue Sea 5032",
 "system": "EN-01",
 "group": "Control box",
-"finish": "redm",
+"finish": "pink",
 "basis": "replica",
 "mass_kg": 0.002,
 "box": [
@@ -27875,7 +28531,7 @@
 "name": "F-1 fuse block, two groups of six, Blue Sea 5032",
 "system": "EN-01",
 "group": "Control box",
-"finish": "redm",
+"finish": "pink",
 "basis": "replica",
 "mass_kg": 0.002,
 "box": [
@@ -27907,7 +28563,7 @@
 "name": "F-1 fuse block, two groups of six, Blue Sea 5032",
 "system": "EN-01",
 "group": "Control box",
-"finish": "bpt",
+"finish": "pink",
 "basis": "replica",
 "mass_kg": 0.002,
 "box": [
@@ -27923,7 +28579,7 @@
 "name": "F-1 fuse block, two groups of six, Blue Sea 5032",
 "system": "EN-01",
 "group": "Control box",
-"finish": "bpt",
+"finish": "pink",
 "basis": "replica",
 "mass_kg": 0.002,
 "box": [
@@ -27939,7 +28595,7 @@
 "name": "F-1 fuse block, two groups of six, Blue Sea 5032",
 "system": "EN-01",
 "group": "Control box",
-"finish": "blue",
+"finish": "violet",
 "basis": "replica",
 "mass_kg": 0.002,
 "box": [
@@ -27955,7 +28611,7 @@
 "name": "F-1 fuse block, two groups of six, Blue Sea 5032",
 "system": "EN-01",
 "group": "Control box",
-"finish": "blue",
+"finish": "violet",
 "basis": "replica",
 "mass_kg": 0.002,
 "box": [
@@ -33749,14 +34405,14 @@
 "group": "Mixing tank",
 "finish": "ppw",
 "basis": "replica",
-"mass_kg": 0.02,
+"mass_kg": 0.012,
 "box": [
-549.8,
-411.9,
-542.8,
-566.2,
+550.7,
+412.9,
+550.8,
+565.3,
 434.2,
-614.2
+616.2
 ]
 },
 {
@@ -33765,7 +34421,7 @@
 "group": "Mixing tank",
 "finish": "ppw",
 "basis": "replica",
-"mass_kg": 0.01,
+"mass_kg": 0.008,
 "box": [
 544.3,
 406.3,
@@ -33783,12 +34439,12 @@
 "basis": "replica",
 "mass_kg": 0.001,
 "box": [
-549.1,
-411.1,
-545.0,
-566.9,
-428.9,
-546.5
+551.0,
+413.0,
+551.2,
+565.0,
+427.0,
+552.5
 ]
 },
 {
@@ -34411,7 +35067,7 @@
 480.0,
 876.3,
 138.7,
-498.5,
+496.2,
 993.7
 ]
 },
@@ -34424,7 +35080,7 @@
 "mass_kg": 0.03,
 "box": [
 33.7,
-465.3,
+463.0,
 888.7,
 126.3,
 480.2,

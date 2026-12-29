@@ -15,7 +15,7 @@ Three people should look at this before work starts: a welder and a machinist at
 - "Screen end" is the end with the control box. "Outlet end" is the other one, with the nine hose outlets. "Front" is the side with the door and the drip tray.
 
 ## Safety while building
-- The empty machine weighs 168.5 kg. The frame alone is about 50 kg. Two people, and a hoist for anything heavier: straps under the base tubes, or the four lifting eyes with a spreader frame, so that each eye is pulled straight up. Older drawings showed folded channels at the top: do not lift such a frame by the eyes. Never lift the full machine by a handle.
+- The empty machine weighs 168.8 kg. The frame alone is about 50 kg. Two people, and a hoist for anything heavier: straps under the base tubes, or the four lifting eyes with a spreader frame, so that each eye is pulled straight up. Older drawings showed folded channels at the top: do not lift such a frame by the eyes. Never lift the full machine by a handle.
 - No power and no water until the stage says so. One person holds the plug.
 - Goggles and gloves for the acid, also for 1 N. Keep the pH up bottle and the acid apart: together they foam.
 - Deburr every edge that a hand can reach.
@@ -90,8 +90,8 @@ Work from the inside to the outside. Do not tighten tube fittings before the nex
 | 5.4 | On the bench: screw ZV-1 to ZV-9 and SV-01 to the two manifolds with PTFE tape, plug the ends, fit pressure switch PT-01 on top of the upper one. Bolt both manifolds to the bay divider with eight M6 x 45 screws and 2.5 mm spacers. | 134, 202, 208, ZV-1 to ZV-9, SV-01, PT-01 |
 | 5.5 | Put the bay divider in with its four brackets. Put the outlet panel on with the nine bulkhead fittings and join each one to its valve, with its check valve. | 133, 148, OUT-1 to OUT-9, CK-C, CV-W and nine outlets |
 | 5.6 | Pumps P-01 and P-02 on their rubber feet, P-02 on its rack. | 165, P-01, P-02 |
-| 5.7 | Water inlet from right to left: hose connector BH-02, strainer ST-01 with the bowl down, valve IV-01, meter FT-01, then the spout over the water tank TK-W. The water must fall through free air. | 205, BH-02, ST-01, IV-01, FT-01 |
-| 5.8 | Mixing tank TK-M on the weighing plate, with outlet, mixing jet MX-02, return, rinse ball and the two high switches LSHH-M, each under its cap on the lid. Mark them 1 and 2. Every tube to this tank must hang loose, or the scale reads wrong. | 185, 206, TK-M, MX-02, LSHH-M |
+| 5.7 | Water inlet from right to left: hose connector BH-02, strainer ST-01 with the bowl down, valve IV-01, meter FT-01, then the spout over the water tank TK-W. The water must fall through free air: the end of the spout at least 40 mm above the top rim of the tank. Measure it. At the house tap, in the order of the water: backflow preventer BF-1, then valve SV-S. BF-1 needs hose thread adapters, and a tube from its vent to a drain, with air between the tube and the drain. Never plug the vent. Ask the local plumbing inspector whether this is enough. | 205, BF-1, SV-S, BH-02, ST-01, IV-01, FT-01 |
+| 5.8 | Mixing tank TK-M on the weighing plate, with outlet, mixing jet MX-02, return, rinse ball and the two high switches LSHH-M, each under its cap on the lid. Mark them 1 and 2. They come open while dry: take off the clip, turn the float over and check with a meter that both are closed while dry. Every tube to this tank must hang loose, or the scale reads wrong. | 185, 206, TK-M, MX-02, LSHH-M |
 | 5.9 | Tubes and valves of the mixing loop, the fill line, the concentrate line and the plain water line, one line at a time. Mark each on the list when it is in. MX-03 comes just before the outlet cell. | diagrams/tube_list.csv, sheet 1; RV-01, FV-01, CV-01, WV-01, FT-02, FT-03, MX-03, CK-C |
 | 5.10 | Wand line: vacuum breaker VB-W as high as it fits under the deck, check valve CV-W, 1.5 m hose, wand in its clip. | VB-W, CV-W, sheet 207 |
 | 5.11 | Lead the overflow hose of the water tank over the drip tray. | W4 |
@@ -111,7 +111,7 @@ Work from the inside to the outside. Do not tighten tube fittings before the nex
 | 6.6 | Bolt the cradle plate to the cradle rails. | 107, 108, 121 |
 | 6.7 | Clean the front of each stock tank with alcohol. Stick on the level strip along the front wall and the cone, head at the top right, without a crease and without a bubble at the lowest plate. Same for the short strip LT-W on the rear of the water tank. | 301, 304, LT-A, LT-B, LT-C, LT-W |
 | 6.8 | Set the tanks into the cradle plate. Under each: elbow, hand shutoff HV-A, HV-B or HV-C, tube to its pump. | TK-A, TK-B, TK-C, HV-A, HV-B, HV-C |
-| 6.9 | Dosing tubes from each pump to its port on MX-01, with check valves CK-A to CK-F and CK-U. From the inlet the order is acid, A, B, EC, C. Lines from DP-F and DP-U go to the plain water line L-10 instead, never to MX-01. | diagrams, sheet 1; CK-A to CK-F, CK-U |
+| 6.9 | Dosing tubes from each pump to its port on MX-01, with check valves CK-A to CK-F and CK-U. From the inlet the order is acid, A, B, EC, C. Lines from DP-F and DP-U go to the plain water line L-10 instead, never to MX-01. The pump tubes are wider than the lines: put a reducing barb C3-2NK7 (4.8 to 3.2 mm) behind both ports of DP-A, DP-B and DP-C, in the level stretch after the bend, and a C1.5-1-200NK7 (2.4 to 1.6 mm) behind the outlets of DP-D and DP-E. The suction tubes of DP-D and DP-E are 2.4 mm all the way from the bottle coupler; the tee to DP-F sits in the one of DP-D. | diagrams, sheet 1; CK-A to CK-F, CK-U |
 | 6.10 | Air pumps AP-01 to AP-03 on their brackets, tubes up above the liquid and then down to the stones. | 166, 167, AP-01, AP-02, AP-03 |
 | 6.11 | Shelf for the bottles, acid scale WT-02 with its two spacers and its plate, the three cups, and the bottle couplers. | 122, 124, 186, 212, WT-02, BT-D, BT-E, BT-U |
 
@@ -141,7 +141,7 @@ Use diagrams/ sheets 2 and 3, wire_list.csv for size and fuse, and signal_list.c
 | 8.2 | On SP-1, turn the ring lug of the + wire to PS-02 sideways to the board edge. Straight ahead it would lie on the choke. |
 | 8.3 | Bus 1, always on: F1 to F4 in the left group of block F-1. Bus 2, after both contactors: F5 to F9 and F11 in the right group. Bus 3, after K4: F10 in holder F-10. The two groups have separate + studs: never join them, or the pumps stay live after an emergency stop. Before the fuses go in, check with a meter that nothing connects the two + studs. Then press the stop button and check that the right stud and F-10 are dead and the left stud still has 24 V. |
 | 8.4 | Safety chain with two channels: stop button, watchdog, SR-1, K1 and K2, and their closed contacts back to SR-1. Keep these wires apart from all others and give them their own color. |
-| 8.5 | Water stop: K5 in the supply of both house valves SV-S and IV-01. High switch 1 (LSHH-M, closed while dry) feeds the coil of relay K-6 from F8. The open contact of K-6 is in the supply of FV-01. High switch 2 goes to input I4. The switch may not carry the valve itself: 0.28 A allowed, 0.42 A needed. |
+| 8.5 | Water stop: K5 in the supply of both house valves SV-S and IV-01. High switch 1 (LSHH-M, closed while dry) feeds the coil of relay K-6 from F8. The open contact of K-6 is in the supply of FV-01. High switch 2 goes to input I4. The switch may not carry the valve itself: 0.3 A allowed, 0.42 A needed. |
 | 8.6 | Changeover K3: acid pumps on the resting side, pH up on the switched side. |
 | 8.7 | Data line B1 in one chain: controller, SB-1, WB-1, then the level strips LT-A, LT-B and LT-C through their second plugs. Close the end bridge JP3 on LT-C only. LT-W has its own cable from the loom at the rear: close JP3 there too. |
 | 8.8 | Address bridges on the strips: A, B, C and water tank must all be different (20 to 23). |
@@ -171,7 +171,7 @@ Use diagrams/ sheets 2 and 3, wire_list.csv for size and fuse, and signal_list.c
 ## Stage 9: close it and give it power
 | Step | What to do | Look for |
 |---|---|---|
-| 9.1 | Laboratory supply at 24 V, limit 1 A, in place of the battery. Mains plug pulled, leads of PS-01 not connected yet. No fuses in the block. Switch on. | PS-02 gives 24 V. SP-1 is cool. |
+| 9.1 | Laboratory supply at 24 V, limit 1 A, in place of the battery. Mains plug pulled, leads of PS-01 not connected yet. No fuses in the block. Switch on. | Measure PS-02 with a multimeter: 24.0 V. Leave its adjuster there and never set it above 25 V, because the surge clamps on the boards are chosen for 24 V. SP-1 is cool. |
 | 9.2 | Go down to 19 V, then up to 32.5 V. | SP-1 cuts off below about 19.8 V and above about 31.8 V. |
 | 9.3 | Off. Put in F1, limit 2 A. On. | Lights on the controller and on all boards. Screen starts. Prototype: PS-03 and PS-04 give 12 V before their wires go on. Relay K-6 stays off until F8 is in. |
 | 9.4 | Off. Add F2 and F4. On. | Safety board and SR-1 have power. K1 and K2 stay open. |
@@ -196,7 +196,7 @@ The programs are in the controllers and boards since stage 1. First, with fuses 
 | 4 Probes | All five probes in the cups on the work top. | Checks each reading before it accepts it. |
 | 5 Pumps and tubes | Open the three hand shutoffs, put four full bottles in, press **Start**. The machine counts the EC and pH up bottles from here on. Watch every joint for drips. | About an hour: pumps the plain water out through each stock pump, weighs it, fills the small tubes, sends everything to the drain. |
 | 6 Your water | Press **Start**. | Finds out how much acid your water needs, about 15 minutes. |
-| 7 Safety test | Lift the float, wet the tray sensor, press the stop button. | Accepts only when it has seen all three. |
+| 7 Safety test | Lift the float, wet the tray sensor and dry it, press the stop button and release it. Wait 5 seconds, then press Reset. | Holds back its pulse for 2 seconds, and the power must go off. Accepts only when it has seen all four. |
 
 In the simulated machine this takes about 1.3 hours of machine time. Your own time is not known.
 

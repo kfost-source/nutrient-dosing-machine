@@ -57,7 +57,9 @@ r=OS.reach(pn,skip=lambda ref,a,b:ref in opt and ((int(a)<=8)!=(int(b)<=8)))
 ok('OS-1: no copper path between the main controller\'s cable and the safety board',not({'GND','+3V3','+24V_F2'}&r),'only light in %d couplers'%(4*len(link)))
 def unit(ref,a,b):
     "a coupler passes a signal only within one of its four channels, a relay coil and its two contacts are apart"
-    a,b=int(a),int(b); p=OS.c[ref]['part']; 
+    p=OS.c[ref]['part']
+    if p=='RT42xxxx': return a[0]!=b[0]                                     # coil, first and second set of contacts
+    a,b=int(a),int(b)
     if ref[0]=='J': return True
     u=lambda n:(n-1)//2 if n<=8 else (16-n)//2; k=lambda n:0 if n in(1,12) else 1 if n in(3,4,5) else 2
     return u(a)!=u(b) if p=='TLP293-4' else k(a)!=k(b) if p=='G6S-2' else False
@@ -65,8 +67,8 @@ PWR={'GND','+3V3','+5V_B','+24V_F2','P_3V3','P_GND'}; mcu=OS.refs('STM32C031.*')
 ok('OS-1: its processor cannot hold either watchdog relay',not({'WDA_ON','WDB_ON','WDA_COIL','WDB_COIL'}&g))
 one=lambda s,other:OS.reach({s},PWR|{'P_HB'}|other,unit); a,b_=one('HB_A',set()),one('HB_B',set())
 ok('OS-1: watchdogs A and B share nothing but the pulse itself',not(a&b_),f'{len(a)} and {len(b_)} nets')
-K=OS.refs('G6S-2'); ch={OS.on(k)['4']:k for k in K}; ok('OS-1: one watchdog contact in each emergency stop channel, open at rest',ch.get('CH1_IN')!=ch.get('CH2_IN') and OS.on(ch['CH1_IN'])['5']=='CH1_OUT' and OS.on(ch['CH2_IN'])['5']=='CH2_OUT')
-ok('OS-1: a resting watchdog relay lights the red lamp with no processor',{OS.on(ch['CH1_IN'])['10'],OS.on(ch['CH2_IN'])['10']}=={'LAMP_A','LAMP_B'} and not({'LAMP_A','LAMP_B','H1_LAMP'}&g))
+K=OS.refs('G6S-2'); ch={OS.on(k)['4']:k for k in K}; ch.update({OS.on(k)['11']:k for k in OS.refs('RT42xxxx')}); ok('OS-1: one watchdog contact in each emergency stop channel, open at rest',ch.get('CH1_IN')!=ch.get('CH2_IN') and OS.on(ch['CH1_IN'])['14']=='CH1_OUT' and OS.on(ch['CH2_IN'])['14']=='CH2_OUT')
+ok('OS-1: a resting watchdog relay lights the red lamp with no processor',{OS.on(ch['CH1_IN'])['22'],OS.on(ch['CH2_IN'])['22']}=={'LAMP_A','LAMP_B'} and not({'LAMP_A','LAMP_B','H1_LAMP'}&g))
 ok('OS-1: watchdog A is fed by another supply than watchdog B',P(OS,OS.refs('74HC123')[0],'VCC')=='+3V3' and P(OS,OS.refs('LMV331')[0],r'V\+')=='+5V_B')
 for h in('K4','K5'):
     c=[r for r,_ in OS.net[h+'_PULSE'] if r[0]=='C']; drv=[OS.on(q) for q in OS.refs('BSS138') if OS.on(q)['1']==h+'_HOLD']; ok(f'OS-1: {h} is held only through a capacitor, so a stuck pin lets it go',len(c)==1 and len(drv)==1 and not any(r[0] in'RQ' for r,_ in OS.net[h+'_PULSE']))
@@ -98,9 +100,9 @@ ok('The meter and tray cable has the same order at both ends',J(PL,'FT-01 pulse 
 sig=[[re.sub(r'\+24V.*','24V',x) for x in J(b,n)] for b,n in((PL,'B1 with 24 V, two sockets in parallel'),(PL,'B1 second socket'),(SB,'F1 24 V, 0 V, B1'),(WB,'24 V, 0 V, B1'),(LT,'24 V, 0 V, B1'),(LT,'24 V, 0 V, B1 to the next strip'),(LW,'24 V, 0 V, B1'),(LW,'24 V, 0 V, B1 to the next strip'))]; ok('Every plug on data line B1 has the same order',all(s[:4]==sig[0] for s in sig),sig[0]); pl=[(SB.c[r]['fp'],tuple(SB.pins(r)) if hasattr(SB,'pins') else r) for r in SB.c if r[0]=='J']; fps=[f for f,_ in pl if 'Phoenix' in f]; ok('SB-1: a plug for power, data or lights fits no pump socket and no other place',sorted(collections.Counter(fps).values())==[1,1,1,1,1,7],f'{len(set(fps))} kinds of plug'); ok('Lights: SB-1 and LD-1 plugs match',J(SB,'LD-1')==J(LD,'LD-1'))
 sys.path.insert(0,os.environ.get('DIAGRAMS',H+'/../diagrams')); import netlist as W
 sw={x.group(1) for n in PL.net for x in [re.match(r'OUT_(.+)',n)] if x and n!='OUT_OFF'}; tags={r[2]:r[1] for r in W.OUT if r[1][0]=='Q'}; tags.pop('WD-1',0); ok('PLC-1 switches exactly the outputs Q1 to Q25 of the wiring diagrams, Q24 is the watchdog pulse',sw==set(tags),sorted(sw^set(tags)) or f'{len(sw)} outputs and the pulse')
-have=set(PL.net)|{'I1','I2','I3','U3','U4'}; ti={r[1] for r in W.INP if r[1][0] in'IU'}; mp={'I1':'FT01','I2':'FT02','I3':'FT03','I9':'OS_FINE'}; mis=[t for t in ti if t not in('U3','U4','U7') and mp.get(t,t) not in PL.net]; ok('PLC-1 has every input of the wiring diagrams; pump currents come from SB-1. Still without a plug: U7, room sensor TT-R of the fan alarm',not mis and all(n in SB.net for n in('IS_P01','IS_P02')),mis or f'{len(ti)} inputs')
+have=set(PL.net)|{'I1','I2','I3','U3','U4'}; ti={r[1] for r in W.INP if r[1][0] in'IU'}; mp={'I1':'FT01','I2':'FT02','I3':'FT03','I9':'OS_FINE'}; mis=[t for t in ti if t not in('U3','U4') and mp.get(t,t) not in PL.net]; ok('PLC-1 has every input of the wiring diagrams; pump currents come from SB-1',not mis and all(n in SB.net for n in('IS_P01','IS_P02')),mis or f'{len(ti)} inputs')
 kind=lambda b,name:{b.c[r]['fp'].split('_1x')[0] for r in b.c if r[0]=='J' and b.c[r]['v']==name}; k3=[kind(NB,x) for x in('24 V, 0 V, B3','IP-K watering pump, AP-K air pump','LT-K level, air pressure','FT-K')]+[kind(NB,'AT-Kp')|kind(NB,'AT-Ke')]; ok('NB-K: power, pumps, probes, level and flow plugs all differ, so the pump cannot be put on a socket that is always live',all(len(x)==1 for x in k3) and len(set.union(*k3))==5,f'{len(set.union(*k3))} kinds of plug')
-harm={'PLC-1':(PL,[['F1 24 V, 0 V'],['F8, F9, F10, 0 V'],['5.1 V to the screen computer'],['SV-S and IV-01 through OS-1; FV-01 through LSHH-M'],['CV-01, RV-01, WV-01, SV-01'],['ZV-1 to ZV-9'],['AP-01, AP-02, AP-03, K3 coil'],['H1, H2, H3, H4, with BC-01'],['FT-01, FT-02, FT-03'],['B1 with 24 V, two sockets in parallel','B1 second socket'],['AT-01A','AT-01B','AT-02'],['OS-1 link'],['USB: 5 V sensed, D-, D+, 0 V'],['FT-01 pulse and LS-T, to OS-1','X20 data'],['24 V to the screen','LSHH-M, second contact','SR-1 on','S1 reset','S3 wand trigger','PT-01','LS-T','battery voltage from SP-1','TT-P']]),
+harm={'PLC-1':(PL,[['F1 24 V, 0 V'],['F8, F9, F10, 0 V'],['5.1 V to the screen computer'],['SV-S and IV-01 through OS-1; FV-01 through LSHH-M'],['CV-01, RV-01, WV-01, SV-01'],['ZV-1 to ZV-9'],['AP-01, AP-02, AP-03, K3 coil'],['H1, H2, H3, H4, with BC-01'],['FT-01, FT-02, FT-03'],['B1 with 24 V, two sockets in parallel','B1 second socket'],['AT-01A','AT-01B','AT-02'],['OS-1 link'],['USB: 5 V sensed, D-, D+, 0 V'],['FT-01 pulse and LS-T, to OS-1','X20 data'],['24 V to the screen','LSHH-M, second contact','SR-1 on','S1 reset','S3 wand trigger','PT-01','LS-T','battery voltage from SP-1','TT-P','TT-R']]),
  'OS-1':(OS,[['F2 24 V, 0 V','red lamp H1','S1 reset, straight from the button'],['AT-03','AT-04'],['K4 coil, K4 contact seen'],['SV-S and IV-01: in from PLC-1, out to the valve'],['FT-01 pulse and LS-T, from PLC-1'],['S0 to SR-1, two channels'],['PLC-1 link']])}
 for n,(b,g) in harm.items():
     q=[set().union(*(kind(b,x) for x in y)) for y in g]; al={b.c[r]['v'] for r in b.c if r[0]=='J' and r[1]!='P'}-{'programming'}; ok(f'{n}: no plug fits a socket where it could do harm',all(len(x)==1 for x in q) and len(set.union(*q))==len(q) and al==set(sum(g,[])),f'{len(q)} kinds of plug; those of one kind are contacts, sensors or the same line' if al==set(sum(g,[])) else sorted(al^set(sum(g,[]))))
@@ -118,7 +120,7 @@ ta=[k*R(OS,'+3V3','WDA_RC')*C(OS,'WDA_RC')*c for k in(.45,.52) for c in(.9,1.1)]
 wd=json.load(open(H+'/spice_watchdog.json')) if os.path.exists(H+'/spice_watchdog.json') else None
 ok('OS-1: watchdog B lets go between one missed pulse and 1 s (circuit simulation, ngspice)',bool(wd) and wd['dropped_while_pulsing']==0 and wd['min_s']>1.1*per and wd['max_s']<.95,wd and f"{wd['min_s']:.2f} to {wd['max_s']:.2f} s over {wd['runs']} runs")
 f=1/(2.3*R(SB,'OSC_R','OSC_N')*next(val(SB.c[r]['v']) for r in SB.refs('C') if set(SB.on(r).values())=={'OSC_C','OSC_N'})); t=8192/f; ok('SB-1: pump timer longer than the longest real dose (96 s in simulation)',.85*t>1.5*96 and 1.15*t<240,f'{t:.0f} s, {.85*t:.0f} to {1.15*t:.0f}')
-for p,imax in(('A',1.3),('E',.8),('U',.5),('F',.5),('D',.8)):
+for p,imax in(('A',1.3),('E',1.3),('U',1.1),('F',1.1),('D',1.3)):
     vr=3.3*R(SB,p+'_REF','GND')/(R(SB,p+'_REF','GND')+R(SB,p+'_V3',p+'_REF')); i=vr/(5*R(SB,p+'_SA','GND')); ok(f'SB-1: motor current DP-{p} under the 1.5 A of the driver',i<imax,f'{i:.2f} A')
 for b,n in((PL,'V_F1'),(PL,'V_F8'),(PL,'V_F10'),(PL,'U5'),(OS,'V_F2'),(OS,'V_K4'),(SB,'V_F5'),(SB,'V_BASE'),(NB,'V_24')):
     rt=next(val(b.c[r]['v']) for r in b.refs('R') if n in b.on(r).values() and 'GND' not in b.on(r).values()); rb=R(b,n,'GND'); v=33*rb/(rt+rb); 
@@ -173,4 +175,20 @@ for b,k in((PL,'PLC-1'),(OS,'OS-1'),(NB,'NB-K')):
 lt=SP.c[SP.refs('LTC4368')[0]]; i=.050/rs if (rs:=R(SP,'VSNS','VGUARD')) else 0; ok('SP-1: the guard chip is the -1 type, so current from the pumps back to the battery does not trip it',lt['v']=='LTC4368-1' and 'IMS-1' in lt['mpn'],f'cuts off at {i:.0f} A backwards; the -2 type at {.003/rs:.1f} A')
 for b,k,v in((SB,'SB-1',32),(PL,'PLC-1',32),(NB,'NB-K',32)):
     f=[(r,c['v'],c['mpn']) for r,c in b.c.items() if r[0]=='F' and re.search('Polyfuse',c['part'])]; low=[x for x in f if (m:=re.search(r'/(\d+)',x[2])) and int(m[1])<v and any(re.match(r'\+24V',n) for n in b.on(x[0]).values())]; ok(f'{k}: the self-resetting fuses on 24 V lines stand 32 V or more',not low,low or f'{len(f)} fuses')
+# ---- 7. points that the review left open, settled on 26 December 2026
+rl=OS.refs('RT42xxxx'); wa={OS.on(r)['11']:OS.on(r) for r in rl}; q=lambda h:next((n for r,_ in OS.net[f'LAMP_{h}'] if r[0]=='R' for n in OS.on(r).values() if n!=f'LAMP_{h}'),'')
+ok('OS-1: both watchdog relays have contacts that are forced to move together, and the closed one is what PLC-1 is told',len(rl)==2 and all('V23047' in OS.c[r]['mpn'] for r in rl) and all(wa[f'CH{i}_IN']['21']=='+24V_F2' and wa[f'CH{i}_IN']['22']==f'LAMP_{h}' and q(h)==f'W{h}S_LED' for i,h in((1,'A'),(2,'B'))),'EN 50205 type B: 21-22 cannot close while 11-14 is welded')
+ok('OS-1: one lamp line cannot report for the other relay',all(OS.c[r]['v']=='S1M' for r,_ in OS.net['H1_LAMP'] if r[0]=='D'),'S1M leaks 0.05 mA at most, the light coupler needs about 1 mA')
+t2=PL.on('J101') if 'J101' in PL.c else {}; ok('PLC-1: the second temperature sensor TT-R has a plug, on a free converter input, wired like TT-P',set(t2.values())=={'U7','GND'} and any(PL.name[a].startswith('GPIO46') for a in PL.net.get('U7',[]) if PL.c[a[0]]['v']=='RP2350B') and R(PL,'+3V3A','U7')==R(PL,'+3V3A','U6') and C(PL,'U7')==C(PL,'U6'))
+for r in PL.refs('ITS4141N'):
+    i_=PL.on(r)['3']; g=[x for x,p in PL.net[i_] if PL.c[x]['part']=='74AHCT1G125' and p=='4']; g=PL.on(g[0]) if g else {}
+    ok(f'PLC-1: {r} is switched by a 5 V gate, and rests off without a signal',g.get('5')=='+5V_PI' and g.get('1')==g.get('3')=='GND' and pull(PL,g.get('2',''),'GND'),'the gate gives 4.4 V or more, the chip asks for 3.0 V at most; the gate asks for 2.0 V and gets 3.1 V')
+VB={'SMCJ26A':(31.9,42.1,35.7),'SMAJ26A':(31.9,42.1,9.5),'SMCJ33A':(40.6,53.3,28.2),'SMAJ33A':(40.6,53.3,7.5)}; LIM={'BTN8982TA':40,'ITS724G':43,'ITS4141N':45,'DRV8825':47,'TPS54360B':60,'LM2936-3.3':60,'LM2936-5.0':60}
+for b,k in((SB,'SB-1'),(PL,'PLC-1'),(NB,'NB-K')):
+    for r,c in sorted(b.c.items()):
+        if c['v'] in VB:
+            n=next(x for x in b.on(r).values() if x!='GND'); br,vc,ip=VB[c['v']]; amps=10 if n[-2:] in('F5','F6') or n=='+24V' else 2; v=br*1.06+(vc-br)/ip*amps; lo=min([(LIM[b.c[x]['v']],b.c[x]['v']) for x,_ in b.net[n] if b.c[x]['v'] in LIM] or [(60,'nothing')]); ok(f'{k}: clamp {r} on {n} holds a braking pump or a hot plug below what the chips there stand',v<lo[0],f"{c['v']}: {v:.1f} V at {amps} A and 85 C, {lo[1]} stands {lo[0]} V; it stays quiet up to 26 V")
+f=next(c for r,c in PL.c.items() if r[0]=='F' and '+24V_HMI' in PL.on(r).values()); ok('PLC-1: the fuse of the 24 V screen holds in a hot box','1812L110/33' in f['mpn'],'0.73 A at 60 C; a sister model of the screen takes 0.22 A at 24 V')
+for u in dr:
+    p=P(SB,u,r'~\{ENBL\}')[-1]; i=3.3*R(SB,p+'_REF','GND')/(R(SB,p+'_REF','GND')+R(SB,p+'_V3',p+'_REF'))/5/R(SB,p+'_SA','GND'); w=1.0 if p in 'UF' else 1.2; ok(f'SB-1: DP-{p} gets the current its maker names',abs(i/w-1)<.03,f'{i:.2f} A of {w} A')
 print('%d checks, %d failed'%(len(out),bad)); open(H+'/check_results.txt','w').write('\n'.join(out)+'\n%d checks, %d failed\n'%(len(out),bad)); sys.exit(bad>0)

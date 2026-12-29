@@ -1,0 +1,108 @@
+part_number,name,change
+P0720,DP-A,changed
+P0739,L-SA,changed
+P0740,L-DA,changed
+P0744,DP-B,changed
+P0763,L-SB,changed
+P0764,L-DB,changed
+P0768,DP-C,changed
+P0787,L-SC,changed
+P0788,L-DC,changed
+P0792,DP-D,changed
+P0793,DP-D,changed
+P0794,DP-D,changed
+P0795,DP-D,changed
+P0822,DP-E,changed
+P0823,DP-E,changed
+P0824,DP-E,changed
+P0825,DP-E,changed
+P0889,L-SD,changed
+P0890,L-SF suction tee,changed
+P0893,L-SE,changed
+P0895,L-DD,changed
+P0896,L-DE,changed
+P0927,LSHH-M level switch,changed
+P0929,LSHH-M level switch,changed
+P0967,Fill spout,changed
+P1674,"K-1 contactor, Siemens 3RT2017-1BB42",changed
+P1675,"K-1 contactor, Siemens 3RT2017-1BB42",changed
+P1676,"K-1 contactor, Siemens 3RT2017-1BB42",changed
+P1677,"K-1 contactor, Siemens 3RT2017-1BB42",changed
+P1678,"K-1 contactor, Siemens 3RT2017-1BB42",changed
+P1679,"K-1 contactor, Siemens 3RT2017-1BB42",changed
+P1680,"K-1 contactor, Siemens 3RT2017-1BB42",changed
+P1681,"K-1 contactor, Siemens 3RT2017-1BB42",changed
+P1682,"K-1 contactor, Siemens 3RT2017-1BB42",changed
+P1683,"K-1 contactor, Siemens 3RT2017-1BB42",changed
+P1684,"K-1 contactor, Siemens 3RT2017-1BB42",changed
+P1685,"K-1 contactor, Siemens 3RT2017-1BB42",changed
+P1686,K-2 contactor,removed
+P1687,K-2 contactor,removed
+P1688,K-2 contactor,removed
+P1689,K-2 contactor,removed
+P1690,K-2 contactor,removed
+P1691,"K-2 contactor, Siemens 3RT2017-1BB42",changed
+P1692,"K-2 contactor, Siemens 3RT2017-1BB42",changed
+P1693,"K-2 contactor, Siemens 3RT2017-1BB42",changed
+P1694,"K-2 contactor, Siemens 3RT2017-1BB42",changed
+P1695,"K-2 contactor, Siemens 3RT2017-1BB42",changed
+P1696,"K-2 contactor, Siemens 3RT2017-1BB42",changed
+P1697,"K-2 contactor, Siemens 3RT2017-1BB42",changed
+P1738,"F-1 fuse block, two groups of six, Blue Sea 5032",changed
+P1740,"F-1 fuse block, two groups of six, Blue Sea 5032",changed
+P1742,"F-1 fuse block, two groups of six, Blue Sea 5032",changed
+P1743,"F-1 fuse block, two groups of six, Blue Sea 5032",changed
+P1744,"F-1 fuse block, two groups of six, Blue Sea 5032",changed
+P1745,"F-1 fuse block, two groups of six, Blue Sea 5032",changed
+P2122,Mains cord,changed
+P2125,Wall plug with ground-fault protection,changed
+P2156,LSHH-M2 level switch,changed
+P2158,LSHH-M2 level switch,changed
+P2197,"SF-02 outlet filter, Rittal 3237.300",changed
+P2198,"SF-02 outlet filter, Rittal 3237.300",changed
+P2219,L-SA pump tube,new
+P2220,L-SA reducer,new
+P2221,L-DA pump tube,new
+P2222,L-DA reducer,new
+P2223,L-SB pump tube,new
+P2224,L-SB reducer,new
+P2225,L-DB pump tube,new
+P2226,L-DB reducer,new
+P2227,L-SC pump tube,new
+P2228,L-SC reducer,new
+P2229,L-DC pump tube,new
+P2230,L-DC reducer,new
+P2231,DP-D,new
+P2232,DP-D,new
+P2233,DP-D,new
+P2234,DP-E,new
+P2235,DP-E,new
+P2236,DP-E,new
+P2237,L-DD pump tube,new
+P2238,L-DD reducer,new
+P2239,L-DE pump tube,new
+P2240,L-DE reducer,new
+P2241,Wall plug blades,new
+P2242,Wall plug cord nut,new
+P2243,Wall plug screws,new
+P2244,Wall plug button,new
+P2245,Wall plug button,new
+P2246,"K-1 contactor, Siemens 3RT2017-1BB42",new
+P2247,"K-1 contactor, Siemens 3RT2017-1BB42",new
+P2248,"K-1 contactor, Siemens 3RT2017-1BB42",new
+P2249,"K-1 contactor, Siemens 3RT2017-1BB42",new
+P2250,"K-1 contactor, Siemens 3RT2017-1BB42",new
+P2251,"K-2 contactor, Siemens 3RT2017-1BB42",new
+P2252,"K-2 contactor, Siemens 3RT2017-1BB42",new
+P2253,"K-2 contactor, Siemens 3RT2017-1BB42",new
+P2254,"K-2 contactor, Siemens 3RT2017-1BB42",new
+P2255,"K-2 contactor, Siemens 3RT2017-1BB42",new
+P2256,"K-2 contactor, Siemens 3RT2017-1BB42",new
+P2257,"K-2 contactor, Siemens 3RT2017-1BB42",new
+P2258,"K-2 contactor, Siemens 3RT2017-1BB42",new
+P2259,"K-2 contactor, Siemens 3RT2017-1BB42",new
+P2260,"K-2 contactor, Siemens 3RT2017-1BB42",new
+P2261,F-1 screw M4x12,new
+P2262,F-1 screw M4x12,new
+P2263,F-1 screw M4x12,new
+P2264,F-1 screw M4x12,new

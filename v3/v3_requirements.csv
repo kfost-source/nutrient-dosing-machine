@@ -1,5 +1,5 @@
 id,requirement,v3_status,v3_position
-P1-01,First brief: realistic Blender and FreeCAD model of the custom product,Met on paper,"Realistic FreeCAD model (layout 3) with 2,172 solids, real threads and labels, and Blender pictures of it"
+P1-01,First brief: realistic Blender and FreeCAD model of the custom product,Met on paper,"Realistic FreeCAD model (layout 3) with 2,213 solids, real threads and labels, and Blender pictures of it"
 P1-02,"First brief: keep the control panel and its components, replace the EZLogix PLC",Met on paper,"Schneider enclosure, breaker (now 20 A), fuses, relay, terminals, E-stop location kept; EZLogix gone"
 P1-03,First brief: parts as exact replicas,Not met,"Version 3 has a realistic 3D model, 99 build drawings and a parts list where every line has a part number or a drawing. Bought parts without a published size are stand-ins, listed in cad/layout-3/part-sources.csv"
 P1-04,"First brief: fits through a door, handles, wheels",Met on paper,"609.5 mm wide against 610, two handles, four 125 mm casters"
@@ -7,14 +7,14 @@ P1-05,"First brief: sends a slightly concentrated formula to a downstream tank, 
 P1-06,First brief: feeds a family of four off-grid (scope later set by the owner to fresh produce only),Not met,"Vegetables 99%, fruit 25% of the guideline from 40 m2; none of the fruit at half yield"
 P1-07,First brief: adjusts the recipe to what each tank asks for,Met on paper,"Zone level, pH, EC, temperature drive each batch, delivery strength and pH up"
 P1-08,"First brief: three black tanks A, B, C plus pH up, pH down and EC adjustment",Met on paper,All fitted. Version 2 had left pH up and the EC bottle out
-P1-09,"First brief: feedback, fault resistance, screen alerts",Needs a physical test,Reworked code passes 115 of 115 simulated cases, with the programs of our own boards in between, and 22 of 22 with the prototype's controller programs; never run on a real board
+P1-09,"First brief: feedback, fault resistance, screen alerts",Needs a physical test,"Reworked code passes 118 of 118 simulated cases, with the programs of our own boards in between, and 22 of 22 with the prototype's controller programs; never run on a real board"
 P1-10,"First brief: quality for 1,000 paying customers",Still to be designed,Production package starts after detailed design
 P1-11,First brief: open source,Met on paper,Licenses already chosen; supplier shapes must be replaced before CAD is published
 P1-12,First brief: Growing Pod sales with decentralized payment,Met on paper,Concept and threat model done in Version 1; no software
 MEC-01,Width 610 mm or less,Met on paper,"609.5 mm in layout 3, tray handle and caster pads included"
-MEC-02,"Length 1,000 mm or less (target)",Met on paper,"997.1 mm in layout 3; no clashes in 3,034 checked pairs"
+MEC-02,"Length 1,000 mm or less (target)",Met on paper,"997.1 mm in layout 3; no clashes in 3,092 checked pairs"
 MEC-03,"Height 1,100 mm or less (target)",Met on paper,"1,079.5 mm in layout 3"
-MEC-04,Dry mass 60 kg or less (target),Waived by the owner,"About 168 kg empty in layout 3, with the stiffer shelves and the steel plate in the base. Owner, Dec 21: the weight does not need to be reduced"
+MEC-04,Dry mass 60 kg or less (target),Waived by the owner,"About 169 kg empty in layout 3, with the stiffer shelves and the steel plate in the base. Owner, Dec 21: the weight does not need to be reduced"
 MEC-05,"No tipping at 15 degrees, liquid moving",Met on paper,"20.0 degrees at worst in layout 3 (stock tanks full, lower tanks empty), 20.5 full, liquid moving"
 MEC-06,Two push handles and lift points,Met on paper,"Handles hold 250 N with factor 8. One end of the empty machine lifted by a handle: factor 3.7; of the full machine 2.7, so never lift a full machine by a handle (calcs/v3_joint_layout3.py). Lifting eyes: closed top tubes with welded bosses, factor 4.3 straight up, in the model since 26 December 2026. Always with a spreader frame (calcs/strength-and-heat)"
 MEC-07,"Four casters 125 mm, two or more total-lock, each a third of full mass",Met on paper,Need 76.0 kg each. Four 125 mm elastic-rubber casters rated 250 kg with total lock
@@ -26,7 +26,7 @@ MEC-12,Lift points factor 5 on ultimate,Needs a physical test,Version 1 eyes; pu
 MEC-13,No reachable pinch points or sharp edges,Needs a physical test,"Panels, doors, frame, handles and tray are rounded in the model, finger gaps are 25 mm or more. Small sharp edges are left on the straps of the probe boxes, the light on top and a few cap and hinge edges under 5 mm: feel them on the prototype"
 MEC-14,"Ten-year life, 25,600 batches (target)",Needs a physical test,
 MEC-15,Full mass 120 kg or less (target),Waived by the owner,About 228 kg full in layout 3
-MEC-16,No tip at 100 N sideways or 250 N on a handle,Met on paper,"Empty machine tips at about 325 N sideways at the top (1.08 m), 1.30 times 250 N; about 30 N less without the 14 kg steel plate in the base. 250 N hung on a handle does not tip it"
+MEC-16,No tip at 100 N sideways or 250 N on a handle,Met on paper,"Empty machine tips at about 326 N sideways at the top (1.08 m), 1.30 times 250 N; about 30 N less without the 14 kg steel plate in the base. 250 N hung on a handle does not tip it"
 SRV-01,"Fill below 1.2 m, no container over 5 kg",Met on paper,"Fill height about 1.01 m. Water for stock comes through the wand, so only dry packs are lifted (RO, rain or soft supply)"
 SRV-02,"Ports labeled, colored, shaped",Met on paper,"Version 1 keyed collars, now for four bottles"
 SRV-03,"Any pump, valve or probe in 15 minutes",Needs a physical test,5.5 to 14.5 min by step estimate
@@ -51,7 +51,7 @@ ENV-07,Stops below 3 C or when too hot,Needs a physical test,No new batch below 
 ELE-01,"24 VDC bus, battery or solar, optional listed adapter",Met on paper,
 ELE-02,"Works from 21 to 30 V, survives 33 V and reversal",Met on paper,"One 16.8 to 33.6 V converter feeds a steady 24 V rail. Input guard SP-1 (own board, circuit drawn) blocks a reversed supply and cuts off under 19.8 V and over 31.8 V; it survives 33 V but does not run on it"
 ELE-03,Average 50 W or less (target),Met on paper,"36 W on a peak day, 43 with growth"
-ELE-04,30% spare supply capacity,Met on paper,"Needs 338 W including converter loss, once the refill valves are counted; supply 480 W, converter 480 W"
+ELE-04,30% spare supply capacity,Met on paper,"Needs 349 W including converter loss, once the refill valves are counted; supply 480 W, converter 480 W"
 ELE-05,"Outputs good for 205,000 cycles",Met on paper,"Solid-state outputs throughout. Crop valves claim 80,000 moves; the busiest, the drain, makes about 26,000 in ten years"
 ELE-06,Every branch protected on the positive side,Met on paper,Version 1 layout
 ELE-07,Peak 240 W or less (target),Met on paper,"237 W, worst simultaneous load with the water tank refilling"
@@ -59,14 +59,14 @@ ELE-08,"Survives 50 V, charge controller for solar",Still to be designed,"Input 
 ELE-09,Safe behavior below 21 V,Needs a physical test,No new batch below 22 V (simulated). Input guard SP-1 cuts everything off at 19.8 V and comes back at 20.8 V; every valve closes without power
 DOS-01,Doses within 2%,Needs a physical test,"1.63% calculated, 1.95 with growth"
 DOS-02,"Same for 99% of doses, all conditions",Needs a physical test,Pump and scale rig
-DOS-03,Acid and base to 0.1 mL,Needs a physical test,
+DOS-03,Acid and base to 0.1 mL,Needs a physical test,"Acid pump KCM-B196: 0.236 mL a turn by the maker's table, 0.04 mL a roller"
 DOS-04,Cycle 45 min or less,Met on paper,34.7 min
 DOS-05,Cycle 36 min or less (target),Met on paper,"34.7 min at 6 L/min supply, 36.3 at 5"
 DOS-06,2x to 3x with no precipitation,Needs a physical test,Calculated clear with acid first; jar test needed
 DOS-07,A and B never meet,Met on paper,Separate pumps and ports; interlock
 DOS-08,"8 outlets, 6 used, 1 drain",Met on paper,
 DOS-09,No back-siphon,Needs a physical test,
-DOS-10,Air gap or high-hazard assembly,Met on paper,Break tank gives the air gap
+DOS-10,Air gap or high-hazard assembly,Met on paper,"Break tank TK-W gives the air gap: 40 mm from spout to rim, 38 mm (1.5 in) is the usual code minimum for a spout this size near a wall. The 3D model has it since 27 December 2026. Backflow preventer BF-1 at the house tap as well; the local plumbing inspector decides"
 DOS-11,Food-rated wetted parts,Needs a physical test,Valves and mixer are listed as certified for drinking water; the pump by a seller only. Certificates still to be seen
 DOS-12,"Low copper, zinc, lead",Needs a physical test,
 DOS-13,"Dilution water within 3%, two principles",Needs a physical test,
@@ -108,7 +108,7 @@ SAF-07,All off within 1 s on power or controller loss,Needs a physical test,Simu
 SAF-08,Child cannot reach acid or start dosing,Needs a physical test,"Screen code tested; key lock chosen for the acid cabinet, on the 3D list; crop drums open only with a special key"
 SAF-09,"Two shutoffs in series, one at the source",Met on paper,"Two shutoffs in series, one at the source; simulated for a stuck and a welded inlet"
 SAF-10,Tray water stops all in 5 s,Met on paper,
-SAF-11,1 N acid or other reagent classed not corrosive,Needs a physical test,"pH up is potassium bicarbonate, not lye; acid class needs a specialist"
+SAF-11,1 N acid or other reagent classed not corrosive,Needs a physical test,"pH up is potassium bicarbonate, not lye; acid class needs a specialist. The owner keeps acid and fertilizer packs with the first machines, which are built like a sold product but not sold (27 December 2026)"
 SAF-12,Bonding 0.1 ohm,Needs a physical test,
 SAF-13,Broken sensor wire is safe,Needs a physical test,"Leak loop, high switch and stop are closed circuits; probes out of range stop delivery"
 SAF-14,Nothing over 35 VDC inside,Met on paper,"House voltage only in the wall cord, entry box XB-1 and supply PS-01, all behind a cover; everything else 35 V DC or less. Drawn in the model, not built"
@@ -134,12 +134,12 @@ ZON-04,Aeration settles pH in 12 h,Needs a physical test,Calculated: within 0.01
 ZON-05,"35 VDC or less, IP67 in the tank",Met on paper,"24 V; submersible pump and probes IP68, kit box IP67"
 ZON-06,Six kits 60 W or less (target),Met on paper,"About 26 W average for six kits on a peak day, by running pumps, air and probes only when needed"
 GRO-01,"95% of vegetables, 20% of fruit guideline (target)",Met on paper,"99% and 25%, at planning yields"
-CST-01,"3,000 to 6,000 USD at 1,000 units (target; 3,225 until 23 December 2026)",Not met,"About 7,580 part by part: 4,030 from public prices less an assumed 28% discount, 2,880 estimated parts, 660 assembly. The sealed supply with its protections and the parts with real sizes and the fuse block with two feeds added about 270 on 26 December 2026. Four prices were corrected on 23 December 2026. The boards of our own are now counted part by part, and the screen is a bought one, about 70 dearer than designing a screen board. Crop-zone kits are extra: about 2,490 for six at volume"
+CST-01,"3,000 to 6,000 USD at 1,000 units (target; 3,225 until 23 December 2026)",Not met,"About 7,780 part by part (the owner accepted about 7,580 on 26 December 2026: reliability comes first): 4,270 from public prices less an assumed 28% discount, 2,840 estimated parts, 660 assembly. The sealed supply with its protections and the parts with real sizes and the fuse block with two feeds added about 290 on 26 December 2026, the backflow preventer and other level switches about 140 more, the price of the dosing pump family about 30. Four prices were corrected on 23 December 2026. The boards of our own are now counted part by part, and the screen is a bought one, about 70 dearer than designing a screen board. Crop-zone kits are extra: about 2,490 for six at volume"
 CST-02,"1,500 USD a year (target)",Met on paper,"1,495; 1,640 with 13 cold weeks, which misses"
 MFG-01,5.5 h assembly and test (target),Not met,8.9 h
 MFG-02,Control plan for critical features,Still to be designed,
 REG-01,Clause-by-clause safety file,Still to be designed,
-REG-02,"Approved radio module, emissions plan",Still to be designed,
-DOC-01,First-time installer succeeds,Needs a physical test,Building guide and user guide written (guides/). A new machine is set up in seven steps on the screen, simulated from an empty machine to the first day. Nobody has tried them
+REG-02,"Approved radio module, emissions plan",Still to be designed,"The owner keeps the radio of the screen computer (27 December 2026). Before any sale: radio noise test of the whole machine, label with the FCC ID of the module"
+DOC-01,First-time installer succeeds,Needs a physical test,"Building guide and user guide written (guides/). A new machine is set up in seven steps on the screen, simulated from an empty machine to the first day. Nobody has tried them"
 DOC-02,"Hazard labels, place for goggles and gloves",Met on paper,Care cabinet holds gloves and goggles; the words and places of ten labels are in the user guide
 DOC-03,Harvest waiting time and disposal steps,Met on paper,In the user guide

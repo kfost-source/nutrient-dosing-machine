@@ -1,5 +1,6 @@
 from,to,line,inside_diameter_mm,carries
-House tap,SV-S,W1,12.7,water
+House tap,BF-1,W1,12.7,water
+BF-1,SV-S,W1,12.7,water
 SV-S,BH-02,W2 hose,12.7,water
 BH-02,ST-01,W3,12.7,water
 ST-01,IV-01,W3,12.7,water
@@ -41,11 +42,11 @@ DP-B,MX-01,L-DB,3.2,stock B
 TK-C,HV-C,L-SC,3.2,stock C
 HV-C,DP-C,L-SC,3.2,stock C
 DP-C,MX-01,L-DC,3.2,stock C
-BT-D,DP-D,L-SD,1.6,acid
+BT-D,DP-D,L-SD,2.4,acid
 DP-D,MX-01,L-DD,1.6,acid
 BT-D,DP-F,L-SF,1.6,acid
 DP-F,J-F,L-DF,1.6,acid
-BT-E,DP-E,L-SE,1.6,EC stock
+BT-E,DP-E,L-SE,2.4,EC stock
 DP-E,MX-01,L-DE,1.6,EC stock
 BT-U,DP-U,L-SU,1.6,pH up
 DP-U,J-U,L-DU,1.6,pH up

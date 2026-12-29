@@ -2,7 +2,7 @@ PASS  SB-1: KiCad layout rules check: 0 errors, 4 notes on printed outlines
 PASS  SB-1: every connection of the schematic is there, and no other
 PASS  SB-1: size: 130 x 90 mm, 4 copper layers
 PASS  SB-1: screw holes: 4 of 3.2 mm
-PASS  SB-1: revision letter: B in the circuit diagram, in the order notes and printed on the board
+PASS  SB-1: revision letter: C in the circuit diagram, in the order notes and printed on the board
 PASS  SB-1: all parts are on the top side: 192 parts
 PASS  SB-1: supply capacitor close to each DRV8825 type chip: farthest 4.2 mm
 PASS  SB-1: supply capacitor close to each BTN8982 type chip: farthest 5.2 mm
@@ -23,9 +23,9 @@ PASS  SB-1: DP-A motor wire A1, 1.2 A: loses 13 mV and 16 mW, copper at most 7 C
 PASS  SB-1: DP-A motor wire A2, 1.2 A: loses 13 mV and 16 mW, copper at most 7 C warmer, at most 0.00 A in one via
 PASS  SB-1: DP-A motor wire B1, 1.2 A: loses 14 mV and 16 mW, copper at most 7 C warmer, at most 0.00 A in one via
 PASS  SB-1: DP-A motor wire B2, 1.2 A: loses 14 mV and 16 mW, copper at most 7 C warmer, at most 0.00 A in one via
-PASS  SB-1: DP-U supply, 0.7 A: loses 33 mV and 23 mW, copper at most 2 C warmer, at most 0.41 A in one via
-PASS  SB-1: DP-F supply, 0.7 A: loses 40 mV and 28 mW, copper at most 3 C warmer, at most 0.70 A in one via
-PASS  SB-1: DP-D supply, 0.7 A: loses 41 mV and 28 mW, copper at most 3 C warmer, at most 0.40 A in one via
+PASS  SB-1: DP-U supply, 1 A: loses 47 mV and 47 mW, copper at most 4 C warmer, at most 0.59 A in one via
+PASS  SB-1: DP-F supply, 1 A: loses 57 mV and 57 mW, copper at most 5 C warmer, at most 1.00 A in one via
+PASS  SB-1: DP-D supply, 1.2 A: loses 70 mV and 84 mW, copper at most 8 C warmer, at most 0.68 A in one via
 PASS  SB-1: converter supply, 0.6 A: loses 8 mV and 5 mW, copper at most 2 C warmer, at most 0.35 A in one via
 PASS  SB-1: lights supply, 0.5 A: loses 6 mV and 3 mW, copper at most 1 C warmer, at most 0.00 A in one via
 PASS  SB-1: lights supply after the fuse, 0.5 A: loses 7 mV and 3 mW, copper at most 1 C warmer, at most 0.29 A in one via
@@ -38,6 +38,20 @@ PASS  SB-1: P-01 or P-02 driver at 4.5 A, all the time: 1.9 W, about 106 C insid
 PASS  SB-1: measuring resistor of a pump at 4.5 A: 0.2 W, about 71 C inside the chip with 55 C air (limit 150 C)
 PASS  SB-1: 3.3 V converter: 0.35 W, about 70 C inside the chip with 55 C air (limit 150 C)
 PASS  SB-1: light driver, one light: 0.25 W, about 69 C inside the chip with 55 C air (limit 150 C)
+PASS  SP-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
+PASS  SP-1: every connection of the schematic is there, and no other
+PASS  SP-1: size: 100 x 62 mm, 2 copper layers
+PASS  SP-1: screw holes: 4 of 3.2 mm
+PASS  SP-1: revision letter: B in the circuit diagram, in the order notes and printed on the board
+PASS  SP-1: all parts are on the top side: 29 parts
+PASS  SP-1: battery plus to the first switch, 20 A: loses 1 mV and 17 mW, copper at most 7 C warmer, at most 0.00 A in one via
+PASS  SP-1: between the switches, 20 A: loses 2 mV and 35 mW, copper at most 18 C warmer, at most 0.00 A in one via
+PASS  SP-1: second switch to the shunt, 20 A: loses 1 mV and 18 mW, copper at most 9 C warmer, at most 0.00 A in one via
+PASS  SP-1: shunt to the choke, 20 A: loses 1 mV and 25 mW, copper at most 12 C warmer, at most 0.00 A in one via
+PASS  SP-1: choke to the output, 20 A: loses 2 mV and 44 mW, copper at most 15 C warmer, at most 0.00 A in one via
+PASS  SP-1: 0 V, output to battery, 20 A: loses 6 mV and 128 mW, copper at most 4 C warmer, at most 0.49 A in one via
+PASS  SP-1: each switch at 20 A: 1.2 W, about 103 C inside the chip with 55 C air (limit 150 C)
+PASS  SP-1: shunt at 20 A: 0.8 W, about 91 C inside the chip with 55 C air (limit 150 C)
 PASS  WB-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
 PASS  WB-1: every connection of the schematic is there, and no other
 PASS  WB-1: size: 75 x 50 mm, 4 copper layers
@@ -75,11 +89,25 @@ PASS  LT-W: supply capacitor close to each THVD type chip: farthest 2.2 mm
 PASS  LT-W: load of the mesh on the sensing chip: 112 pF with a 0.1 mm film, limit 400 pF; a solid sheet would be 480 pF
 PASS  LT-W: 24 V in to 24 V on, 0.2 A: loses 2 mV and 0 mW, copper at most 0 C warmer, at most 0.00 A in one via
 PASS  LT-W: 0 V on to 0 V in, 0.2 A: loses 1 mV and 0 mW, copper at most 0 C warmer, at most 0.13 A in one via
-PASS  OS-1: KiCad layout rules check: 0 errors, 2 notes on printed outlines
+PASS  LD-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
+PASS  LD-1: every connection of the schematic is there, and no other
+PASS  LD-1: size: 520 x 12 mm, 2 copper layers
+PASS  LD-1: screw holes: 4 of 3.2 mm
+PASS  LD-1: revision letter: A in the circuit diagram, in the order notes and printed on the board
+PASS  LD-1: all parts are on the top side: 29 parts
+PASS  LD-1: 24 V to the last plug, 0.18 A: loses 47 mV and 8 mW, copper at most 0 C warmer, at most 0.00 A in one via
+PASS  LD-1: each resistor: 0.12 W, about 79 C inside the chip with 55 C air (limit 150 C)
+PASS  LR-1: KiCad layout rules check: 0 errors, 0 notes on printed outlines
+PASS  LR-1: every connection of the schematic is there, and no other
+PASS  LR-1: size: 32 x 6 mm, 2 copper layers
+PASS  LR-1: screw holes: none, it is glued or potted
+PASS  LR-1: revision letter: A in the circuit diagram, in the order notes and not printed, the board is too small
+PASS  LR-1: all parts are on the top side: 8 parts
+PASS  OS-1: KiCad layout rules check: 0 errors, 3 notes on printed outlines
 PASS  OS-1: every connection of the schematic is there, and no other
 PASS  OS-1: size: 150 x 88 mm, 4 copper layers
 PASS  OS-1: screw holes: 4 of 3.2 mm
-PASS  OS-1: revision letter: C in the circuit diagram, in the order notes and printed on the board
+PASS  OS-1: revision letter: D in the circuit diagram, in the order notes and printed on the board
 PASS  OS-1: all parts are on the top side: 130 parts
 PASS  OS-1: supply capacitor close to each STM32 type chip: farthest 1.9 mm
 PASS  OS-1: supply capacitor close to each TPS54360 type chip: farthest 2.0 mm
@@ -88,20 +116,21 @@ PASS  OS-1: PR_GND_ISO and GND lie apart on every layer
 PASS  OS-1: P_GND and GND lie apart on every layer
 PASS  OS-1: PR_GND_ISO and P_GND lie apart on every layer
 PASS  OS-1: 3 mm between the isolated sides, a rule in KiCad that the rules check above has used
-PASS  OS-1: 24 V to the relays and coils, 0.3 A: loses 23 mV and 7 mW, copper at most 1 C warmer, at most 0.18 A in one via
+PASS  OS-1: 24 V to the relays and coils, 0.3 A: loses 20 mV and 6 mW, copper at most 1 C warmer, at most 0.18 A in one via
 PASS  OS-1: house valve shutoff, 1 A: loses 15 mV and 15 mW, copper at most 5 C warmer, at most 0.00 A in one via
 PASS  OS-1: inlet valve, 1 A: loses 18 mV and 18 mW, copper at most 7 C warmer, at most 1.00 A in one via
 PASS  OS-1: relay K4 coil, 0.3 A: loses 1 mV and 0 mW, copper at most 0 C warmer, at most 0.00 A in one via
-PASS  OS-1: stop channel 1, 0.2 A: loses 5 mV and 1 mW, copper at most 0 C warmer, at most 0.00 A in one via
+PASS  OS-1: stop channel 1, 0.2 A: loses 6 mV and 1 mW, copper at most 0 C warmer, at most 0.00 A in one via
+PASS  OS-1: stop channel 2, 0.2 A: loses 2 mV and 0 mW, copper at most 0 C warmer, at most 0.00 A in one via
 PASS  OS-1: 3.3 V to the processor, 0.2 A: loses 3 mV and 1 mW, copper at most 0 C warmer, at most 0.00 A in one via
 PASS  OS-1: 3.3 V converter: 0.2 W, about 63 C inside the chip with 55 C air (limit 150 C)
 PASS  OS-1: 5 V supply: 0.15 W, about 64 C inside the chip with 55 C air (limit 150 C)
-PASS  PLC-1: KiCad layout rules check: 0 errors, 2 notes on printed outlines
+PASS  PLC-1: KiCad layout rules check: 0 errors, 3 notes on printed outlines
 PASS  PLC-1: every connection of the schematic is there, and no other
 PASS  PLC-1: size: 300 x 88 mm, 4 copper layers
 PASS  PLC-1: screw holes: 4 of 3.2 mm
-PASS  PLC-1: revision letter: C in the circuit diagram, in the order notes and printed on the board
-PASS  PLC-1: all parts are on the top side: 287 parts
+PASS  PLC-1: revision letter: D in the circuit diagram, in the order notes and printed on the board
+PASS  PLC-1: all parts are on the top side: 296 parts
 PASS  PLC-1: supply capacitor close to each RP2350 type chip: farthest 2.2 mm
 PASS  PLC-1: supply capacitor close to each TPS54360 type chip: farthest 3.2 mm
 PASS  PLC-1: supply capacitor close to each ITS724 type chip: farthest 2.2 mm
@@ -128,7 +157,7 @@ PASS  NB-K: KiCad layout rules check: 0 errors, 0 notes on printed outlines
 PASS  NB-K: every connection of the schematic is there, and no other
 PASS  NB-K: size: 112 x 80 mm, 4 copper layers
 PASS  NB-K: screw holes: 4 of 3.2 mm
-PASS  NB-K: revision letter: B in the circuit diagram, in the order notes and printed on the board
+PASS  NB-K: revision letter: C in the circuit diagram, in the order notes and printed on the board
 PASS  NB-K: all parts are on the top side: 108 parts
 PASS  NB-K: supply capacitor close to each STM32 type chip: farthest 1.9 mm
 PASS  NB-K: supply capacitor close to each ITS724 type chip: farthest 1.8 mm
@@ -146,4 +175,4 @@ PASS  NB-K: 3.3 V to the processor, 0.3 A: loses 10 mV and 3 mW, copper at most 
 PASS  NB-K: output chip: 0.35 W, about 71 C inside the chip with 55 C air (limit 150 C)
 PASS  NB-K: 3.3 V converter: 0.35 W, about 70 C inside the chip with 55 C air (limit 150 C)
 PASS  NB-K: 5 V supply: 0.4 W, about 79 C inside the chip with 55 C air (limit 150 C)
-148 checks, 0 failed
+177 checks, 0 failed

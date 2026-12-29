@@ -16,7 +16,9 @@ def netlist():
     O={}
     for r,v in val.items():
         if v=='ITS724G': [O.__setitem__(P[r]['IN%d'%i],P[r]['OUT%d'%i]) for i in(1,2,3,4) if P[r].get('IN%d'%i,'GND')!='GND']
-        if v=='ITS4141N': O[P[r]['IN']]=P[r]['OUT']
+        if v=='ITS4141N':
+            n=P[r]['IN']; g=[P[q] for q,w in val.items() if '74AHCT1G125' in w and n in P[q].values()]   # the 5 V gate in front of the driver
+            O[next(x for p,x in g[0].items() if p in('A','2')) if g else n]=P[r]['OUT']
     return G,O
 class Mem:
     """W25Q128"""
@@ -450,11 +452,11 @@ class Chip:
 class Machine:
     """the simulated machine at the plugs"""
     Q=['OUT_SV-S','OUT_IV-01','OUT_FV-01','OUT_CV-01','OUT_RV-01','OUT_SV-01','OUT_WV-01']+['OUT_ZV-%d'%i for i in range(1,10)]+['OUT_AP-01','OUT_AP-02','OUT_AP-03','OUT_H1','OUT_H2','OUT_H3','OUT_H4','HEARTBEAT','OUT_K3']; ON=((1,10,20,21,22,23),(2,3,4),tuple(range(40,48)))
-    def __init__(s,lib,sec=20,used=1): s.l=C.CDLL(lib); s.l.w_get.restype=C.c_float; s.l.w_time.restype=C.c_double; s.l.w_flash.restype=C.POINTER(C.c_uint8); s.l.w_clock.restype=C.c_uint; s.l.w_pulses.restype=C.c_uint; s.l.w_start(C.c_float(sec),used); s.t0=s.l.w_time(); s.f=(C.c_float*10)(); s.l.w_in(s.f); s.n=[s.l.w_pulses(i) for i in range(3)]; s.wrong=[]
+    def __init__(s,lib,sec=20,used=1): s.l=C.CDLL(lib); s.l.w_get.restype=C.c_float; s.l.w_time.restype=C.c_double; s.l.w_flash.restype=C.POINTER(C.c_uint8); s.l.w_clock.restype=C.c_uint; s.l.w_pulses.restype=C.c_uint; s.l.w_start(C.c_float(sec),used); s.t0=s.l.w_time(); s.f=(C.c_float*12)(); s.l.w_in(s.f); s.n=[s.l.w_pulses(i) for i in range(3)]; s.wrong=[]
     def mem(s): return Mem(bytes(C.cast(s.l.w_flash(),C.POINTER(C.c_uint8*(6<<20))).contents))
     def join(s,c):
-        f=s.f; c.lv.update(I4=lambda:int(f[0]),I6=lambda:int(f[2]),I7=lambda:int(f[3]),I8=lambda:int(f[4]),OS_FINE=lambda:0 if f[5] else 1,U1=lambda:int(f[6])); import math
-        ntc=lambda:10*math.exp(3950*(1/(f[8]+273.15)-1/298.15)); d=8.2/108.2; c.volt.update(U5=lambda:f[7]*8.2/99.1,U6=lambda:3.3*ntc()/(10+ntc()),I5=lambda:(2.7 if f[1] else 1.) if c.net('LS_EXC') else 0,V_F1=24*d,V_F8=lambda:f[9]*d,V_F10=lambda:f[9]*d)
+        f=s.f; c.lv.update(I4=lambda:int(f[0]),I6=lambda:int(f[2]),I7=lambda:int(f[3]),I8=lambda:int(f[4]),OS_FINE=lambda:0 if f[5] else 1,U1=lambda:int(f[6]),WD_A=lambda:int(not int(f[11])&1),WD_B=lambda:int(not int(f[11])&2)); import math
+        ntc=lambda i=8:10*math.exp(3950*(1/(f[i]+273.15)-1/298.15)); d=8.2/108.2; c.volt.update(U5=lambda:f[7]*8.2/99.1,U6=lambda:3.3*ntc()/(10+ntc()),U7=lambda:3.3*ntc(10)/(10+ntc(10)),I5=lambda:(2.7 if f[1] else 1.) if c.net('LS_EXC') else 0,V_F1=24*d,V_F8=lambda:f[9]*d,V_F10=lambda:f[9]*d)
     def ms(s,c):
         o=c.outs(); o['HEARTBEAT']=c.net('HEARTBEAT') or 0; q=(C.c_uint8*len(s.Q))(*[o[n] for n in s.Q]); s.q=list(q); s.l.w_ms(q); s.l.w_in(s.f); b=(C.c_uint8*64)()
         for i in range(3):

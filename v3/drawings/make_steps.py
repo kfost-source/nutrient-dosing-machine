@@ -52,7 +52,7 @@ JOB={2:ga,100:frame,101:N('Post front 170'),102:N('Post front 885'),103:N('Post 
  160:boxtray,161:db02,162:N('Calibration cup pH 4'),163:N('DB-01 hanger'),164:N('DB-02 hanger'),165:N('P-02 rack'),166:N('AP-01 bracket'),167:N('AP-02 and AP-03 bracket'),168:N('PS-01 tray'),169:N('PS-02 side bracket'),
  170:N('TK-A keyed filler plate'),171:N('TK-B keyed filler plate'),172:N('TK-C keyed filler plate'),173:N('Fill collar A'),174:N('Wall standoff'),175:N('E-stop recess cup'),176:N('Probe box tray'),177:N('Probe box splash cover'),178:N('Probe box shelf'),179:N('MX-01 hanger plate'),180:lambda: kept(180),181:lambda: drilled('Lifting boss',4.25),182:lambda: drilled('Handle boss',2.5),183:N('Top rail end cap'),184:N('Tray slide front bracket'),185:N('Level switch cap'),186:N('WT-02 spacer'),187:N('Main switch cup'),188:N('Threshold ramp, 20 mm'),189:N('Enclosure'),191:N('Drip cover'),192:N('DV-1 divider, wand hose and cord'),190:N('Enclosure door'),
  201:P('MX-01'),202:P('MF-01L'),203:P('FC-01'),204:P('OC-01'),205:tank,206:P('RB-01'),207:P('WD-02'),208:P('MF-01U'),211:P('BT-01'),212:N('BT-E cup'),213:N('BT-D pH down jug, 4.4 L'),301:P('LT-01'),302:P('LS-01'),303:P('LD-01'),304:P('LT-W'),305:P('LR-01'),
- 156:lambda: pp.rb(0,360,0,560,0,2.5,6).cut([cyl(4.3,5,(x,y,-1)) for x in(15,345) for y in(15,545)])}
+ 156:lambda: pp.rb(0,360,0,560,0,2.5,6).cut([cyl(4.3,5,(x,y,-1)) for x in(15,345) for y in(15,545)]+[cyl(1.65,5,(x,y,-1)) for x in(20.25,83.75) for y in(32.6,193.4)])}   # the last four: fuse block F-1, tapped M4
 if __name__=='__main__':
     want=[int(a) for a in sys.argv[2:]] or sorted(JOB)
     for no in want:

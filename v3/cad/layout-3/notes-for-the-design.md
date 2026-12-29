@@ -1,4 +1,5 @@
 # What the realistic model found, for the design files
+These notes go with the model of 26 December 2026. What changed after it: [changes-27-december.md](changes-27-december.md).
 What the 3D model found for the rest of the design, newest round first. The answers are in calcs/v3_layout3_answers.md, and the design files have been changed to match.
 
 # Round 6: real part sizes, strength and heat fixes, sealed power supply (26 December 2026)

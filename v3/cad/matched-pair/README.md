@@ -9,16 +9,16 @@ has been built.
 |---|---|
 | `NDM-V3_machine.FCStd` | the machine for FreeCAD 26.3, with exact surfaces |
 | `NDM-V3_machine.blend` | the same machine for Blender 5.3, with materials, lights and six cameras |
-| `NDM-V3_machine_step.zip` | the same machine as a STEP file for Onshape and other CAD programs: all 2,164 parts, 40 groups and colors. Doors and tubes are see-through. It has no picture on the touch screen |
+| `NDM-V3_machine_step.zip` | the same machine as a STEP file for Onshape and other CAD programs: all 2,205 parts, 40 groups and colors. Doors and tubes are see-through. It has no picture on the touch screen |
 | `match_summary.txt` | the result of the comparison |
 | `match_report.csv` | the comparison of every part, one line each |
 | `1_make_freecad.py`, `2_make_blender.py`, `3_check_pair.py`, `4_make_step.py`, `pairlib.py` | the scripts that made and compared the files |
 
 ## What "match" means here
 
-- Both files hold the same 2,165 objects: 2,164 parts and the picture on the touch screen. They have the same names and the same 40 groups.
-- A part keeps its number from one version to the next. A removed part leaves a gap; new parts start at P2103. The list is `../layout-3/part_numbers.json`, and what changed on
-  26 December 2026 is in `../layout-3/changed_part_numbers.csv`.
+- Both files hold the same 2,206 objects: 2,205 parts and the picture on the touch screen. They have the same names and the same 40 groups.
+- A part keeps its number from one version to the next. A removed part leaves a gap; new parts start at P2103 (26 December) and P2219 (27 December). The list is `../layout-3/part_numbers.json`, and what changed on
+  27 December 2026 is in `../layout-3/changed_part_numbers_27-december.csv`.
 - Every part sits in the same place, has the same colors, and carries the same data: system, source of its size, finish and mass.
 - **Curved surfaces are not identical, and can't be.** FreeCAD stores exact curves, and Blender stores flat triangles. The largest gap found is
   0.1 mm. On half of the parts it is about 0.03 mm or less. For making parts, use the FreeCAD file or the drawings.
@@ -29,7 +29,9 @@ The liquids in the tanks are in neither file.
 
 ## The model in Onshape
 
-The same machine is in Onshape as a [public document](https://cad.onshape.com/documents/6400a986b7bf7aa4e30c066f/w/1ce533d4e5fc6d3a2c908213/e/273a1897f3fa25fa31ae5b4a),
+**Onshape still shows the model of 26 December.** This STEP file is newer: see [what changed](../layout-3/changes-27-december.md).
+
+The version of 26 December is in Onshape as a [public document](https://cad.onshape.com/documents/6400a986b7bf7aa4e30c066f/w/1ce533d4e5fc6d3a2c908213/e/273a1897f3fa25fa31ae5b4a),
 imported from the STEP file on 26 December 2026. `onshape.jpg` shows it. Compared with the FreeCAD file through Onshape's own numbers:
 
 - All 2,164 parts are there, made of 4,095 solid pieces, in the same 40 groups. Every piece sits within 0.0001 mm of its place.
@@ -44,8 +46,6 @@ imported from the STEP file on 26 December 2026. `onshape.jpg` shows it. Compare
 - The picture on the touch screen is missing, because STEP files can't hold pictures.
 - A part used once has its full name, such as `P0000 Base rail front`. A part used often has its name and shape number, such as `Screw M6x45 (S281)`.
 - Changes in the FreeCAD file don't reach Onshape by themselves. Import the new STEP file again. This import took less than an hour.
-
-The [Onshape document of 23 December 2026](https://cad.onshape.com/documents/565ec85134cf242235818f8d) shows the machine before the changes and is out of date.
 
 ## Make them again after a design change
 

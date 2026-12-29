@@ -11,7 +11,7 @@ LOSS={
  'outlet check controller, a second Opta (S 0.6 to 2.2 W)':(.8,1.5,2.2),
  'safety relay (S 3.5 VA)':(2.,2.8,3.5),
  'watchdog relay (A)':(.7,1.2,2.),
- 'contactors K1 and K2 (A: 2.3 W each, as a like part)':(3.,4.6,6.),
+ 'contactors K1 and K2 (S 4 W each)':(7.,8.,8.8),
  'relays K3 and K4 (A)':(.5,1.,1.8),
  'two small converters and data hub (A)':(.8,1.5,2.5),
  'input guard, breaker, fuses, wires at the average current (A)':(.3,.7,2.)}

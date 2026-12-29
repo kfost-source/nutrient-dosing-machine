@@ -1,4 +1,4 @@
-PASS  Tap to machine passes two shutoffs and an air gap
+PASS  Tap to machine passes a backflow preventer, two shutoffs and an air gap
 PASS  TK-M to any outlet passes the outlet check, SV-01 and a zone valve: 9 paths
 PASS  TK-A to any outlet passes the outlet check, SV-01 and a zone valve: 9 paths
 PASS  TK-B to any outlet passes the outlet check, SV-01 and a zone valve: 9 paths
@@ -21,23 +21,23 @@ PASS  Switched outputs with 20% spare fit: 25 used of 36 on the prototype
 PASS  F1: load 1.1 A, fuse 4 A, wire 18 AWG: drop 0.09 V (0.4%)
 PASS  F2: load 0.2 A, fuse 1 A, wire 20 AWG: drop 0.02 V (0.1%)
 PASS  F3: load 2.7 A, fuse 4 A, wire 18 AWG: drop 2.24 V (9.3%)
-PASS  F4: load 0.2 A, fuse 1 A, wire 20 AWG: drop 0.02 V (0.1%)
-PASS  F5: load 2.7 A, fuse 5 A, wire 16 AWG: drop 0.14 V (0.6%)
-PASS  F6: load 2.7 A, fuse 5 A, wire 16 AWG: drop 0.14 V (0.6%)
+PASS  F4: load 0.5 A, fuse 1 A, wire 20 AWG: drop 0.07 V (0.3%)
+PASS  F5: load 2.7 A, fuse 4 A, wire 16 AWG: drop 0.14 V (0.6%)
+PASS  F6: load 2.7 A, fuse 4 A, wire 16 AWG: drop 0.14 V (0.6%)
 PASS  F7: load 1.2 A, fuse 3 A, wire 18 AWG: drop 0.10 V (0.4%)
 PASS  F8: load 1.5 A, fuse 3 A, wire 18 AWG: drop 0.18 V (0.8%)
 PASS  F9: load 0.5 A, fuse 2 A, wire 18 AWG: drop 0.04 V (0.2%)
 PASS  F10: load 0.8 A, fuse 2 A, wire 18 AWG: drop 0.11 V (0.4%)
 PASS  F11: load 0.6 A, fuse 2 A, wire 18 AWG: drop 0.05 V (0.2%)
-PASS  Main wire M1, Battery through F0 to QS-1: at most 30 A for long, wire 10 AWG carries 32.8 A at 50 C: drop 0.13 V (0.6%)
-PASS  Main wire M2, QS-1 to CB-1 to SP-1: at most 30 A for long, wire 10 AWG carries 32.8 A at 50 C: drop 0.05 V (0.2%)
+PASS  Main wire M1, Battery through F0 to QS-1: at most 30 A for long, wire 10 AWG carries 32.8 A at 50 C: drop 0.14 V (0.6%)
+PASS  Main wire M2, QS-1 to CB-1 to SP-1: at most 30 A for long, wire 10 AWG carries 32.8 A at 50 C: drop 0.06 V (0.2%)
 PASS  Main wire M3, SP-1 to PS-02: at most 30 A for long, wire 10 AWG carries 32.8 A at 50 C: drop 0.04 V (0.2%)
 PASS  Main wire M4, PS-02 to Bus 1, the left + stud of the fuse block: at most 27 A for long, wire 10 AWG carries 32.8 A at 50 C: drop 0.04 V (0.2%)
-PASS  Main wire M5, Bus 1 to K1 to K2 to Bus 2, the right + stud: at most 22 A for long, wire 12 AWG carries 24.6 A at 50 C: drop 0.03 V (0.1%)
+PASS  Main wire M5, Bus 1 to K1 to K2 to Bus 2, the right + stud: at most 20 A for long, wire 12 AWG carries 24.6 A at 50 C: drop 0.03 V (0.1%)
 PASS  Main wire M6, Bus 2 to K4 to F10: at most 2 A for long, wire 14 AWG carries 20.5 A at 50 C: drop 0.00 V (0.0%)
 PASS  Fuses on Bus 2 and Bus 3 add up to what M5 is sized for
 PASS  Every fuse sits on exactly one feed, and on the feed of its own bus: Bus 1: F1, F2, F3, F4; Bus 2: F5, F6, F7, F8, F9, F11; Bus 3: F10
-PASS  Three separate feeds, none too full or overloaded: Bus 1 10 A of 80 A, Bus 2 20 A of 80 A, Bus 3 2 A of 30 A
+PASS  Three separate feeds, none too full or overloaded: Bus 1 10 A of 80 A, Bus 2 18 A of 80 A, Bus 3 2 A of 30 A
 PASS  Kits, safety relay and outlet processor stay powered after an emergency stop
 PASS  Every pump and valve loses power after an emergency stop
 PASS  House water passes the water stop K5 at both shutoffs

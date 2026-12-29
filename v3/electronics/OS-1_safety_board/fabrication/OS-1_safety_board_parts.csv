@@ -13,9 +13,8 @@ Quantity,Value,Buy as,Land pattern,Places
 1,4.7uF,"any, 4.7uF X7R 0805",C_0805_2012Metric,C10
 1,4.7uF 25V,"any, 4.7uF 25V X7R 1206",C_1206_3216Metric,C30
 1,47pF,"any, 47pF X7R 0603",C_0603_1608Metric,C8
-6,S1M,S1M,D_SMA,D7 D9 D10 D11 D12 D13
+8,S1M,S1M,D_SMA,D7 D9 D10 D11 D12 D13 D14 D15
 2,BAT54S,"any, BAT54S",SOT-23,D6 D8
-2,SS14,SS14,D_SMA,D14 D15
 1,B360,B360,D_SMC,D2
 1,SM712,Semtech SM712.TCT,SOT-23,D5
 1,SMCJ33A,SMCJ33A,D_SMC,D1
@@ -33,7 +32,8 @@ Quantity,Value,Buy as,Land pattern,Places
 1,end of line,copper only,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,JP1
 1,programming,"any, 1x5 pin header 1.27 mm",PinHeader_1x05_P1.27mm_Vertical,J2
 1,red lamp H1,"Phoenix MC 1,5/2-G-3,5 (1844210)","PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal",J9
-3,G6S-2 DC24,Omron G6S-2 DC24,Relay_DPDT_Omron_G6S-2,K1 K2 K3
+2,SR2M DC24,TE Schrack SR2M V23047-A1024-A501,Relay_DPDT_Schrack-RT2-FormC_RM5mm,K2 K3
+1,G6S-2 DC24,Omron G6S-2 DC24,Relay_DPDT_Omron_G6S-2,K1
 1,15uH,"APV APH1040-150 or like, 15 uH 4 A",L_APV_APH1040,L1
 1,B2412S-2WR3,Mornsun B2412S-2WR3 or Traco TBA 2-2412,Converter_DCDC_TRACO_TBA2-xxxx_Single_THT,PS1
 4,BSS138,BSS138,SOT-23,Q1 Q2 Q3 Q5

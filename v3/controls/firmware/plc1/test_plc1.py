@@ -8,8 +8,8 @@ class Bad(Exception): pass
 def need(x,t):
     if not x: raise Bad(t)
 def test(f): T.append(f); return f
-def whole(sec=20,rtc=True,mem=None,**k):
-    m=Machine(D+'/peer.so',sec); c=Chip(D+'/plc1.elf',m,mem if mem is not None else m.mem(),Rtc(m.l.w_clock() if rtc else 5,not rtc),**k); m.join(c); c.host.plug(); return c,m
+def whole(sec=20,rtc=True,mem=None,used=1,**k):
+    m=Machine(D+'/peer.so',sec,used); c=Chip(D+'/plc1.elf',m,mem if mem is not None else m.mem(),Rtc(m.l.w_clock() if rtc else 5,not rtc),**k); m.join(c); c.host.plug(); return c,m
 def bare(**k): c=Chip(D+'/plc1.elf',None,Mem(),Rtc(1798178400,False),**k); c.host.plug(); return c
 def last(c): return json.loads([l for _,l in c.host.lines if l.startswith('{"h"')][-1])
 def till(c,f,ms,t):
@@ -18,6 +18,11 @@ def till(c,f,ms,t):
         if len(c.host.lines)==n[0]: return False
         n[0]=len(c.host.lines); return n[0] and c.host.lines[-1][1].startswith('{"h"') and f(last(c))
     need(c.run(ms,until=g),t+', state: '+(c.host.lines[-1][1][:260] if c.host.lines else 'nothing')); return last(c)
+def press(c,m): m.l.w_set(0,1); c.run(400); m.l.w_set(0,0)
+def wake(c,m):
+    "what a person does after switching on: wait, press Reset, OK on the message about the power cut"
+    c.run(5500); need(not any(v for k,v in c.outs().items() if not k.startswith('OUT_H') and k!='OUT_ZV-9'),'power on before Reset'); press(c,m); c.host.say('ack 13'); c.run(900); need(m.l.w_get(4),'Reset does not bring the power back')
+AL_DOG=50
 FAST=dict(ipus=25,us=50)
 @test
 def start():
@@ -53,15 +58,15 @@ def outputs():
 @test
 def work():
     "The state comes over from the bought controller's memory; after OK the machine rinses, fills and weighs in water"
-    c,m=whole(20,**FAST); q=till(c,lambda q:q['probes']==[1,1,1] and any(a['id']==13 for a in q['alarms']),9000,'state not taken over'); need(q['cal']==[2]*3+[1]*2 or all(q['cal']) or q['setup']['uncal']==0,'calibration lost'); c.host.say('ack 13'); a=till(c,lambda q:q['state']=='DUMP',45000,'no rinse'); b=till(c,lambda q:q['state']=='FILL',90000,'no filling'); l=m.l.w_get(0); c.run(9000); q=last(c); need(m.l.w_get(1),'machine not safe'); need(m.l.w_get(0)>l+.4 and abs(q['level']-m.l.w_get(0))<.35,'level told %.2f, real %.2f'%(q['level'],m.l.w_get(0))); need(c.why==['power'] and m.l.w_get(4),'restarted, or the watchdog relay fell'); return 'rinsed at %.0f s, filling at %.0f s; %.2f L on the scale, %.2f in the tank'%(a['h']*0+20,b['h']*3600,q['level'],m.l.w_get(0))
+    c,m=whole(20,**FAST); q=till(c,lambda q:q['probes']==[1,1,1] and any(a['id']==13 for a in q['alarms']),9000,'state not taken over'); need(q['cal']==[2]*3+[1]*2 or all(q['cal']) or q['setup']['uncal']==0,'calibration lost'); wake(c,m); a=till(c,lambda q:q['state']=='DUMP',45000,'no rinse'); b=till(c,lambda q:q['state']=='FILL',90000,'no filling'); l=m.l.w_get(0); c.run(9000); q=last(c); need(m.l.w_get(1),'machine not safe'); need(m.l.w_get(0)>l+.4 and abs(q['level']-m.l.w_get(0))<.35,'level told %.2f, real %.2f'%(q['level'],m.l.w_get(0))); need(c.why==['power'] and m.l.w_get(4),'restarted, or the watchdog relay fell'); return 'rinsed at %.0f s, filling at %.0f s; %.2f L on the scale, %.2f in the tank'%(a['h']*0+20,b['h']*3600,q['level'],m.l.w_get(0))
 @test
 def hang():
     "The program hangs while valves are open: outputs off at once by the chip, and it starts again. Only the drain valve keeps its power for a minute, which it needs to close itself"
-    c,m=whole(20,**FAST); till(c,lambda q:q['probes']==[1,1,1],9000,'no start'); c.host.say('ack 13'); need(c.run(45000,until=lambda:c.outs()['OUT_SV-01']),'nothing opened'); c.frozen=True; t=c.t; need(c.run(600,until=lambda:c.why[-1]=='watchdog'),'no restart'); a=(c.t-t)/1000; c.frozen=False; need(not any(c.outs().values()),'outputs stay on'); c.run(2500); q=last(c); need(any(x['id']==12 for x in q['alarms']) or q['alarms'],'no alarm after the restart'); need(not any(v for k,v in c.outs().items() if k not in('OUT_H1','OUT_H2','OUT_H3','OUT_H4','OUT_ZV-9')),'works on without a person'); return 'off after %.0f ms; then waits for a person: %s'%(a,q['alarms'][0]['title'])
+    c,m=whole(20,**FAST); till(c,lambda q:q['probes']==[1,1,1],9000,'no start'); wake(c,m); need(c.run(45000,until=lambda:c.outs()['OUT_SV-01']),'nothing opened'); c.frozen=True; t=c.t; need(c.run(600,until=lambda:c.why[-1]=='watchdog'),'no restart'); a=(c.t-t)/1000; c.frozen=False; need(not any(c.outs().values()),'outputs stay on'); c.run(2500); q=last(c); need(any(x['id']==12 for x in q['alarms']) or q['alarms'],'no alarm after the restart'); need(not any(v for k,v in c.outs().items() if k not in('OUT_H1','OUT_H2','OUT_H3','OUT_H4','OUT_ZV-9')),'works on without a person'); return 'off after %.0f ms; then waits for a person: %s'%(a,q['alarms'][0]['title'])
 @test
 def short():
     "A driver chip reports a short circuit: everything off, and only Reset brings it back"
-    c,m=whole(20,**FAST); till(c,lambda q:q['probes']==[1,1,1],9000,'no start'); c.host.say('ack 13'); need(c.run(45000,until=lambda:c.outs()['OUT_SV-01']),'nothing opened'); c.st[2]=0; t=c.t; need(c.run(900,until=lambda:not any(v for k,v in c.outs().items() if not k.startswith('OUT_H'))),'still on'); a=(c.t-t)/1000; q=till(c,lambda q:not q['modules'],3000,'not told'); c.st[2]=1; c.run(1500); need(not last(c)['modules'],'comes back by itself'); m.l.w_set(0,1); c.run(400); m.l.w_set(0,0); till(c,lambda q:q['modules'],3000,'Reset does not help'); return 'off after %.0f ms, the screen is told, back after Reset'%a
+    c,m=whole(20,**FAST); till(c,lambda q:q['probes']==[1,1,1],9000,'no start'); wake(c,m); need(c.run(45000,until=lambda:c.outs()['OUT_SV-01']),'nothing opened'); c.st[2]=0; t=c.t; need(c.run(900,until=lambda:not any(v for k,v in c.outs().items() if not k.startswith('OUT_H'))),'still on'); a=(c.t-t)/1000; q=till(c,lambda q:not q['modules'],3000,'not told'); c.st[2]=1; c.run(1500); need(not last(c)['modules'],'comes back by itself'); m.l.w_set(0,1); c.run(400); m.l.w_set(0,0); till(c,lambda q:q['modules'],3000,'Reset does not help'); return 'off after %.0f ms, the screen is told, back after Reset'%a
 @test
 def clock():
     "The clock chip: used if its time is good, set by the screen, and told once to use its capacitor"
@@ -86,9 +91,23 @@ def meters():
         c.run(.05)
     q=[json.loads(l) for _,l in c.host.lines][-1]; w=[60e6/2200/x for x in per]; need(abs(q['conc']/w[1]-1)<.02 and abs(q['water']/w[2]-1)<.02,'told %.2f and %.2f, sent %.2f and %.2f'%(q['conc'],q['water'],w[1],w[2])); return 'sent %.2f and %.2f L/min with interference on every fourth pulse, read %.2f and %.2f'%(w[1],w[2],q['conc'],q['water'])
 @test
+def fan():
+    "The second temperature sensor TT-R at its own plug: read right from -10 to 60 C, and a pulled plug or a crossed cable is told"
+    c,m=whole(20,**FAST); till(c,lambda q:q['probes']==[1,1,1],9000,'no start'); e=0
+    for x in(-10,5,29,45,60):
+        m.l.w_set(9,x); c.run(1500); q=last(c); e=max(e,abs(q['room']-x)); need(abs(q['room']-x)<1.1 and abs(q['panel']-35)<1.1,'%d C read as %s, box %s'%(x,q['room'],q['panel']))
+    m.l.w_set(9,29); c.volt['U7']=3.3; c.run(1500); a=last(c)['room']; c.volt['U7']=0.; c.run(1500); b=last(c)['room']; need(all(not -30<x<70 for x in(a,b)),'open %s, short %s look like a real room'%(a,b)); return 'within %.1f C; plug pulled reads %d, short circuit %d, both outside what a room can be'%(e+.05,a,b)
+@test
+def dogs():
+    "The monthly safety test on this board: the power goes off by itself when the pulse stops, and a welded watchdog relay is found"
+    o=[]
+    for weld in(0,1,2):
+        c,m=whole(20,used=0,**FAST); till(c,lambda q:q['probes']==[1,1,1],9000,'no start'); wake(c,m); m.l.w_set(7,weld); c.host.say('safestart'); c.run(500); m.l.w_set(10,22); m.l.w_set(11,1); c.run(2500); m.l.w_set(10,12); m.l.w_set(11,0); c.run(2500); m.l.w_set(5,1); c.run(1500); m.l.w_set(5,0); c.run(4000); press(c,m); need(c.run(8000,until=lambda:last(c)['seen']==15 or any(a['id']==AL_DOG for a in last(c)['alarms'])),'no end, seen %s'%last(c)['seen']); q=last(c); told=any(a['id']==AL_DOG for a in q['alarms']); need(told==(weld>0),'relay %d welded, told: %s'%(weld,told)); need(not m.l.w_get(4),'power still on'); o.append('found' if told else 'passed')
+    return 'both relays good: %s; relay A welded: %s; relay B welded: %s'%tuple(o)
+@test
 def loader():
     "The computer asks for the chip's own loader: only while the machine rests, with every output off"
-    c=bare(**FAST); c.run(1200); c.host.port(1200,1); c.host.port(1200,0); c.run(700); need(c.loader and c.loader[0]&255==2,'not started: %s'%(c.loader,)); need(not any(c.outs().values()),'outputs on'); d,m=whole(20,**FAST); till(d,lambda q:q['probes']==[1,1,1],9000,'no start'); d.host.say('ack 13'); need(d.run(45000,until=lambda:d.outs()['OUT_SV-01']),'nothing opened'); d.host.port(1200,1); d.host.port(1200,0); d.run(700); need(not d.loader,'loads during work'); return 'started at rest, refused during work'
+    c=bare(**FAST); c.run(1200); c.host.port(1200,1); c.host.port(1200,0); c.run(700); need(c.loader and c.loader[0]&255==2,'not started: %s'%(c.loader,)); need(not any(c.outs().values()),'outputs on'); d,m=whole(20,**FAST); till(d,lambda q:q['probes']==[1,1,1],9000,'no start'); wake(d,m); need(d.run(45000,until=lambda:d.outs()['OUT_SV-01']),'nothing opened'); d.host.port(1200,1); d.host.port(1200,0); d.run(700); need(not d.loader,'loads during work'); return 'started at rest, refused during work'
 def one(n):
     f=[x for x in T if x.__name__==n][0]; t=time.time()
     try: return n,True,f.__doc__,f(),time.time()-t

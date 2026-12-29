@@ -1,0 +1,42 @@
+board,part,change,value,land pattern,"x from the left edge, mm","y from the top edge, mm","turned, degrees"
+PLC-1_controller,C103,added,100nF,C_0603_1608Metric,144.45,60.15,0
+PLC-1_controller,C104,added,100nF,C_0603_1608Metric,134.55,26.0,90
+PLC-1_controller,C105,added,100nF,C_0603_1608Metric,215.4,24.6,0
+PLC-1_controller,D1,"value only, same shape and place",SMCJ33A -> SMCJ26A,,,,
+PLC-1_controller,D2,"value only, same shape and place",SMCJ33A -> SMCJ26A,,,,
+PLC-1_controller,D3,"value only, same shape and place",SMCJ33A -> SMCJ26A,,,,
+PLC-1_controller,D4,"value only, same shape and place",SMCJ33A -> SMCJ26A,,,,
+PLC-1_controller,J101,added,TT-R,"PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal",249.5,79.8,0
+PLC-1_controller,R103,added,10k,R_0603_1608Metric,144.65,57.95,0
+PLC-1_controller,R104,added,100k,R_0603_1608Metric,141.2,25.3,90
+PLC-1_controller,R105,added,100k,R_0603_1608Metric,215.4,26.2,0
+PLC-1_controller,U101,added,74AHCT1G125,SOT-23-5,138.15,25.25,180
+PLC-1_controller,U102,added,74AHCT1G125,SOT-23-5,211.85,25.35,0
+OS-1_safety_board,D12,"moved (was at 76.9, 18.5, turned 0)",S1M,D_SMA,74.0,49.0,0
+OS-1_safety_board,D13,"moved (was at 100.1, 15.25, turned 180)",S1M,D_SMA,102.0,34.0,90
+OS-1_safety_board,D14,"value only, same shape and place",SS14 -> S1M,,,,
+OS-1_safety_board,D15,"value only, same shape and place",SS14 -> S1M,,,,
+OS-1_safety_board,K2,"other part (was G6S-2 DC24, Relay_DPDT_Omron_G6S-2 at 82.0, 18.5, turned 0)",SR2M DC24,Relay_DPDT_Schrack-RT2-FormC_RM5mm,82.55,42.3,90
+OS-1_safety_board,K3,"other part (was G6S-2 DC24, Relay_DPDT_Omron_G6S-2 at 93.0, 18.5, turned 0)",SR2M DC24,Relay_DPDT_Schrack-RT2-FormC_RM5mm,96.45,42.3,90
+OS-1_safety_board,Q3,"moved (was at 88.1, 36.85, turned 180)",BSS138,SOT-23,80.6,49.6,180
+OS-1_safety_board,Q5,"moved (was at 97.25, 37.7, turned 90)",BSS138,SOT-23,102.6,27.0,90
+SB-1_pump_board,D1,"value only, same shape and place",SMCJ33A -> SMCJ26A,,,,
+SB-1_pump_board,D10,"value only, same shape and place",SMCJ33A -> SMCJ26A,,,,
+SB-1_pump_board,D12,"value only, same shape and place",SMCJ33A -> SMCJ26A,,,,
+SB-1_pump_board,D6,"value only, same shape and place",SMAJ33A -> SMAJ26A,,,,
+SB-1_pump_board,D7,"value only, same shape and place",SMAJ33A -> SMAJ26A,,,,
+SB-1_pump_board,D8,"value only, same shape and place",SMAJ33A -> SMAJ26A,,,,
+SB-1_pump_board,D9,"value only, same shape and place",SMAJ33A -> SMAJ26A,,,,
+SB-1_pump_board,R42,"value only, same shape and place",0.33 1W -> 0.2 1W,,,,
+SB-1_pump_board,R43,"value only, same shape and place",0.33 1W -> 0.2 1W,,,,
+SB-1_pump_board,R44,"value only, same shape and place",18.7k -> 17.4k,,,,
+SB-1_pump_board,R46,"value only, same shape and place",0.62 1W -> 0.22 1W,,,,
+SB-1_pump_board,R47,"value only, same shape and place",0.62 1W -> 0.22 1W,,,,
+SB-1_pump_board,R48,"value only, same shape and place",16.5k -> 20k,,,,
+SB-1_pump_board,R50,"value only, same shape and place",0.62 1W -> 0.22 1W,,,,
+SB-1_pump_board,R51,"value only, same shape and place",0.62 1W -> 0.22 1W,,,,
+SB-1_pump_board,R52,"value only, same shape and place",16.5k -> 20k,,,,
+SB-1_pump_board,R54,"value only, same shape and place",0.33 1W -> 0.2 1W,,,,
+SB-1_pump_board,R55,"value only, same shape and place",0.33 1W -> 0.2 1W,,,,
+SB-1_pump_board,R56,"value only, same shape and place",18.7k -> 17.4k,,,,
+NB-K_kit_board,D2,"value only, same shape and place",SMCJ33A -> SMCJ26A,,,,
